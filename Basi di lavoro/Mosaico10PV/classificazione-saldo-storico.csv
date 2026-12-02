@@ -1,0 +1,866 @@
+﻿elezione;lista;segno: sinistra +1, destra -1, altre 0
+assemblea_costituente_1946;All.Monarc.Italiana;0
+assemblea_costituente_1946;All.Repub.It.;0
+assemblea_costituente_1946;All.Repubblicana;0
+assemblea_costituente_1946;Altre Liste;0
+assemblea_costituente_1946;Blocco Naz.Liberta';-1
+assemblea_costituente_1946;Cdr;0
+assemblea_costituente_1946;Centro Politico It.;0
+assemblea_costituente_1946;Comb.Reduc.Partig.;0
+assemblea_costituente_1946;Conc.Naz.Combat.Red.;0
+assemblea_costituente_1946;Dc;0
+assemblea_costituente_1946;Fr.Dem.Prog.Repub.;0
+assemblea_costituente_1946;Fr.Uomo Qualunque;-1
+assemblea_costituente_1946;Gr.Comb.E Ind.;0
+assemblea_costituente_1946;Ind;0
+assemblea_costituente_1946;Indipend.Sic.Sins.;0
+assemblea_costituente_1946;Lega Sarda;0
+assemblea_costituente_1946;Lg.Pacifista It.;0
+assemblea_costituente_1946;Mov.Dem.Monarc.It.;0
+assemblea_costituente_1946;Mov.Indipend.Sic.;0
+assemblea_costituente_1946;Mov.Lavoratori Ind.;0
+assemblea_costituente_1946;Mov.Naz.Ricostruz.;0
+assemblea_costituente_1946;Mov.Unionista It.;0
+assemblea_costituente_1946;P.Contadini d'Italia;0
+assemblea_costituente_1946;P.Ind.Sicil.Lavoro;0
+assemblea_costituente_1946;P.Patr.Mon.Rinnovat.;0
+assemblea_costituente_1946;P.Unione Nazionale;0
+assemblea_costituente_1946;Part.Democr.Lavoro;0
+assemblea_costituente_1946;Part.Lab.It.;0
+assemblea_costituente_1946;Part.Reduce It.;0
+assemblea_costituente_1946;Partito Cristiano Sociale;0
+assemblea_costituente_1946;Partito d'Azione;0
+assemblea_costituente_1946;Pc.Internazionalista;1
+assemblea_costituente_1946;Pci;1
+assemblea_costituente_1946;Pli;0
+assemblea_costituente_1946;Pri;0
+assemblea_costituente_1946;Ps d'Az.;0
+assemblea_costituente_1946;Psiup;1
+assemblea_costituente_1946;Schieramento Naz.;0
+assemblea_costituente_1946;U.Comb.Red.Part.F.Pr;0
+assemblea_costituente_1946;U.Dem.Ind.Ll.;0
+assemblea_costituente_1946;Un.Comun.It.Indip.;0
+assemblea_costituente_1946;Un.Democ.Nazionale;0
+assemblea_costituente_1946;Un.Naz.Sinistr.Guer.;0
+camera_1948;Altre Liste;0
+camera_1948;As.Naz.Cong.Dis.Guer;0
+camera_1948;Blocco Nazionale;-1
+camera_1948;Blocco Pop.Unionista;0
+camera_1948;Conc.Naz.Combat.Unit;0
+camera_1948;Conc.Rur.Ind.Aosta;0
+camera_1948;Conf.It.Liberi Sind.;0
+camera_1948;Dc;0
+camera_1948;Fr.Antibolscevico It;0
+camera_1948;Fr.Degli Italiani;0
+camera_1948;Fr.Dem.Prog.Repub.;0
+camera_1948;Fr.Democr.Popolare;1
+camera_1948;Fr.Un.Anticom.Ris.N.;0
+camera_1948;Gr.Pol.La Destra;0
+camera_1948;Lega Sarda;0
+camera_1948;M.Cat.Ind.Pax Justit;0
+camera_1948;M.Naz.Sin.Dan.Guerra;0
+camera_1948;Maglio;0
+camera_1948;Mov.Naz.Dem.Soc.;0
+camera_1948;Mov.Unita'D'It.;0
+camera_1948;Msi;-1
+camera_1948;P.Contadini d'Italia;0
+camera_1948;P.Dem.Ind.Pensionati;0
+camera_1948;P.Demolaburista It.;0
+camera_1948;P.Esistenzialista It;0
+camera_1948;P.Indipendente Contadini;0
+camera_1948;P.Naz.Mon.All.D.Lav.;-1
+camera_1948;P.Patria e Liberta';0
+camera_1948;Partito Cristiano Sociale;0
+camera_1948;Pc.Internazionalista;1
+camera_1948;Ppst-Pptt;0
+camera_1948;Pri;0
+camera_1948;Ps d'Az.;0
+camera_1948;Raggrup.Pop.Italiano;0
+camera_1948;Un.Mov.Federalisti;0
+camera_1948;Un.Social.Indip.;0
+camera_1948;Unita' Socialista;1
+camera_1953;All.Democ.Nazionale;0
+camera_1953;Centro Politico It.;0
+camera_1953;Dc;0
+camera_1953;Ind;0
+camera_1953;Ind.Sin.;0
+camera_1953;Lista Monarchica;0
+camera_1953;M.Femminile It.;0
+camera_1953;M.Garib.Antif.Part.;0
+camera_1953;Mov.Nazionale It.;0
+camera_1953;Mov.Soc.Cristiano;0
+camera_1953;Msi;-1
+camera_1953;P.Crist.Militante;0
+camera_1953;P.Esistenzialista Un;0
+camera_1953;P.Federalista It.;0
+camera_1953;P.Monarchico Naz.It.;0
+camera_1953;P.Naz.Monarchico;-1
+camera_1953;P.Nazionali Federati;0
+camera_1953;P.Nettista Italiano;0
+camera_1953;P.Radical Socialista;0
+camera_1953;P.Un.Sociale It.;0
+camera_1953;P.Unione Nazionale;0
+camera_1953;P.Volonta'Nazionale;0
+camera_1953;Pci;1
+camera_1953;Pli;0
+camera_1953;Ppst;0
+camera_1953;Pptt;0
+camera_1953;Pri;0
+camera_1953;Ps d'Az.;0
+camera_1953;Psdi;1
+camera_1953;Psi;1
+camera_1953;Un.Naz.Dem.Imp.Pub.;0
+camera_1953;Un.Social.Indip.;0
+camera_1953;Unita'Popolare;0
+camera_1958;Aut.Piemont-Mov.Vil.;0
+camera_1958;Comunita';0
+camera_1958;Conc.Europea Democ.;0
+camera_1958;Dc;0
+camera_1958;Fed.Aut.Socialdem.It;0
+camera_1958;Fr.Dell'Indipendenza;0
+camera_1958;Fr.Unico Soldato It.;0
+camera_1958;Mov.Azione-Rinnovam.;0
+camera_1958;Mov.Economico It.Soc;0
+camera_1958;Mov.Indip.Divorzisti;0
+camera_1958;Mov.Nazionale It.;0
+camera_1958;Mov.Pro Pensionati;0
+camera_1958;Movim.Aut.Reg.-M.A.R.P.;0
+camera_1958;Msi;-1
+camera_1958;P.Cat.Ris.Naz.Cpi;0
+camera_1958;P.It.Mut.Inv.Guerra;0
+camera_1958;P.Monarchico Pop.;-1
+camera_1958;P.Naz.Monarchico;-1
+camera_1958;P.Nazionale Lavoro;0
+camera_1958;P.Soc.Siciliano;0
+camera_1958;Pci;1
+camera_1958;Pli;0
+camera_1958;Ppst;0
+camera_1958;Pri-P.Rad.;0
+camera_1958;Psdi;1
+camera_1958;Psi;1
+camera_1958;Unione Triestina;0
+camera_1958;Uv;0
+camera_1963;Av.Naz.;0
+camera_1963;Conc.Unita'Rurale;0
+camera_1963;Dc;0
+camera_1963;L.Unit.Slov.;0
+camera_1963;M.Comb.It-Fr.Rin.Naz;0
+camera_1963;Mov.Colt.E Sal.;0
+camera_1963;Mov.Ind.Tlt;0
+camera_1963;Mov.Pol.Catt.It.;0
+camera_1963;Mov.Pop.It.;0
+camera_1963;Msi;-1
+camera_1963;Papi;0
+camera_1963;Part.Lab.It.;0
+camera_1963;Part.Mon.Naz.;-1
+camera_1963;Part.Soc.Crist.;0
+camera_1963;Pci;1
+camera_1963;Pdium;-1
+camera_1963;Pli;0
+camera_1963;Ppst;0
+camera_1963;Pri;0
+camera_1963;Psdi;1
+camera_1963;Psi;1
+camera_1963;Rinn.Soc.;0
+camera_1963;Un.Naz.Sal.Pub.;0
+camera_1963;Uv;0
+camera_1968;Dc;0
+camera_1968;Mov.Soc.;0
+camera_1968;Msi;-1
+camera_1968;Nuova Repubblica;0
+camera_1968;P.Com.Rivol.;0
+camera_1968;P.Prog.Unsipo;0
+camera_1968;P.Rad;0
+camera_1968;Papi;0
+camera_1968;Part.Agricoltori;0
+camera_1968;Part.Dem.Prog.;0
+camera_1968;Part.Mon.Naz.;-1
+camera_1968;Part.Naz.Mut.Comb.It;0
+camera_1968;Part.Ord.Econ.;0
+camera_1968;Pci;1
+camera_1968;Pdium;-1
+camera_1968;Pli;0
+camera_1968;Ppst;0
+camera_1968;Pri;0
+camera_1968;Ps d'Az.;0
+camera_1968;Psiup;1
+camera_1968;Pst.Prog.Soc.;0
+camera_1968;Psu;1
+camera_1968;"Rag.Vol.""T";0
+camera_1968;Raggr.Ital.;0
+camera_1968;Ris.Pop.;0
+camera_1968;Sacro Ideal.Mondo;0
+camera_1968;Socialdemocrazia;0
+camera_1968;Un.Naz.Sal.Pub.;0
+camera_1968;Unione Slovena;0
+camera_1968;Uv;0
+camera_1972;Az.Cr.Pop.;0
+camera_1972;Dc;0
+camera_1972;Dc-Uv-Rv-Psdi;0
+camera_1972;Dem.Pop.;0
+camera_1972;Fr.Naz.Sic.;0
+camera_1972;Fr.Uomo Qualunque;-1
+camera_1972;Manifesto;1
+camera_1972;Mov.Pol.Lav.;1
+camera_1972;Msi;-1
+camera_1972;Papi;0
+camera_1972;Part.Agricoltori;0
+camera_1972;Pc(Marx-Len)It;1
+camera_1972;Pci;1
+camera_1972;Pcs (Marx.-Len.);1
+camera_1972;Pli;0
+camera_1972;Ppst;0
+camera_1972;Pri;0
+camera_1972;Psdi;1
+camera_1972;Psi;1
+camera_1972;Psiup;1
+camera_1972;Rinn.Dem.Naz.;0
+camera_1972;Stella Rossa-R.S.;0
+camera_1972;Un.Forze Dem.;0
+camera_1976;Dc;0
+camera_1976;Dc-Rv-Uv-Uvp-Pri;0
+camera_1976;Dem.Pop-Uvp M.Reg;0
+camera_1976;Dem.Prol;1
+camera_1976;Mov.Ind.Tlt;0
+camera_1976;Msi-Dn;-1
+camera_1976;Npp;0
+camera_1976;P.Dem.;0
+camera_1976;P.Rad;0
+camera_1976;Part.Ben.Civ.;0
+camera_1976;Part.Sin.Dem.;0
+camera_1976;Pci;1
+camera_1976;Pci-Psi-Pdup;0
+camera_1976;Pli;0
+camera_1976;Poe;0
+camera_1976;Ppst;0
+camera_1976;Pri;0
+camera_1976;Psdi;1
+camera_1976;Psi;1
+camera_1976;Tirol.;0
+camera_1976;Unione Slovena;0
+camera_1979;Ass.Val.Ind;0
+camera_1979;Dc;0
+camera_1979;Dc-Psdi-Pri;0
+camera_1979;Dem.Prol;1
+camera_1979;Dn-Cd;-1
+camera_1979;Fiore Margherita;0
+camera_1979;Fr.Naz.Sic.;0
+camera_1979;Fronte Giust.Sic.;0
+camera_1979;Giust. e Lib.;0
+camera_1979;Lista Per Trieste;0
+camera_1979;Mov.Ecol.Sardo;0
+camera_1979;Mov.Friuli;0
+camera_1979;Mov.Pop.Crist.;0
+camera_1979;Msi-Dn;-1
+camera_1979;Npp;0
+camera_1979;Nuova Sin.Unita;1
+camera_1979;P.Dem.;0
+camera_1979;P.Rad;0
+camera_1979;Part.Ben.Civ.;0
+camera_1979;Part.Crist.Az.Soc.;0
+camera_1979;Part.Naz.Pens.;0
+camera_1979;Part.Pop.Calab.;0
+camera_1979;Part.Sin.Dem.;0
+camera_1979;Partito Popolare Italiano;0
+camera_1979;Pci;1
+camera_1979;Pdup;1
+camera_1979;Pli;0
+camera_1979;Poe;0
+camera_1979;Ppst;0
+camera_1979;Pri;0
+camera_1979;Ps d'Az.;0
+camera_1979;Psdi;1
+camera_1979;Psi;1
+camera_1979;Unione Valdostana-Demprol-Pli;0
+camera_1979;Unita della Sinistra;0
+europee_1979;DC;0
+europee_1979;DEM.PROL;1
+europee_1979;DN-CD;-1
+europee_1979;MSI-DN;-1
+europee_1979;P.RAD;0
+europee_1979;PCI;1
+europee_1979;PDUP;1
+europee_1979;PLI;0
+europee_1979;PPST;0
+europee_1979;PRI;0
+europee_1979;PSDI;1
+europee_1979;PSI;1
+europee_1979;UV;0
+camera_1983;Dc;0
+camera_1983;Dem.Prol;1
+camera_1983;Fr.Naz.Sic.;0
+camera_1983;Giust. e Lib.;0
+camera_1983;Liga Veneta;0
+camera_1983;Lista Per Trieste;0
+camera_1983;Lista di Lotta;0
+camera_1983;Mov.Ecol.Sardo;0
+camera_1983;Mov.Friuli;0
+camera_1983;Mov.Ind.Tlt;0
+camera_1983;Mov.Pop.Crist.;0
+camera_1983;Msi-Dn;-1
+camera_1983;Nuova Sinistra;0
+camera_1983;P.Rad;0
+camera_1983;Part.Crist.Az.Soc.;0
+camera_1983;Part.Mon.Naz.;-1
+camera_1983;Part.Naz.Inq.;0
+camera_1983;Part.Naz.Pens.;0
+camera_1983;Part.Sud.Tirol;0
+camera_1983;Pci;1
+camera_1983;Pli;0
+camera_1983;Pli-Pri-Psdi;0
+camera_1983;Poe;0
+camera_1983;Ppst;0
+camera_1983;Pptt;0
+camera_1983;Pri;0
+camera_1983;Ps d'Az.;0
+camera_1983;Psdi;1
+camera_1983;Psi;1
+camera_1983;Un.Dif.Pens.;0
+camera_1983;Un.Pen.Pens.It.;0
+camera_1983;Unione Slovena;0
+camera_1983;Uv-Uvp-D.Pop.;0
+camera_1983;Viv.Lib.;0
+europee_1984;DC;0
+europee_1984;DEM.PROL;1
+europee_1984;LIGA VENETA;0
+europee_1984;MSI-DN;-1
+europee_1984;P.RAD;0
+europee_1984;PCI;1
+europee_1984;PLI-PRI;0
+europee_1984;PPST;0
+europee_1984;PSDI;1
+europee_1984;PSI;1
+europee_1984;UV-PS.D'AZ.;0
+camera_1987;All.Pens.;0
+camera_1987;All.Pop.;0
+camera_1987;All.Um.;0
+camera_1987;Cpa;0
+camera_1987;Dc;0
+camera_1987;Dc-Pci-Psi-Psdi;0
+camera_1987;Dem.Prol;1
+camera_1987;Giust. e Lib.;0
+camera_1987;Lega Lombarda;0
+camera_1987;Liga Veneta-Pu;0
+camera_1987;Lista Verde;1
+camera_1987;Mov.Friuli;0
+camera_1987;Mov.Ind.Tlt;0
+camera_1987;Mov.Lib.Fiscale;0
+camera_1987;Mov.Naz.It.Cacc.;0
+camera_1987;Mov.Ven.Reg.Aut;0
+camera_1987;Msi-Dn;-1
+camera_1987;Npp;0
+camera_1987;P.Rad;0
+camera_1987;P.Verde I.Ver.E.;0
+camera_1987;Part.Naz.Inq.;0
+camera_1987;Part.Sud.Tirol;0
+camera_1987;Partidu Indip.;0
+camera_1987;Pci;1
+camera_1987;Piemont;0
+camera_1987;Piemont-Aut.Reg.;0
+camera_1987;Pli;0
+camera_1987;Pni-Caccia Pesca;0
+camera_1987;Ppst;0
+camera_1987;Pri;0
+camera_1987;Ps d'Az.;0
+camera_1987;Psdi;1
+camera_1987;Psi;1
+camera_1987;Rinascita Sic.;0
+camera_1987;Uv-Adp-Pri;0
+camera_1987;Verdi It.-P.Ecol;0
+europee_1989;DC;0
+europee_1989;DEM.PROL;1
+europee_1989;FED.LISTE VERDI;1
+europee_1989;FEDERALISMO;0
+europee_1989;L.ANTIPROIB.DROGA;0
+europee_1989;LEGA LOMBARDA-A.NORD;0
+europee_1989;MSI-DN;-1
+europee_1989;PARTITO PENSIONATI;0
+europee_1989;PCI;1
+europee_1989;PLI-PRI-FED;0
+europee_1989;PPST;0
+europee_1989;PSDI;1
+europee_1989;PSI;1
+europee_1989;VERDI ARCOBALENO;1
+camera_1992;Alleanza Lombarda Autonomia;0
+camera_1992;C.S.T.;0
+camera_1992;Cpa;0
+camera_1992;Dc;0
+camera_1992;E.Romagna-Lg Padana;0
+camera_1992;Federalismo-Pens.Uv.;0
+camera_1992;Federazione dei Verdi;1
+camera_1992;Gruppo Dolchi-Fosson;0
+camera_1992;L.Valle d'Aosta;0
+camera_1992;La Lega Cas-Pens.;0
+camera_1992;La Rete-Mov.Dem.;1
+camera_1992;Lega Alpina Lumbarda;0
+camera_1992;Lega Alpina Piemont;0
+camera_1992;Lega Aut.Veneta;0
+camera_1992;Lega Lazio;0
+camera_1992;Lega Lombarda;0
+camera_1992;Lega Marche;0
+camera_1992;Lega Merid.D'It.;0
+camera_1992;Lega d'Azione Meridionale;0
+camera_1992;Lega delle Leghe;0
+camera_1992;Lg.Lomb.Eur.T.Lib.;0
+camera_1992;Lg.Merid.Un.Naz.;0
+camera_1992;Lg.Naz.Protesta;0
+camera_1992;Lista Pannella;0
+camera_1992;Lista Referendum;0
+camera_1992;Mov.Aut.Toscano;0
+camera_1992;Mov.Eur.Automob.;0
+camera_1992;Mov.Pol.Dif.Automob.;0
+camera_1992;Mov.Ven.Reg.Aut;0
+camera_1992;Movimento delle Liberta';0
+camera_1992;Msi-Dn;-1
+camera_1992;P.Crist.Democrazia;0
+camera_1992;Part.Amore;0
+camera_1992;Part.Europa 2000;0
+camera_1992;Part.Giustizialista;0
+camera_1992;Partidu Indip.;0
+camera_1992;Partito Pensionati;0
+camera_1992;Pds;1
+camera_1992;Piemont Liber;0
+camera_1992;Pli;0
+camera_1992;Ppst;0
+camera_1992;Pri;0
+camera_1992;Psdi;1
+camera_1992;Psi;1
+camera_1992;Rifondazione Comunista;1
+camera_1992;Rinnovamento;0
+camera_1992;Union Veneto;0
+camera_1992;Verdi Federalisti;0
+camera_1992;Verdi-Verdi;0
+camera_1992;Vivere Insieme;0
+camera_1994;ADA;0
+camera_1994;ALL.MERIDIONALE;0
+camera_1994;ALL.MUNICIPALITA';0
+camera_1994;ALL.PER I CASTELLI;0
+camera_1994;ALL.POP.;0
+camera_1994;ALL.PROGRAMMA;0
+camera_1994;ALLEANZA DEMOCRATICA;1
+camera_1994;ALLEANZA NAZIONALE;-1
+camera_1994;AUTONOMIA SOCIALISTA;0
+camera_1994;CENTRO CRIST.DEM.;-1
+camera_1994;CENTRO DEMOCRATICO;1
+camera_1994;DEM.E RINNOVAMENTO;0
+camera_1994;DEM.E SOLIDARIETA';0
+camera_1994;DEMOCRAZIA SICILIANA;0
+camera_1994;FEDERAZIONE DEI VERDI;1
+camera_1994;FORZA ITALIA;-1
+camera_1994;IDEA CITTA';0
+camera_1994;INIZIATIVA POP.DEM.;0
+camera_1994;INSIEME PER CAMBIARE;0
+camera_1994;INSIEME PER SVILUPPO;0
+camera_1994;L'ARCA;0
+camera_1994;LA RETE-MOV.DEM.;1
+camera_1994;LEGA ALPINA LUMBARDA;0
+camera_1994;LEGA AUT.VENETA;0
+camera_1994;LEGA D'AZIONE MERIDIONALE;0
+camera_1994;LEGA NORD;-1
+camera_1994;LEGA PER IL PIEMONTE;0
+camera_1994;LG.ANGELA BOSSI;0
+camera_1994;LIBERAL DEM.EUROPEI;0
+camera_1994;LISTA FRANCO GRECO;0
+camera_1994;LISTA PANNELLA;0
+camera_1994;MEDITERRANEO;0
+camera_1994;MOV.CATTOLICO DEM.;0
+camera_1994;MOV.CRIST.DEM.;0
+camera_1994;MOV.CRIST.VERITAS;0
+camera_1994;MOV.EUR.LIB.CRIST.;0
+camera_1994;MOV.LIBERALDEM.SOC.;0
+camera_1994;MOV.MERIDIONALE;0
+camera_1994;MOV.POP.CRIST.;0
+camera_1994;MOV.REP.;0
+camera_1994;P.DEM.;0
+camera_1994;P.POP.PROGRESSISTA;0
+camera_1994;P.POPOLARE ITALIANO;0
+camera_1994;PART.LEGGE NATURALE;0
+camera_1994;PARTIDU INDIP.;0
+camera_1994;PATTO SEGNI;0
+camera_1994;PATTO SOLIDARIETA';0
+camera_1994;PDS;1
+camera_1994;PROGRAMMA ITALIA;0
+camera_1994;PSI;1
+camera_1994;RIFONDAZIONE COMUNISTA;1
+camera_1994;RIFORMISTI IRPINI;0
+camera_1994;RIN.DEMOCRATICO;0
+camera_1994;RIN.SALENTINA;0
+camera_1994;RINASCITA SOCIALISTA;0
+camera_1994;RINNOVAMENTO;0
+camera_1994;SOCIALDEMOCRAZIA;1
+camera_1994;SOLID.OCCUPAZ.SVILUP;0
+camera_1994;SOLID.PROGRESSO;0
+camera_1994;SVP;0
+camera_1994;UN.CRIST.RIF.;0
+camera_1994;UN.POP.;0
+camera_1994;UNIONE DEM.ITALIANA;0
+camera_1994;UNIONE MEDITERRANEA;0
+camera_1994;UNIONE POP.;0
+camera_1994;UTOPIA;0
+camera_1994;VERDI-VERDI;0
+europee_1994;ALLEANZA NAZIONALE;-1
+europee_1994;FED.DEI VERDI;1
+europee_1994;FORZA ITALIA;-1
+europee_1994;LA RETE-MOV.DEM.;1
+europee_1994;LEGA ALPINA LUMBARDA;0
+europee_1994;LEGA D'AZIONE MERID.;0
+europee_1994;LEGA NORD;-1
+europee_1994;LIBERALI;0
+europee_1994;P.POPOLARE ITALIANO;0
+europee_1994;PANNELLA-RIFORMATORI;0
+europee_1994;PATTO SEGNI;0
+europee_1994;PDS;1
+europee_1994;PRI;0
+europee_1994;PSDI;0
+europee_1994;PSI-AD;1
+europee_1994;RIFONDAZIONE COMUNISTA;1
+europee_1994;SOLIDARIETA';0
+europee_1994;SVP;0
+europee_1994;UV;0
+camera_1996;Alleanza Nazionale;-1
+camera_1996;Ambientalisti;0
+camera_1996;Ccd-Cdu;-1
+camera_1996;Democrazia Sociale;0
+camera_1996;Federalisti Liberali;0
+camera_1996;Federazione dei Verdi;1
+camera_1996;Forza Italia;-1
+camera_1996;Gr.Indip.Liberta';0
+camera_1996;Lega Nord;-1
+camera_1996;Lega d'Azione Meridionale;0
+camera_1996;Mani Pulite;0
+camera_1996;Mov.Aut.Toscano;0
+camera_1996;Mov.Rin.It.;0
+camera_1996;Mov.Soc.Tricolore;0
+camera_1996;Noi Siciliani-Fns;0
+camera_1996;Nord Libero Aut.;0
+camera_1996;Nuova Democrazia;0
+camera_1996;Nuove Energie;0
+camera_1996;Pannella-Sgarbi;0
+camera_1996;Part.Federal.;0
+camera_1996;Part.Legge Naturale;0
+camera_1996;Part.Umanista;0
+camera_1996;Patto Per l'Agro;0
+camera_1996;Pds;1
+camera_1996;Per Le Marche;0
+camera_1996;Pop-Svp-Pri-Ud-Prodi;1
+camera_1996;Ps d'Az.;0
+camera_1996;Rifondazione Comunista;1
+camera_1996;Rinnovamento;0
+camera_1996;Rinnovamento It-Dini;1
+camera_1996;Risorgimento del Sud;0
+camera_1996;Sardigna Natzione;0
+camera_1996;Socialista;0
+camera_1996;Sviluppo-Legalita';0
+camera_1996;Union Fur Sud Tirol;0
+camera_1996;Unione Nord Est;0
+camera_1996;Verdi-Verdi;0
+europee_1999;AN - P.SEGNI;-1
+europee_1999;CDU;-1
+europee_1999;CENTRO CRIST.DEM.;-1
+europee_1999;COBAS PER L'AUTORG.;0
+europee_1999;COMUNISTI ITALIANI;1
+europee_1999;DEMOCRATICI SINISTRA;1
+europee_1999;FED.DEI VERDI;1
+europee_1999;FORZA ITALIA;-1
+europee_1999;I DEMOCRATICI;1
+europee_1999;LDR-PS D'AZ-PCONSI;0
+europee_1999;LEGA NORD;-1
+europee_1999;LIGA REP.VEN. UNION;0
+europee_1999;LISTA EMMA BONINO;0
+europee_1999;LS.CITO LG.AZ.MERID.;0
+europee_1999;MOV.SOC.TRICOLORE;0
+europee_1999;PART.UMANISTA;0
+europee_1999;PARTITO PENSIONATI;0
+europee_1999;PPI (POP);1
+europee_1999;PRI-LIB-ELDR.;0
+europee_1999;RIFONDAZIONE COMUNISTA;1
+europee_1999;RINNOVAMENTO IT-DINI;1
+europee_1999;SDI;1
+europee_1999;SOCIALISTA;0
+europee_1999;SVP;0
+europee_1999;U.D.EUR;1
+europee_1999;UV;0
+camera_2001;Abolizione Scorporo;0
+camera_2001;Alleanza Nazionale;-1
+camera_2001;Ccd-Cdu;-1
+camera_2001;Comunismo;0
+camera_2001;Comunisti Italiani;1
+camera_2001;Democratici Sinistra;1
+camera_2001;Democrazia Europea;0
+camera_2001;Fiamma Tricolore;0
+camera_2001;Forza Italia;-1
+camera_2001;Forza Nuova;0
+camera_2001;Fronte Nazionale;0
+camera_2001;Il Girasole;1
+camera_2001;La Margherita;1
+camera_2001;Lega Nord;-1
+camera_2001;Lega d'Azione Meridionale;0
+camera_2001;Libdem.Basta;0
+camera_2001;Liberi e Forti;0
+camera_2001;Liga Fronte Veneto;0
+camera_2001;Lista Amadu;0
+camera_2001;Lista di Pietro;0
+camera_2001;Movimento delle Liberta';0
+camera_2001;Noi Siciliani;0
+camera_2001;Nuovo Psi;-1
+camera_2001;Paese Nuovo;0
+camera_2001;Pannella-Bonino;0
+camera_2001;Partito Pensionati;0
+camera_2001;Ps d'Az-Sard.Natz.;0
+camera_2001;Repubblicani Europei;0
+camera_2001;Rifondazione Comunista;1
+camera_2001;Social.Auton.;0
+camera_2001;Svp;0
+camera_2001;Terzo Polo Autonomia;0
+camera_2001;Verdi-Verdi;0
+europee_2004;A.P. UDEUR;1
+europee_2004;AB.SCORP.VERDI VERDI;0
+europee_2004;ALLEANZA LOMBARDA AUTONOMIA;0
+europee_2004;ALLEANZA NAZIONALE;-1
+europee_2004;ALTERNATIVA SOCIALE;0
+europee_2004;COMUNISTI ITALIANI;1
+europee_2004;DIPIETRO OCCHETTO;1
+europee_2004;FED.DEI VERDI;1
+europee_2004;FIAMMA TRICOLORE;0
+europee_2004;FORZA ITALIA;-1
+europee_2004;LEGA NORD;-1
+europee_2004;LISTA CONSUMATORI;0
+europee_2004;LISTA EMMA BONINO;0
+europee_2004;MOV.IDEA SOC. RAUTI;0
+europee_2004;NO EURO;0
+europee_2004;P.SEGNI SCOGNAMIGLIO;0
+europee_2004;PAESE NUOVO;0
+europee_2004;PARTITO PENSIONATI;0
+europee_2004;PRI I LIBERAL SGARBI;0
+europee_2004;RIFONDAZIONE COMUNISTA;1
+europee_2004;SOCIALISTI UNITI;1
+europee_2004;SVP;0
+europee_2004;UNIONE DI CENTRO;-1
+europee_2004;UNITI NELL'ULIVO;1
+europee_2004;UV;0
+camera_2006;Alleanza Lombarda Autonomia;0
+camera_2006;Alleanza Nazionale;-1
+camera_2006;Alternativa Sociale Mussolini;0
+camera_2006;Ambienta-Lista;0
+camera_2006;Comunisti Italiani;1
+camera_2006;Dem.Crist.-Nuovo Psi;-1
+camera_2006;Destra Nazionale;0
+camera_2006;Di Pietro Italia dei Valori;1
+camera_2006;Die Freiheitlichen;0
+camera_2006;Dimensione Christiana;0
+camera_2006;Federazione dei Verdi;1
+camera_2006;Fiamma Tricolore;0
+camera_2006;Forza Italia;-1
+camera_2006;I Socialisti;0
+camera_2006;Irs;0
+camera_2006;L'Ulivo;1
+camera_2006;La Rosa Nel Pugno;1
+camera_2006;Lega Nord;-1
+camera_2006;Lega Sud;0
+camera_2006;Liga Fronte Veneto;0
+camera_2006;Lista Consumatori;0
+camera_2006;Mov.Dem.Sic-Noi Sic.;0
+camera_2006;Movimento Triveneto;0
+camera_2006;No Euro;0
+camera_2006;P.Liberale Italiano;0
+camera_2006;Partito Pensionati;0
+camera_2006;Pensionati Uniti;0
+camera_2006;Per Il Sud;0
+camera_2006;Progetto Nordest;0
+camera_2006;Rifondazione Comunista;1
+camera_2006;S.O.S. Italia;0
+camera_2006;Sardigna Natzione;0
+camera_2006;Solidarieta';0
+camera_2006;Svp;0
+camera_2006;Terzo Polo;0
+camera_2006;U.D.Eur Popolari;1
+camera_2006;Unione di Centro;-1
+camera_2008;Ass.Difesa della Vita Aborto?No,Grazie;0
+camera_2008;Di Pietro Italia dei Valori;1
+camera_2008;Die Freiheitlichen;0
+camera_2008;Forza Nuova;0
+camera_2008;Il Loto;0
+camera_2008;Il Popolo della Liberta';-1
+camera_2008;L'Intesa veneta;0
+camera_2008;La Destra - Fiamma Tricolore;0
+camera_2008;La Sinistra l'Arcobaleno;1
+camera_2008;Lega Nord;-1
+camera_2008;Lega Per l'Autonomia All.Lomb. Lega Pens;0
+camera_2008;Lega Sud;0
+camera_2008;Lg.Veneta Repubblica;0
+camera_2008;Lista dei Grilli Parlanti;0
+camera_2008;M.E.D.A.;0
+camera_2008;Movimento P.P.A.;0
+camera_2008;Movimento Per l'Autonomia All.Per Il Sud;0
+camera_2008;P.Liberale Italiano;0
+camera_2008;Partito Comunista dei Lavoratori;0
+camera_2008;Partito Democratico;1
+camera_2008;Partito Socialista;1
+camera_2008;Partito di Alternativa Comunista;0
+camera_2008;Per Il Bene Comune;0
+camera_2008;Ps d'Az.;0
+camera_2008;Sardigna Natzione;0
+camera_2008;Sinistra Critica;0
+camera_2008;Svp;0
+camera_2008;Union Fur Sud Tirol;0
+camera_2008;Unione Democratica Per I Consumatori;0
+camera_2008;Unione di Centro;0
+europee_2009;AUTONOMIE LIBERTE' DEMOCRATIE;0
+europee_2009;DI PIETRO ITALIA DEI VALORI;1
+europee_2009;FIAMMA TRICOLORE;0
+europee_2009;FORZA NUOVA;0
+europee_2009;IL POPOLO DELLA LIBERTA';-1
+europee_2009;LA DESTRA-MPA- PENSIONATI -ALL.DI CENTRO;0
+europee_2009;LEGA NORD;-1
+europee_2009;LIBERAL DEMOCRATICI - MAIE;0
+europee_2009;LISTA MARCO PANNELLA - EMMA BONINO;0
+europee_2009;PARTITO COMUNISTA DEI LAVORATORI;0
+europee_2009;PARTITO DEMOCRATICO;1
+europee_2009;RIFOND.COM. - SIN.EUROPEA - COM.ITALIANI;1
+europee_2009;SINISTRA E LIBERTA';1
+europee_2009;SVP;0
+europee_2009;UNIONE DI CENTRO;0
+europee_2009;VALLEE D'AOSTE;0
+camera_2013;Casapound Italia;0
+camera_2013;Centro Democratico;1
+camera_2013;Democrazia Atea;0
+camera_2013;Die Freiheitlichen;0
+camera_2013;Fare Per Fermare Il Declino;0
+camera_2013;Fiamma Tricolore;0
+camera_2013;Forza Nuova;0
+camera_2013;Fratelli d'Italia;-1
+camera_2013;Futuro e Liberta';0
+camera_2013;Grande Sud - Mpa;0
+camera_2013;I Pirati;0
+camera_2013;Il Popolo della Liberta';-1
+camera_2013;Indipendenza Per La Sardegna;0
+camera_2013;Indipendenza Veneta;0
+camera_2013;Intesa Popolare;0
+camera_2013;Io Amo l'Italia;0
+camera_2013;La Destra;0
+camera_2013;Lega Nord;-1
+camera_2013;Lg.Veneta Repubblica;0
+camera_2013;Liberali Per l'Italia - Pli;0
+camera_2013;Liberi Per Una Italia Equa;0
+camera_2013;Lista Amnistia Giustizia Liberta';0
+camera_2013;Meris;0
+camera_2013;Mir - Moderati in Rivoluzione;0
+camera_2013;Movimento 5 Stelle Beppegrillo.It;0
+camera_2013;Movimento P.P.A.;0
+camera_2013;Movimento Progetto Italia - Mid;0
+camera_2013;Partito Comunista dei Lavoratori;0
+camera_2013;Partito Democratico;1
+camera_2013;Partito Pensionati;0
+camera_2013;Partito di Alternativa Comunista;0
+camera_2013;Popolari Uniti;0
+camera_2013;Pri;0
+camera_2013;Progetto Nazionale;0
+camera_2013;Ps d'Az.;0
+camera_2013;Rifondazione Missina Italiana;0
+camera_2013;Riformisti Italiani;0
+camera_2013;Rivoluzione Civile;1
+camera_2013;Scelta Civica Con Monti Per l'Italia;0
+camera_2013;Sinistra Ecologia Liberta';1
+camera_2013;Staminali d'Italia;0
+camera_2013;Svp;0
+camera_2013;Tutti Insieme Per l'Italia;0
+camera_2013;Unione Pop.;0
+camera_2013;Unione di Centro;0
+camera_2013;Veneto Stato;0
+camera_2013;Voto di Protesta;0
+europee_2014;FORZA ITALIA;-1
+europee_2014;FRATELLI D'ITALIA - ALLEANZA NAZIONALE;-1
+europee_2014;IO CAMBIO - MAIE;0
+europee_2014;ITALIA DEI VALORI;0
+europee_2014;L'ALTRA EUROPA CON TSIPRAS;1
+europee_2014;LEGA NORD-DIE FREIHEITLICHEN-BASTA EURO;-1
+europee_2014;MOVIMENTO 5 STELLE BEPPEGRILLO.IT;0
+europee_2014;NUOVO CENTRO DESTRA - UDC;-1
+europee_2014;PARTITO DEMOCRATICO;1
+europee_2014;SCELTA EUROPEA;0
+europee_2014;SVP;0
+europee_2014;VERDI EUROPEI-GREEN ITALIA;1
+camera_2018;+Europa;0
+camera_2018;10 Volte Meglio;0
+camera_2018;Autodeterminatzione;0
+camera_2018;Blocco Nazionale Per Le Liberta';0
+camera_2018;Casapound Italia;0
+camera_2018;Civica Popolare Lorenzin;1
+camera_2018;Forza Italia;-1
+camera_2018;Fratelli d'Italia Con Giorgia Meloni;-1
+camera_2018;Grande Nord;0
+camera_2018;Il Popolo della Famiglia;0
+camera_2018;Italia Agli Italiani;0
+camera_2018;Italia Europa Insieme;1
+camera_2018;Italia Nel Cuore;0
+camera_2018;Lega;-1
+camera_2018;Liberi e Uguali;1
+camera_2018;Lista del Popolo Per La Costituzione;0
+camera_2018;Movimento 5 Stelle;0
+camera_2018;Noi Con l'Italia - Udc;-1
+camera_2018;Partito Comunista;0
+camera_2018;Partito Democratico;1
+camera_2018;Partito Repubblicano Italiano - Ala;0
+camera_2018;Partito Valore Umano;0
+camera_2018;Patto Per l'Autonomia;0
+camera_2018;Per Una Sinistra Rivoluzionaria;0
+camera_2018;Potere al Popolo!;0
+camera_2018;Rinascimento Mir;0
+camera_2018;Siamo;0
+camera_2018;Svp - Patt;0
+europee_2019;+EUROPA - ITALIA IN COMUNE - PDE ITALIA;0
+europee_2019;AUTONOMIE PER L'EUROPA;0
+europee_2019;CASAPOUND ITALIA - DESTRE UNITE;0
+europee_2019;EUROPA VERDE;1
+europee_2019;FORZA ITALIA;-1
+europee_2019;FORZA NUOVA;0
+europee_2019;FRATELLI D'ITALIA;-1
+europee_2019;LA SINISTRA;1
+europee_2019;LEGA SALVINI PREMIER;-1
+europee_2019;MOVIMENTO 5 STELLE;0
+europee_2019;PARTITO ANIMALISTA;0
+europee_2019;PARTITO COMUNISTA;0
+europee_2019;PARTITO DEMOCRATICO;1
+europee_2019;PARTITO PIRATA;0
+europee_2019;POPOLARI PER L'ITALIA;0
+europee_2019;POPOLO DELLA FAMIGLIA - ALTERNATIVA POPOLARE;0
+europee_2019;PPA MOVIMENTO POLITICO PENSIERO AZIONE;0
+europee_2019;SVP;0
+camera_2022;+Europa;0
+camera_2022;Alleanza Verdi e Sinistra;1
+camera_2022;Alternativa Per l'Italia - No Green Pass;0
+camera_2022;Azione - Italia Viva - Calenda;0
+camera_2022;Forza Italia;-1
+camera_2022;Forza del Popolo;0
+camera_2022;Fratelli d'Italia Con Giorgia Meloni;-1
+camera_2022;Free;0
+camera_2022;Impegno Civico Luigi di Maio - Centro Democratico;1
+camera_2022;Italexit Per l'Italia;0
+camera_2022;Italia Sovrana e Popolare;0
+camera_2022;Lega Per Salvini Premier;-1
+camera_2022;Mastella Noi di Centro Europeisti;0
+camera_2022;Movimento 5 Stelle;0
+camera_2022;Noi Moderati/Lupi - Toti - Brugnaro - Udc;-1
+camera_2022;Partito Animalista - Ucdl - 10 Volte Meglio;0
+camera_2022;Partito Comunista Italiano;0
+camera_2022;Partito Democratico - Italia Democratica e Progressista;1
+camera_2022;Partito della Follia Creativa;0
+camera_2022;Sud Chiama Nord;0
+camera_2022;Sudtiroler Volkspartei (Svp) - Patt;0
+camera_2022;Unione Popolare Con de Magistris;0
+camera_2022;Vita;0
+europee_2024;ALLEANZA VERDI E SINISTRA;1
+europee_2024;ALTERNATIVA POPOLARE;0
+europee_2024;AZIONE - SIAMO EUROPEI;0
+europee_2024;DEMOCRAZIA SOVRANA POPOLARE;0
+europee_2024;FORZA ITALIA - NOI MODERATI - PPE;-1
+europee_2024;FRATELLI D'ITALIA;-1
+europee_2024;LEGA SALVINI PREMIER;-1
+europee_2024;LIBERTA';0
+europee_2024;MOVIMENTO 5 STELLE;0
+europee_2024;PACE TERRA DIGNITA';0
+europee_2024;PARTITO ANIMALISTA - ITALEXIT PER L'ITALIA;0
+europee_2024;PARTITO DEMOCRATICO;1
+europee_2024;RASSEMBLEMENT VALDÔTAIN;0
+europee_2024;STATI UNITI D'EUROPA;0
+europee_2024;SÜDTIROLER VOLKSPARTEI (SVP);0

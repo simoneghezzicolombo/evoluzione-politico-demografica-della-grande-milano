@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evoluzione politico-demografica della Grande Milano · Atlante delle dieci province</title>
+<style>
+:root{color-scheme:light;--text:#21302d;--muted:#52635d;--rule:#d8d9ca;--paper:#f0eee3;--white:#faf9f2;--teal:#086f70;--deep:#163b34;--rust:#a64936;--gold:#a76a31}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--text);font:15px/1.53 system-ui,sans-serif}
+h1,h2,h3{font-family:Georgia,serif;letter-spacing:-.03em;line-height:1.04;margin:0}h1{font-size:clamp(2.7rem,6.1vw,6.5rem);font-weight:500;max-width:785px}h2{font-size:clamp(2rem,4vw,3.8rem);font-weight:500}h3{font-size:1.65rem;font-weight:500}p{margin:.5rem 0 0}a{color:inherit;text-underline-offset:.2em}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #087d77;outline-offset:3px}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}select,input:not([type=range]){padding:.49rem .64rem;border:1px solid #c5cabb;border-radius:4px;background:var(--white);width:100%;min-width:0}label span{display:block;color:var(--muted);font-size:.77rem;font-weight:700;margin-bottom:.24rem}button,.action{display:inline-flex;align-items:center;justify-content:center;min-height:36px;border:1px solid #bcc6b9;border-radius:4px;background:var(--white);padding:.36rem .69rem;text-decoration:none;font-weight:650;font-size:.81rem}button:hover,.action:hover{background:#e8eee1}button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}.wrap{width:min(1470px,calc(100% - 64px));margin:auto}.mast{background:var(--deep);color:#f5f2e7;padding:18px 0 36px}.mast-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 0 18px;border-bottom:1px solid #49635a}.eyebrow{font-size:.73rem;font-weight:750;letter-spacing:.13em;text-transform:uppercase}.mast nav{display:flex;flex-wrap:wrap;gap:24px}.mast nav a{text-decoration:none;font-size:.86rem}.mast nav a:hover{text-decoration:underline}.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:26px;padding-top:32px}.hero p{width:min(380px,100%);color:#dfebdf;font-size:1.05rem;padding-bottom:.42em}
+section{margin:0 0 56px}.atlas{padding-top:27px}.intro{display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin-bottom:16px}.muted{color:var(--muted)}.shell{border:1px solid var(--rule);background:var(--white)}.controls{display:grid;grid-template-columns:1fr 1.15fr 1.15fr 1fr 1fr;gap:12px;padding:13px 15px;border-bottom:1px solid var(--rule)}.timeline{display:flex;align-items:center;gap:9px;padding:8px 15px;border-bottom:1px solid var(--rule)}.timeline input{flex:1;accent-color:var(--teal);min-width:55px}.timeline button{min-width:36px}.timeline strong{min-width:4ch;font-variant-numeric:tabular-nums}
+.presets{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:0 0 11px}.presets small{color:var(--muted);font-weight:680;margin-right:5px}.atlas-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px}.mapbox{position:relative;background:#e6eadf;min-height:455px;display:grid;place-items:center;overflow:hidden}.mapbox svg{display:block;width:100%;max-height:640px;touch-action:pan-y}.mapbox svg.can-pan{touch-action:none;cursor:grab}.mapbox svg.dragging{cursor:grabbing}.town{transition:fill .1s;cursor:pointer;stroke:#e8e5d8;stroke-width:.35;vector-effect:non-scaling-stroke}.town:hover{stroke:#243b34;stroke-width:1.4}.town.dim{opacity:.17}.province{fill:none;stroke:#34473f;stroke-width:.85;vector-effect:non-scaling-stroke;pointer-events:none;opacity:.67}.selected{stroke:#faf9f2;stroke-width:1.15;fill:#163b34;vector-effect:non-scaling-stroke;pointer-events:none}.place{pointer-events:none;font-size:9px;paint-order:stroke;stroke:#f7f5e8;stroke-width:2.6;stroke-linejoin:round;fill:#162d26;font-weight:750}.mapbuttons{display:flex;gap:5px;position:absolute;top:11px;right:11px}.mapbuttons button{background:#faf9f2;min-width:36px}.maptip{position:absolute;bottom:10px;left:11px;background:#faf9f2e8;border:1px solid #c7cdbc;padding:.35rem .55rem;font-size:.75rem;max-width:80%;pointer-events:none}.sidebar{padding:18px;border-left:1px solid var(--rule);min-width:0}.sidebar h3{margin:.9rem 0 .1rem}.sidebar .eyebrow{color:var(--teal)}.sidebar dl{display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:.86rem;margin:.9rem 0}.sidebar dt,.sidebar dd{margin:0;border-bottom:1px solid #e7e5d9;padding:0 0 .28rem}.sidebar dd{font-weight:710;text-align:right;font-variant-numeric:tabular-nums}.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.pills button{min-height:29px;font-size:.74rem}.legend{padding:12px 15px;border-top:1px solid var(--rule);display:flex;gap:16px;justify-content:space-between;align-items:center;font-size:.8rem}.scale{min-width:200px;width:290px;max-width:100%}.ramp{height:8px;border-radius:2px}.ticks{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}.nodata{display:inline-block;width:10px;height:10px;background:#aeb3a7;border:1px solid #8e958b}.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:15px}.card{background:var(--white);border:1px solid var(--rule);min-width:0;padding:17px}.card select{margin-top:5px}.card svg{display:block;width:100%;margin-top:12px;max-height:320px;overflow:visible}.charttext{fill:#4c5d56;font:11px system-ui,sans-serif}.chartgrid{stroke:#dddcd0;stroke-width:1}.scatter-dot{cursor:pointer}.scatter-dot:hover{stroke:#282f29;stroke-width:1.75}.inline-key{display:flex;gap:5px 16px;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin:7px 0}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.exports{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:17px 0}.exports a,.exports button{text-align:left;justify-content:flex-start;display:block;padding:12px}.exports small{display:block;font-weight:450;color:var(--muted);margin-top:3px}.scroll{overflow:auto;max-height:24rem;border:1px solid var(--rule);background:var(--white)}table{width:100%;border-collapse:collapse;font-size:.85rem}td,th{padding:.55rem .65rem;text-align:left;border-bottom:1px solid #e1e2d7}th{position:sticky;top:0;background:#e9ede1;white-space:nowrap}td:first-child{min-width:7rem}#sources-search{max-width:425px;margin:8px 0}.source-name{overflow-wrap:anywhere;min-width:13rem}details{margin-top:16px}summary{cursor:pointer;font-weight:700}footer{margin-top:40px;padding:18px 0;border-top:1px solid var(--rule);color:var(--muted);font-size:.85rem}.selection-note{min-height:1.25rem;font-size:.8rem}.tag{font-variant-numeric:tabular-nums}.emphasis{color:var(--teal);font-weight:700}
+@media(max-width:980px){.hero{align-items:flex-start;flex-direction:column;gap:9px}.atlas-grid{grid-template-columns:minmax(0,1fr) 275px}.exports{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:730px){.wrap{width:calc(100% - 24px)}.mast-nav,.intro{align-items:flex-start;flex-direction:column;gap:7px}.mast nav{gap:7px 19px}.hero{padding-top:22px}.controls{grid-template-columns:1fr 1fr}.atlas-grid,.split{grid-template-columns:1fr}.mapbox{min-height:0}.mapbox svg{min-height:320px}.sidebar{border-left:0;border-top:1px solid var(--rule)}.legend{flex-wrap:wrap;gap:6px}.timeline{gap:5px;padding:6px}.timeline strong{display:none}.exports{grid-template-columns:1fr 1fr}.card{padding:11px}.mapbuttons{right:7px;top:7px}}
+</style>
+</head>
+<body>
+<header class="mast">
+ <div class="wrap">
+  <div class="mast-nav">
+   <div class="eyebrow">Atlante elettorale e territoriale</div>
+   <nav aria-label="Sezioni"><a href="#mappa">Mappa</a><a href="#confronti">Confronti</a><a href="#archivio">Dataset</a><a href="#metodo">Metodo</a></nav>
+  </div>
+  <div class="hero"><h1>Evoluzione politico-demografica della Grande Milano</h1><p>Trenta elezioni dal 1946 al 2024, i referendum del 2016, 2025 e 2026, il pendolarismo e i cambiamenti demografici in <strong>1.243 comuni</strong> delle dieci province METROmosaic.</p></div>
+ </div>
+</header>
+<main class="wrap">
+ <section id="mappa" class="atlas">
+  <div class="intro"><h2>Il voto, comune per comune</h2><p class="muted" id="province-summary"></p></div>
+  <div class="presets" aria-label="Passaggi della serie">
+    <small>Vai a</small><button data-preset="camera_1972" type="button">Camera 1972</button>
+    <button data-preset="camera_1992" type="button">Camera 1992</button>
+    <button data-preset="camera_1994" type="button">Camera 1994</button>
+    <button data-preset="europee_1994" type="button">Europee 1994</button>
+    <button data-preset="europee_2024" type="button">Europee 2024</button>
+    <button data-preset="referendum_2016_1" type="button">Referendum 2016</button>
+    <button data-preset="referendum_2025_5" type="button">Referendum 2025</button>
+    <button data-preset="referendum_2026_1" type="button">Referendum 2026</button>
+  </div>
+  <div class="shell">
+    <div class="controls">
+     <label><span>Consultazioni</span><select id="family"><option value="europee">Europee</option><option value="camera">Camera</option><option value="referendum">Referendum</option><option value="assemblea_costituente">Costituente</option><option value="tutte" selected>Tutte</option></select></label>
+     <label><span>Anno</span><select id="election"></select></label>
+     <label><span>Indicatore</span><select id="metric"></select></label>
+     <label><span>Riferimento</span><select id="reference"><option value="province">Dieci province</option><option value="italia">Italia</option><option value="brianza">Brianza centrale</option></select></label>
+     <label><span>Provincia</span><select id="province"><option value="all">Tutte le province</option></select></label>
+    </div>
+    <div class="timeline">
+      <button type="button" id="previous" aria-label="Elezione precedente">←</button>
+      <button type="button" id="play" aria-pressed="false">Riproduci</button>
+      <button type="button" id="next" aria-label="Elezione successiva">→</button>
+      <input id="time" type="range" min="0" max="9" value="9" aria-label="Linea del tempo"><strong id="year">2024</strong>
+    </div>
+    <div class="atlas-grid">
+     <div class="mapbox">
+      <svg id="map" role="img" aria-label="Mappa delle dieci province" preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="mapbuttons"><button id="zoom-in" type="button" aria-label="Ingrandisci">+</button><button id="zoom-out" type="button" aria-label="Riduci">−</button><button id="reset" type="button">Intero</button><button id="corridoio" type="button">Brianza orientale</button></div>
+      <div class="maptip" id="maptip">Seleziona un comune sulla mappa.</div>
+     </div>
+     <aside class="sidebar">
+      <label><span>Cerca un comune</span><input id="town-search" type="search" list="town-options" placeholder="Nome o codice Istat" autocomplete="off"></label>
+      <datalist id="town-options"></datalist>
+      <div class="pills" id="places"></div>
+      <div class="selection-note muted" id="search-note" role="status"></div>
+      <div id="town-card" aria-live="polite"></div>
+     </aside>
+    </div>
+    <div class="legend"><div class="scale"><div class="ramp" id="ramp"></div><div class="ticks" id="ticks"></div></div><div id="map-coverage" role="status"></div><div><span class="nodata"></span> Dato assente</div></div>
+    <p class="muted" id="profile-note" style="padding:0 15px 12px"></p>
+  </div>
+ </section>
+ <section id="confronti">
+  <div class="intro"><h2>Quando si apre lo scarto?</h2></div>
+  <div class="split">
+   <div class="card">
+    <h3>La serie elettorale</h3>
+    <p class="muted">Lettura per comune e per gruppo, dalle elezioni della stessa famiglia.</p>
+    <label><span>Gruppo da confrontare</span><select id="group"></select></label>
+    <svg id="series" viewBox="0 0 570 275" role="img" aria-label="Serie storica del comune selezionato e dei gruppi territoriali"></svg>
+    <div class="inline-key" id="series-key"></div>
+   </div>
+   <div class="card">
+    <h3>Come si distribuisce il voto?</h3>
+    <p class="muted">Ogni punto è un comune. Puoi confrontare un quesito referendario con il saldo sinistra–destra delle Europee 2024.</p>
+    <label><span>Asse orizzontale</span><select id="scatter-axis"></select></label>
+    <svg id="scatter" viewBox="0 0 570 275" role="img" aria-label="Confronto fra pendolarismo verso Milano e indicatore prescelto"></svg>
+    <div class="inline-key" id="scatter-key"></div>
+   </div>
+  </div>
+ </section>
+ <section id="archivio">
+  <div class="intro"><h2>Le basi dell’atlante</h2><p id="file-summary" class="muted"></p></div>
+  <div class="exports">
+   <a href="Basi%20di%20lavoro/Mosaico10PV/distanza-profili-elettorali.csv" download>Distanza dei profili di voto<small>Valori e variazioni per comune e tornata</small></a>
+   <a href="Basi%20di%20lavoro/Mosaico10PV/referendum-2016-2025-2026.csv" download>Referendum<small>2016 e 2026 · voti e affluenza. 2025 · affluenza</small></a>
+   <a href="Basi%20di%20lavoro/Mosaico10PV/classificazione-saldo-storico.csv" download>Liste del saldo storico<small>Sinistra, destra e altre liste per ogni elezione</small></a>
+   <button id="export-map">Scarica la mappa in CSV<small>Valori della vista corrente</small></button>
+   <button id="export-panel">Scarica il pannello elettorale<small>30 consultazioni · valori in voti</small></button>
+   <button id="export-context">Scarica il contesto comunale<small>Pendolarismo, migrazioni, residenti e redditi</small></button>
+   <button id="export-taxonomy">Scarica la classificazione<small>Liste incluse in ciascun aggregato</small></button>
+   <a href="Basi%20di%20lavoro/Mosaico10PV/voti-di-lista-1946-2024.csv" download>Voti di ogni lista<small>CSV nella cartella dell’atlante</small></a>
+   <a href="Basi%20di%20lavoro/Mosaico10PV/copertura-elettorale.csv" download>Copertura elettorale<small>Comuni per provincia e consultazione</small></a>
+   <a href="Basi%20di%20lavoro/Mosaico10PV/pendolarismo-storico-verso-milano-1991-2011.csv" download>Pendolarismo storico<small>Tre censimenti, in CSV</small></a>
+   <a href="Basi%20di%20lavoro/Mosaico10PV/popolazione-censuaria-serie-storica.csv" download>Popolazione dal 1951<small>Osservazioni Istat ai confini della fonte</small></a>
+   <a href="Basi%20di%20lavoro/Mosaico10PV/migrazioni-2021-indicatori-comunali.csv" download>Migrazioni del 2021<small>Iscrizioni e saldi per comune</small></a>
+   <a href="Basi%20di%20lavoro/Mosaico10PV/bilanci-1991-2001-province-storiche.csv" download>Bilanci demografici 1991–2001<small>Codici delle province storiche</small></a>
+   <a href="fonti.csv" download>Registro delle fonti<small>Provenienza e archivio di ciascun file</small></a>
+   <a href="https://github.com/simoneghezzicolombo/evoluzione-politico-demografica-della-grande-milano/releases/latest">Archivi delle fonti originali<small>Download dalla release GitHub</small></a>
+  </div>
+  <label><span>Cerca nell’archivio</span><input id="sources-search" type="search" placeholder="Es. censimento, redditi, Novara"></label>
+  <p class="muted" id="source-count" aria-live="polite"></p>
+  <div class="scroll"><table><thead><tr><th>Tema</th><th>File locale</th><th>Provenienza</th><th>Dimensione</th></tr></thead><tbody id="source-rows"></tbody></table></div>
+ </section>
+ <section id="metodo">
+  <div class="intro"><h2>Fonti e confrontabilità</h2></div>
+  <div class="split">
+    <div class="card"><h3>Voto e confini</h3>
+    <p>La mappa dello scarto sinistra–destra sottrae al saldo locale (quota di sinistra meno quota di destra) il saldo del territorio di riferimento. Italia, dieci province e Brianza centrale sono calcolate sui totali dei voti validi disponibili. M5S e liste esterne alle due aree restano nel denominatore. Le classificazioni sono consultabili nel CSV. Prima del 1994 la sinistra include le liste comuniste, socialiste e le altre liste di sinistra identificate per tornata. La destra include MSI, monarchici e altre liste di destra dell’epoca. DC e Leghe pre-1994 restano tra le altre liste, che contribuiscono ai voti validi. Dal 1994 l’indice usa le aree elettorali ricostruite per ciascuna tornata.</p>
+    <p>I rombi nella serie indicano proxy referendari. Nel 2016 l’indice usa il saldo Sì meno No, seguendo la campagna del PD per il Sì. Nel 2026 usa No meno Sì, seguendo la campagna del PD per il No. Nel 2025 usa solo l’affluenza al quesito sulla cittadinanza, come misura di mobilitazione. I tre valori sono espressi in punti rispetto al riferimento selezionato. La mappa dell’affluenza 2025 ha una scala dedicata di ±12 punti. La scala di ±28 punti resta comune alle mappe del saldo elettorale. Nel 2026 Lirio è incluso nello scrutinio di Montalto Pavese. La carta conserva i confini di inizio 2026.</p>
+    <p>La distanza del profilo di voto è la metà della somma degli scarti assoluti tra le quote di ciascuna lista nel comune e le quote medie nei comuni della Brianza centrale. Zero indica quote identiche. Il calcolo usa i nomi delle liste della singola tornata e i voti validi. Un aumento indica maggiore distanza dalla Brianza centrale. La variazione si calcola rispetto alla tornata precedente della stessa famiglia, per i comuni con dato in entrambe.</p>
+    <p>La scheda indica quanti dei 31 comuni di riferimento contribuiscono al calcolo. L’indice misura la differenziazione territoriale nella stessa elezione. Una trasformazione condivisa dai due territori può lasciare la distanza invariata.</p><p>Le Europee 2024 e la Camera 1994 usano gli scrutini comunali originali di Eligendo. Per la Camera 1994 si usa la quota proporzionale, mantenendo distinti i voti di Lega Nord e Lega Alpina Lumbarda. Le altre serie elettorali riusano i dati di Electio Italia raccordati alla geografia 2021. Per le fusioni successive si sommano i voti dei predecessori quando sono tutti presenti. La base cartografica è Istat al 1° gennaio 2026.</p><p>Lo scarto è calcolato in punti percentuali rispetto alla media comunale della Brianza centrale (31 comuni). Nel grafico si confrontano quote di lista sui voti validi. Gli aggregati seguono le liste disponibili a ciascuna elezione. Le schede mostrano la copertura effettiva.</p><p><a href="https://www.dati.gov.it/node/view-dataset/dataset?id=b5ed4a32-d0ac-4614-9c23-d49e4079107d">Eligendo 2024</a> · <a href="https://electio-org.github.io/italia/">Electio Italia</a> · <a href="https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/">Istat, codici comunali</a></p></div>
+    <div class="card"><h3>Mobilità e composizione</h3><p>I pendolari del 2021 sono contati in base al comune di residenza e al comune di lavoro. La quota verso Milano usa come denominatore i pendolari che lavorano fuori dal proprio comune. Per il 1991, 2001 e 2011 il calcolo usa i flussi di lavoro verso comuni italiani ai censimenti. I raccordi territoriali sono desunti dalle serie storiche prossime ai censimenti. Il perimetro di rilevazione del 2021 e le definizioni dei censimenti precedenti variano. I minuti stradali sono stime Istat ai confini 2021, con rete 2020. Le popolazioni censuarie 1951–2011 sono pubblicate da Istat ai confini del 2019 e riportate al 2026 sommando i comuni fusi.</p><p>La mappa e i grafici descrivono associazioni tra comuni. La fonte sulle migrazioni del 2021 distingue gli arrivi dal proprio capoluogo. La mappa dei trasferiti da Milano copre quindi i comuni della Città metropolitana. Per misurare gli arrivi da Milano nel Meratese servono flussi per coppia di comuni tra province diverse. Le comunali archiviate permettono di studiare separatamente le liste civiche. I gruppi di asse sono campioni territoriali definiti per il confronto.</p><p><a href="https://www.istat.it/notizia/matrice-di-pendolarismo-per-lavoro/">Istat, matrice lavoro</a> · <a href="https://www.istat.it/statistica-sperimentale/aggiornamento-degli-indicatori-del-sistema-informativo-a-misura-di-comune/">Istat, A misura di Comune</a></p></div>
+  </div>
+  <details><summary>Disponibilità delle fonti</summary>
+   <p>Il deposito originale di METROmosaic è sotto embargo fino al 26 febbraio 2027. Per le quotazioni OMI in blocco l’Agenzia delle Entrate indica l’area riservata. Per il Piemonte il catalogo include il formato ferroviario NeTEx pubblicato dal punto di accesso nazionale. Del portale 8milaCensus resta da acquisire il pacchetto completo degli indicatori. La serie comunale di popolazione è stata scaricata da IstatData. Il censimento economico 1971 e 1981 è conservato nell’archivio dell’Atlante statistico Istat, distribuito come applicazione.</p>
+   <p><a href="https://board.unimib.it/datasets/pmvn5s5rys/1">Deposito METROmosaic</a> · <a href="https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/forniture-dati-omi">Forniture OMI</a> · <a href="https://www.cciss.it/nap/mmtis/public/catalog/Asset/194547">NeTEx Piemonte</a></p>
+  </details>
+ </section>
+</main>
+<footer><div class="wrap">Atlante per lo studio del Meratese · Perimetro delle dieci province di METROmosaic</div></footer>
+<script id="data" type="application/json">@@DATI@@</script>
+<script>
+@@JS@@
+</script>
+</body>
+</html>

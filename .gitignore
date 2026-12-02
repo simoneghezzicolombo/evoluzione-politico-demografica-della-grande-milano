@@ -1,0 +1,4 @@
+*.sav
+*.zsav
+*.por
+__pycache__/

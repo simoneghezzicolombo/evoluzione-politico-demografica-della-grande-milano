@@ -1,0 +1,865 @@
+year,group,historical,modern
+1946,Meratese_24,AIRUNO,Airuno
+1946,Meratese_24,BARZAGO,Barzago
+1946,Meratese_24,BARZANO,"Barzanò, Cremella, Sirtori, Viganò"
+1946,Meratese_24,BRIVIO,Brivio
+1946,Meratese_24,CASATENOVO,Casatenovo
+1946,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1946,Meratese_24,CERNUSCO MONTEVECCHIA,"Cernusco Lombardone, Montevecchia"
+1946,Meratese_24,LOMAGNA,Lomagna
+1946,Meratese_24,MERATE,Merate
+1946,Meratese_24,MISSAGLIA,Missaglia
+1946,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1946,Meratese_24,OLGIATE CALCO,"Olgiate Molgora, Calco"
+1946,Meratese_24,OSNAGO,Osnago
+1946,Meratese_24,PADERNO ROBBIATE,"Robbiate, Paderno d'Adda, Imbersago"
+1946,Meratese_24,SANTA MARIA DI ROVAGNATE,"La Valletta Brianza, Santa Maria Hoè"
+1946,Meratese_24,VERDERIO INFERIORE,Verderio
+1946,Meratese_24,VERDERIO SUPERIORE,Verderio
+1946,Cintura,ALBIATE,Albiate
+1946,Cintura,BARLASSINA,Barlassina
+1946,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1946,Cintura,BIASSONO,Biassono
+1946,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1946,Cintura,BRIOSCO,Briosco
+1946,Cintura,CABIATE,Cabiate
+1946,Cintura,CARATE BRIANZA,Carate Brianza
+1946,Cintura,CARUGO AROSIO,"Carugo, Arosio"
+1946,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1946,Cintura,CESANO MADERNO,Cesano Maderno
+1946,Cintura,COGLIATE,Cogliate
+1946,Cintura,DESIO,Desio
+1946,Cintura,GIUSSANO,Giussano
+1946,Cintura,INVERIGO,Inverigo
+1946,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1946,Cintura,LESMO,Lesmo
+1946,Cintura,LISSONE,Lissone
+1946,Cintura,MACHERIO,Macherio
+1946,Cintura,MARIANO COMENSE,Mariano Comense
+1946,Cintura,MEDA,Meda
+1946,Cintura,MUGGIO,Muggiò
+1946,Cintura,NOVA MILANESE,Nova Milanese
+1946,Cintura,SEREGNO,Seregno
+1946,Cintura,SEVESO,Seveso
+1946,Cintura,SOVICO,Sovico
+1946,Cintura,TRIUGGIO,Triuggio
+1946,Cintura,VAREDO,Varedo
+1946,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1946,Cintura,VERANO BRIANZA,Verano Brianza
+1946,Vimercatese_3,ARCORE,Arcore
+1946,Vimercatese_3,CARNATE,Carnate
+1946,Vimercatese_3,VIMERCATE,Vimercate
+1946,Brianza_centrale_9,BIASSONO,Biassono
+1946,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1946,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1946,Brianza_centrale_9,DESIO,Desio
+1946,Brianza_centrale_9,GIUSSANO,Giussano
+1946,Brianza_centrale_9,LISSONE,Lissone
+1946,Brianza_centrale_9,MEDA,Meda
+1946,Brianza_centrale_9,SEREGNO,Seregno
+1946,Brianza_centrale_9,SEVESO,Seveso
+1946,Meratese_6,CERNUSCO MONTEVECCHIA,"Cernusco Lombardone, Montevecchia"
+1946,Meratese_6,MERATE,Merate
+1946,Meratese_6,OLGIATE CALCO,"Olgiate Molgora, Calco"
+1946,Meratese_6,OSNAGO,Osnago
+1948,Meratese_24,AIRUNO,Airuno
+1948,Meratese_24,BARZAGO,Barzago
+1948,Meratese_24,BARZANO,"Barzanò, Cremella, Sirtori, Viganò"
+1948,Meratese_24,BRIVIO,Brivio
+1948,Meratese_24,CASATENOVO,Casatenovo
+1948,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1948,Meratese_24,CERNUSCO MONTEVECCHIA,"Cernusco Lombardone, Montevecchia"
+1948,Meratese_24,LOMAGNA,Lomagna
+1948,Meratese_24,MERATE,Merate
+1948,Meratese_24,MISSAGLIA,Missaglia
+1948,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1948,Meratese_24,OLGIATE CALCO,"Olgiate Molgora, Calco"
+1948,Meratese_24,OSNAGO,Osnago
+1948,Meratese_24,PADERNO D ADDA,Paderno d'Adda
+1948,Meratese_24,ROBBIATE,"Robbiate, Imbersago"
+1948,Meratese_24,SANTA MARIA DI ROVAGNATE,"La Valletta Brianza, Santa Maria Hoè"
+1948,Meratese_24,VERDERIO INFERIORE,Verderio
+1948,Meratese_24,VERDERIO SUPERIORE,Verderio
+1948,Cintura,ALBIATE,Albiate
+1948,Cintura,BARLASSINA,Barlassina
+1948,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1948,Cintura,BIASSONO,Biassono
+1948,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1948,Cintura,BRIOSCO,Briosco
+1948,Cintura,CABIATE,Cabiate
+1948,Cintura,CARATE BRIANZA,Carate Brianza
+1948,Cintura,CARUGO AROSIO,"Carugo, Arosio"
+1948,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1948,Cintura,CESANO MADERNO,Cesano Maderno
+1948,Cintura,COGLIATE,Cogliate
+1948,Cintura,DESIO,Desio
+1948,Cintura,GIUSSANO,Giussano
+1948,Cintura,INVERIGO,Inverigo
+1948,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1948,Cintura,LESMO,Lesmo
+1948,Cintura,LISSONE,Lissone
+1948,Cintura,MACHERIO,Macherio
+1948,Cintura,MARIANO COMENSE,Mariano Comense
+1948,Cintura,MEDA,Meda
+1948,Cintura,MUGGIO,Muggiò
+1948,Cintura,NOVA MILANESE,Nova Milanese
+1948,Cintura,SEREGNO,Seregno
+1948,Cintura,SEVESO,Seveso
+1948,Cintura,SOVICO,Sovico
+1948,Cintura,TRIUGGIO,Triuggio
+1948,Cintura,VAREDO,Varedo
+1948,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1948,Cintura,VERANO BRIANZA,Verano Brianza
+1948,Vimercatese_3,ARCORE,Arcore
+1948,Vimercatese_3,CARNATE,Carnate
+1948,Vimercatese_3,VIMERCATE,Vimercate
+1948,Brianza_centrale_9,BIASSONO,Biassono
+1948,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1948,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1948,Brianza_centrale_9,DESIO,Desio
+1948,Brianza_centrale_9,GIUSSANO,Giussano
+1948,Brianza_centrale_9,LISSONE,Lissone
+1948,Brianza_centrale_9,MEDA,Meda
+1948,Brianza_centrale_9,SEREGNO,Seregno
+1948,Brianza_centrale_9,SEVESO,Seveso
+1948,Meratese_6,CERNUSCO MONTEVECCHIA,"Cernusco Lombardone, Montevecchia"
+1948,Meratese_6,MERATE,Merate
+1948,Meratese_6,OLGIATE CALCO,"Olgiate Molgora, Calco"
+1948,Meratese_6,OSNAGO,Osnago
+1953,Meratese_24,AIRUNO,Airuno
+1953,Meratese_24,BARZAGO,Barzago
+1953,Meratese_24,BARZANO,"Barzanò, Cremella, Sirtori, Viganò"
+1953,Meratese_24,BRIVIO,Brivio
+1953,Meratese_24,CASATENOVO,Casatenovo
+1953,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1953,Meratese_24,CERNUSCO LOMBARDONE,"Cernusco Lombardone, Montevecchia"
+1953,Meratese_24,IMBERSAGO,Imbersago
+1953,Meratese_24,LOMAGNA,Lomagna
+1953,Meratese_24,MERATE,Merate
+1953,Meratese_24,MISSAGLIA,Missaglia
+1953,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1953,Meratese_24,OLGIATE CALCO,"Olgiate Molgora, Calco"
+1953,Meratese_24,OSNAGO,Osnago
+1953,Meratese_24,PADERNO D ADDA,Paderno d'Adda
+1953,Meratese_24,ROBBIATE,Robbiate
+1953,Meratese_24,SANTA MARIA DI ROVAGNATE,"La Valletta Brianza, Santa Maria Hoè"
+1953,Meratese_24,VERDERIO INFERIORE,Verderio
+1953,Meratese_24,VERDERIO SUPERIORE,Verderio
+1953,Cintura,ALBIATE,Albiate
+1953,Cintura,AROSIO,Arosio
+1953,Cintura,BARLASSINA,Barlassina
+1953,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1953,Cintura,BIASSONO,Biassono
+1953,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1953,Cintura,BRIOSCO,Briosco
+1953,Cintura,CABIATE,Cabiate
+1953,Cintura,CARATE BRIANZA,Carate Brianza
+1953,Cintura,CARUGO,Carugo
+1953,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1953,Cintura,CESANO MADERNO,Cesano Maderno
+1953,Cintura,COGLIATE,Cogliate
+1953,Cintura,DESIO,Desio
+1953,Cintura,GIUSSANO,Giussano
+1953,Cintura,INVERIGO,Inverigo
+1953,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1953,Cintura,LESMO,Lesmo
+1953,Cintura,LISSONE,Lissone
+1953,Cintura,MACHERIO,Macherio
+1953,Cintura,MARIANO COMENSE,Mariano Comense
+1953,Cintura,MEDA,Meda
+1953,Cintura,MUGGIO,Muggiò
+1953,Cintura,NOVA MILANESE,Nova Milanese
+1953,Cintura,SEREGNO,Seregno
+1953,Cintura,SEVESO,Seveso
+1953,Cintura,SOVICO,Sovico
+1953,Cintura,TRIUGGIO,Triuggio
+1953,Cintura,VAREDO,Varedo
+1953,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1953,Cintura,VERANO BRIANZA,Verano Brianza
+1953,Vimercatese_3,ARCORE,Arcore
+1953,Vimercatese_3,CARNATE,Carnate
+1953,Vimercatese_3,VIMERCATE,Vimercate
+1953,Brianza_centrale_9,BIASSONO,Biassono
+1953,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1953,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1953,Brianza_centrale_9,DESIO,Desio
+1953,Brianza_centrale_9,GIUSSANO,Giussano
+1953,Brianza_centrale_9,LISSONE,Lissone
+1953,Brianza_centrale_9,MEDA,Meda
+1953,Brianza_centrale_9,SEREGNO,Seregno
+1953,Brianza_centrale_9,SEVESO,Seveso
+1953,Meratese_6,CERNUSCO LOMBARDONE,"Cernusco Lombardone, Montevecchia"
+1953,Meratese_6,MERATE,Merate
+1953,Meratese_6,OLGIATE CALCO,"Olgiate Molgora, Calco"
+1953,Meratese_6,OSNAGO,Osnago
+1958,Meratese_24,AIRUNO,Airuno
+1958,Meratese_24,BARZAGO,Barzago
+1958,Meratese_24,BARZANO,Barzanò
+1958,Meratese_24,BRIVIO,Brivio
+1958,Meratese_24,CALCO,Calco
+1958,Meratese_24,CASATENOVO,Casatenovo
+1958,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1958,Meratese_24,CERNUSCO LOMBARDONE,"Cernusco Lombardone, Montevecchia"
+1958,Meratese_24,CREMELLA,Cremella
+1958,Meratese_24,IMBERSAGO,Imbersago
+1958,Meratese_24,LOMAGNA,Lomagna
+1958,Meratese_24,MERATE,Merate
+1958,Meratese_24,MISSAGLIA,Missaglia
+1958,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1958,Meratese_24,OLGIATE MOLGORA,Olgiate Molgora
+1958,Meratese_24,OSNAGO,Osnago
+1958,Meratese_24,PADERNO D ADDA,Paderno d'Adda
+1958,Meratese_24,PEREGO,La Valletta Brianza
+1958,Meratese_24,ROBBIATE,Robbiate
+1958,Meratese_24,ROVAGNATE,La Valletta Brianza
+1958,Meratese_24,SANTA MARIA HOE,Santa Maria Hoè
+1958,Meratese_24,SIRTORI,Sirtori
+1958,Meratese_24,VERDERIO INFERIORE,Verderio
+1958,Meratese_24,VERDERIO SUPERIORE,Verderio
+1958,Meratese_24,VIGANO,Viganò
+1958,Cintura,ALBIATE,Albiate
+1958,Cintura,AROSIO,Arosio
+1958,Cintura,BARLASSINA,Barlassina
+1958,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1958,Cintura,BIASSONO,Biassono
+1958,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1958,Cintura,BRIOSCO,Briosco
+1958,Cintura,CABIATE,Cabiate
+1958,Cintura,CARATE BRIANZA,Carate Brianza
+1958,Cintura,CARUGO,Carugo
+1958,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1958,Cintura,CESANO MADERNO,Cesano Maderno
+1958,Cintura,COGLIATE,Cogliate
+1958,Cintura,DESIO,Desio
+1958,Cintura,GIUSSANO,Giussano
+1958,Cintura,INVERIGO,Inverigo
+1958,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1958,Cintura,LESMO,Lesmo
+1958,Cintura,LISSONE,Lissone
+1958,Cintura,MACHERIO,Macherio
+1958,Cintura,MARIANO COMENSE,Mariano Comense
+1958,Cintura,MEDA,Meda
+1958,Cintura,MUGGIO,Muggiò
+1958,Cintura,NOVA MILANESE,Nova Milanese
+1958,Cintura,SEREGNO,Seregno
+1958,Cintura,SEVESO,Seveso
+1958,Cintura,SOVICO,Sovico
+1958,Cintura,TRIUGGIO,Triuggio
+1958,Cintura,VAREDO,Varedo
+1958,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1958,Cintura,VERANO BRIANZA,Verano Brianza
+1958,Vimercatese_3,ARCORE,Arcore
+1958,Vimercatese_3,CARNATE,Carnate
+1958,Vimercatese_3,VIMERCATE,Vimercate
+1958,Brianza_centrale_9,BIASSONO,Biassono
+1958,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1958,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1958,Brianza_centrale_9,DESIO,Desio
+1958,Brianza_centrale_9,GIUSSANO,Giussano
+1958,Brianza_centrale_9,LISSONE,Lissone
+1958,Brianza_centrale_9,MEDA,Meda
+1958,Brianza_centrale_9,SEREGNO,Seregno
+1958,Brianza_centrale_9,SEVESO,Seveso
+1958,Meratese_6,CALCO,Calco
+1958,Meratese_6,CERNUSCO LOMBARDONE,"Cernusco Lombardone, Montevecchia"
+1958,Meratese_6,MERATE,Merate
+1958,Meratese_6,OLGIATE MOLGORA,Olgiate Molgora
+1958,Meratese_6,OSNAGO,Osnago
+1963,Meratese_24,AIRUNO,Airuno
+1963,Meratese_24,BARZAGO,Barzago
+1963,Meratese_24,BARZANO,Barzanò
+1963,Meratese_24,BRIVIO,Brivio
+1963,Meratese_24,CALCO,Calco
+1963,Meratese_24,CASATENOVO,Casatenovo
+1963,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1963,Meratese_24,CERNUSCO LOMBARDONE,"Cernusco Lombardone, Montevecchia"
+1963,Meratese_24,CREMELLA,Cremella
+1963,Meratese_24,IMBERSAGO,Imbersago
+1963,Meratese_24,LOMAGNA,Lomagna
+1963,Meratese_24,MERATE,Merate
+1963,Meratese_24,MISSAGLIA,Missaglia
+1963,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1963,Meratese_24,OLGIATE MOLGORA,Olgiate Molgora
+1963,Meratese_24,OSNAGO,Osnago
+1963,Meratese_24,PADERNO D ADDA,Paderno d'Adda
+1963,Meratese_24,PEREGO,La Valletta Brianza
+1963,Meratese_24,ROBBIATE,Robbiate
+1963,Meratese_24,ROVAGNATE,La Valletta Brianza
+1963,Meratese_24,SANTA MARIA HOE,Santa Maria Hoè
+1963,Meratese_24,SIRTORI,Sirtori
+1963,Meratese_24,VERDERIO INFERIORE,Verderio
+1963,Meratese_24,VERDERIO SUPERIORE,Verderio
+1963,Meratese_24,VIGANO,Viganò
+1963,Cintura,ALBIATE,Albiate
+1963,Cintura,AROSIO,Arosio
+1963,Cintura,BARLASSINA,Barlassina
+1963,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1963,Cintura,BIASSONO,Biassono
+1963,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1963,Cintura,BRIOSCO,Briosco
+1963,Cintura,CABIATE,Cabiate
+1963,Cintura,CARATE BRIANZA,Carate Brianza
+1963,Cintura,CARUGO,Carugo
+1963,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1963,Cintura,CESANO MADERNO,Cesano Maderno
+1963,Cintura,COGLIATE,Cogliate
+1963,Cintura,DESIO,Desio
+1963,Cintura,GIUSSANO,Giussano
+1963,Cintura,INVERIGO,Inverigo
+1963,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1963,Cintura,LESMO,Lesmo
+1963,Cintura,LISSONE,Lissone
+1963,Cintura,MACHERIO,Macherio
+1963,Cintura,MARIANO COMENSE,Mariano Comense
+1963,Cintura,MEDA,Meda
+1963,Cintura,MUGGIO,Muggiò
+1963,Cintura,NOVA MILANESE,Nova Milanese
+1963,Cintura,SEREGNO,Seregno
+1963,Cintura,SEVESO,Seveso
+1963,Cintura,SOVICO,Sovico
+1963,Cintura,TRIUGGIO,Triuggio
+1963,Cintura,VAREDO,Varedo
+1963,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1963,Cintura,VERANO BRIANZA,Verano Brianza
+1963,Vimercatese_3,ARCORE,Arcore
+1963,Vimercatese_3,CARNATE,Carnate
+1963,Vimercatese_3,VIMERCATE,Vimercate
+1963,Brianza_centrale_9,BIASSONO,Biassono
+1963,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1963,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1963,Brianza_centrale_9,DESIO,Desio
+1963,Brianza_centrale_9,GIUSSANO,Giussano
+1963,Brianza_centrale_9,LISSONE,Lissone
+1963,Brianza_centrale_9,MEDA,Meda
+1963,Brianza_centrale_9,SEREGNO,Seregno
+1963,Brianza_centrale_9,SEVESO,Seveso
+1963,Meratese_6,CALCO,Calco
+1963,Meratese_6,CERNUSCO LOMBARDONE,"Cernusco Lombardone, Montevecchia"
+1963,Meratese_6,MERATE,Merate
+1963,Meratese_6,OLGIATE MOLGORA,Olgiate Molgora
+1963,Meratese_6,OSNAGO,Osnago
+1968,Meratese_24,AIRUNO,Airuno
+1968,Meratese_24,BARZAGO,Barzago
+1968,Meratese_24,BARZANO,Barzanò
+1968,Meratese_24,BRIVIO,Brivio
+1968,Meratese_24,CALCO,Calco
+1968,Meratese_24,CASATENOVO,Casatenovo
+1968,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1968,Meratese_24,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1968,Meratese_24,CREMELLA,Cremella
+1968,Meratese_24,IMBERSAGO,Imbersago
+1968,Meratese_24,LOMAGNA,Lomagna
+1968,Meratese_24,MERATE,Merate
+1968,Meratese_24,MISSAGLIA,Missaglia
+1968,Meratese_24,MONTEVECCHIA,Montevecchia
+1968,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1968,Meratese_24,OLGIATE MOLGORA,Olgiate Molgora
+1968,Meratese_24,OSNAGO,Osnago
+1968,Meratese_24,PADERNO D ADDA,Paderno d'Adda
+1968,Meratese_24,PEREGO,La Valletta Brianza
+1968,Meratese_24,ROBBIATE,Robbiate
+1968,Meratese_24,ROVAGNATE,La Valletta Brianza
+1968,Meratese_24,SANTA MARIA HOE,Santa Maria Hoè
+1968,Meratese_24,SIRTORI,Sirtori
+1968,Meratese_24,VERDERIO INFERIORE,Verderio
+1968,Meratese_24,VERDERIO SUPERIORE,Verderio
+1968,Meratese_24,VIGANO,Viganò
+1968,Cintura,ALBIATE,Albiate
+1968,Cintura,AROSIO,Arosio
+1968,Cintura,BARLASSINA,Barlassina
+1968,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1968,Cintura,BIASSONO,Biassono
+1968,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1968,Cintura,BRIOSCO,Briosco
+1968,Cintura,CABIATE,Cabiate
+1968,Cintura,CARATE BRIANZA,Carate Brianza
+1968,Cintura,CARUGO,Carugo
+1968,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1968,Cintura,CESANO MADERNO,Cesano Maderno
+1968,Cintura,COGLIATE,Cogliate
+1968,Cintura,DESIO,Desio
+1968,Cintura,GIUSSANO,Giussano
+1968,Cintura,INVERIGO,Inverigo
+1968,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1968,Cintura,LESMO,Lesmo
+1968,Cintura,LISSONE,Lissone
+1968,Cintura,MACHERIO,Macherio
+1968,Cintura,MARIANO COMENSE,Mariano Comense
+1968,Cintura,MEDA,Meda
+1968,Cintura,MUGGIO,Muggiò
+1968,Cintura,NOVA MILANESE,Nova Milanese
+1968,Cintura,SEREGNO,Seregno
+1968,Cintura,SEVESO,Seveso
+1968,Cintura,SOVICO,Sovico
+1968,Cintura,TRIUGGIO,Triuggio
+1968,Cintura,VAREDO,Varedo
+1968,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1968,Cintura,VERANO BRIANZA,Verano Brianza
+1968,Vimercatese_3,ARCORE,Arcore
+1968,Vimercatese_3,CARNATE,Carnate
+1968,Vimercatese_3,VIMERCATE,Vimercate
+1968,Brianza_centrale_9,BIASSONO,Biassono
+1968,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1968,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1968,Brianza_centrale_9,DESIO,Desio
+1968,Brianza_centrale_9,GIUSSANO,Giussano
+1968,Brianza_centrale_9,LISSONE,Lissone
+1968,Brianza_centrale_9,MEDA,Meda
+1968,Brianza_centrale_9,SEREGNO,Seregno
+1968,Brianza_centrale_9,SEVESO,Seveso
+1968,Meratese_6,CALCO,Calco
+1968,Meratese_6,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1968,Meratese_6,MERATE,Merate
+1968,Meratese_6,MONTEVECCHIA,Montevecchia
+1968,Meratese_6,OLGIATE MOLGORA,Olgiate Molgora
+1968,Meratese_6,OSNAGO,Osnago
+1972,Meratese_24,AIRUNO,Airuno
+1972,Meratese_24,BARZAGO,Barzago
+1972,Meratese_24,BARZANO,Barzanò
+1972,Meratese_24,BRIVIO,Brivio
+1972,Meratese_24,CALCO,Calco
+1972,Meratese_24,CASATENOVO,Casatenovo
+1972,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1972,Meratese_24,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1972,Meratese_24,CREMELLA,Cremella
+1972,Meratese_24,IMBERSAGO,Imbersago
+1972,Meratese_24,LOMAGNA,Lomagna
+1972,Meratese_24,MERATE,Merate
+1972,Meratese_24,MISSAGLIA,Missaglia
+1972,Meratese_24,MONTEVECCHIA,Montevecchia
+1972,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1972,Meratese_24,OLGIATE MOLGORA,Olgiate Molgora
+1972,Meratese_24,OSNAGO,Osnago
+1972,Meratese_24,PADERNO D ADDA,Paderno d'Adda
+1972,Meratese_24,PEREGO,La Valletta Brianza
+1972,Meratese_24,ROBBIATE,Robbiate
+1972,Meratese_24,ROVAGNATE,La Valletta Brianza
+1972,Meratese_24,SANTA MARIA HOE,Santa Maria Hoè
+1972,Meratese_24,SIRTORI,Sirtori
+1972,Meratese_24,VERDERIO INFERIORE,Verderio
+1972,Meratese_24,VERDERIO SUPERIORE,Verderio
+1972,Meratese_24,VIGANO,Viganò
+1972,Cintura,ALBIATE,Albiate
+1972,Cintura,AROSIO,Arosio
+1972,Cintura,BARLASSINA,Barlassina
+1972,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1972,Cintura,BIASSONO,Biassono
+1972,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1972,Cintura,BRIOSCO,Briosco
+1972,Cintura,CABIATE,Cabiate
+1972,Cintura,CARATE BRIANZA,Carate Brianza
+1972,Cintura,CARUGO,Carugo
+1972,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1972,Cintura,CESANO MADERNO,Cesano Maderno
+1972,Cintura,COGLIATE,Cogliate
+1972,Cintura,DESIO,Desio
+1972,Cintura,GIUSSANO,Giussano
+1972,Cintura,INVERIGO,Inverigo
+1972,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1972,Cintura,LESMO,Lesmo
+1972,Cintura,LISSONE,Lissone
+1972,Cintura,MACHERIO,Macherio
+1972,Cintura,MARIANO COMENSE,Mariano Comense
+1972,Cintura,MEDA,Meda
+1972,Cintura,MUGGIO,Muggiò
+1972,Cintura,NOVA MILANESE,Nova Milanese
+1972,Cintura,SEREGNO,Seregno
+1972,Cintura,SEVESO,Seveso
+1972,Cintura,SOVICO,Sovico
+1972,Cintura,TRIUGGIO,Triuggio
+1972,Cintura,VAREDO,Varedo
+1972,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1972,Cintura,VERANO BRIANZA,Verano Brianza
+1972,Vimercatese_3,ARCORE,Arcore
+1972,Vimercatese_3,CARNATE,Carnate
+1972,Vimercatese_3,VIMERCATE,Vimercate
+1972,Brianza_centrale_9,BIASSONO,Biassono
+1972,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1972,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1972,Brianza_centrale_9,DESIO,Desio
+1972,Brianza_centrale_9,GIUSSANO,Giussano
+1972,Brianza_centrale_9,LISSONE,Lissone
+1972,Brianza_centrale_9,MEDA,Meda
+1972,Brianza_centrale_9,SEREGNO,Seregno
+1972,Brianza_centrale_9,SEVESO,Seveso
+1972,Meratese_6,CALCO,Calco
+1972,Meratese_6,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1972,Meratese_6,MERATE,Merate
+1972,Meratese_6,MONTEVECCHIA,Montevecchia
+1972,Meratese_6,OLGIATE MOLGORA,Olgiate Molgora
+1972,Meratese_6,OSNAGO,Osnago
+1976,Meratese_24,AIRUNO,Airuno
+1976,Meratese_24,BARZAGO,Barzago
+1976,Meratese_24,BARZANO,Barzanò
+1976,Meratese_24,BRIVIO,Brivio
+1976,Meratese_24,CALCO,Calco
+1976,Meratese_24,CASATENOVO,Casatenovo
+1976,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1976,Meratese_24,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1976,Meratese_24,CREMELLA,Cremella
+1976,Meratese_24,IMBERSAGO,Imbersago
+1976,Meratese_24,LOMAGNA,Lomagna
+1976,Meratese_24,MERATE,Merate
+1976,Meratese_24,MISSAGLIA,Missaglia
+1976,Meratese_24,MONTEVECCHIA,Montevecchia
+1976,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1976,Meratese_24,OLGIATE MOLGORA,Olgiate Molgora
+1976,Meratese_24,OSNAGO,Osnago
+1976,Meratese_24,PADERNO D ADDA,Paderno d'Adda
+1976,Meratese_24,PEREGO,La Valletta Brianza
+1976,Meratese_24,ROBBIATE,Robbiate
+1976,Meratese_24,ROVAGNATE,La Valletta Brianza
+1976,Meratese_24,SANTA MARIA HOE,Santa Maria Hoè
+1976,Meratese_24,SIRTORI,Sirtori
+1976,Meratese_24,VERDERIO INFERIORE,Verderio
+1976,Meratese_24,VERDERIO SUPERIORE,Verderio
+1976,Meratese_24,VIGANO,Viganò
+1976,Cintura,ALBIATE,Albiate
+1976,Cintura,AROSIO,Arosio
+1976,Cintura,BARLASSINA,Barlassina
+1976,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1976,Cintura,BIASSONO,Biassono
+1976,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1976,Cintura,BRIOSCO,Briosco
+1976,Cintura,CABIATE,Cabiate
+1976,Cintura,CARATE BRIANZA,Carate Brianza
+1976,Cintura,CARUGO,Carugo
+1976,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1976,Cintura,CESANO MADERNO,Cesano Maderno
+1976,Cintura,COGLIATE,Cogliate
+1976,Cintura,DESIO,Desio
+1976,Cintura,GIUSSANO,Giussano
+1976,Cintura,INVERIGO,Inverigo
+1976,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1976,Cintura,LESMO,Lesmo
+1976,Cintura,LISSONE,Lissone
+1976,Cintura,MACHERIO,Macherio
+1976,Cintura,MARIANO COMENSE,Mariano Comense
+1976,Cintura,MEDA,Meda
+1976,Cintura,MUGGIO,Muggiò
+1976,Cintura,NOVA MILANESE,Nova Milanese
+1976,Cintura,SEREGNO,Seregno
+1976,Cintura,SEVESO,Seveso
+1976,Cintura,SOVICO,Sovico
+1976,Cintura,TRIUGGIO,Triuggio
+1976,Cintura,VAREDO,Varedo
+1976,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1976,Cintura,VERANO BRIANZA,Verano Brianza
+1976,Vimercatese_3,ARCORE,Arcore
+1976,Vimercatese_3,CARNATE,Carnate
+1976,Vimercatese_3,VIMERCATE,Vimercate
+1976,Brianza_centrale_9,BIASSONO,Biassono
+1976,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1976,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1976,Brianza_centrale_9,DESIO,Desio
+1976,Brianza_centrale_9,GIUSSANO,Giussano
+1976,Brianza_centrale_9,LISSONE,Lissone
+1976,Brianza_centrale_9,MEDA,Meda
+1976,Brianza_centrale_9,SEREGNO,Seregno
+1976,Brianza_centrale_9,SEVESO,Seveso
+1976,Meratese_6,CALCO,Calco
+1976,Meratese_6,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1976,Meratese_6,MERATE,Merate
+1976,Meratese_6,MONTEVECCHIA,Montevecchia
+1976,Meratese_6,OLGIATE MOLGORA,Olgiate Molgora
+1976,Meratese_6,OSNAGO,Osnago
+1979,Meratese_24,AIRUNO,Airuno
+1979,Meratese_24,BARZAGO,Barzago
+1979,Meratese_24,BARZANO,Barzanò
+1979,Meratese_24,BRIVIO,Brivio
+1979,Meratese_24,CALCO,Calco
+1979,Meratese_24,CASATENOVO,Casatenovo
+1979,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1979,Meratese_24,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1979,Meratese_24,CREMELLA,Cremella
+1979,Meratese_24,IMBERSAGO,Imbersago
+1979,Meratese_24,LOMAGNA,Lomagna
+1979,Meratese_24,MERATE,Merate
+1979,Meratese_24,MISSAGLIA,Missaglia
+1979,Meratese_24,MONTEVECCHIA,Montevecchia
+1979,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1979,Meratese_24,OLGIATE MOLGORA,Olgiate Molgora
+1979,Meratese_24,OSNAGO,Osnago
+1979,Meratese_24,PADERNO D ADDA,Paderno d'Adda
+1979,Meratese_24,PEREGO,La Valletta Brianza
+1979,Meratese_24,ROBBIATE,Robbiate
+1979,Meratese_24,ROVAGNATE,La Valletta Brianza
+1979,Meratese_24,SANTA MARIA HOE,Santa Maria Hoè
+1979,Meratese_24,SIRTORI,Sirtori
+1979,Meratese_24,VERDERIO INFERIORE,Verderio
+1979,Meratese_24,VERDERIO SUPERIORE,Verderio
+1979,Meratese_24,VIGANO,Viganò
+1979,Cintura,ALBIATE,Albiate
+1979,Cintura,AROSIO,Arosio
+1979,Cintura,BARLASSINA,Barlassina
+1979,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1979,Cintura,BIASSONO,Biassono
+1979,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1979,Cintura,BRIOSCO,Briosco
+1979,Cintura,CABIATE,Cabiate
+1979,Cintura,CARATE BRIANZA,Carate Brianza
+1979,Cintura,CARUGO,Carugo
+1979,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1979,Cintura,CESANO MADERNO,Cesano Maderno
+1979,Cintura,COGLIATE,Cogliate
+1979,Cintura,DESIO,Desio
+1979,Cintura,GIUSSANO,Giussano
+1979,Cintura,INVERIGO,Inverigo
+1979,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1979,Cintura,LESMO,Lesmo
+1979,Cintura,LISSONE,Lissone
+1979,Cintura,MACHERIO,Macherio
+1979,Cintura,MARIANO COMENSE,Mariano Comense
+1979,Cintura,MEDA,Meda
+1979,Cintura,MUGGIO,Muggiò
+1979,Cintura,NOVA MILANESE,Nova Milanese
+1979,Cintura,SEREGNO,Seregno
+1979,Cintura,SEVESO,Seveso
+1979,Cintura,SOVICO,Sovico
+1979,Cintura,TRIUGGIO,Triuggio
+1979,Cintura,VAREDO,Varedo
+1979,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1979,Cintura,VERANO BRIANZA,Verano Brianza
+1979,Vimercatese_3,ARCORE,Arcore
+1979,Vimercatese_3,CARNATE,Carnate
+1979,Vimercatese_3,VIMERCATE,Vimercate
+1979,Brianza_centrale_9,BIASSONO,Biassono
+1979,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1979,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1979,Brianza_centrale_9,DESIO,Desio
+1979,Brianza_centrale_9,GIUSSANO,Giussano
+1979,Brianza_centrale_9,LISSONE,Lissone
+1979,Brianza_centrale_9,MEDA,Meda
+1979,Brianza_centrale_9,SEREGNO,Seregno
+1979,Brianza_centrale_9,SEVESO,Seveso
+1979,Meratese_6,CALCO,Calco
+1979,Meratese_6,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1979,Meratese_6,MERATE,Merate
+1979,Meratese_6,MONTEVECCHIA,Montevecchia
+1979,Meratese_6,OLGIATE MOLGORA,Olgiate Molgora
+1979,Meratese_6,OSNAGO,Osnago
+1983,Meratese_24,AIRUNO,Airuno
+1983,Meratese_24,BARZAGO,Barzago
+1983,Meratese_24,BARZANO,Barzanò
+1983,Meratese_24,BRIVIO,Brivio
+1983,Meratese_24,CALCO,Calco
+1983,Meratese_24,CASATENOVO,Casatenovo
+1983,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1983,Meratese_24,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1983,Meratese_24,CREMELLA,Cremella
+1983,Meratese_24,IMBERSAGO,Imbersago
+1983,Meratese_24,LOMAGNA,Lomagna
+1983,Meratese_24,MERATE,Merate
+1983,Meratese_24,MISSAGLIA,Missaglia
+1983,Meratese_24,MONTEVECCHIA,Montevecchia
+1983,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1983,Meratese_24,OLGIATE MOLGORA,Olgiate Molgora
+1983,Meratese_24,OSNAGO,Osnago
+1983,Meratese_24,PADERNO D ADDA,Paderno d'Adda
+1983,Meratese_24,PEREGO,La Valletta Brianza
+1983,Meratese_24,ROBBIATE,Robbiate
+1983,Meratese_24,ROVAGNATE,La Valletta Brianza
+1983,Meratese_24,SANTA MARIA HOE,Santa Maria Hoè
+1983,Meratese_24,SIRTORI,Sirtori
+1983,Meratese_24,VERDERIO INFERIORE,Verderio
+1983,Meratese_24,VERDERIO SUPERIORE,Verderio
+1983,Meratese_24,VIGANO,Viganò
+1983,Cintura,ALBIATE,Albiate
+1983,Cintura,AROSIO,Arosio
+1983,Cintura,BARLASSINA,Barlassina
+1983,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1983,Cintura,BIASSONO,Biassono
+1983,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1983,Cintura,BRIOSCO,Briosco
+1983,Cintura,CABIATE,Cabiate
+1983,Cintura,CARATE BRIANZA,Carate Brianza
+1983,Cintura,CARUGO,Carugo
+1983,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1983,Cintura,CESANO MADERNO,Cesano Maderno
+1983,Cintura,COGLIATE,Cogliate
+1983,Cintura,DESIO,Desio
+1983,Cintura,GIUSSANO,Giussano
+1983,Cintura,INVERIGO,Inverigo
+1983,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1983,Cintura,LESMO,Lesmo
+1983,Cintura,LISSONE,Lissone
+1983,Cintura,MACHERIO,Macherio
+1983,Cintura,MARIANO COMENSE,Mariano Comense
+1983,Cintura,MEDA,Meda
+1983,Cintura,MUGGIO,Muggiò
+1983,Cintura,NOVA MILANESE,Nova Milanese
+1983,Cintura,SEREGNO,Seregno
+1983,Cintura,SEVESO,Seveso
+1983,Cintura,SOVICO,Sovico
+1983,Cintura,TRIUGGIO,Triuggio
+1983,Cintura,VAREDO,Varedo
+1983,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1983,Cintura,VERANO BRIANZA,Verano Brianza
+1983,Vimercatese_3,ARCORE,Arcore
+1983,Vimercatese_3,CARNATE,Carnate
+1983,Vimercatese_3,VIMERCATE,Vimercate
+1983,Brianza_centrale_9,BIASSONO,Biassono
+1983,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1983,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1983,Brianza_centrale_9,DESIO,Desio
+1983,Brianza_centrale_9,GIUSSANO,Giussano
+1983,Brianza_centrale_9,LISSONE,Lissone
+1983,Brianza_centrale_9,MEDA,Meda
+1983,Brianza_centrale_9,SEREGNO,Seregno
+1983,Brianza_centrale_9,SEVESO,Seveso
+1983,Meratese_6,CALCO,Calco
+1983,Meratese_6,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1983,Meratese_6,MERATE,Merate
+1983,Meratese_6,MONTEVECCHIA,Montevecchia
+1983,Meratese_6,OLGIATE MOLGORA,Olgiate Molgora
+1983,Meratese_6,OSNAGO,Osnago
+1987,Meratese_24,AIRUNO,Airuno
+1987,Meratese_24,BARZAGO,Barzago
+1987,Meratese_24,BARZANO,Barzanò
+1987,Meratese_24,BRIVIO,Brivio
+1987,Meratese_24,CALCO,Calco
+1987,Meratese_24,CASATENOVO,Casatenovo
+1987,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1987,Meratese_24,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1987,Meratese_24,CREMELLA,Cremella
+1987,Meratese_24,IMBERSAGO,Imbersago
+1987,Meratese_24,LOMAGNA,Lomagna
+1987,Meratese_24,MERATE,Merate
+1987,Meratese_24,MISSAGLIA,Missaglia
+1987,Meratese_24,MONTEVECCHIA,Montevecchia
+1987,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1987,Meratese_24,OLGIATE MOLGORA,Olgiate Molgora
+1987,Meratese_24,OSNAGO,Osnago
+1987,Meratese_24,PADERNO D ADDA,Paderno d'Adda
+1987,Meratese_24,PEREGO,La Valletta Brianza
+1987,Meratese_24,ROBBIATE,Robbiate
+1987,Meratese_24,ROVAGNATE,La Valletta Brianza
+1987,Meratese_24,SANTA MARIA HOE,Santa Maria Hoè
+1987,Meratese_24,SIRTORI,Sirtori
+1987,Meratese_24,VERDERIO INFERIORE,Verderio
+1987,Meratese_24,VERDERIO SUPERIORE,Verderio
+1987,Meratese_24,VIGANO,Viganò
+1987,Cintura,ALBIATE,Albiate
+1987,Cintura,AROSIO,Arosio
+1987,Cintura,BARLASSINA,Barlassina
+1987,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1987,Cintura,BIASSONO,Biassono
+1987,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1987,Cintura,BRIOSCO,Briosco
+1987,Cintura,CABIATE,Cabiate
+1987,Cintura,CARATE BRIANZA,Carate Brianza
+1987,Cintura,CARUGO,Carugo
+1987,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1987,Cintura,CESANO MADERNO,Cesano Maderno
+1987,Cintura,COGLIATE,Cogliate
+1987,Cintura,DESIO,Desio
+1987,Cintura,GIUSSANO,Giussano
+1987,Cintura,INVERIGO,Inverigo
+1987,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1987,Cintura,LESMO,Lesmo
+1987,Cintura,LISSONE,Lissone
+1987,Cintura,MACHERIO,Macherio
+1987,Cintura,MARIANO COMENSE,Mariano Comense
+1987,Cintura,MEDA,Meda
+1987,Cintura,MUGGIO,Muggiò
+1987,Cintura,NOVA MILANESE,Nova Milanese
+1987,Cintura,SEREGNO,Seregno
+1987,Cintura,SEVESO,Seveso
+1987,Cintura,SOVICO,Sovico
+1987,Cintura,TRIUGGIO,Triuggio
+1987,Cintura,VAREDO,Varedo
+1987,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1987,Cintura,VERANO BRIANZA,Verano Brianza
+1987,Vimercatese_3,ARCORE,Arcore
+1987,Vimercatese_3,CARNATE,Carnate
+1987,Vimercatese_3,VIMERCATE,Vimercate
+1987,Brianza_centrale_9,BIASSONO,Biassono
+1987,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1987,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1987,Brianza_centrale_9,DESIO,Desio
+1987,Brianza_centrale_9,GIUSSANO,Giussano
+1987,Brianza_centrale_9,LISSONE,Lissone
+1987,Brianza_centrale_9,MEDA,Meda
+1987,Brianza_centrale_9,SEREGNO,Seregno
+1987,Brianza_centrale_9,SEVESO,Seveso
+1987,Meratese_6,CALCO,Calco
+1987,Meratese_6,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1987,Meratese_6,MERATE,Merate
+1987,Meratese_6,MONTEVECCHIA,Montevecchia
+1987,Meratese_6,OLGIATE MOLGORA,Olgiate Molgora
+1987,Meratese_6,OSNAGO,Osnago
+1992,Meratese_24,AIRUNO,Airuno
+1992,Meratese_24,BARZAGO,Barzago
+1992,Meratese_24,BARZANO,Barzanò
+1992,Meratese_24,BRIVIO,Brivio
+1992,Meratese_24,CALCO,Calco
+1992,Meratese_24,CASATENOVO,Casatenovo
+1992,Meratese_24,CASSAGO BRIANZA,Cassago Brianza
+1992,Meratese_24,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1992,Meratese_24,CREMELLA,Cremella
+1992,Meratese_24,IMBERSAGO,Imbersago
+1992,Meratese_24,LOMAGNA,Lomagna
+1992,Meratese_24,MERATE,Merate
+1992,Meratese_24,MISSAGLIA,Missaglia
+1992,Meratese_24,MONTEVECCHIA,Montevecchia
+1992,Meratese_24,MONTICELLO BRIANZA,Monticello Brianza
+1992,Meratese_24,OLGIATE MOLGORA,Olgiate Molgora
+1992,Meratese_24,OSNAGO,Osnago
+1992,Meratese_24,PADERNO D ADDA,Paderno d'Adda
+1992,Meratese_24,PEREGO,La Valletta Brianza
+1992,Meratese_24,ROBBIATE,Robbiate
+1992,Meratese_24,ROVAGNATE,La Valletta Brianza
+1992,Meratese_24,SANTA MARIA HOE,Santa Maria Hoè
+1992,Meratese_24,SIRTORI,Sirtori
+1992,Meratese_24,VERDERIO INFERIORE,Verderio
+1992,Meratese_24,VERDERIO SUPERIORE,Verderio
+1992,Meratese_24,VIGANO,Viganò
+1992,Cintura,ALBIATE,Albiate
+1992,Cintura,AROSIO,Arosio
+1992,Cintura,BARLASSINA,Barlassina
+1992,Cintura,BESANA IN BRIANZA,Besana in Brianza
+1992,Cintura,BIASSONO,Biassono
+1992,Cintura,BOVISIO MASCIAGO,Bovisio-Masciago
+1992,Cintura,BRIOSCO,Briosco
+1992,Cintura,CABIATE,Cabiate
+1992,Cintura,CARATE BRIANZA,Carate Brianza
+1992,Cintura,CARUGO,Carugo
+1992,Cintura,CERIANO LAGHETTO,Ceriano Laghetto
+1992,Cintura,CESANO MADERNO,Cesano Maderno
+1992,Cintura,COGLIATE,Cogliate
+1992,Cintura,DESIO,Desio
+1992,Cintura,GIUSSANO,Giussano
+1992,Cintura,INVERIGO,Inverigo
+1992,Cintura,LENTATE SUL SEVESO,Lentate sul Seveso
+1992,Cintura,LESMO,Lesmo
+1992,Cintura,LISSONE,Lissone
+1992,Cintura,MACHERIO,Macherio
+1992,Cintura,MARIANO COMENSE,Mariano Comense
+1992,Cintura,MEDA,Meda
+1992,Cintura,MUGGIO,Muggiò
+1992,Cintura,NOVA MILANESE,Nova Milanese
+1992,Cintura,SEREGNO,Seregno
+1992,Cintura,SEVESO,Seveso
+1992,Cintura,SOVICO,Sovico
+1992,Cintura,TRIUGGIO,Triuggio
+1992,Cintura,VAREDO,Varedo
+1992,Cintura,VEDANO AL LAMBRO,Vedano al Lambro
+1992,Cintura,VERANO BRIANZA,Verano Brianza
+1992,Vimercatese_3,ARCORE,Arcore
+1992,Vimercatese_3,CARNATE,Carnate
+1992,Vimercatese_3,VIMERCATE,Vimercate
+1992,Brianza_centrale_9,BIASSONO,Biassono
+1992,Brianza_centrale_9,CARATE BRIANZA,Carate Brianza
+1992,Brianza_centrale_9,CESANO MADERNO,Cesano Maderno
+1992,Brianza_centrale_9,DESIO,Desio
+1992,Brianza_centrale_9,GIUSSANO,Giussano
+1992,Brianza_centrale_9,LISSONE,Lissone
+1992,Brianza_centrale_9,MEDA,Meda
+1992,Brianza_centrale_9,SEREGNO,Seregno
+1992,Brianza_centrale_9,SEVESO,Seveso
+1992,Meratese_6,CALCO,Calco
+1992,Meratese_6,CERNUSCO LOMBARDONE,Cernusco Lombardone
+1992,Meratese_6,MERATE,Merate
+1992,Meratese_6,MONTEVECCHIA,Montevecchia
+1992,Meratese_6,OLGIATE MOLGORA,Olgiate Molgora
+1992,Meratese_6,OSNAGO,Osnago
