@@ -1,0 +1,61 @@
+group,indicator,n,mean,total
+Brianza centrale · 31,pop_change_pct_1971_1981,31,9.41596395505514,31
+Brianza centrale · 31,pop_change_pct_1981_1991,31,5.379748012842619,31
+Brianza centrale · 31,pop_change_pct_1991_2001,31,6.162755397626825,31
+Brianza centrale · 31,pop_change_pct_2001_2011,31,11.887041515923839,31
+Brianza centrale · 31,work_commute_milan_pct_1991,31,17.89016903225807,31
+Brianza centrale · 31,work_commute_milan_pct_2001,31,15.60281870967742,31
+Brianza centrale · 31,work_commute_milan_pct_2011,31,16.387421612903225,31
+Brianza centrale · 31,work_commute_milan_pct_2021,31,17.387080967741934,31
+Brianza centrale · 31,mig_internal_net_per1000_2021,31,3.108693225806451,31
+Brianza centrale · 31,mig_italian_graduates_net_per1000_2021,31,2.6463674193548394,31
+Vimercatese · 30,pop_change_pct_1971_1981,30,21.09004606669709,30
+Vimercatese · 30,pop_change_pct_1981_1991,30,17.66904790444688,30
+Vimercatese · 30,pop_change_pct_1991_2001,30,16.750517728248507,30
+Vimercatese · 30,pop_change_pct_2001_2011,30,19.494831480094696,30
+Vimercatese · 30,work_commute_milan_pct_1991,30,24.12068433333333,30
+Vimercatese · 30,work_commute_milan_pct_2001,30,19.280551666666668,30
+Vimercatese · 30,work_commute_milan_pct_2011,30,18.471184666666666,30
+Vimercatese · 30,work_commute_milan_pct_2021,30,19.672350333333334,30
+Vimercatese · 30,mig_internal_net_per1000_2021,30,5.529287666666666,30
+Vimercatese · 30,mig_italian_graduates_net_per1000_2021,30,10.712173333333334,30
+Meratese · 24,pop_change_pct_1971_1981,24,14.52742075584019,24
+Meratese · 24,pop_change_pct_1981_1991,24,10.82685708642183,24
+Meratese · 24,pop_change_pct_1991_2001,24,10.173758394712932,24
+Meratese · 24,pop_change_pct_2001_2011,24,12.53924030092729,24
+Meratese · 24,work_commute_milan_pct_1991,24,12.295237499999999,24
+Meratese · 24,work_commute_milan_pct_2001,24,9.320485416666667,24
+Meratese · 24,work_commute_milan_pct_2011,24,9.360522083333334,24
+Meratese · 24,work_commute_milan_pct_2021,24,8.510858333333333,24
+Meratese · 24,mig_internal_net_per1000_2021,24,2.647771666666667,24
+Meratese · 24,mig_italian_graduates_net_per1000_2021,24,-3.279275416666667,24
+Nucleo meratese · 6,pop_change_pct_1971_1981,6,15.516256931080045,6
+Nucleo meratese · 6,pop_change_pct_1981_1991,6,11.32174436842957,6
+Nucleo meratese · 6,pop_change_pct_1991_2001,6,8.192796104458507,6
+Nucleo meratese · 6,pop_change_pct_2001_2011,6,9.534001272647012,6
+Nucleo meratese · 6,work_commute_milan_pct_1991,6,18.08225666666667,6
+Nucleo meratese · 6,work_commute_milan_pct_2001,6,13.476846666666669,6
+Nucleo meratese · 6,work_commute_milan_pct_2011,6,12.923563333333334,6
+Nucleo meratese · 6,work_commute_milan_pct_2021,6,11.831046666666666,6
+Nucleo meratese · 6,mig_internal_net_per1000_2021,6,-1.0145083333333333,6
+Nucleo meratese · 6,mig_italian_graduates_net_per1000_2021,6,-9.374925,6
+Olgiate Molgora,pop_change_pct_1971_1981,1,9.879125987912607,1
+Olgiate Molgora,pop_change_pct_1981_1991,1,14.872011846837307,1
+Olgiate Molgora,pop_change_pct_1991_2001,1,5.985267034990782,1
+Olgiate Molgora,pop_change_pct_2001_2011,1,7.558644656820146,1
+Olgiate Molgora,work_commute_milan_pct_1991,1,15.96026,1
+Olgiate Molgora,work_commute_milan_pct_2001,1,9.89551,1
+Olgiate Molgora,work_commute_milan_pct_2011,1,10.71992,1
+Olgiate Molgora,work_commute_milan_pct_2021,1,9.43396,1
+Olgiate Molgora,mig_internal_net_per1000_2021,1,0.0,1
+Olgiate Molgora,mig_italian_graduates_net_per1000_2021,1,-16.76647,1
+Dieci province,pop_change_pct_1971_1981,1243,5.808897711435962,1243
+Dieci province,pop_change_pct_1981_1991,1243,5.217749371723611,1243
+Dieci province,pop_change_pct_1991_2001,1243,7.123547612097967,1243
+Dieci province,pop_change_pct_2001_2011,1243,10.637651243658055,1243
+Dieci province,work_commute_milan_pct_1991,1242,11.590395499194848,1243
+Dieci province,work_commute_milan_pct_2001,1240,9.73801285483871,1243
+Dieci province,work_commute_milan_pct_2011,1242,9.36377004830918,1243
+Dieci province,work_commute_milan_pct_2021,1243,9.461770917135961,1243
+Dieci province,mig_internal_net_per1000_2021,1243,2.780949066773934,1243
+Dieci province,mig_italian_graduates_net_per1000_2021,1243,0.10637896218825416,1243
