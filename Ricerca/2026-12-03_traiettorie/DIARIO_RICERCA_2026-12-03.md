@@ -70,4 +70,4 @@ Matching esplorativo entro provincia, 12 covariate antecedenti al 1994: 88 comun
 
 ## 6. Stato e limiti
 
-La ricerca non ha ancora dimostrato che i comuni siano identici né che gli effetti contestuali causino la divergenza. I dati migratori e religiosi storici, la ricostruzione delle reti politiche e le verifiche di robustezza sono ancora aperti. Conservare separatamente i PDF editoriali e le conversazioni integrali in un archivio non pubblico. La bibliografia è nella cartella `letteratura/`. Questo documento non contiene le comunicazioni personali presenti nelle trascrizioni.
+La ricerca non ha ancora dimostrato che i comuni siano identici né che gli effetti contestuali causino la divergenza. I dati migratori e religiosi storici, la ricostruzione delle reti politiche e le verifiche di robustezza sono ancora aperti. Le trascrizioni delle conversazioni sono conservate nella cartella `conversazioni/` con omissione degli indirizzi email personali. Le copie PDF originali non sono ancora caricate nel repository. La bibliografia è nella cartella `letteratura/`. Questo documento non contiene le comunicazioni personali presenti nelle trascrizioni.
