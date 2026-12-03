@@ -1,0 +1,46 @@
+anno,condizionato,blocco,esito,n,moran_I,p_permutazione_descrittiva
+1994,False,storia,saldo,1204,0.4029476721113205,0.005
+1994,False,storia,popolari,1204,0.3343778901362809,0.005
+1994,False,storia,lega,1204,0.46266791264198887,0.005
+1994,False,pre-riforma,saldo,1204,0.23698642531466727,0.005
+1994,False,pre-riforma,popolari,1204,0.3186242195287644,0.005
+1994,False,pre-riforma,lega,1204,0.3717549033164556,0.005
+1994,False,pre-riforma + coalizioni anteriori,saldo,1204,0.23585850948523593,0.005
+1994,False,pre-riforma + coalizioni anteriori,popolari,1204,0.31836007152606693,0.005
+1994,False,pre-riforma + coalizioni anteriori,lega,1204,0.3658033803175908,0.005
+1996,False,storia,saldo,1204,0.4024264847667382,0.005
+1996,False,storia,popolari,1204,0.3619371115380285,0.005
+1996,False,storia,lega,1204,0.4803441925549426,0.005
+1996,False,pre-riforma,saldo,1204,0.24034102728421738,0.005
+1996,False,pre-riforma,popolari,1204,0.3091997249897752,0.005
+1996,False,pre-riforma,lega,1204,0.395712760178556,0.005
+1996,False,pre-riforma + coalizioni anteriori,saldo,1204,0.23751566588553155,0.005
+1996,False,pre-riforma + coalizioni anteriori,popolari,1204,0.3067944567455644,0.005
+1996,False,pre-riforma + coalizioni anteriori,lega,1204,0.3958212763952365,0.005
+1996,True,storia,saldo,1204,0.17828593630255823,0.005
+1996,True,storia,popolari,1204,0.2755092366812563,0.005
+1996,True,storia,lega,1204,0.3221665931652933,0.005
+1996,True,pre-riforma,saldo,1204,0.14559049456910006,0.005
+1996,True,pre-riforma,popolari,1204,0.24606338068877773,0.005
+1996,True,pre-riforma,lega,1204,0.21280344491960623,0.005
+1996,True,pre-riforma + coalizioni anteriori,saldo,1204,0.14076508496821613,0.005
+1996,True,pre-riforma + coalizioni anteriori,popolari,1204,0.24480579077984937,0.005
+1996,True,pre-riforma + coalizioni anteriori,lega,1204,0.21593663656801823,0.005
+2001,False,storia,saldo,1204,0.4858863875762068,0.005
+2001,False,storia,popolari,1204,0.5148055109065073,0.005
+2001,False,storia,lega,1204,0.5156099844770847,0.005
+2001,False,pre-riforma,saldo,1204,0.37248237792428546,0.005
+2001,False,pre-riforma,popolari,1204,0.334459074658279,0.005
+2001,False,pre-riforma,lega,1204,0.45638552992018383,0.005
+2001,False,pre-riforma + coalizioni anteriori,saldo,1204,0.36955063543574396,0.005
+2001,False,pre-riforma + coalizioni anteriori,popolari,1204,0.3347702479906369,0.005
+2001,False,pre-riforma + coalizioni anteriori,lega,1204,0.4521671298283069,0.005
+2001,True,storia,saldo,1204,0.392250109092851,0.005
+2001,True,storia,popolari,1204,0.4470736422288508,0.005
+2001,True,storia,lega,1204,0.32644008864728746,0.005
+2001,True,pre-riforma,saldo,1204,0.35418685474851114,0.005
+2001,True,pre-riforma,popolari,1204,0.33957275491346933,0.005
+2001,True,pre-riforma,lega,1204,0.2900731635680368,0.005
+2001,True,pre-riforma + coalizioni anteriori,saldo,1204,0.3530863593681954,0.005
+2001,True,pre-riforma + coalizioni anteriori,popolari,1204,0.33914090756423015,0.005
+2001,True,pre-riforma + coalizioni anteriori,lega,1204,0.28254509065940986,0.005

@@ -1,0 +1,848 @@
+area,partito_origine,partito_destinazione,n
+Brianza centrale (9),DC,AN,1
+Brianza centrale (9),DC,CCD,2
+Brianza centrale (9),DC,DC,3
+Brianza centrale (9),DC,FI,5
+Brianza centrale (9),DC,PPI,10
+Brianza centrale (9),DC,UDC,1
+Brianza centrale (9),DC,centrodestra esplicito,3
+Brianza centrale (9),DC,centrosinistra esplicito,3
+Brianza centrale (9),DC,civica senza orientamento,10
+Brianza centrale (9),DC,mancante,12
+Brianza centrale (9),DC,nessuna nuova carica osservata entro 2005,159
+Brianza centrale (9),DC,popolari generico,1
+Brianza centrale (9),DP,civica senza orientamento,2
+Brianza centrale (9),DP,nessuna nuova carica osservata entro 2005,2
+Brianza centrale (9),Lega,Lega,16
+Brianza centrale (9),Lega,mancante,4
+Brianza centrale (9),Lega,nessuna nuova carica osservata entro 2005,28
+Brianza centrale (9),MSI,civica senza orientamento,2
+Brianza centrale (9),MSI,nessuna nuova carica osservata entro 2005,8
+Brianza centrale (9),PCI,PDS,6
+Brianza centrale (9),PCI,altra etichetta non classificata,1
+Brianza centrale (9),PCI,civica senza orientamento,2
+Brianza centrale (9),PCI,mancante,2
+Brianza centrale (9),PCI,nessuna nuova carica osservata entro 2005,43
+Brianza centrale (9),PCI/PDS,PDS,2
+Brianza centrale (9),PCI/PDS,civica senza orientamento,2
+Brianza centrale (9),PCI/PDS,mancante,1
+Brianza centrale (9),PCI/PDS,nessuna nuova carica osservata entro 2005,13
+Brianza centrale (9),PDS,DS,1
+Brianza centrale (9),PDS,PDS,1
+Brianza centrale (9),PDS,centrosinistra esplicito,1
+Brianza centrale (9),PDS,nessuna nuova carica osservata entro 2005,3
+Brianza centrale (9),PLI,nessuna nuova carica osservata entro 2005,4
+Brianza centrale (9),PRC,nessuna nuova carica osservata entro 2005,1
+Brianza centrale (9),PRI,FI,1
+Brianza centrale (9),PRI,PRI,2
+Brianza centrale (9),PRI,mancante,2
+Brianza centrale (9),PRI,nessuna nuova carica osservata entro 2005,15
+Brianza centrale (9),PSDI,civica senza orientamento,2
+Brianza centrale (9),PSDI,nessuna nuova carica osservata entro 2005,15
+Brianza centrale (9),PSI,FI,3
+Brianza centrale (9),PSI,Lega,1
+Brianza centrale (9),PSI,PDS,1
+Brianza centrale (9),PSI,PRI,1
+Brianza centrale (9),PSI,centrodestra esplicito,1
+Brianza centrale (9),PSI,centrosinistra esplicito,2
+Brianza centrale (9),PSI,civica senza orientamento,2
+Brianza centrale (9),PSI,mancante,4
+Brianza centrale (9),PSI,nessuna nuova carica osservata entro 2005,68
+Brianza centrale (9),Verdi,civica senza orientamento,2
+Brianza centrale (9),Verdi,nessuna nuova carica osservata entro 2005,3
+Brianza centrale (9),altra etichetta non classificata,PRC,1
+Brianza centrale (9),altra etichetta non classificata,Verdi,1
+Brianza centrale (9),altra etichetta non classificata,nessuna nuova carica osservata entro 2005,6
+Brianza centrale (9),civica senza orientamento,PRI,1
+Brianza centrale (9),civica senza orientamento,nessuna nuova carica osservata entro 2005,4
+Brianza centrale (9),etichetta multipla,PDS,1
+Brianza centrale (9),etichetta multipla,centrodestra esplicito,1
+Brianza centrale (9),etichetta multipla,civica senza orientamento,1
+Brianza centrale (9),etichetta multipla,nessuna nuova carica osservata entro 2005,1
+Brianza centrale (9),indipendente,nessuna nuova carica osservata entro 2005,2
+Brianza centrale (9),mancante,nessuna nuova carica osservata entro 2005,5
+Brianza centrale allargata,DC,AN,1
+Brianza centrale allargata,DC,CCD,2
+Brianza centrale allargata,DC,DC,5
+Brianza centrale allargata,DC,FI,9
+Brianza centrale allargata,DC,PDS,1
+Brianza centrale allargata,DC,PPI,21
+Brianza centrale allargata,DC,UDC,1
+Brianza centrale allargata,DC,centro generico,19
+Brianza centrale allargata,DC,centrodestra esplicito,7
+Brianza centrale allargata,DC,centrosinistra esplicito,4
+Brianza centrale allargata,DC,civica senza orientamento,60
+Brianza centrale allargata,DC,etichetta multipla,1
+Brianza centrale allargata,DC,indipendente,2
+Brianza centrale allargata,DC,mancante,17
+Brianza centrale allargata,DC,nessuna nuova carica osservata entro 2005,451
+Brianza centrale allargata,DC,popolari generico,4
+Brianza centrale allargata,DP,PRC,2
+Brianza centrale allargata,DP,civica senza orientamento,2
+Brianza centrale allargata,DP,nessuna nuova carica osservata entro 2005,5
+Brianza centrale allargata,Lega,Lega,16
+Brianza centrale allargata,Lega,mancante,4
+Brianza centrale allargata,Lega,nessuna nuova carica osservata entro 2005,30
+Brianza centrale allargata,MSI,civica senza orientamento,4
+Brianza centrale allargata,MSI,nessuna nuova carica osservata entro 2005,12
+Brianza centrale allargata,PCI,PDS,6
+Brianza centrale allargata,PCI,PRC,1
+Brianza centrale allargata,PCI,altra etichetta non classificata,1
+Brianza centrale allargata,PCI,centro generico,1
+Brianza centrale allargata,PCI,centrosinistra esplicito,4
+Brianza centrale allargata,PCI,civica senza orientamento,14
+Brianza centrale allargata,PCI,mancante,3
+Brianza centrale allargata,PCI,nessuna nuova carica osservata entro 2005,125
+Brianza centrale allargata,PCI/PDS,DS,1
+Brianza centrale allargata,PCI/PDS,PDS,10
+Brianza centrale allargata,PCI/PDS,PdCI,1
+Brianza centrale allargata,PCI/PDS,centrosinistra esplicito,1
+Brianza centrale allargata,PCI/PDS,civica senza orientamento,8
+Brianza centrale allargata,PCI/PDS,mancante,4
+Brianza centrale allargata,PCI/PDS,nessuna nuova carica osservata entro 2005,43
+Brianza centrale allargata,PDS,DS,1
+Brianza centrale allargata,PDS,PDS,2
+Brianza centrale allargata,PDS,PRC,1
+Brianza centrale allargata,PDS,centrosinistra esplicito,1
+Brianza centrale allargata,PDS,civica senza orientamento,1
+Brianza centrale allargata,PDS,nessuna nuova carica osservata entro 2005,8
+Brianza centrale allargata,PLI,centro generico,1
+Brianza centrale allargata,PLI,centrodestra esplicito,1
+Brianza centrale allargata,PLI,civica senza orientamento,1
+Brianza centrale allargata,PLI,nessuna nuova carica osservata entro 2005,7
+Brianza centrale allargata,PRC,nessuna nuova carica osservata entro 2005,1
+Brianza centrale allargata,PRI,FI,1
+Brianza centrale allargata,PRI,PRI,2
+Brianza centrale allargata,PRI,civica senza orientamento,3
+Brianza centrale allargata,PRI,indipendente,1
+Brianza centrale allargata,PRI,mancante,2
+Brianza centrale allargata,PRI,nessuna nuova carica osservata entro 2005,37
+Brianza centrale allargata,PRI,popolari generico,1
+Brianza centrale allargata,PSDI,PSDI,1
+Brianza centrale allargata,PSDI,civica senza orientamento,4
+Brianza centrale allargata,PSDI,nessuna nuova carica osservata entro 2005,26
+Brianza centrale allargata,PSI,FI,3
+Brianza centrale allargata,PSI,Lega,1
+Brianza centrale allargata,PSI,PDS,1
+Brianza centrale allargata,PSI,PRI,1
+Brianza centrale allargata,PSI,altra etichetta non classificata,1
+Brianza centrale allargata,PSI,centro generico,1
+Brianza centrale allargata,PSI,centrodestra esplicito,2
+Brianza centrale allargata,PSI,centrosinistra esplicito,5
+Brianza centrale allargata,PSI,civica senza orientamento,12
+Brianza centrale allargata,PSI,indipendente,1
+Brianza centrale allargata,PSI,mancante,6
+Brianza centrale allargata,PSI,nessuna nuova carica osservata entro 2005,172
+Brianza centrale allargata,Verdi,civica senza orientamento,4
+Brianza centrale allargata,Verdi,mancante,1
+Brianza centrale allargata,Verdi,nessuna nuova carica osservata entro 2005,12
+Brianza centrale allargata,altra etichetta non classificata,PRC,1
+Brianza centrale allargata,altra etichetta non classificata,Verdi,1
+Brianza centrale allargata,altra etichetta non classificata,nessuna nuova carica osservata entro 2005,9
+Brianza centrale allargata,civica senza orientamento,PPI,1
+Brianza centrale allargata,civica senza orientamento,PRI,1
+Brianza centrale allargata,civica senza orientamento,civica senza orientamento,1
+Brianza centrale allargata,civica senza orientamento,mancante,1
+Brianza centrale allargata,civica senza orientamento,nessuna nuova carica osservata entro 2005,10
+Brianza centrale allargata,civica senza orientamento,sinistra generico,1
+Brianza centrale allargata,etichetta multipla,PDS,1
+Brianza centrale allargata,etichetta multipla,centrodestra esplicito,1
+Brianza centrale allargata,etichetta multipla,civica senza orientamento,1
+Brianza centrale allargata,etichetta multipla,mancante,1
+Brianza centrale allargata,etichetta multipla,nessuna nuova carica osservata entro 2005,1
+Brianza centrale allargata,indipendente,DC,2
+Brianza centrale allargata,indipendente,civica senza orientamento,2
+Brianza centrale allargata,indipendente,indipendente,1
+Brianza centrale allargata,indipendente,nessuna nuova carica osservata entro 2005,22
+Brianza centrale allargata,mancante,nessuna nuova carica osservata entro 2005,6
+Dieci province,DC,AN,9
+Dieci province,DC,CCD,3
+Dieci province,DC,CDU,4
+Dieci province,DC,DC,260
+Dieci province,DC,FI,52
+Dieci province,DC,Lega,33
+Dieci province,DC,Lega e alleati,3
+Dieci province,DC,Margherita,3
+Dieci province,DC,PDS,8
+Dieci province,DC,PLI,1
+Dieci province,DC,PPI,158
+Dieci province,DC,PSI,1
+Dieci province,DC,UDC,5
+Dieci province,DC,altra etichetta non classificata,44
+Dieci province,DC,centro generico,667
+Dieci province,DC,centrodestra esplicito,89
+Dieci province,DC,centrosinistra esplicito,256
+Dieci province,DC,civica senza orientamento,1956
+Dieci province,DC,destra generico,2
+Dieci province,DC,etichetta multipla,10
+Dieci province,DC,indipendente,200
+Dieci province,DC,mancante,124
+Dieci province,DC,nessuna nuova carica osservata entro 2005,11964
+Dieci province,DC,popolari generico,34
+Dieci province,DC,sinistra generico,14
+Dieci province,DP,DS,1
+Dieci province,DP,Lega,1
+Dieci province,DP,PDS,1
+Dieci province,DP,PRC,14
+Dieci province,DP,Verdi,1
+Dieci province,DP,altra etichetta non classificata,2
+Dieci province,DP,centrosinistra esplicito,2
+Dieci province,DP,civica senza orientamento,17
+Dieci province,DP,mancante,5
+Dieci province,DP,nessuna nuova carica osservata entro 2005,66
+Dieci province,DP,sinistra generico,1
+Dieci province,Lega,FI,1
+Dieci province,Lega,Lega,205
+Dieci province,Lega,centro generico,1
+Dieci province,Lega,centrodestra esplicito,1
+Dieci province,Lega,centrosinistra esplicito,3
+Dieci province,Lega,civica senza orientamento,17
+Dieci province,Lega,etichetta multipla,3
+Dieci province,Lega,mancante,17
+Dieci province,Lega,nessuna nuova carica osservata entro 2005,474
+Dieci province,MSI,AN,19
+Dieci province,MSI,DC,2
+Dieci province,MSI,FI,1
+Dieci province,MSI,Lega,1
+Dieci province,MSI,MSI,5
+Dieci province,MSI,altra etichetta non classificata,7
+Dieci province,MSI,centro generico,4
+Dieci province,MSI,centrodestra esplicito,4
+Dieci province,MSI,centrosinistra esplicito,1
+Dieci province,MSI,civica senza orientamento,15
+Dieci province,MSI,destra generico,1
+Dieci province,MSI,etichetta multipla,2
+Dieci province,MSI,indipendente,2
+Dieci province,MSI,mancante,6
+Dieci province,MSI,nessuna nuova carica osservata entro 2005,171
+Dieci province,PCI,AN,1
+Dieci province,PCI,DS,13
+Dieci province,PCI,Lega,3
+Dieci province,PCI,PDS,72
+Dieci province,PCI,PPI,1
+Dieci province,PCI,PRC,29
+Dieci province,PCI,PdCI,2
+Dieci province,PCI,altra etichetta non classificata,6
+Dieci province,PCI,centro generico,23
+Dieci province,PCI,centrodestra esplicito,6
+Dieci province,PCI,centrosinistra esplicito,117
+Dieci province,PCI,civica senza orientamento,221
+Dieci province,PCI,indipendente,31
+Dieci province,PCI,mancante,50
+Dieci province,PCI,nessuna nuova carica osservata entro 2005,2588
+Dieci province,PCI,sinistra generico,38
+Dieci province,PCI/PDS,DS,9
+Dieci province,PCI/PDS,Lega,1
+Dieci province,PCI/PDS,PDS,111
+Dieci province,PCI/PDS,PRC,14
+Dieci province,PCI/PDS,PSDI,1
+Dieci province,PCI/PDS,PSI,1
+Dieci province,PCI/PDS,PdCI,2
+Dieci province,PCI/PDS,Verdi,1
+Dieci province,PCI/PDS,altra etichetta non classificata,7
+Dieci province,PCI/PDS,centro generico,3
+Dieci province,PCI/PDS,centrodestra esplicito,1
+Dieci province,PCI/PDS,centrosinistra esplicito,80
+Dieci province,PCI/PDS,civica senza orientamento,207
+Dieci province,PCI/PDS,indipendente,22
+Dieci province,PCI/PDS,mancante,43
+Dieci province,PCI/PDS,nessuna nuova carica osservata entro 2005,873
+Dieci province,PCI/PDS,sinistra generico,18
+Dieci province,PDS,DS,2
+Dieci province,PDS,PDS,27
+Dieci province,PDS,PRC,4
+Dieci province,PDS,Verdi,1
+Dieci province,PDS,altra etichetta non classificata,2
+Dieci province,PDS,centrosinistra esplicito,38
+Dieci province,PDS,civica senza orientamento,50
+Dieci province,PDS,indipendente,14
+Dieci province,PDS,mancante,8
+Dieci province,PDS,nessuna nuova carica osservata entro 2005,191
+Dieci province,PDS,sinistra generico,15
+Dieci province,PLI,AN,2
+Dieci province,PLI,FI,1
+Dieci province,PLI,Lega,3
+Dieci province,PLI,PDS,1
+Dieci province,PLI,PLI,2
+Dieci province,PLI,PPI,1
+Dieci province,PLI,altra etichetta non classificata,2
+Dieci province,PLI,centro generico,10
+Dieci province,PLI,centrodestra esplicito,3
+Dieci province,PLI,centrosinistra esplicito,2
+Dieci province,PLI,civica senza orientamento,15
+Dieci province,PLI,destra generico,1
+Dieci province,PLI,indipendente,3
+Dieci province,PLI,nessuna nuova carica osservata entro 2005,120
+Dieci province,PRC,PDS,1
+Dieci province,PRC,PRC,1
+Dieci province,PRC,civica senza orientamento,3
+Dieci province,PRC,nessuna nuova carica osservata entro 2005,13
+Dieci province,PRC,sinistra generico,2
+Dieci province,PRI,CCD,1
+Dieci province,PRI,FI,5
+Dieci province,PRI,Lega,3
+Dieci province,PRI,PDS,2
+Dieci province,PRI,PPI,2
+Dieci province,PRI,PRI,7
+Dieci province,PRI,altra etichetta non classificata,1
+Dieci province,PRI,centro generico,8
+Dieci province,PRI,centrodestra esplicito,6
+Dieci province,PRI,centrosinistra esplicito,11
+Dieci province,PRI,civica senza orientamento,35
+Dieci province,PRI,indipendente,8
+Dieci province,PRI,mancante,9
+Dieci province,PRI,nessuna nuova carica osservata entro 2005,314
+Dieci province,PRI,popolari generico,1
+Dieci province,PSDI,AN,4
+Dieci province,PSDI,CCD,1
+Dieci province,PSDI,FI,5
+Dieci province,PSDI,Lega,1
+Dieci province,PSDI,PDS,4
+Dieci province,PSDI,PPI,3
+Dieci province,PSDI,PSDI,8
+Dieci province,PSDI,PSI,2
+Dieci province,PSDI,altra etichetta non classificata,2
+Dieci province,PSDI,centro generico,12
+Dieci province,PSDI,centrodestra esplicito,4
+Dieci province,PSDI,centrosinistra esplicito,15
+Dieci province,PSDI,civica senza orientamento,46
+Dieci province,PSDI,destra generico,1
+Dieci province,PSDI,etichetta multipla,1
+Dieci province,PSDI,indipendente,23
+Dieci province,PSDI,mancante,7
+Dieci province,PSDI,nessuna nuova carica osservata entro 2005,450
+Dieci province,PSDI,sinistra generico,3
+Dieci province,PSI,AN,1
+Dieci province,PSI,DC,6
+Dieci province,PSI,DS,5
+Dieci province,PSI,FI,29
+Dieci province,PSI,Lega,11
+Dieci province,PSI,Lega e alleati,2
+Dieci province,PSI,PDS,10
+Dieci province,PSI,PPI,5
+Dieci province,PSI,PRI,2
+Dieci province,PSI,PSI,55
+Dieci province,PSI,Verdi,3
+Dieci province,PSI,altra etichetta non classificata,33
+Dieci province,PSI,centro generico,105
+Dieci province,PSI,centrodestra esplicito,27
+Dieci province,PSI,centrosinistra esplicito,160
+Dieci province,PSI,civica senza orientamento,507
+Dieci province,PSI,etichetta multipla,4
+Dieci province,PSI,indipendente,70
+Dieci province,PSI,mancante,45
+Dieci province,PSI,nessuna nuova carica osservata entro 2005,3417
+Dieci province,PSI,popolari generico,1
+Dieci province,PSI,sinistra generico,17
+Dieci province,Radicali,altra etichetta non classificata,1
+Dieci province,Radicali,nessuna nuova carica osservata entro 2005,4
+Dieci province,Verdi,PDS,2
+Dieci province,Verdi,PRC,1
+Dieci province,Verdi,Verdi,19
+Dieci province,Verdi,centro generico,1
+Dieci province,Verdi,civica senza orientamento,24
+Dieci province,Verdi,indipendente,8
+Dieci province,Verdi,mancante,9
+Dieci province,Verdi,nessuna nuova carica osservata entro 2005,180
+Dieci province,Verdi,sinistra generico,1
+Dieci province,altra etichetta non classificata,Lega,3
+Dieci province,altra etichetta non classificata,PRC,1
+Dieci province,altra etichetta non classificata,PSI,1
+Dieci province,altra etichetta non classificata,PdCI,1
+Dieci province,altra etichetta non classificata,Verdi,6
+Dieci province,altra etichetta non classificata,altra etichetta non classificata,3
+Dieci province,altra etichetta non classificata,centro generico,2
+Dieci province,altra etichetta non classificata,centrosinistra esplicito,1
+Dieci province,altra etichetta non classificata,civica senza orientamento,11
+Dieci province,altra etichetta non classificata,etichetta multipla,1
+Dieci province,altra etichetta non classificata,indipendente,2
+Dieci province,altra etichetta non classificata,mancante,3
+Dieci province,altra etichetta non classificata,nessuna nuova carica osservata entro 2005,93
+Dieci province,altra etichetta non classificata,sinistra generico,1
+Dieci province,civica senza orientamento,AN,4
+Dieci province,civica senza orientamento,DC,16
+Dieci province,civica senza orientamento,FI,1
+Dieci province,civica senza orientamento,Lega,8
+Dieci province,civica senza orientamento,MSI,1
+Dieci province,civica senza orientamento,PDS,18
+Dieci province,civica senza orientamento,PPI,7
+Dieci province,civica senza orientamento,PRI,2
+Dieci province,civica senza orientamento,PSDI,4
+Dieci province,civica senza orientamento,PSI,12
+Dieci province,civica senza orientamento,altra etichetta non classificata,7
+Dieci province,civica senza orientamento,centro generico,14
+Dieci province,civica senza orientamento,centrodestra esplicito,5
+Dieci province,civica senza orientamento,centrosinistra esplicito,15
+Dieci province,civica senza orientamento,civica senza orientamento,190
+Dieci province,civica senza orientamento,indipendente,11
+Dieci province,civica senza orientamento,mancante,4
+Dieci province,civica senza orientamento,nessuna nuova carica osservata entro 2005,767
+Dieci province,civica senza orientamento,sinistra generico,9
+Dieci province,etichetta multipla,CCD,3
+Dieci province,etichetta multipla,DS,1
+Dieci province,etichetta multipla,FI,3
+Dieci province,etichetta multipla,Lega,3
+Dieci province,etichetta multipla,PDS,8
+Dieci province,etichetta multipla,PPI,1
+Dieci province,etichetta multipla,PRC,16
+Dieci province,etichetta multipla,PSI,1
+Dieci province,etichetta multipla,altra etichetta non classificata,3
+Dieci province,etichetta multipla,centro generico,5
+Dieci province,etichetta multipla,centrodestra esplicito,3
+Dieci province,etichetta multipla,centrosinistra esplicito,18
+Dieci province,etichetta multipla,civica senza orientamento,134
+Dieci province,etichetta multipla,indipendente,17
+Dieci province,etichetta multipla,mancante,6
+Dieci province,etichetta multipla,nessuna nuova carica osservata entro 2005,417
+Dieci province,etichetta multipla,sinistra generico,4
+Dieci province,indipendente,DC,28
+Dieci province,indipendente,FI,3
+Dieci province,indipendente,Lega,19
+Dieci province,indipendente,Lega e alleati,1
+Dieci province,indipendente,PDS,19
+Dieci province,indipendente,PPI,7
+Dieci province,indipendente,PRC,4
+Dieci province,indipendente,PRI,1
+Dieci province,indipendente,PSI,2
+Dieci province,indipendente,altra etichetta non classificata,10
+Dieci province,indipendente,centro generico,140
+Dieci province,indipendente,centrodestra esplicito,29
+Dieci province,indipendente,centrosinistra esplicito,103
+Dieci province,indipendente,civica senza orientamento,715
+Dieci province,indipendente,destra generico,3
+Dieci province,indipendente,etichetta multipla,1
+Dieci province,indipendente,indipendente,270
+Dieci province,indipendente,mancante,22
+Dieci province,indipendente,nessuna nuova carica osservata entro 2005,3342
+Dieci province,indipendente,popolari generico,1
+Dieci province,indipendente,sinistra generico,34
+Dieci province,mancante,DC,1
+Dieci province,mancante,PDS,2
+Dieci province,mancante,altra etichetta non classificata,1
+Dieci province,mancante,centrosinistra esplicito,1
+Dieci province,mancante,civica senza orientamento,5
+Dieci province,mancante,indipendente,6
+Dieci province,mancante,mancante,2
+Dieci province,mancante,nessuna nuova carica osservata entro 2005,28
+Dieci province,mancante,sinistra generico,1
+Dieci province senza le tre aree,DC,AN,8
+Dieci province senza le tre aree,DC,CCD,1
+Dieci province senza le tre aree,DC,CDU,4
+Dieci province senza le tre aree,DC,DC,208
+Dieci province senza le tre aree,DC,FI,41
+Dieci province senza le tre aree,DC,Lega,31
+Dieci province senza le tre aree,DC,Lega e alleati,3
+Dieci province senza le tre aree,DC,Margherita,3
+Dieci province senza le tre aree,DC,PDS,7
+Dieci province senza le tre aree,DC,PLI,1
+Dieci province senza le tre aree,DC,PPI,118
+Dieci province senza le tre aree,DC,PSI,1
+Dieci province senza le tre aree,DC,UDC,4
+Dieci province senza le tre aree,DC,altra etichetta non classificata,44
+Dieci province senza le tre aree,DC,centro generico,621
+Dieci province senza le tre aree,DC,centrodestra esplicito,81
+Dieci province senza le tre aree,DC,centrosinistra esplicito,247
+Dieci province senza le tre aree,DC,civica senza orientamento,1826
+Dieci province senza le tre aree,DC,destra generico,2
+Dieci province senza le tre aree,DC,etichetta multipla,8
+Dieci province senza le tre aree,DC,indipendente,195
+Dieci province senza le tre aree,DC,mancante,99
+Dieci province senza le tre aree,DC,nessuna nuova carica osservata entro 2005,10854
+Dieci province senza le tre aree,DC,popolari generico,30
+Dieci province senza le tre aree,DC,sinistra generico,13
+Dieci province senza le tre aree,DP,DS,1
+Dieci province senza le tre aree,DP,Lega,1
+Dieci province senza le tre aree,DP,PDS,1
+Dieci province senza le tre aree,DP,PRC,11
+Dieci province senza le tre aree,DP,Verdi,1
+Dieci province senza le tre aree,DP,altra etichetta non classificata,1
+Dieci province senza le tre aree,DP,centrosinistra esplicito,2
+Dieci province senza le tre aree,DP,civica senza orientamento,12
+Dieci province senza le tre aree,DP,mancante,5
+Dieci province senza le tre aree,DP,nessuna nuova carica osservata entro 2005,57
+Dieci province senza le tre aree,DP,sinistra generico,1
+Dieci province senza le tre aree,Lega,FI,1
+Dieci province senza le tre aree,Lega,Lega,182
+Dieci province senza le tre aree,Lega,centro generico,1
+Dieci province senza le tre aree,Lega,centrodestra esplicito,1
+Dieci province senza le tre aree,Lega,centrosinistra esplicito,3
+Dieci province senza le tre aree,Lega,civica senza orientamento,17
+Dieci province senza le tre aree,Lega,etichetta multipla,3
+Dieci province senza le tre aree,Lega,mancante,13
+Dieci province senza le tre aree,Lega,nessuna nuova carica osservata entro 2005,434
+Dieci province senza le tre aree,MSI,AN,19
+Dieci province senza le tre aree,MSI,DC,2
+Dieci province senza le tre aree,MSI,FI,1
+Dieci province senza le tre aree,MSI,Lega,1
+Dieci province senza le tre aree,MSI,MSI,5
+Dieci province senza le tre aree,MSI,altra etichetta non classificata,7
+Dieci province senza le tre aree,MSI,centro generico,4
+Dieci province senza le tre aree,MSI,centrodestra esplicito,4
+Dieci province senza le tre aree,MSI,centrosinistra esplicito,1
+Dieci province senza le tre aree,MSI,civica senza orientamento,11
+Dieci province senza le tre aree,MSI,destra generico,1
+Dieci province senza le tre aree,MSI,etichetta multipla,2
+Dieci province senza le tre aree,MSI,indipendente,2
+Dieci province senza le tre aree,MSI,mancante,6
+Dieci province senza le tre aree,MSI,nessuna nuova carica osservata entro 2005,152
+Dieci province senza le tre aree,PCI,AN,1
+Dieci province senza le tre aree,PCI,DS,13
+Dieci province senza le tre aree,PCI,Lega,3
+Dieci province senza le tre aree,PCI,PDS,61
+Dieci province senza le tre aree,PCI,PPI,1
+Dieci province senza le tre aree,PCI,PRC,27
+Dieci province senza le tre aree,PCI,PdCI,2
+Dieci province senza le tre aree,PCI,altra etichetta non classificata,2
+Dieci province senza le tre aree,PCI,centro generico,22
+Dieci province senza le tre aree,PCI,centrodestra esplicito,6
+Dieci province senza le tre aree,PCI,centrosinistra esplicito,103
+Dieci province senza le tre aree,PCI,civica senza orientamento,184
+Dieci province senza le tre aree,PCI,indipendente,29
+Dieci province senza le tre aree,PCI,mancante,45
+Dieci province senza le tre aree,PCI,nessuna nuova carica osservata entro 2005,2310
+Dieci province senza le tre aree,PCI,sinistra generico,37
+Dieci province senza le tre aree,PCI/PDS,DS,8
+Dieci province senza le tre aree,PCI/PDS,Lega,1
+Dieci province senza le tre aree,PCI/PDS,PDS,96
+Dieci province senza le tre aree,PCI/PDS,PRC,10
+Dieci province senza le tre aree,PCI/PDS,PSDI,1
+Dieci province senza le tre aree,PCI/PDS,PSI,1
+Dieci province senza le tre aree,PCI/PDS,PdCI,1
+Dieci province senza le tre aree,PCI/PDS,Verdi,1
+Dieci province senza le tre aree,PCI/PDS,altra etichetta non classificata,6
+Dieci province senza le tre aree,PCI/PDS,centro generico,3
+Dieci province senza le tre aree,PCI/PDS,centrodestra esplicito,1
+Dieci province senza le tre aree,PCI/PDS,centrosinistra esplicito,77
+Dieci province senza le tre aree,PCI/PDS,civica senza orientamento,184
+Dieci province senza le tre aree,PCI/PDS,indipendente,22
+Dieci province senza le tre aree,PCI/PDS,mancante,37
+Dieci province senza le tre aree,PCI/PDS,nessuna nuova carica osservata entro 2005,785
+Dieci province senza le tre aree,PCI/PDS,sinistra generico,18
+Dieci province senza le tre aree,PDS,DS,1
+Dieci province senza le tre aree,PDS,PDS,24
+Dieci province senza le tre aree,PDS,PRC,3
+Dieci province senza le tre aree,PDS,Verdi,1
+Dieci province senza le tre aree,PDS,altra etichetta non classificata,2
+Dieci province senza le tre aree,PDS,centrosinistra esplicito,36
+Dieci province senza le tre aree,PDS,civica senza orientamento,47
+Dieci province senza le tre aree,PDS,indipendente,14
+Dieci province senza le tre aree,PDS,mancante,8
+Dieci province senza le tre aree,PDS,nessuna nuova carica osservata entro 2005,178
+Dieci province senza le tre aree,PDS,sinistra generico,15
+Dieci province senza le tre aree,PLI,AN,2
+Dieci province senza le tre aree,PLI,FI,1
+Dieci province senza le tre aree,PLI,Lega,3
+Dieci province senza le tre aree,PLI,PDS,1
+Dieci province senza le tre aree,PLI,PLI,2
+Dieci province senza le tre aree,PLI,PPI,1
+Dieci province senza le tre aree,PLI,altra etichetta non classificata,2
+Dieci province senza le tre aree,PLI,centro generico,9
+Dieci province senza le tre aree,PLI,centrodestra esplicito,2
+Dieci province senza le tre aree,PLI,centrosinistra esplicito,2
+Dieci province senza le tre aree,PLI,civica senza orientamento,14
+Dieci province senza le tre aree,PLI,destra generico,1
+Dieci province senza le tre aree,PLI,indipendente,3
+Dieci province senza le tre aree,PLI,nessuna nuova carica osservata entro 2005,109
+Dieci province senza le tre aree,PRC,PDS,1
+Dieci province senza le tre aree,PRC,PRC,1
+Dieci province senza le tre aree,PRC,civica senza orientamento,3
+Dieci province senza le tre aree,PRC,nessuna nuova carica osservata entro 2005,12
+Dieci province senza le tre aree,PRC,sinistra generico,2
+Dieci province senza le tre aree,PRI,CCD,1
+Dieci province senza le tre aree,PRI,FI,3
+Dieci province senza le tre aree,PRI,Lega,3
+Dieci province senza le tre aree,PRI,PDS,2
+Dieci province senza le tre aree,PRI,PPI,1
+Dieci province senza le tre aree,PRI,PRI,5
+Dieci province senza le tre aree,PRI,altra etichetta non classificata,1
+Dieci province senza le tre aree,PRI,centro generico,7
+Dieci province senza le tre aree,PRI,centrodestra esplicito,4
+Dieci province senza le tre aree,PRI,centrosinistra esplicito,10
+Dieci province senza le tre aree,PRI,civica senza orientamento,28
+Dieci province senza le tre aree,PRI,indipendente,7
+Dieci province senza le tre aree,PRI,mancante,7
+Dieci province senza le tre aree,PRI,nessuna nuova carica osservata entro 2005,264
+Dieci province senza le tre aree,PSDI,AN,4
+Dieci province senza le tre aree,PSDI,CCD,1
+Dieci province senza le tre aree,PSDI,FI,5
+Dieci province senza le tre aree,PSDI,Lega,1
+Dieci province senza le tre aree,PSDI,PDS,4
+Dieci province senza le tre aree,PSDI,PPI,3
+Dieci province senza le tre aree,PSDI,PSDI,7
+Dieci province senza le tre aree,PSDI,PSI,2
+Dieci province senza le tre aree,PSDI,altra etichetta non classificata,2
+Dieci province senza le tre aree,PSDI,centro generico,12
+Dieci province senza le tre aree,PSDI,centrodestra esplicito,4
+Dieci province senza le tre aree,PSDI,centrosinistra esplicito,15
+Dieci province senza le tre aree,PSDI,civica senza orientamento,40
+Dieci province senza le tre aree,PSDI,destra generico,1
+Dieci province senza le tre aree,PSDI,etichetta multipla,1
+Dieci province senza le tre aree,PSDI,indipendente,23
+Dieci province senza le tre aree,PSDI,mancante,7
+Dieci province senza le tre aree,PSDI,nessuna nuova carica osservata entro 2005,416
+Dieci province senza le tre aree,PSDI,sinistra generico,3
+Dieci province senza le tre aree,PSI,AN,1
+Dieci province senza le tre aree,PSI,DC,5
+Dieci province senza le tre aree,PSI,DS,5
+Dieci province senza le tre aree,PSI,FI,26
+Dieci province senza le tre aree,PSI,Lega,10
+Dieci province senza le tre aree,PSI,Lega e alleati,2
+Dieci province senza le tre aree,PSI,PDS,9
+Dieci province senza le tre aree,PSI,PPI,5
+Dieci province senza le tre aree,PSI,PRI,1
+Dieci province senza le tre aree,PSI,PSI,53
+Dieci province senza le tre aree,PSI,Verdi,3
+Dieci province senza le tre aree,PSI,altra etichetta non classificata,30
+Dieci province senza le tre aree,PSI,centro generico,104
+Dieci province senza le tre aree,PSI,centrodestra esplicito,25
+Dieci province senza le tre aree,PSI,centrosinistra esplicito,153
+Dieci province senza le tre aree,PSI,civica senza orientamento,466
+Dieci province senza le tre aree,PSI,etichetta multipla,4
+Dieci province senza le tre aree,PSI,indipendente,64
+Dieci province senza le tre aree,PSI,mancante,33
+Dieci province senza le tre aree,PSI,nessuna nuova carica osservata entro 2005,3077
+Dieci province senza le tre aree,PSI,popolari generico,1
+Dieci province senza le tre aree,PSI,sinistra generico,17
+Dieci province senza le tre aree,Radicali,altra etichetta non classificata,1
+Dieci province senza le tre aree,Radicali,nessuna nuova carica osservata entro 2005,4
+Dieci province senza le tre aree,Verdi,PDS,2
+Dieci province senza le tre aree,Verdi,PRC,1
+Dieci province senza le tre aree,Verdi,Verdi,19
+Dieci province senza le tre aree,Verdi,centro generico,1
+Dieci province senza le tre aree,Verdi,civica senza orientamento,18
+Dieci province senza le tre aree,Verdi,indipendente,8
+Dieci province senza le tre aree,Verdi,mancante,7
+Dieci province senza le tre aree,Verdi,nessuna nuova carica osservata entro 2005,154
+Dieci province senza le tre aree,Verdi,sinistra generico,1
+Dieci province senza le tre aree,altra etichetta non classificata,Lega,3
+Dieci province senza le tre aree,altra etichetta non classificata,PSI,1
+Dieci province senza le tre aree,altra etichetta non classificata,PdCI,1
+Dieci province senza le tre aree,altra etichetta non classificata,Verdi,5
+Dieci province senza le tre aree,altra etichetta non classificata,altra etichetta non classificata,3
+Dieci province senza le tre aree,altra etichetta non classificata,centro generico,1
+Dieci province senza le tre aree,altra etichetta non classificata,centrosinistra esplicito,1
+Dieci province senza le tre aree,altra etichetta non classificata,civica senza orientamento,11
+Dieci province senza le tre aree,altra etichetta non classificata,etichetta multipla,1
+Dieci province senza le tre aree,altra etichetta non classificata,indipendente,2
+Dieci province senza le tre aree,altra etichetta non classificata,mancante,3
+Dieci province senza le tre aree,altra etichetta non classificata,nessuna nuova carica osservata entro 2005,81
+Dieci province senza le tre aree,altra etichetta non classificata,sinistra generico,1
+Dieci province senza le tre aree,civica senza orientamento,AN,4
+Dieci province senza le tre aree,civica senza orientamento,DC,16
+Dieci province senza le tre aree,civica senza orientamento,FI,1
+Dieci province senza le tre aree,civica senza orientamento,Lega,8
+Dieci province senza le tre aree,civica senza orientamento,MSI,1
+Dieci province senza le tre aree,civica senza orientamento,PDS,17
+Dieci province senza le tre aree,civica senza orientamento,PPI,6
+Dieci province senza le tre aree,civica senza orientamento,PRI,1
+Dieci province senza le tre aree,civica senza orientamento,PSDI,4
+Dieci province senza le tre aree,civica senza orientamento,PSI,12
+Dieci province senza le tre aree,civica senza orientamento,altra etichetta non classificata,7
+Dieci province senza le tre aree,civica senza orientamento,centro generico,14
+Dieci province senza le tre aree,civica senza orientamento,centrodestra esplicito,5
+Dieci province senza le tre aree,civica senza orientamento,centrosinistra esplicito,14
+Dieci province senza le tre aree,civica senza orientamento,civica senza orientamento,186
+Dieci province senza le tre aree,civica senza orientamento,indipendente,11
+Dieci province senza le tre aree,civica senza orientamento,mancante,2
+Dieci province senza le tre aree,civica senza orientamento,nessuna nuova carica osservata entro 2005,740
+Dieci province senza le tre aree,civica senza orientamento,sinistra generico,8
+Dieci province senza le tre aree,etichetta multipla,CCD,3
+Dieci province senza le tre aree,etichetta multipla,DS,1
+Dieci province senza le tre aree,etichetta multipla,FI,3
+Dieci province senza le tre aree,etichetta multipla,Lega,3
+Dieci province senza le tre aree,etichetta multipla,PDS,7
+Dieci province senza le tre aree,etichetta multipla,PPI,1
+Dieci province senza le tre aree,etichetta multipla,PRC,15
+Dieci province senza le tre aree,etichetta multipla,PSI,1
+Dieci province senza le tre aree,etichetta multipla,altra etichetta non classificata,3
+Dieci province senza le tre aree,etichetta multipla,centro generico,5
+Dieci province senza le tre aree,etichetta multipla,centrodestra esplicito,2
+Dieci province senza le tre aree,etichetta multipla,centrosinistra esplicito,18
+Dieci province senza le tre aree,etichetta multipla,civica senza orientamento,132
+Dieci province senza le tre aree,etichetta multipla,indipendente,17
+Dieci province senza le tre aree,etichetta multipla,mancante,4
+Dieci province senza le tre aree,etichetta multipla,nessuna nuova carica osservata entro 2005,408
+Dieci province senza le tre aree,etichetta multipla,sinistra generico,3
+Dieci province senza le tre aree,indipendente,DC,26
+Dieci province senza le tre aree,indipendente,FI,3
+Dieci province senza le tre aree,indipendente,Lega,19
+Dieci province senza le tre aree,indipendente,Lega e alleati,1
+Dieci province senza le tre aree,indipendente,PDS,19
+Dieci province senza le tre aree,indipendente,PPI,6
+Dieci province senza le tre aree,indipendente,PRC,4
+Dieci province senza le tre aree,indipendente,PRI,1
+Dieci province senza le tre aree,indipendente,PSI,1
+Dieci province senza le tre aree,indipendente,altra etichetta non classificata,10
+Dieci province senza le tre aree,indipendente,centro generico,139
+Dieci province senza le tre aree,indipendente,centrodestra esplicito,29
+Dieci province senza le tre aree,indipendente,centrosinistra esplicito,95
+Dieci province senza le tre aree,indipendente,civica senza orientamento,696
+Dieci province senza le tre aree,indipendente,destra generico,3
+Dieci province senza le tre aree,indipendente,etichetta multipla,1
+Dieci province senza le tre aree,indipendente,indipendente,265
+Dieci province senza le tre aree,indipendente,mancante,22
+Dieci province senza le tre aree,indipendente,nessuna nuova carica osservata entro 2005,3263
+Dieci province senza le tre aree,indipendente,popolari generico,1
+Dieci province senza le tre aree,indipendente,sinistra generico,34
+Dieci province senza le tre aree,mancante,DC,1
+Dieci province senza le tre aree,mancante,PDS,2
+Dieci province senza le tre aree,mancante,altra etichetta non classificata,1
+Dieci province senza le tre aree,mancante,centrosinistra esplicito,1
+Dieci province senza le tre aree,mancante,civica senza orientamento,5
+Dieci province senza le tre aree,mancante,indipendente,6
+Dieci province senza le tre aree,mancante,mancante,2
+Dieci province senza le tre aree,mancante,nessuna nuova carica osservata entro 2005,22
+Dieci province senza le tre aree,mancante,sinistra generico,1
+Meratese,DC,DC,39
+Meratese,DC,Lega,2
+Meratese,DC,PPI,2
+Meratese,DC,centro generico,26
+Meratese,DC,centrodestra esplicito,1
+Meratese,DC,centrosinistra esplicito,5
+Meratese,DC,civica senza orientamento,15
+Meratese,DC,indipendente,3
+Meratese,DC,mancante,1
+Meratese,DC,nessuna nuova carica osservata entro 2005,334
+Meratese,DC,sinistra generico,1
+Meratese,DP,altra etichetta non classificata,1
+Meratese,DP,nessuna nuova carica osservata entro 2005,1
+Meratese,Lega,Lega,3
+Meratese,Lega,nessuna nuova carica osservata entro 2005,4
+Meratese,MSI,nessuna nuova carica osservata entro 2005,1
+Meratese,PCI,PDS,2
+Meratese,PCI,PRC,1
+Meratese,PCI,altra etichetta non classificata,2
+Meratese,PCI,centrosinistra esplicito,7
+Meratese,PCI,civica senza orientamento,6
+Meratese,PCI,nessuna nuova carica osservata entro 2005,33
+Meratese,PCI,sinistra generico,1
+Meratese,PCI/PDS,centrosinistra esplicito,1
+Meratese,PCI/PDS,civica senza orientamento,1
+Meratese,PCI/PDS,nessuna nuova carica osservata entro 2005,7
+Meratese,PDS,centrosinistra esplicito,1
+Meratese,PDS,civica senza orientamento,1
+Meratese,PLI,nessuna nuova carica osservata entro 2005,1
+Meratese,PRI,centro generico,1
+Meratese,PRI,centrodestra esplicito,1
+Meratese,PRI,centrosinistra esplicito,1
+Meratese,PRI,civica senza orientamento,1
+Meratese,PRI,nessuna nuova carica osservata entro 2005,2
+Meratese,PSDI,civica senza orientamento,1
+Meratese,PSDI,nessuna nuova carica osservata entro 2005,1
+Meratese,PSI,DC,1
+Meratese,PSI,centrosinistra esplicito,2
+Meratese,PSI,civica senza orientamento,9
+Meratese,PSI,indipendente,2
+Meratese,PSI,mancante,3
+Meratese,PSI,nessuna nuova carica osservata entro 2005,38
+Meratese,Verdi,civica senza orientamento,1
+Meratese,Verdi,nessuna nuova carica osservata entro 2005,4
+Meratese,civica senza orientamento,nessuna nuova carica osservata entro 2005,6
+Meratese,etichetta multipla,nessuna nuova carica osservata entro 2005,1
+Meratese,etichetta multipla,sinistra generico,1
+Meratese,indipendente,centro generico,1
+Meratese,indipendente,centrosinistra esplicito,8
+Meratese,indipendente,civica senza orientamento,4
+Meratese,indipendente,indipendente,1
+Meratese,indipendente,nessuna nuova carica osservata entro 2005,10
+Nucleo meratese,DC,DC,13
+Nucleo meratese,DC,PPI,1
+Nucleo meratese,DC,centro generico,12
+Nucleo meratese,DC,centrodestra esplicito,1
+Nucleo meratese,DC,civica senza orientamento,4
+Nucleo meratese,DC,indipendente,1
+Nucleo meratese,DC,nessuna nuova carica osservata entro 2005,130
+Nucleo meratese,DP,altra etichetta non classificata,1
+Nucleo meratese,Lega,Lega,3
+Nucleo meratese,Lega,nessuna nuova carica osservata entro 2005,4
+Nucleo meratese,MSI,nessuna nuova carica osservata entro 2005,1
+Nucleo meratese,PCI,PDS,1
+Nucleo meratese,PCI,altra etichetta non classificata,1
+Nucleo meratese,PCI,centrosinistra esplicito,2
+Nucleo meratese,PCI,civica senza orientamento,4
+Nucleo meratese,PCI,nessuna nuova carica osservata entro 2005,11
+Nucleo meratese,PCI/PDS,civica senza orientamento,1
+Nucleo meratese,PCI/PDS,nessuna nuova carica osservata entro 2005,2
+Nucleo meratese,PDS,civica senza orientamento,1
+Nucleo meratese,PLI,nessuna nuova carica osservata entro 2005,1
+Nucleo meratese,PRI,centrosinistra esplicito,1
+Nucleo meratese,PRI,nessuna nuova carica osservata entro 2005,1
+Nucleo meratese,PSDI,civica senza orientamento,1
+Nucleo meratese,PSI,DC,1
+Nucleo meratese,PSI,civica senza orientamento,3
+Nucleo meratese,PSI,nessuna nuova carica osservata entro 2005,6
+Nucleo meratese,Verdi,civica senza orientamento,1
+Nucleo meratese,Verdi,nessuna nuova carica osservata entro 2005,1
+Nucleo meratese,indipendente,centro generico,1
+Nucleo meratese,indipendente,centrosinistra esplicito,2
+Nucleo meratese,indipendente,civica senza orientamento,1
+Nucleo meratese,indipendente,indipendente,1
+Nucleo meratese,indipendente,nessuna nuova carica osservata entro 2005,4
+Olgiate Molgora,DC,nessuna nuova carica osservata entro 2005,16
+Olgiate Molgora,PCI,PDS,1
+Olgiate Molgora,PCI,nessuna nuova carica osservata entro 2005,1
+Olgiate Molgora,PSI,nessuna nuova carica osservata entro 2005,2
+Vimercatese,DC,DC,8
+Vimercatese,DC,FI,2
+Vimercatese,DC,PPI,17
+Vimercatese,DC,centro generico,1
+Vimercatese,DC,civica senza orientamento,55
+Vimercatese,DC,etichetta multipla,1
+Vimercatese,DC,mancante,7
+Vimercatese,DC,nessuna nuova carica osservata entro 2005,325
+Vimercatese,DP,PRC,1
+Vimercatese,DP,civica senza orientamento,3
+Vimercatese,DP,nessuna nuova carica osservata entro 2005,3
+Vimercatese,Lega,Lega,4
+Vimercatese,Lega,nessuna nuova carica osservata entro 2005,6
+Vimercatese,MSI,nessuna nuova carica osservata entro 2005,6
+Vimercatese,PCI,PDS,3
+Vimercatese,PCI,altra etichetta non classificata,1
+Vimercatese,PCI,centrosinistra esplicito,3
+Vimercatese,PCI,civica senza orientamento,17
+Vimercatese,PCI,indipendente,2
+Vimercatese,PCI,mancante,2
+Vimercatese,PCI,nessuna nuova carica osservata entro 2005,120
+Vimercatese,PCI/PDS,PDS,5
+Vimercatese,PCI/PDS,PRC,4
+Vimercatese,PCI/PDS,altra etichetta non classificata,1
+Vimercatese,PCI/PDS,centrosinistra esplicito,1
+Vimercatese,PCI/PDS,civica senza orientamento,14
+Vimercatese,PCI/PDS,mancante,2
+Vimercatese,PCI/PDS,nessuna nuova carica osservata entro 2005,38
+Vimercatese,PDS,PDS,1
+Vimercatese,PDS,civica senza orientamento,1
+Vimercatese,PDS,nessuna nuova carica osservata entro 2005,5
+Vimercatese,PLI,nessuna nuova carica osservata entro 2005,3
+Vimercatese,PRI,FI,1
+Vimercatese,PRI,PPI,1
+Vimercatese,PRI,centrodestra esplicito,1
+Vimercatese,PRI,civica senza orientamento,3
+Vimercatese,PRI,nessuna nuova carica osservata entro 2005,11
+Vimercatese,PSDI,civica senza orientamento,1
+Vimercatese,PSDI,nessuna nuova carica osservata entro 2005,7
+Vimercatese,PSI,PSI,2
+Vimercatese,PSI,altra etichetta non classificata,2
+Vimercatese,PSI,civica senza orientamento,20
+Vimercatese,PSI,indipendente,3
+Vimercatese,PSI,mancante,3
+Vimercatese,PSI,nessuna nuova carica osservata entro 2005,130
+Vimercatese,Verdi,civica senza orientamento,1
+Vimercatese,Verdi,mancante,1
+Vimercatese,Verdi,nessuna nuova carica osservata entro 2005,10
+Vimercatese,altra etichetta non classificata,centro generico,1
+Vimercatese,altra etichetta non classificata,nessuna nuova carica osservata entro 2005,3
+Vimercatese,civica senza orientamento,PDS,1
+Vimercatese,civica senza orientamento,centrosinistra esplicito,1
+Vimercatese,civica senza orientamento,civica senza orientamento,3
+Vimercatese,civica senza orientamento,mancante,1
+Vimercatese,civica senza orientamento,nessuna nuova carica osservata entro 2005,11
+Vimercatese,etichetta multipla,PRC,1
+Vimercatese,etichetta multipla,civica senza orientamento,1
+Vimercatese,etichetta multipla,mancante,1
+Vimercatese,etichetta multipla,nessuna nuova carica osservata entro 2005,7
+Vimercatese,indipendente,PPI,1
+Vimercatese,indipendente,PSI,1
+Vimercatese,indipendente,civica senza orientamento,13
+Vimercatese,indipendente,indipendente,3
+Vimercatese,indipendente,nessuna nuova carica osservata entro 2005,47

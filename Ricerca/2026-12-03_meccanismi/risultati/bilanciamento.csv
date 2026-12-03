@@ -1,0 +1,265 @@
+area,donatori,specifica,indicatore,differenza_standardizzata
+Meratese,Brianza centrale allargata,DC e storia politica,dc_1992,0.1044778821168127
+Meratese,Brianza centrale allargata,DC e storia politica,lega_storica_1992,-0.0818690893321377
+Meratese,Brianza centrale allargata,DC e storia politica,dc_media_1972_1987,0.13713339743809522
+Meratese,Brianza centrale allargata,DC e storia politica,dc_erosione_87_92,-0.04823686101509375
+Meratese,Brianza centrale allargata,DC e storia politica,pci_1987,0.012085636981658661
+Meratese,Brianza centrale allargata,DC e storia politica,psi_1992,-0.04493747056369857
+Meratese,Brianza centrale allargata,"Storia, società e produzione",dc_1992,0.04728848135559721
+Meratese,Brianza centrale allargata,"Storia, società e produzione",lega_storica_1992,-0.07187856934584522
+Meratese,Brianza centrale allargata,"Storia, società e produzione",autonomi,-0.10464208151268953
+Meratese,Brianza centrale allargata,"Storia, società e produzione",log_addetti_ul_manif,-0.16155864520969337
+Meratese,Brianza centrale allargata,"Storia, società e produzione",manif_residenti,-0.11516596485661795
+Meratese,Brianza centrale allargata,"Storia, società e produzione",dc_media_1972_1987,0.12834138475691512
+Meratese,Brianza centrale allargata,"Storia, società e produzione",dc_erosione_87_92,-0.06070244552524859
+Meratese,Brianza centrale allargata,"Storia, società e produzione",pci_1987,-0.03802302233715436
+Meratese,Brianza centrale allargata,"Storia, società e produzione",psi_1992,0.059574129085739704
+Meratese,Brianza centrale allargata,"Storia, società e produzione",log_pop_1991,-0.5533897565171293
+Meratese,Brianza centrale allargata,"Storia, società e produzione",densita_1991,-0.4703037442528296
+Meratese,Brianza centrale allargata,"Storia, società e produzione",laurea,0.12873743777922722
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_1992,0.02362424487099943
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_storica_1992,-0.09755575170109547
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_divorzio_1974,0.15420204242367075
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_mpv,0.31194850102255095
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_radicale,0.09542133669689785
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",autonomi,-0.12314104829588948
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",log_addetti_ul_manif,-0.24688738662622667
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",manif_residenti,-0.17493700419654212
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_media_1972_1987,0.09412687725368282
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_erosione_87_92,-0.07467525697114165
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",pci_1987,0.03381150311823748
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",psi_1992,0.04324496379524797
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",log_pop_1991,-0.577284950871204
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",densita_1991,-0.4362841850371734
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",laurea,0.09781551493509244
+Meratese,Fuori dalle tre aree,DC e storia politica,dc_1992,0.009416983687809626
+Meratese,Fuori dalle tre aree,DC e storia politica,lega_storica_1992,-0.018133518520496526
+Meratese,Fuori dalle tre aree,DC e storia politica,dc_media_1972_1987,0.07011404513550089
+Meratese,Fuori dalle tre aree,DC e storia politica,dc_erosione_87_92,-0.05973567137723329
+Meratese,Fuori dalle tre aree,DC e storia politica,pci_1987,0.0015218961744340967
+Meratese,Fuori dalle tre aree,DC e storia politica,psi_1992,-0.0064675253501048115
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",dc_1992,0.09324149230703987
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",lega_storica_1992,-0.0818810853307304
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",autonomi,0.0916749508981122
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",log_addetti_ul_manif,-0.059980738414137647
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",manif_residenti,-0.017622254473710637
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",dc_media_1972_1987,0.1693788554925462
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",dc_erosione_87_92,-0.17856468742024367
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",pci_1987,0.01753780221709112
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",psi_1992,-0.11982651076729847
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",log_pop_1991,-0.060328022819908594
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",densita_1991,0.015183525612199409
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",laurea,0.26528871406316845
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_1992,0.0960845395275258
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_storica_1992,-0.07366774488818777
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_divorzio_1974,0.1222357576861853
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_mpv,0.23847540332113143
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_radicale,-0.01450165354583499
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",autonomi,0.060412264276093114
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_addetti_ul_manif,-0.10388963433939752
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",manif_residenti,-0.014044203677031157
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_media_1972_1987,0.15990750340867232
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_erosione_87_92,-0.16479440156176106
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",pci_1987,0.02642682198097073
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",psi_1992,-0.14797527238567787
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_pop_1991,-0.15263984379093268
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",densita_1991,0.038777035247895754
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",laurea,0.24530839560846496
+Vimercatese,Brianza centrale allargata,DC e storia politica,dc_1992,0.05290709067334078
+Vimercatese,Brianza centrale allargata,DC e storia politica,lega_storica_1992,-0.2692429695884717
+Vimercatese,Brianza centrale allargata,DC e storia politica,dc_media_1972_1987,0.10445831367418389
+Vimercatese,Brianza centrale allargata,DC e storia politica,dc_erosione_87_92,0.06893152010037863
+Vimercatese,Brianza centrale allargata,DC e storia politica,pci_1987,0.13966134412857067
+Vimercatese,Brianza centrale allargata,DC e storia politica,psi_1992,0.07099644974325306
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",dc_1992,-0.017236761495001952
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",lega_storica_1992,-0.2716873122035641
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",autonomi,-0.2501442867404089
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",log_addetti_ul_manif,0.3108631742003546
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",manif_residenti,-0.149183378528742
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",dc_media_1972_1987,-0.04077961829187696
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",dc_erosione_87_92,0.1784944349025735
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",pci_1987,0.32602481339020234
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",psi_1992,0.0652537289891936
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",log_pop_1991,-0.48131764027753526
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",densita_1991,-0.5314273773074629
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",laurea,0.0013607090098805756
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_1992,0.014175957575053166
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_storica_1992,-0.2780605727821699
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_divorzio_1974,-0.017595350704102827
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_mpv,-0.13689563567017782
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_radicale,-0.10157699278865656
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",autonomi,-0.24217322999371488
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",log_addetti_ul_manif,0.3516107201091125
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",manif_residenti,-0.1409917721663142
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_media_1972_1987,0.002439844053211403
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_erosione_87_92,0.13593761812033142
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",pci_1987,0.28946078469907466
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",psi_1992,0.08293700732680019
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",log_pop_1991,-0.5039427510893073
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",densita_1991,-0.5506071449572681
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",laurea,0.03271874261162587
+Vimercatese,Fuori dalle tre aree,DC e storia politica,dc_1992,-0.040760104893620044
+Vimercatese,Fuori dalle tre aree,DC e storia politica,lega_storica_1992,-0.07405821032961307
+Vimercatese,Fuori dalle tre aree,DC e storia politica,dc_media_1972_1987,0.1052688079891528
+Vimercatese,Fuori dalle tre aree,DC e storia politica,dc_erosione_87_92,0.004130482025149521
+Vimercatese,Fuori dalle tre aree,DC e storia politica,pci_1987,-0.03291469809944119
+Vimercatese,Fuori dalle tre aree,DC e storia politica,psi_1992,-0.01331373777488685
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",dc_1992,0.006431615665469399
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",lega_storica_1992,-0.17958343082998607
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",autonomi,-0.05927471555056887
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",log_addetti_ul_manif,0.09672080041755232
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",manif_residenti,-0.02820467756540159
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",dc_media_1972_1987,0.05703014842828613
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",dc_erosione_87_92,0.0021120551430405454
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",pci_1987,0.16240244646635235
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",psi_1992,0.009797371457427177
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",log_pop_1991,-0.04302802676960166
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",densita_1991,0.07236367197822445
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",laurea,0.06977702524824415
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_1992,0.026742923426381043
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_storica_1992,-0.17353647700334834
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_divorzio_1974,0.0747783227303517
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_mpv,-0.11454893032943417
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_radicale,-0.2578199937680663
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",autonomi,-0.052594612631523326
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_addetti_ul_manif,0.12856699589929604
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",manif_residenti,0.062257859648162925
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_media_1972_1987,0.11013852951711396
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_erosione_87_92,-0.0255010744776832
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",pci_1987,0.10252203983419286
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",psi_1992,0.028221882390601985
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_pop_1991,-0.02376155970278367
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",densita_1991,0.10704961958594728
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",laurea,0.12409171191864987
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,dc_1992,-0.02650617763233924
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,lega_storica_1992,-0.0563757980566399
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,dc_media_1972_1987,0.1443082136698887
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,dc_erosione_87_92,0.1932880421142129
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,pci_1987,0.04653853183511828
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,psi_1992,-0.1870279449031464
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",dc_1992,0.07974765561755767
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",lega_storica_1992,0.08961771345099996
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",autonomi,-0.0016897159798038306
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",log_addetti_ul_manif,-0.7900602246396625
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",manif_residenti,-0.4013833043655759
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",dc_media_1972_1987,0.20625025097467714
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",dc_erosione_87_92,0.3292288365413333
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",pci_1987,-0.4209263536111722
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",psi_1992,-0.09151608071849218
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",log_pop_1991,-0.23754162119187627
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",densita_1991,-0.47904543924504794
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",laurea,0.24187817986537652
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_1992,0.07974765561755767
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_storica_1992,0.08961771345099996
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",si_divorzio_1974,0.22565926786661464
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_mpv,0.3786496102821278
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_radicale,0.1260256912180513
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",autonomi,-0.0016897159798038306
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",log_addetti_ul_manif,-0.7900602246396625
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",manif_residenti,-0.4013833043655759
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_media_1972_1987,0.20625025097467714
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_erosione_87_92,0.3292288365413333
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",pci_1987,-0.4209263536111722
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",psi_1992,-0.09151608071849218
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",log_pop_1991,-0.23754162119187627
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",densita_1991,-0.47904543924504794
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",laurea,0.24187817986537652
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,dc_1992,0.0011712419134007552
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,lega_storica_1992,0.1036368201989236
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,dc_media_1972_1987,0.19370075936383432
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,dc_erosione_87_92,-0.14124176149631174
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,pci_1987,-0.05688095450339961
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,psi_1992,-0.17505150355193513
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",dc_1992,0.11660679267040289
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",lega_storica_1992,0.07308938369296622
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",autonomi,-0.1470135057840676
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",log_addetti_ul_manif,-0.3648742584760975
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",manif_residenti,0.18215010289897332
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",dc_media_1972_1987,0.225489476892171
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",dc_erosione_87_92,-0.04616177519000914
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",pci_1987,0.11035829554614818
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",psi_1992,-0.3529992746103156
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",log_pop_1991,-0.05299531272438694
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",densita_1991,-0.07924731886599694
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",laurea,0.20278037319383327
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_1992,0.09636666378156969
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_storica_1992,0.11965727457799849
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_divorzio_1974,0.09822209131549417
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_mpv,0.32401826528483163
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_radicale,-0.16985250843618258
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",autonomi,-0.11423226473497693
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_addetti_ul_manif,-0.4599265729565796
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",manif_residenti,0.15480588805972453
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_media_1972_1987,0.21667594212324107
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_erosione_87_92,-0.022634757327045306
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",pci_1987,0.04455135456606177
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",psi_1992,-0.5028332321592774
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_pop_1991,-0.1751671392815375
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",densita_1991,0.07357518683044173
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",laurea,-0.0991068691744676
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,dc_1992,-0.03331481272432507
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,lega_storica_1992,-0.19551822976009914
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,dc_media_1972_1987,-0.016074728675208108
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,dc_erosione_87_92,0.18325905872158726
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,pci_1987,-0.011083542731820639
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,psi_1992,-0.13251812443130784
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",dc_1992,-0.022070356809000918
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",lega_storica_1992,-0.16117744543733623
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",autonomi,-0.35732029965606343
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",log_addetti_ul_manif,-0.14203459466269472
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",manif_residenti,-0.21908979059760095
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",dc_media_1972_1987,0.003306983577858715
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",dc_erosione_87_92,0.21114456431948256
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",pci_1987,-0.1141598188051903
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",psi_1992,-0.0648323025983605
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",log_pop_1991,-0.366251779286008
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",densita_1991,-0.4914123182204181
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",laurea,0.5924542557288275
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_1992,-0.042433997505475225
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_storica_1992,-0.18671485227910675
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_divorzio_1974,-0.0024173754266351823
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_mpv,0.17474724141468326
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_radicale,0.0012881241039462998
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",autonomi,-0.3762051772253119
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",log_addetti_ul_manif,-0.23394474386950817
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",manif_residenti,-0.27429345560173096
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_media_1972_1987,-0.0005475679881841711
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_erosione_87_92,0.2053946796244143
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",pci_1987,-0.07243279798743504
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",psi_1992,-0.04748688937164777
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",log_pop_1991,-0.3796281473040169
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",densita_1991,-0.4198764219180727
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",laurea,0.5686524043023836
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,dc_1992,-0.06754769577047326
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,lega_storica_1992,-0.05175876167741156
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,dc_media_1972_1987,0.07125391395882155
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,dc_erosione_87_92,-0.04255961698706343
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,pci_1987,-0.04793685959426432
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,psi_1992,-0.022507517544230117
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",dc_1992,0.07537619107143552
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",lega_storica_1992,-0.13561712185769736
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",autonomi,-0.12258360010472906
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",log_addetti_ul_manif,0.0008508845807421201
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",manif_residenti,-0.07115151407682611
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",dc_media_1972_1987,0.20027962637548768
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",dc_erosione_87_92,-0.1440523032081473
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",pci_1987,-0.05960990617353809
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",psi_1992,-0.1635157952482978
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",log_pop_1991,-0.04214963082365733
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",densita_1991,-0.05255287721352677
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",laurea,0.49291585264950016
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_1992,0.06977873519074
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_storica_1992,-0.11363779886212871
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_divorzio_1974,0.1504606248320444
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_mpv,0.20707447485163732
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_radicale,-0.10724480404369717
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",autonomi,-0.09711773328894302
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_addetti_ul_manif,-0.05718171218173662
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",manif_residenti,-0.019276100118908693
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_media_1972_1987,0.19306128747244541
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_erosione_87_92,-0.11953675308651977
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",pci_1987,-0.08189499056080288
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",psi_1992,-0.13504828849310913
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_pop_1991,-0.14470900131824133
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",densita_1991,0.018904728419052646
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",laurea,0.4482456278107057

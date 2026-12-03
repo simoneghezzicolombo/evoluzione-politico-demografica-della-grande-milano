@@ -1,0 +1,7 @@
+JPype1
+matplotlib
+numpy
+pandas
+requests
+scipy
+pyarrow

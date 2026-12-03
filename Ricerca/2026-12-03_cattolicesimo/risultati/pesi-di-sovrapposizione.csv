@@ -1,0 +1,19 @@
+area,donatori,specifica,target,controlli,stato,ess_target,ess_controlli,max_smd,n_propensione_005_095,delta_1994,delta_1996,delta_2001,variazione_94_01
+Meratese,Brianza centrale 31,solo storia,24,31,sovrapposizione stimabile,16.428657681433783,18.61130414500209,2.4966280431915067e-10,51.0,7.758759027196987,10.90184901893462,13.796295005666547,6.03753597846956
+Meratese,Brianza centrale 31,storia e società,24,31,sovrapposizione numericamente nulla,,,,,,,,
+Meratese,Brianza centrale 31,con referendum,24,31,sovrapposizione numericamente nulla,,,,,,,,
+Meratese,Brianza centrale 9,solo storia,24,9,sovrapposizione stimabile,6.381504506926242,5.804456121059608,1.9507555570896784e-09,17.0,10.052711630946948,13.702592886112736,17.362715420747968,7.310003789801019
+Meratese,Brianza centrale 9,storia e società,24,9,sovrapposizione numericamente nulla,,,,,,,,
+Meratese,Brianza centrale 9,con referendum,24,9,sovrapposizione numericamente nulla,,,,,,,,
+Meratese,fuori dalle tre aree,solo storia,24,1153,sovrapposizione stimabile,23.988228050394916,336.5510009279678,4.165980893588994e-10,86.0,11.584680820619454,15.530015146739114,15.565416048409084,3.98073522778963
+Meratese,fuori dalle tre aree,storia e società,24,1135,sovrapposizione stimabile,23.80588047694,115.14188336509652,2.9502383869228765e-10,117.0,7.4828440939697956,10.091920321907157,9.098468019829983,1.6156239258601879
+Meratese,fuori dalle tre aree,con referendum,24,1135,sovrapposizione stimabile,23.547642048404153,84.07932557096078,5.62904833856237e-10,109.0,7.246390462174247,9.246793739327682,8.219559718870059,0.9731692566958117
+Vimercatese,Brianza centrale 31,solo storia,30,31,sovrapposizione stimabile,18.66298532285038,16.80171597268793,5.898125043923841e-10,51.0,7.897748332123889,10.771479689808633,10.35588340640069,2.4581350742768002
+Vimercatese,Brianza centrale 31,storia e società,30,31,sovrapposizione stimabile,6.384506653890524,6.725701960883727,8.239265436582599e-09,18.0,4.252808886858212,6.895630382488569,4.587586369918178,0.33477748305996613
+Vimercatese,Brianza centrale 31,con referendum,30,31,sovrapposizione stimabile,5.937583280639315,5.987850689154295,8.300241771674877e-09,16.0,3.2541229978190884,5.443657013084309,3.16380747371414,-0.09031552410494825
+Vimercatese,Brianza centrale 9,solo storia,30,9,sovrapposizione numericamente nulla,,,,,,,,
+Vimercatese,Brianza centrale 9,storia e società,30,9,sovrapposizione numericamente nulla,,,,,,,,
+Vimercatese,Brianza centrale 9,con referendum,30,9,sovrapposizione numericamente nulla,,,,,,,,
+Vimercatese,fuori dalle tre aree,solo storia,30,1153,sovrapposizione stimabile,29.988066947272667,649.2668126604393,5.463906549429964e-10,84.0,14.125449117060096,17.44601061119791,16.904702123858875,2.779253006798779
+Vimercatese,fuori dalle tre aree,storia e società,30,1135,sovrapposizione stimabile,28.802509601247166,148.70015469573823,1.1706703939573515e-09,153.0,8.166786419809487,9.778796404418085,7.980883649551332,-0.1859027702581546
+Vimercatese,fuori dalle tre aree,con referendum,30,1135,sovrapposizione stimabile,28.013859562664628,142.59437608173107,6.876920533027686e-09,146.0,8.282406638525575,9.818763494988097,8.130633153811646,-0.15177348471392982

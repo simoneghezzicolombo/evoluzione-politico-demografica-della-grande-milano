@@ -1,0 +1,721 @@
+anno,universo,validazione,blocco,esito,n,rmse
+1994,tutti,provincia,pre-riforma,popolari,1206,2.971815078086688
+1994,tutti,provincia,pre-riforma,lega,1206,4.340001142438451
+1994,tutti,provincia,pre-riforma,fi,1206,4.515712276805833
+1994,tutti,provincia,pre-riforma,destra,1206,1.349173632993729
+1994,tutti,provincia,pre-riforma,sinistre,1206,2.584498751486405
+1994,tutti,provincia,pre-riforma,affluenza,1206,1.8167027363241126
+1994,tutti,provincia,pre-riforma,saldo,1206,6.302246710651269
+1994,tutti,provincia,pre-riforma,saldo_senza_lega,1206,5.990775058625149
+1994,tutti,provincia,più classi dimensionali,popolari,1206,2.9676165009612716
+1994,tutti,provincia,più classi dimensionali,lega,1206,4.350107663795767
+1994,tutti,provincia,più classi dimensionali,fi,1206,4.536638965651101
+1994,tutti,provincia,più classi dimensionali,destra,1206,1.3496553551484238
+1994,tutti,provincia,più classi dimensionali,sinistre,1206,2.600438635322077
+1994,tutti,provincia,più classi dimensionali,affluenza,1206,1.822831925686218
+1994,tutti,provincia,più classi dimensionali,saldo,1206,6.333018924864799
+1994,tutti,provincia,più classi dimensionali,saldo_senza_lega,1206,6.012438894999835
+1994,tutti,provincia,più evoluzione 1981–1991,popolari,1206,2.980629065592242
+1994,tutti,provincia,più evoluzione 1981–1991,lega,1206,4.3543693636406084
+1994,tutti,provincia,più evoluzione 1981–1991,fi,1206,4.545791763711231
+1994,tutti,provincia,più evoluzione 1981–1991,destra,1206,1.3325425229493042
+1994,tutti,provincia,più evoluzione 1981–1991,sinistre,1206,2.605145801638836
+1994,tutti,provincia,più evoluzione 1981–1991,affluenza,1206,1.8215957995848193
+1994,tutti,provincia,più evoluzione 1981–1991,saldo,1206,6.371887129139005
+1994,tutti,provincia,più evoluzione 1981–1991,saldo_senza_lega,1206,6.0352272279429595
+1994,tutti,provincia,più interazione cultura × micro,popolari,1206,2.980372611138948
+1994,tutti,provincia,più interazione cultura × micro,lega,1206,4.343374510278691
+1994,tutti,provincia,più interazione cultura × micro,fi,1206,4.534492985458106
+1994,tutti,provincia,più interazione cultura × micro,destra,1206,1.355149919869608
+1994,tutti,provincia,più interazione cultura × micro,sinistre,1206,2.6067619694548334
+1994,tutti,provincia,più interazione cultura × micro,affluenza,1206,1.8229820844945803
+1994,tutti,provincia,più interazione cultura × micro,saldo,1206,6.353065886165909
+1994,tutti,provincia,più interazione cultura × micro,saldo_senza_lega,1206,6.017464811358625
+1994,tutti,provincia,classi dimensionali e coalizioni anteriori,popolari,1206,2.9724211635005977
+1994,tutti,provincia,classi dimensionali e coalizioni anteriori,lega,1206,4.359040303722756
+1994,tutti,provincia,classi dimensionali e coalizioni anteriori,fi,1206,4.537238198459849
+1994,tutti,provincia,classi dimensionali e coalizioni anteriori,destra,1206,1.3502786384602152
+1994,tutti,provincia,classi dimensionali e coalizioni anteriori,sinistre,1206,2.609392601808067
+1994,tutti,provincia,classi dimensionali e coalizioni anteriori,affluenza,1206,1.822416837080073
+1994,tutti,provincia,classi dimensionali e coalizioni anteriori,saldo,1206,6.346456256099667
+1994,tutti,provincia,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1206,6.012637334339534
+1994,tutti,blocchi A,pre-riforma,popolari,1206,3.0010293651309645
+1994,tutti,blocchi A,pre-riforma,lega,1206,3.976372232939952
+1994,tutti,blocchi A,pre-riforma,fi,1206,4.057351248858049
+1994,tutti,blocchi A,pre-riforma,destra,1206,1.22750652708665
+1994,tutti,blocchi A,pre-riforma,sinistre,1206,2.5224353888680175
+1994,tutti,blocchi A,pre-riforma,affluenza,1206,1.6175203601646144
+1994,tutti,blocchi A,pre-riforma,saldo,1206,6.139298377383704
+1994,tutti,blocchi A,pre-riforma,saldo_senza_lega,1206,5.513035209356168
+1994,tutti,blocchi A,più classi dimensionali,popolari,1206,2.9973243766231645
+1994,tutti,blocchi A,più classi dimensionali,lega,1206,3.9793712717919343
+1994,tutti,blocchi A,più classi dimensionali,fi,1206,4.049092973236764
+1994,tutti,blocchi A,più classi dimensionali,destra,1206,1.232608395924979
+1994,tutti,blocchi A,più classi dimensionali,sinistre,1206,2.5327435174584307
+1994,tutti,blocchi A,più classi dimensionali,affluenza,1206,1.6200600404794694
+1994,tutti,blocchi A,più classi dimensionali,saldo,1206,6.146158361047156
+1994,tutti,blocchi A,più classi dimensionali,saldo_senza_lega,1206,5.503530740223291
+1994,tutti,blocchi A,più evoluzione 1981–1991,popolari,1206,2.9978510954411215
+1994,tutti,blocchi A,più evoluzione 1981–1991,lega,1206,3.9779959432272403
+1994,tutti,blocchi A,più evoluzione 1981–1991,fi,1206,4.057166853597954
+1994,tutti,blocchi A,più evoluzione 1981–1991,destra,1206,1.2187030347564185
+1994,tutti,blocchi A,più evoluzione 1981–1991,sinistre,1206,2.534117554252769
+1994,tutti,blocchi A,più evoluzione 1981–1991,affluenza,1206,1.621952209200866
+1994,tutti,blocchi A,più evoluzione 1981–1991,saldo,1206,6.1508658479029314
+1994,tutti,blocchi A,più evoluzione 1981–1991,saldo_senza_lega,1206,5.511756169013226
+1994,tutti,blocchi A,più interazione cultura × micro,popolari,1206,3.015861167781386
+1994,tutti,blocchi A,più interazione cultura × micro,lega,1206,3.968718348631294
+1994,tutti,blocchi A,più interazione cultura × micro,fi,1206,4.05117482582363
+1994,tutti,blocchi A,più interazione cultura × micro,destra,1206,1.233567945086005
+1994,tutti,blocchi A,più interazione cultura × micro,sinistre,1206,2.543635667243983
+1994,tutti,blocchi A,più interazione cultura × micro,affluenza,1206,1.6210099365534199
+1994,tutti,blocchi A,più interazione cultura × micro,saldo,1206,6.156869446479589
+1994,tutti,blocchi A,più interazione cultura × micro,saldo_senza_lega,1206,5.519137418513442
+1994,tutti,blocchi A,classi dimensionali e coalizioni anteriori,popolari,1206,3.0016288509235958
+1994,tutti,blocchi A,classi dimensionali e coalizioni anteriori,lega,1206,3.985546157592663
+1994,tutti,blocchi A,classi dimensionali e coalizioni anteriori,fi,1206,4.055202098800408
+1994,tutti,blocchi A,classi dimensionali e coalizioni anteriori,destra,1206,1.238863017706399
+1994,tutti,blocchi A,classi dimensionali e coalizioni anteriori,sinistre,1206,2.5385029324431514
+1994,tutti,blocchi A,classi dimensionali e coalizioni anteriori,affluenza,1206,1.6757741072165286
+1994,tutti,blocchi A,classi dimensionali e coalizioni anteriori,saldo,1206,6.1594456320638
+1994,tutti,blocchi A,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1206,5.511931819699133
+1994,tutti,blocchi B,pre-riforma,popolari,1206,2.7581430888838203
+1994,tutti,blocchi B,pre-riforma,lega,1206,3.9730447546334293
+1994,tutti,blocchi B,pre-riforma,fi,1206,4.0195200792103325
+1994,tutti,blocchi B,pre-riforma,destra,1206,1.247962888831538
+1994,tutti,blocchi B,pre-riforma,sinistre,1206,2.463850857473058
+1994,tutti,blocchi B,pre-riforma,affluenza,1206,1.6172408003430974
+1994,tutti,blocchi B,pre-riforma,saldo,1206,6.107127061675159
+1994,tutti,blocchi B,pre-riforma,saldo_senza_lega,1206,5.434399330078928
+1994,tutti,blocchi B,più classi dimensionali,popolari,1206,2.757942091740161
+1994,tutti,blocchi B,più classi dimensionali,lega,1206,3.993158889586939
+1994,tutti,blocchi B,più classi dimensionali,fi,1206,4.0159708563805
+1994,tutti,blocchi B,più classi dimensionali,destra,1206,1.2529260729818383
+1994,tutti,blocchi B,più classi dimensionali,sinistre,1206,2.4679847902783543
+1994,tutti,blocchi B,più classi dimensionali,affluenza,1206,1.6225589353637606
+1994,tutti,blocchi B,più classi dimensionali,saldo,1206,6.117686190397511
+1994,tutti,blocchi B,più classi dimensionali,saldo_senza_lega,1206,5.429389835244271
+1994,tutti,blocchi B,più evoluzione 1981–1991,popolari,1206,2.759738417040403
+1994,tutti,blocchi B,più evoluzione 1981–1991,lega,1206,3.9925543792034373
+1994,tutti,blocchi B,più evoluzione 1981–1991,fi,1206,4.026346046377158
+1994,tutti,blocchi B,più evoluzione 1981–1991,destra,1206,1.2403930681135171
+1994,tutti,blocchi B,più evoluzione 1981–1991,sinistre,1206,2.470839101561539
+1994,tutti,blocchi B,più evoluzione 1981–1991,affluenza,1206,1.6210980866911389
+1994,tutti,blocchi B,più evoluzione 1981–1991,saldo,1206,6.1305358700992345
+1994,tutti,blocchi B,più evoluzione 1981–1991,saldo_senza_lega,1206,5.441868017775093
+1994,tutti,blocchi B,più interazione cultura × micro,popolari,1206,2.7658604030871805
+1994,tutti,blocchi B,più interazione cultura × micro,lega,1206,3.988446603561448
+1994,tutti,blocchi B,più interazione cultura × micro,fi,1206,4.0217343754901425
+1994,tutti,blocchi B,più interazione cultura × micro,destra,1206,1.2598155161113422
+1994,tutti,blocchi B,più interazione cultura × micro,sinistre,1206,2.4721095853265043
+1994,tutti,blocchi B,più interazione cultura × micro,affluenza,1206,1.6276348325769259
+1994,tutti,blocchi B,più interazione cultura × micro,saldo,1206,6.122463518991903
+1994,tutti,blocchi B,più interazione cultura × micro,saldo_senza_lega,1206,5.431429571330362
+1994,tutti,blocchi B,classi dimensionali e coalizioni anteriori,popolari,1206,2.766876202242003
+1994,tutti,blocchi B,classi dimensionali e coalizioni anteriori,lega,1206,3.995974049530782
+1994,tutti,blocchi B,classi dimensionali e coalizioni anteriori,fi,1206,4.016498332178775
+1994,tutti,blocchi B,classi dimensionali e coalizioni anteriori,destra,1206,1.2546599886232832
+1994,tutti,blocchi B,classi dimensionali e coalizioni anteriori,sinistre,1206,2.477133322465268
+1994,tutti,blocchi B,classi dimensionali e coalizioni anteriori,affluenza,1206,1.6378687981452003
+1994,tutti,blocchi B,classi dimensionali e coalizioni anteriori,saldo,1206,6.128802335752832
+1994,tutti,blocchi B,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1206,5.435724720437231
+1994,verifica esatta CIS91,provincia,pre-riforma,popolari,1113,3.031231602088531
+1994,verifica esatta CIS91,provincia,pre-riforma,lega,1113,4.411436332277368
+1994,verifica esatta CIS91,provincia,pre-riforma,fi,1113,4.592357268983576
+1994,verifica esatta CIS91,provincia,pre-riforma,destra,1113,1.3854269477088412
+1994,verifica esatta CIS91,provincia,pre-riforma,sinistre,1113,2.6589958724029192
+1994,verifica esatta CIS91,provincia,pre-riforma,affluenza,1113,1.8858264266289884
+1994,verifica esatta CIS91,provincia,pre-riforma,saldo,1113,6.453362001914898
+1994,verifica esatta CIS91,provincia,pre-riforma,saldo_senza_lega,1113,6.115358498509783
+1994,verifica esatta CIS91,provincia,più classi dimensionali,popolari,1113,3.0319636426948477
+1994,verifica esatta CIS91,provincia,più classi dimensionali,lega,1113,4.423744485088907
+1994,verifica esatta CIS91,provincia,più classi dimensionali,fi,1113,4.61096633579746
+1994,verifica esatta CIS91,provincia,più classi dimensionali,destra,1113,1.387269340528164
+1994,verifica esatta CIS91,provincia,più classi dimensionali,sinistre,1113,2.674802293544383
+1994,verifica esatta CIS91,provincia,più classi dimensionali,affluenza,1113,1.8906625159277346
+1994,verifica esatta CIS91,provincia,più classi dimensionali,saldo,1113,6.48479701387404
+1994,verifica esatta CIS91,provincia,più classi dimensionali,saldo_senza_lega,1113,6.13138050548194
+1994,verifica esatta CIS91,provincia,più evoluzione 1981–1991,popolari,1113,3.044557949191853
+1994,verifica esatta CIS91,provincia,più evoluzione 1981–1991,lega,1113,4.430714929795474
+1994,verifica esatta CIS91,provincia,più evoluzione 1981–1991,fi,1113,4.619533244932394
+1994,verifica esatta CIS91,provincia,più evoluzione 1981–1991,destra,1113,1.369334452079732
+1994,verifica esatta CIS91,provincia,più evoluzione 1981–1991,sinistre,1113,2.6800915047195093
+1994,verifica esatta CIS91,provincia,più evoluzione 1981–1991,affluenza,1113,1.8888395032560996
+1994,verifica esatta CIS91,provincia,più evoluzione 1981–1991,saldo,1113,6.527296049293117
+1994,verifica esatta CIS91,provincia,più evoluzione 1981–1991,saldo_senza_lega,1113,6.153337047684924
+1994,verifica esatta CIS91,provincia,più interazione cultura × micro,popolari,1113,3.0513339938842976
+1994,verifica esatta CIS91,provincia,più interazione cultura × micro,lega,1113,4.421060702297185
+1994,verifica esatta CIS91,provincia,più interazione cultura × micro,fi,1113,4.612368087537275
+1994,verifica esatta CIS91,provincia,più interazione cultura × micro,destra,1113,1.3934870908410117
+1994,verifica esatta CIS91,provincia,più interazione cultura × micro,sinistre,1113,2.6804087635516303
+1994,verifica esatta CIS91,provincia,più interazione cultura × micro,affluenza,1113,1.890976672087371
+1994,verifica esatta CIS91,provincia,più interazione cultura × micro,saldo,1113,6.504773990244028
+1994,verifica esatta CIS91,provincia,più interazione cultura × micro,saldo_senza_lega,1113,6.139065283021947
+1994,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,popolari,1113,3.037515165371695
+1994,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,lega,1113,4.432255791671814
+1994,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,fi,1113,4.615000033067057
+1994,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,destra,1113,1.388428627701455
+1994,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,sinistre,1113,2.681958744188878
+1994,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,affluenza,1113,1.9058585536308714
+1994,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,saldo,1113,6.500760728754102
+1994,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1113,6.134585991273853
+1994,verifica esatta CIS91,blocchi A,pre-riforma,popolari,1113,3.0560668221484333
+1994,verifica esatta CIS91,blocchi A,pre-riforma,lega,1113,4.047597289154124
+1994,verifica esatta CIS91,blocchi A,pre-riforma,fi,1113,4.0978051039630135
+1994,verifica esatta CIS91,blocchi A,pre-riforma,destra,1113,1.259645764112899
+1994,verifica esatta CIS91,blocchi A,pre-riforma,sinistre,1113,2.5937061936343233
+1994,verifica esatta CIS91,blocchi A,pre-riforma,affluenza,1113,1.6650941761259077
+1994,verifica esatta CIS91,blocchi A,pre-riforma,saldo,1113,6.267995861345973
+1994,verifica esatta CIS91,blocchi A,pre-riforma,saldo_senza_lega,1113,5.60577264338636
+1994,verifica esatta CIS91,blocchi A,più classi dimensionali,popolari,1113,3.0550874241808272
+1994,verifica esatta CIS91,blocchi A,più classi dimensionali,lega,1113,4.051573348250474
+1994,verifica esatta CIS91,blocchi A,più classi dimensionali,fi,1113,4.08885597373451
+1994,verifica esatta CIS91,blocchi A,più classi dimensionali,destra,1113,1.2659846596481794
+1994,verifica esatta CIS91,blocchi A,più classi dimensionali,sinistre,1113,2.6050844321827586
+1994,verifica esatta CIS91,blocchi A,più classi dimensionali,affluenza,1113,1.6670430593866605
+1994,verifica esatta CIS91,blocchi A,più classi dimensionali,saldo,1113,6.2794560709740255
+1994,verifica esatta CIS91,blocchi A,più classi dimensionali,saldo_senza_lega,1113,5.597409559162277
+1994,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,popolari,1113,3.05581121579975
+1994,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,lega,1113,4.050426158654938
+1994,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,fi,1113,4.0959704811434285
+1994,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,destra,1113,1.2514228474112836
+1994,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,sinistre,1113,2.6066101498615817
+1994,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,affluenza,1113,1.6683352391358368
+1994,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,saldo,1113,6.284385716496406
+1994,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,saldo_senza_lega,1113,5.603562771007411
+1994,verifica esatta CIS91,blocchi A,più interazione cultura × micro,popolari,1113,3.0806748249509286
+1994,verifica esatta CIS91,blocchi A,più interazione cultura × micro,lega,1113,4.042289788948526
+1994,verifica esatta CIS91,blocchi A,più interazione cultura × micro,fi,1113,4.090951234353357
+1994,verifica esatta CIS91,blocchi A,più interazione cultura × micro,destra,1113,1.2674243814412163
+1994,verifica esatta CIS91,blocchi A,più interazione cultura × micro,sinistre,1113,2.6179393507066493
+1994,verifica esatta CIS91,blocchi A,più interazione cultura × micro,affluenza,1113,1.6681527368115268
+1994,verifica esatta CIS91,blocchi A,più interazione cultura × micro,saldo,1113,6.288608064020698
+1994,verifica esatta CIS91,blocchi A,più interazione cultura × micro,saldo_senza_lega,1113,5.61188492538403
+1994,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,popolari,1113,3.0609557093030575
+1994,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,lega,1113,4.047377612662602
+1994,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,fi,1113,4.095605446399729
+1994,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,destra,1113,1.2719024638599472
+1994,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,sinistre,1113,2.612185563478996
+1994,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,affluenza,1113,1.680039002275354
+1994,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,saldo,1113,6.300388164251695
+1994,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1113,5.609904403215012
+1994,verifica esatta CIS91,blocchi B,pre-riforma,popolari,1113,2.8228703805335345
+1994,verifica esatta CIS91,blocchi B,pre-riforma,lega,1113,4.042655110745225
+1994,verifica esatta CIS91,blocchi B,pre-riforma,fi,1113,4.067224162254028
+1994,verifica esatta CIS91,blocchi B,pre-riforma,destra,1113,1.286386402800392
+1994,verifica esatta CIS91,blocchi B,pre-riforma,sinistre,1113,2.5318621356135886
+1994,verifica esatta CIS91,blocchi B,pre-riforma,affluenza,1113,1.6655396642065388
+1994,verifica esatta CIS91,blocchi B,pre-riforma,saldo,1113,6.243954086310368
+1994,verifica esatta CIS91,blocchi B,pre-riforma,saldo_senza_lega,1113,5.524627146149736
+1994,verifica esatta CIS91,blocchi B,più classi dimensionali,popolari,1113,2.824594963534212
+1994,verifica esatta CIS91,blocchi B,più classi dimensionali,lega,1113,4.062655903720133
+1994,verifica esatta CIS91,blocchi B,più classi dimensionali,fi,1113,4.06778095690554
+1994,verifica esatta CIS91,blocchi B,più classi dimensionali,destra,1113,1.2919146913720085
+1994,verifica esatta CIS91,blocchi B,più classi dimensionali,sinistre,1113,2.537383836884708
+1994,verifica esatta CIS91,blocchi B,più classi dimensionali,affluenza,1113,1.6716069478135935
+1994,verifica esatta CIS91,blocchi B,più classi dimensionali,saldo,1113,6.2642206434841325
+1994,verifica esatta CIS91,blocchi B,più classi dimensionali,saldo_senza_lega,1113,5.525280329676951
+1994,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,popolari,1113,2.825550352581588
+1994,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,lega,1113,4.0630635237126365
+1994,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,fi,1113,4.079149273285019
+1994,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,destra,1113,1.2789178509579673
+1994,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,sinistre,1113,2.5405973364420014
+1994,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,affluenza,1113,1.6699682598857812
+1994,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,saldo,1113,6.276822619148026
+1994,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,saldo_senza_lega,1113,5.537685966076519
+1994,verifica esatta CIS91,blocchi B,più interazione cultura × micro,popolari,1113,2.8341746386208277
+1994,verifica esatta CIS91,blocchi B,più interazione cultura × micro,lega,1113,4.0641097586853805
+1994,verifica esatta CIS91,blocchi B,più interazione cultura × micro,fi,1113,4.076682861148612
+1994,verifica esatta CIS91,blocchi B,più interazione cultura × micro,destra,1113,1.2989265820153182
+1994,verifica esatta CIS91,blocchi B,più interazione cultura × micro,sinistre,1113,2.540649292703982
+1994,verifica esatta CIS91,blocchi B,più interazione cultura × micro,affluenza,1113,1.6771883920267008
+1994,verifica esatta CIS91,blocchi B,più interazione cultura × micro,saldo,1113,6.264487015497456
+1994,verifica esatta CIS91,blocchi B,più interazione cultura × micro,saldo_senza_lega,1113,5.527595401441572
+1994,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,popolari,1113,2.832230139541738
+1994,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,lega,1113,4.061075790616766
+1994,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,fi,1113,4.067896094601644
+1994,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,destra,1113,1.293724310466781
+1994,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,sinistre,1113,2.5464033494412175
+1994,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,affluenza,1113,1.6905374507653972
+1994,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,saldo,1113,6.281005402452164
+1994,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1113,5.527378669020222
+1996,tutti,provincia,pre-riforma,popolari,1201,3.292141434416197
+1996,tutti,provincia,pre-riforma,lega,1201,6.189530319590189
+1996,tutti,provincia,pre-riforma,fi,1201,4.822269358994494
+1996,tutti,provincia,pre-riforma,destra,1201,2.1554583554427578
+1996,tutti,provincia,pre-riforma,sinistre,1201,3.9948790432427983
+1996,tutti,provincia,pre-riforma,affluenza,1201,2.369880641165094
+1996,tutti,provincia,pre-riforma,saldo,1201,8.018087418131028
+1996,tutti,provincia,pre-riforma,saldo_senza_lega,1201,8.097248900360196
+1996,tutti,provincia,più classi dimensionali,popolari,1201,3.2952526078606454
+1996,tutti,provincia,più classi dimensionali,lega,1201,6.224570429167841
+1996,tutti,provincia,più classi dimensionali,fi,1201,4.83899050191032
+1996,tutti,provincia,più classi dimensionali,destra,1201,2.1562027706576936
+1996,tutti,provincia,più classi dimensionali,sinistre,1201,4.001921903608526
+1996,tutti,provincia,più classi dimensionali,affluenza,1201,2.39039974803766
+1996,tutti,provincia,più classi dimensionali,saldo,1201,8.03153622679763
+1996,tutti,provincia,più classi dimensionali,saldo_senza_lega,1201,8.11615019754222
+1996,tutti,provincia,più evoluzione 1981–1991,popolari,1201,3.306537609239632
+1996,tutti,provincia,più evoluzione 1981–1991,lega,1201,6.2235097503051096
+1996,tutti,provincia,più evoluzione 1981–1991,fi,1201,4.8346666621576455
+1996,tutti,provincia,più evoluzione 1981–1991,destra,1201,2.1518799673444278
+1996,tutti,provincia,più evoluzione 1981–1991,sinistre,1201,4.0272249294340385
+1996,tutti,provincia,più evoluzione 1981–1991,affluenza,1201,2.3880490370414695
+1996,tutti,provincia,più evoluzione 1981–1991,saldo,1201,8.088698360061985
+1996,tutti,provincia,più evoluzione 1981–1991,saldo_senza_lega,1201,8.145146448617838
+1996,tutti,provincia,più interazione cultura × micro,popolari,1201,3.3215407263871835
+1996,tutti,provincia,più interazione cultura × micro,lega,1201,6.229967752732868
+1996,tutti,provincia,più interazione cultura × micro,fi,1201,4.84425393141886
+1996,tutti,provincia,più interazione cultura × micro,destra,1201,2.1632035860157566
+1996,tutti,provincia,più interazione cultura × micro,sinistre,1201,4.007334369069715
+1996,tutti,provincia,più interazione cultura × micro,affluenza,1201,2.4093686056279364
+1996,tutti,provincia,più interazione cultura × micro,saldo,1201,8.046071763520628
+1996,tutti,provincia,più interazione cultura × micro,saldo_senza_lega,1201,8.12565882363407
+1996,tutti,provincia,classi dimensionali e coalizioni anteriori,popolari,1201,3.30750173330729
+1996,tutti,provincia,classi dimensionali e coalizioni anteriori,lega,1201,6.256251085676539
+1996,tutti,provincia,classi dimensionali e coalizioni anteriori,fi,1201,4.8207078517113064
+1996,tutti,provincia,classi dimensionali e coalizioni anteriori,destra,1201,2.164772528599546
+1996,tutti,provincia,classi dimensionali e coalizioni anteriori,sinistre,1201,3.9835944533578123
+1996,tutti,provincia,classi dimensionali e coalizioni anteriori,affluenza,1201,2.387649844142448
+1996,tutti,provincia,classi dimensionali e coalizioni anteriori,saldo,1201,7.9937055619758075
+1996,tutti,provincia,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1201,8.038172925059385
+1996,tutti,blocchi A,pre-riforma,popolari,1201,2.7987957667312884
+1996,tutti,blocchi A,pre-riforma,lega,1201,5.190023010060289
+1996,tutti,blocchi A,pre-riforma,fi,1201,4.153000699623381
+1996,tutti,blocchi A,pre-riforma,destra,1201,1.868514836661984
+1996,tutti,blocchi A,pre-riforma,sinistre,1201,3.8956711351207503
+1996,tutti,blocchi A,pre-riforma,affluenza,1201,2.158574978558806
+1996,tutti,blocchi A,pre-riforma,saldo,1201,7.7437982214542505
+1996,tutti,blocchi A,pre-riforma,saldo_senza_lega,1201,7.527242551990268
+1996,tutti,blocchi A,più classi dimensionali,popolari,1201,2.791464705624302
+1996,tutti,blocchi A,più classi dimensionali,lega,1201,5.207638840180513
+1996,tutti,blocchi A,più classi dimensionali,fi,1201,4.149912111825933
+1996,tutti,blocchi A,più classi dimensionali,destra,1201,1.8656489818241209
+1996,tutti,blocchi A,più classi dimensionali,sinistre,1201,3.8987265160971134
+1996,tutti,blocchi A,più classi dimensionali,affluenza,1201,2.1715498003584086
+1996,tutti,blocchi A,più classi dimensionali,saldo,1201,7.752424424904441
+1996,tutti,blocchi A,più classi dimensionali,saldo_senza_lega,1201,7.514468260773102
+1996,tutti,blocchi A,più evoluzione 1981–1991,popolari,1201,2.796732016292353
+1996,tutti,blocchi A,più evoluzione 1981–1991,lega,1201,5.2079807084088
+1996,tutti,blocchi A,più evoluzione 1981–1991,fi,1201,4.14886107869784
+1996,tutti,blocchi A,più evoluzione 1981–1991,destra,1201,1.8592635701261244
+1996,tutti,blocchi A,più evoluzione 1981–1991,sinistre,1201,3.9067181263433928
+1996,tutti,blocchi A,più evoluzione 1981–1991,affluenza,1201,2.1708227338032953
+1996,tutti,blocchi A,più evoluzione 1981–1991,saldo,1201,7.766761687767439
+1996,tutti,blocchi A,più evoluzione 1981–1991,saldo_senza_lega,1201,7.510056680193261
+1996,tutti,blocchi A,più interazione cultura × micro,popolari,1201,2.8002855368201653
+1996,tutti,blocchi A,più interazione cultura × micro,lega,1201,5.208251652081488
+1996,tutti,blocchi A,più interazione cultura × micro,fi,1201,4.165518716667627
+1996,tutti,blocchi A,più interazione cultura × micro,destra,1201,1.8657178285891558
+1996,tutti,blocchi A,più interazione cultura × micro,sinistre,1201,3.9160183370525417
+1996,tutti,blocchi A,più interazione cultura × micro,affluenza,1201,2.1880077434464065
+1996,tutti,blocchi A,più interazione cultura × micro,saldo,1201,7.78688814157515
+1996,tutti,blocchi A,più interazione cultura × micro,saldo_senza_lega,1201,7.561131841028247
+1996,tutti,blocchi A,classi dimensionali e coalizioni anteriori,popolari,1201,2.8027808061165453
+1996,tutti,blocchi A,classi dimensionali e coalizioni anteriori,lega,1201,5.2218373414261725
+1996,tutti,blocchi A,classi dimensionali e coalizioni anteriori,fi,1201,4.134136510792624
+1996,tutti,blocchi A,classi dimensionali e coalizioni anteriori,destra,1201,1.8665791216723173
+1996,tutti,blocchi A,classi dimensionali e coalizioni anteriori,sinistre,1201,3.8980822728492823
+1996,tutti,blocchi A,classi dimensionali e coalizioni anteriori,affluenza,1201,2.1706738847986955
+1996,tutti,blocchi A,classi dimensionali e coalizioni anteriori,saldo,1201,7.7532789351214975
+1996,tutti,blocchi A,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1201,7.468814448820089
+1996,tutti,blocchi B,pre-riforma,popolari,1201,2.661840020258924
+1996,tutti,blocchi B,pre-riforma,lega,1201,5.229947870294007
+1996,tutti,blocchi B,pre-riforma,fi,1201,3.9252315251634813
+1996,tutti,blocchi B,pre-riforma,destra,1201,1.947218263796457
+1996,tutti,blocchi B,pre-riforma,sinistre,1201,3.8958420986905646
+1996,tutti,blocchi B,pre-riforma,affluenza,1201,2.1504256349068918
+1996,tutti,blocchi B,pre-riforma,saldo,1201,7.7920718284886625
+1996,tutti,blocchi B,pre-riforma,saldo_senza_lega,1201,7.2389916058835375
+1996,tutti,blocchi B,più classi dimensionali,popolari,1201,2.6618713482643117
+1996,tutti,blocchi B,più classi dimensionali,lega,1201,5.2569231938736865
+1996,tutti,blocchi B,più classi dimensionali,fi,1201,3.9267405190428915
+1996,tutti,blocchi B,più classi dimensionali,destra,1201,1.9482848708770437
+1996,tutti,blocchi B,più classi dimensionali,sinistre,1201,3.910686794889601
+1996,tutti,blocchi B,più classi dimensionali,affluenza,1201,2.160827589841514
+1996,tutti,blocchi B,più classi dimensionali,saldo,1201,7.820102165605049
+1996,tutti,blocchi B,più classi dimensionali,saldo_senza_lega,1201,7.247877373388246
+1996,tutti,blocchi B,più evoluzione 1981–1991,popolari,1201,2.666911558259663
+1996,tutti,blocchi B,più evoluzione 1981–1991,lega,1201,5.250245625026834
+1996,tutti,blocchi B,più evoluzione 1981–1991,fi,1201,3.926516913559687
+1996,tutti,blocchi B,più evoluzione 1981–1991,destra,1201,1.9420939296649162
+1996,tutti,blocchi B,più evoluzione 1981–1991,sinistre,1201,3.9194479859468756
+1996,tutti,blocchi B,più evoluzione 1981–1991,affluenza,1201,2.156744055779032
+1996,tutti,blocchi B,più evoluzione 1981–1991,saldo,1201,7.841217730443287
+1996,tutti,blocchi B,più evoluzione 1981–1991,saldo_senza_lega,1201,7.2455876424396335
+1996,tutti,blocchi B,più interazione cultura × micro,popolari,1201,2.6626549016899426
+1996,tutti,blocchi B,più interazione cultura × micro,lega,1201,5.258385686390865
+1996,tutti,blocchi B,più interazione cultura × micro,fi,1201,3.9311627165020706
+1996,tutti,blocchi B,più interazione cultura × micro,destra,1201,1.9560901576400649
+1996,tutti,blocchi B,più interazione cultura × micro,sinistre,1201,3.921215201718767
+1996,tutti,blocchi B,più interazione cultura × micro,affluenza,1201,2.171448872798063
+1996,tutti,blocchi B,più interazione cultura × micro,saldo,1201,7.83838887298406
+1996,tutti,blocchi B,più interazione cultura × micro,saldo_senza_lega,1201,7.261747007088641
+1996,tutti,blocchi B,classi dimensionali e coalizioni anteriori,popolari,1201,2.672073308914359
+1996,tutti,blocchi B,classi dimensionali e coalizioni anteriori,lega,1201,5.2817170531691495
+1996,tutti,blocchi B,classi dimensionali e coalizioni anteriori,fi,1201,3.9127559693531038
+1996,tutti,blocchi B,classi dimensionali e coalizioni anteriori,destra,1201,1.95927047329372
+1996,tutti,blocchi B,classi dimensionali e coalizioni anteriori,sinistre,1201,3.903215248386254
+1996,tutti,blocchi B,classi dimensionali e coalizioni anteriori,affluenza,1201,2.158857123931875
+1996,tutti,blocchi B,classi dimensionali e coalizioni anteriori,saldo,1201,7.804407922743947
+1996,tutti,blocchi B,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1201,7.192397535724635
+1996,verifica esatta CIS91,provincia,pre-riforma,popolari,1108,3.354050734964944
+1996,verifica esatta CIS91,provincia,pre-riforma,lega,1108,6.270961302058645
+1996,verifica esatta CIS91,provincia,pre-riforma,fi,1108,4.863828275480644
+1996,verifica esatta CIS91,provincia,pre-riforma,destra,1108,2.1922248287684623
+1996,verifica esatta CIS91,provincia,pre-riforma,sinistre,1108,4.0980361130971605
+1996,verifica esatta CIS91,provincia,pre-riforma,affluenza,1108,2.463904771940056
+1996,verifica esatta CIS91,provincia,pre-riforma,saldo,1108,8.186902353452163
+1996,verifica esatta CIS91,provincia,pre-riforma,saldo_senza_lega,1108,8.231069987644815
+1996,verifica esatta CIS91,provincia,più classi dimensionali,popolari,1108,3.359682286918577
+1996,verifica esatta CIS91,provincia,più classi dimensionali,lega,1108,6.304310210108014
+1996,verifica esatta CIS91,provincia,più classi dimensionali,fi,1108,4.8758201090345725
+1996,verifica esatta CIS91,provincia,più classi dimensionali,destra,1108,2.19075034812935
+1996,verifica esatta CIS91,provincia,più classi dimensionali,sinistre,1108,4.107138655815017
+1996,verifica esatta CIS91,provincia,più classi dimensionali,affluenza,1108,2.4866199486148384
+1996,verifica esatta CIS91,provincia,più classi dimensionali,saldo,1108,8.203913285931659
+1996,verifica esatta CIS91,provincia,più classi dimensionali,saldo_senza_lega,1108,8.241265507725686
+1996,verifica esatta CIS91,provincia,più evoluzione 1981–1991,popolari,1108,3.3710954733353993
+1996,verifica esatta CIS91,provincia,più evoluzione 1981–1991,lega,1108,6.310059245099485
+1996,verifica esatta CIS91,provincia,più evoluzione 1981–1991,fi,1108,4.875343349446353
+1996,verifica esatta CIS91,provincia,più evoluzione 1981–1991,destra,1108,2.187114054747851
+1996,verifica esatta CIS91,provincia,più evoluzione 1981–1991,sinistre,1108,4.135007036077789
+1996,verifica esatta CIS91,provincia,più evoluzione 1981–1991,affluenza,1108,2.4830021678435577
+1996,verifica esatta CIS91,provincia,più evoluzione 1981–1991,saldo,1108,8.26624690458169
+1996,verifica esatta CIS91,provincia,più evoluzione 1981–1991,saldo_senza_lega,1108,8.276547873773968
+1996,verifica esatta CIS91,provincia,più interazione cultura × micro,popolari,1108,3.3851372345356636
+1996,verifica esatta CIS91,provincia,più interazione cultura × micro,lega,1108,6.309675917898194
+1996,verifica esatta CIS91,provincia,più interazione cultura × micro,fi,1108,4.884629359717492
+1996,verifica esatta CIS91,provincia,più interazione cultura × micro,destra,1108,2.1973290328763753
+1996,verifica esatta CIS91,provincia,più interazione cultura × micro,sinistre,1108,4.113593492461232
+1996,verifica esatta CIS91,provincia,più interazione cultura × micro,affluenza,1108,2.5073603139508793
+1996,verifica esatta CIS91,provincia,più interazione cultura × micro,saldo,1108,8.2224805061437
+1996,verifica esatta CIS91,provincia,più interazione cultura × micro,saldo_senza_lega,1108,8.256690464049228
+1996,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,popolari,1108,3.3701400779094346
+1996,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,lega,1108,6.341331809169335
+1996,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,fi,1108,4.868087846020518
+1996,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,destra,1108,2.1973300556098563
+1996,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,sinistre,1108,4.0887841379852246
+1996,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,affluenza,1108,2.4815219053813324
+1996,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,saldo,1108,8.16157930649491
+1996,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1108,8.17786249906991
+1996,verifica esatta CIS91,blocchi A,pre-riforma,popolari,1108,2.853034955314081
+1996,verifica esatta CIS91,blocchi A,pre-riforma,lega,1108,5.230435462397846
+1996,verifica esatta CIS91,blocchi A,pre-riforma,fi,1108,4.1370533421365305
+1996,verifica esatta CIS91,blocchi A,pre-riforma,destra,1108,1.8988119234185352
+1996,verifica esatta CIS91,blocchi A,pre-riforma,sinistre,1108,3.9596483389087878
+1996,verifica esatta CIS91,blocchi A,pre-riforma,affluenza,1108,2.2432775591496488
+1996,verifica esatta CIS91,blocchi A,pre-riforma,saldo,1108,7.8703314069461285
+1996,verifica esatta CIS91,blocchi A,pre-riforma,saldo_senza_lega,1108,7.58662674086867
+1996,verifica esatta CIS91,blocchi A,più classi dimensionali,popolari,1108,2.8454383148333147
+1996,verifica esatta CIS91,blocchi A,più classi dimensionali,lega,1108,5.248474213394487
+1996,verifica esatta CIS91,blocchi A,più classi dimensionali,fi,1108,4.129999803466399
+1996,verifica esatta CIS91,blocchi A,più classi dimensionali,destra,1108,1.8953678263244398
+1996,verifica esatta CIS91,blocchi A,più classi dimensionali,sinistre,1108,3.966396990592705
+1996,verifica esatta CIS91,blocchi A,più classi dimensionali,affluenza,1108,2.2564232328766534
+1996,verifica esatta CIS91,blocchi A,più classi dimensionali,saldo,1108,7.885624380917516
+1996,verifica esatta CIS91,blocchi A,più classi dimensionali,saldo_senza_lega,1108,7.571232765096924
+1996,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,popolari,1108,2.849840267553052
+1996,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,lega,1108,5.252723884173801
+1996,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,fi,1108,4.134451389502776
+1996,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,destra,1108,1.8892414122132226
+1996,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,sinistre,1108,3.9758076496425683
+1996,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,affluenza,1108,2.2548289891585447
+1996,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,saldo,1108,7.902115829941082
+1996,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,saldo_senza_lega,1108,7.5751908093182685
+1996,verifica esatta CIS91,blocchi A,più interazione cultura × micro,popolari,1108,2.8573064235382017
+1996,verifica esatta CIS91,blocchi A,più interazione cultura × micro,lega,1108,5.2480623228379395
+1996,verifica esatta CIS91,blocchi A,più interazione cultura × micro,fi,1108,4.143079286529175
+1996,verifica esatta CIS91,blocchi A,più interazione cultura × micro,destra,1108,1.8954999904321495
+1996,verifica esatta CIS91,blocchi A,più interazione cultura × micro,sinistre,1108,3.983236724582542
+1996,verifica esatta CIS91,blocchi A,più interazione cultura × micro,affluenza,1108,2.2733807049780297
+1996,verifica esatta CIS91,blocchi A,più interazione cultura × micro,saldo,1108,7.918901501149496
+1996,verifica esatta CIS91,blocchi A,più interazione cultura × micro,saldo_senza_lega,1108,7.611448201180266
+1996,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,popolari,1108,2.8551448189020934
+1996,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,lega,1108,5.265966357877682
+1996,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,fi,1108,4.123267804105509
+1996,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,destra,1108,1.8945513860959111
+1996,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,sinistre,1108,3.9730728004740117
+1996,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,affluenza,1108,2.2552354004878037
+1996,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,saldo,1108,7.899927374569898
+1996,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1108,7.546568722834878
+1996,verifica esatta CIS91,blocchi B,pre-riforma,popolari,1108,2.719413960331337
+1996,verifica esatta CIS91,blocchi B,pre-riforma,lega,1108,5.298176148032097
+1996,verifica esatta CIS91,blocchi B,pre-riforma,fi,1108,3.9641037389041305
+1996,verifica esatta CIS91,blocchi B,pre-riforma,destra,1108,1.978116734177614
+1996,verifica esatta CIS91,blocchi B,pre-riforma,sinistre,1108,4.000714865031876
+1996,verifica esatta CIS91,blocchi B,pre-riforma,affluenza,1108,2.2240142324748002
+1996,verifica esatta CIS91,blocchi B,pre-riforma,saldo,1108,7.97793318745026
+1996,verifica esatta CIS91,blocchi B,pre-riforma,saldo_senza_lega,1108,7.381984139885179
+1996,verifica esatta CIS91,blocchi B,più classi dimensionali,popolari,1108,2.720048608756664
+1996,verifica esatta CIS91,blocchi B,più classi dimensionali,lega,1108,5.322704416830873
+1996,verifica esatta CIS91,blocchi B,più classi dimensionali,fi,1108,3.9636602509431937
+1996,verifica esatta CIS91,blocchi B,più classi dimensionali,destra,1108,1.9789017733476135
+1996,verifica esatta CIS91,blocchi B,più classi dimensionali,sinistre,1108,4.018384729310237
+1996,verifica esatta CIS91,blocchi B,più classi dimensionali,affluenza,1108,2.2356858368657297
+1996,verifica esatta CIS91,blocchi B,più classi dimensionali,saldo,1108,8.01179478779817
+1996,verifica esatta CIS91,blocchi B,più classi dimensionali,saldo_senza_lega,1108,7.3941413155167695
+1996,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,popolari,1108,2.7255740413476777
+1996,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,lega,1108,5.321140408375947
+1996,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,fi,1108,3.9674804916032618
+1996,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,destra,1108,1.972368532274107
+1996,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,sinistre,1108,4.028562580115728
+1996,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,affluenza,1108,2.2311185870302355
+1996,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,saldo,1108,8.035068718541007
+1996,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,saldo_senza_lega,1108,7.397937442688121
+1996,verifica esatta CIS91,blocchi B,più interazione cultura × micro,popolari,1108,2.7208826326157225
+1996,verifica esatta CIS91,blocchi B,più interazione cultura × micro,lega,1108,5.328083944146579
+1996,verifica esatta CIS91,blocchi B,più interazione cultura × micro,fi,1108,3.9711449973778414
+1996,verifica esatta CIS91,blocchi B,più interazione cultura × micro,destra,1108,1.9864434149827808
+1996,verifica esatta CIS91,blocchi B,più interazione cultura × micro,sinistre,1108,4.027006138442563
+1996,verifica esatta CIS91,blocchi B,più interazione cultura × micro,affluenza,1108,2.2461924389556662
+1996,verifica esatta CIS91,blocchi B,più interazione cultura × micro,saldo,1108,8.026090393031923
+1996,verifica esatta CIS91,blocchi B,più interazione cultura × micro,saldo_senza_lega,1108,7.407693690591236
+1996,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,popolari,1108,2.732902630924399
+1996,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,lega,1108,5.353163689124515
+1996,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,fi,1108,3.9522792085897405
+1996,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,destra,1108,1.9889318932016484
+1996,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,sinistre,1108,4.014549925317773
+1996,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,affluenza,1108,2.23388419903704
+1996,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,saldo,1108,8.001267497292435
+1996,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1108,7.348455845987625
+2001,tutti,provincia,pre-riforma,popolari,1204,3.6694656691060397
+2001,tutti,provincia,pre-riforma,lega,1204,4.784132588656861
+2001,tutti,provincia,pre-riforma,fi,1204,6.600033601730881
+2001,tutti,provincia,pre-riforma,destra,1204,1.9087763898017556
+2001,tutti,provincia,pre-riforma,sinistre,1204,4.681375333809492
+2001,tutti,provincia,pre-riforma,affluenza,1204,2.5746256868075177
+2001,tutti,provincia,pre-riforma,saldo,1204,10.136698353520256
+2001,tutti,provincia,pre-riforma,saldo_senza_lega,1204,10.779475545641342
+2001,tutti,provincia,più classi dimensionali,popolari,1204,3.6814875179039337
+2001,tutti,provincia,più classi dimensionali,lega,1204,4.796667295521109
+2001,tutti,provincia,più classi dimensionali,fi,1204,6.6162744724373495
+2001,tutti,provincia,più classi dimensionali,destra,1204,1.9144752753032048
+2001,tutti,provincia,più classi dimensionali,sinistre,1204,4.704253848239051
+2001,tutti,provincia,più classi dimensionali,affluenza,1204,2.5881192533976924
+2001,tutti,provincia,più classi dimensionali,saldo,1204,10.180809697437413
+2001,tutti,provincia,più classi dimensionali,saldo_senza_lega,1204,10.823489528330072
+2001,tutti,provincia,più evoluzione 1981–1991,popolari,1204,3.691471196083647
+2001,tutti,provincia,più evoluzione 1981–1991,lega,1204,4.7924387202803445
+2001,tutti,provincia,più evoluzione 1981–1991,fi,1204,6.632336474583719
+2001,tutti,provincia,più evoluzione 1981–1991,destra,1204,1.9198409620098482
+2001,tutti,provincia,più evoluzione 1981–1991,sinistre,1204,4.684808616590177
+2001,tutti,provincia,più evoluzione 1981–1991,affluenza,1204,2.59029602889169
+2001,tutti,provincia,più evoluzione 1981–1991,saldo,1204,10.161898600112663
+2001,tutti,provincia,più evoluzione 1981–1991,saldo_senza_lega,1204,10.840037757450755
+2001,tutti,provincia,più interazione cultura × micro,popolari,1204,3.692465576458812
+2001,tutti,provincia,più interazione cultura × micro,lega,1204,4.808170448805777
+2001,tutti,provincia,più interazione cultura × micro,fi,1204,6.604208434486497
+2001,tutti,provincia,più interazione cultura × micro,destra,1204,1.9121795704118725
+2001,tutti,provincia,più interazione cultura × micro,sinistre,1204,4.734521401836495
+2001,tutti,provincia,più interazione cultura × micro,affluenza,1204,2.5723333427192014
+2001,tutti,provincia,più interazione cultura × micro,saldo,1204,10.236451867926208
+2001,tutti,provincia,più interazione cultura × micro,saldo_senza_lega,1204,10.840290825226347
+2001,tutti,provincia,classi dimensionali e coalizioni anteriori,popolari,1204,3.6935156075359936
+2001,tutti,provincia,classi dimensionali e coalizioni anteriori,lega,1204,4.815781639708187
+2001,tutti,provincia,classi dimensionali e coalizioni anteriori,fi,1204,6.586911419740375
+2001,tutti,provincia,classi dimensionali e coalizioni anteriori,destra,1204,1.9192818555367863
+2001,tutti,provincia,classi dimensionali e coalizioni anteriori,sinistre,1204,4.686280005415551
+2001,tutti,provincia,classi dimensionali e coalizioni anteriori,affluenza,1204,2.585313737213134
+2001,tutti,provincia,classi dimensionali e coalizioni anteriori,saldo,1204,10.134134993501366
+2001,tutti,provincia,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1204,10.788757001767094
+2001,tutti,blocchi A,pre-riforma,popolari,1204,3.3062039347797954
+2001,tutti,blocchi A,pre-riforma,lega,1204,4.1420472102695225
+2001,tutti,blocchi A,pre-riforma,fi,1204,5.436949094720866
+2001,tutti,blocchi A,pre-riforma,destra,1204,1.7791752594079857
+2001,tutti,blocchi A,pre-riforma,sinistre,1204,4.231778764974267
+2001,tutti,blocchi A,pre-riforma,affluenza,1204,2.5023198692224473
+2001,tutti,blocchi A,pre-riforma,saldo,1204,9.005188105272179
+2001,tutti,blocchi A,pre-riforma,saldo_senza_lega,1204,9.076158145909352
+2001,tutti,blocchi A,più classi dimensionali,popolari,1204,3.3189982217258005
+2001,tutti,blocchi A,più classi dimensionali,lega,1204,4.151248345288482
+2001,tutti,blocchi A,più classi dimensionali,fi,1204,5.445819739189835
+2001,tutti,blocchi A,più classi dimensionali,destra,1204,1.7850105795554498
+2001,tutti,blocchi A,più classi dimensionali,sinistre,1204,4.23783130019663
+2001,tutti,blocchi A,più classi dimensionali,affluenza,1204,2.513549350076793
+2001,tutti,blocchi A,più classi dimensionali,saldo,1204,9.015910123864531
+2001,tutti,blocchi A,più classi dimensionali,saldo_senza_lega,1204,9.078051472391103
+2001,tutti,blocchi A,più evoluzione 1981–1991,popolari,1204,3.320773386677278
+2001,tutti,blocchi A,più evoluzione 1981–1991,lega,1204,4.149444797849628
+2001,tutti,blocchi A,più evoluzione 1981–1991,fi,1204,5.455027576042952
+2001,tutti,blocchi A,più evoluzione 1981–1991,destra,1204,1.7879166840312197
+2001,tutti,blocchi A,più evoluzione 1981–1991,sinistre,1204,4.230042122744012
+2001,tutti,blocchi A,più evoluzione 1981–1991,affluenza,1204,2.5207958118544753
+2001,tutti,blocchi A,più evoluzione 1981–1991,saldo,1204,8.995473171985386
+2001,tutti,blocchi A,più evoluzione 1981–1991,saldo_senza_lega,1204,9.079438649183423
+2001,tutti,blocchi A,più interazione cultura × micro,popolari,1204,3.328698692156814
+2001,tutti,blocchi A,più interazione cultura × micro,lega,1204,4.153200278614649
+2001,tutti,blocchi A,più interazione cultura × micro,fi,1204,5.478379109014396
+2001,tutti,blocchi A,più interazione cultura × micro,destra,1204,1.7846141221578693
+2001,tutti,blocchi A,più interazione cultura × micro,sinistre,1204,4.2555455632611325
+2001,tutti,blocchi A,più interazione cultura × micro,affluenza,1204,2.5014579148617946
+2001,tutti,blocchi A,più interazione cultura × micro,saldo,1204,9.076498903006703
+2001,tutti,blocchi A,più interazione cultura × micro,saldo_senza_lega,1204,9.149535214406738
+2001,tutti,blocchi A,classi dimensionali e coalizioni anteriori,popolari,1204,3.33111674070003
+2001,tutti,blocchi A,classi dimensionali e coalizioni anteriori,lega,1204,4.160046340760114
+2001,tutti,blocchi A,classi dimensionali e coalizioni anteriori,fi,1204,5.416620933261632
+2001,tutti,blocchi A,classi dimensionali e coalizioni anteriori,destra,1204,1.7938284006222172
+2001,tutti,blocchi A,classi dimensionali e coalizioni anteriori,sinistre,1204,4.229606908548387
+2001,tutti,blocchi A,classi dimensionali e coalizioni anteriori,affluenza,1204,2.5079826306409783
+2001,tutti,blocchi A,classi dimensionali e coalizioni anteriori,saldo,1204,8.984254100687787
+2001,tutti,blocchi A,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1204,9.045115293177817
+2001,tutti,blocchi B,pre-riforma,popolari,1204,3.329218207220193
+2001,tutti,blocchi B,pre-riforma,lega,1204,4.114023795085519
+2001,tutti,blocchi B,pre-riforma,fi,1204,5.047629790217974
+2001,tutti,blocchi B,pre-riforma,destra,1204,1.8046872132851004
+2001,tutti,blocchi B,pre-riforma,sinistre,1204,4.2544674017441135
+2001,tutti,blocchi B,pre-riforma,affluenza,1204,2.5553825314461185
+2001,tutti,blocchi B,pre-riforma,saldo,1204,8.877671876395198
+2001,tutti,blocchi B,pre-riforma,saldo_senza_lega,1204,8.567254043277533
+2001,tutti,blocchi B,più classi dimensionali,popolari,1204,3.3318263877233014
+2001,tutti,blocchi B,più classi dimensionali,lega,1204,4.138078629216842
+2001,tutti,blocchi B,più classi dimensionali,fi,1204,5.058105801940959
+2001,tutti,blocchi B,più classi dimensionali,destra,1204,1.8142165086329913
+2001,tutti,blocchi B,più classi dimensionali,sinistre,1204,4.260996192381184
+2001,tutti,blocchi B,più classi dimensionali,affluenza,1204,2.5699809801169398
+2001,tutti,blocchi B,più classi dimensionali,saldo,1204,8.892809865731016
+2001,tutti,blocchi B,più classi dimensionali,saldo_senza_lega,1204,8.577995953880901
+2001,tutti,blocchi B,più evoluzione 1981–1991,popolari,1204,3.3362987274575753
+2001,tutti,blocchi B,più evoluzione 1981–1991,lega,1204,4.122447968267691
+2001,tutti,blocchi B,più evoluzione 1981–1991,fi,1204,5.071820673229782
+2001,tutti,blocchi B,più evoluzione 1981–1991,destra,1204,1.8155238578679365
+2001,tutti,blocchi B,più evoluzione 1981–1991,sinistre,1204,4.252592908597581
+2001,tutti,blocchi B,più evoluzione 1981–1991,affluenza,1204,2.571727288259174
+2001,tutti,blocchi B,più evoluzione 1981–1991,saldo,1204,8.88475381755693
+2001,tutti,blocchi B,più evoluzione 1981–1991,saldo_senza_lega,1204,8.58252171167912
+2001,tutti,blocchi B,più interazione cultura × micro,popolari,1204,3.3343916642898583
+2001,tutti,blocchi B,più interazione cultura × micro,lega,1204,4.142140667056368
+2001,tutti,blocchi B,più interazione cultura × micro,fi,1204,5.061958960383878
+2001,tutti,blocchi B,più interazione cultura × micro,destra,1204,1.8267779576927972
+2001,tutti,blocchi B,più interazione cultura × micro,sinistre,1204,4.283984287101865
+2001,tutti,blocchi B,più interazione cultura × micro,affluenza,1204,2.5472962237516406
+2001,tutti,blocchi B,più interazione cultura × micro,saldo,1204,8.936511257498506
+2001,tutti,blocchi B,più interazione cultura × micro,saldo_senza_lega,1204,8.601117845720161
+2001,tutti,blocchi B,classi dimensionali e coalizioni anteriori,popolari,1204,3.3415519808282426
+2001,tutti,blocchi B,classi dimensionali e coalizioni anteriori,lega,1204,4.181463697351021
+2001,tutti,blocchi B,classi dimensionali e coalizioni anteriori,fi,1204,5.045542937955627
+2001,tutti,blocchi B,classi dimensionali e coalizioni anteriori,destra,1204,1.825144343476109
+2001,tutti,blocchi B,classi dimensionali e coalizioni anteriori,sinistre,1204,4.247344238590679
+2001,tutti,blocchi B,classi dimensionali e coalizioni anteriori,affluenza,1204,2.5674031429678896
+2001,tutti,blocchi B,classi dimensionali e coalizioni anteriori,saldo,1204,8.854743013241643
+2001,tutti,blocchi B,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1204,8.536796223437488
+2001,verifica esatta CIS91,provincia,pre-riforma,popolari,1111,3.6985261115555184
+2001,verifica esatta CIS91,provincia,pre-riforma,lega,1111,4.878229704574042
+2001,verifica esatta CIS91,provincia,pre-riforma,fi,1111,6.595206457991277
+2001,verifica esatta CIS91,provincia,pre-riforma,destra,1111,1.9494959328596593
+2001,verifica esatta CIS91,provincia,pre-riforma,sinistre,1111,4.763753707387598
+2001,verifica esatta CIS91,provincia,pre-riforma,affluenza,1111,2.649795238223024
+2001,verifica esatta CIS91,provincia,pre-riforma,saldo,1111,10.301101788873096
+2001,verifica esatta CIS91,provincia,pre-riforma,saldo_senza_lega,1111,10.9354272830554
+2001,verifica esatta CIS91,provincia,più classi dimensionali,popolari,1111,3.7081490667815395
+2001,verifica esatta CIS91,provincia,più classi dimensionali,lega,1111,4.89036441914711
+2001,verifica esatta CIS91,provincia,più classi dimensionali,fi,1111,6.6071269984413075
+2001,verifica esatta CIS91,provincia,più classi dimensionali,destra,1111,1.9553972575810736
+2001,verifica esatta CIS91,provincia,più classi dimensionali,sinistre,1111,4.782197547505545
+2001,verifica esatta CIS91,provincia,più classi dimensionali,affluenza,1111,2.664321910461694
+2001,verifica esatta CIS91,provincia,più classi dimensionali,saldo,1111,10.333362261466885
+2001,verifica esatta CIS91,provincia,più classi dimensionali,saldo_senza_lega,1111,10.965502637976716
+2001,verifica esatta CIS91,provincia,più evoluzione 1981–1991,popolari,1111,3.7213317661545546
+2001,verifica esatta CIS91,provincia,più evoluzione 1981–1991,lega,1111,4.8880662678692675
+2001,verifica esatta CIS91,provincia,più evoluzione 1981–1991,fi,1111,6.624274596698951
+2001,verifica esatta CIS91,provincia,più evoluzione 1981–1991,destra,1111,1.963617252130957
+2001,verifica esatta CIS91,provincia,più evoluzione 1981–1991,sinistre,1111,4.769136889104807
+2001,verifica esatta CIS91,provincia,più evoluzione 1981–1991,affluenza,1111,2.6660421898695947
+2001,verifica esatta CIS91,provincia,più evoluzione 1981–1991,saldo,1111,10.325663108444441
+2001,verifica esatta CIS91,provincia,più evoluzione 1981–1991,saldo_senza_lega,1111,10.993577544731139
+2001,verifica esatta CIS91,provincia,più interazione cultura × micro,popolari,1111,3.725534494426437
+2001,verifica esatta CIS91,provincia,più interazione cultura × micro,lega,1111,4.906756052198461
+2001,verifica esatta CIS91,provincia,più interazione cultura × micro,fi,1111,6.601404784915651
+2001,verifica esatta CIS91,provincia,più interazione cultura × micro,destra,1111,1.9528193407832604
+2001,verifica esatta CIS91,provincia,più interazione cultura × micro,sinistre,1111,4.8221747410288645
+2001,verifica esatta CIS91,provincia,più interazione cultura × micro,affluenza,1111,2.648970911748937
+2001,verifica esatta CIS91,provincia,più interazione cultura × micro,saldo,1111,10.406514918555704
+2001,verifica esatta CIS91,provincia,più interazione cultura × micro,saldo_senza_lega,1111,10.995173657937892
+2001,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,popolari,1111,3.723836020713482
+2001,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,lega,1111,4.894346149005504
+2001,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,fi,1111,6.575778164726359
+2001,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,destra,1111,1.9623565099534659
+2001,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,sinistre,1111,4.761431596931149
+2001,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,affluenza,1111,2.6604306895294485
+2001,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,saldo,1111,10.287419008395476
+2001,verifica esatta CIS91,provincia,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1111,10.937800699962303
+2001,verifica esatta CIS91,blocchi A,pre-riforma,popolari,1111,3.3639998021784794
+2001,verifica esatta CIS91,blocchi A,pre-riforma,lega,1111,4.179214348877928
+2001,verifica esatta CIS91,blocchi A,pre-riforma,fi,1111,5.387663236058509
+2001,verifica esatta CIS91,blocchi A,pre-riforma,destra,1111,1.81731583306185
+2001,verifica esatta CIS91,blocchi A,pre-riforma,sinistre,1111,4.295640826533265
+2001,verifica esatta CIS91,blocchi A,pre-riforma,affluenza,1111,2.5717000909721963
+2001,verifica esatta CIS91,blocchi A,pre-riforma,saldo,1111,9.120484886004244
+2001,verifica esatta CIS91,blocchi A,pre-riforma,saldo_senza_lega,1111,9.125229170698278
+2001,verifica esatta CIS91,blocchi A,più classi dimensionali,popolari,1111,3.3763083980703223
+2001,verifica esatta CIS91,blocchi A,più classi dimensionali,lega,1111,4.189573754818639
+2001,verifica esatta CIS91,blocchi A,più classi dimensionali,fi,1111,5.3951860263247715
+2001,verifica esatta CIS91,blocchi A,più classi dimensionali,destra,1111,1.8242959663361924
+2001,verifica esatta CIS91,blocchi A,più classi dimensionali,sinistre,1111,4.3045734495737396
+2001,verifica esatta CIS91,blocchi A,più classi dimensionali,affluenza,1111,2.58284432297012
+2001,verifica esatta CIS91,blocchi A,più classi dimensionali,saldo,1111,9.13538070447309
+2001,verifica esatta CIS91,blocchi A,più classi dimensionali,saldo_senza_lega,1111,9.13084862491994
+2001,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,popolari,1111,3.3798235484839676
+2001,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,lega,1111,4.188146272796335
+2001,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,fi,1111,5.407932709889201
+2001,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,destra,1111,1.8282711166994856
+2001,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,sinistre,1111,4.301080814178156
+2001,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,affluenza,1111,2.58916093661424
+2001,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,saldo,1111,9.124482707137917
+2001,verifica esatta CIS91,blocchi A,più evoluzione 1981–1991,saldo_senza_lega,1111,9.144380347005105
+2001,verifica esatta CIS91,blocchi A,più interazione cultura × micro,popolari,1111,3.3843797076108877
+2001,verifica esatta CIS91,blocchi A,più interazione cultura × micro,lega,1111,4.191013885020311
+2001,verifica esatta CIS91,blocchi A,più interazione cultura × micro,fi,1111,5.424046729942219
+2001,verifica esatta CIS91,blocchi A,più interazione cultura × micro,destra,1111,1.8243476407372452
+2001,verifica esatta CIS91,blocchi A,più interazione cultura × micro,sinistre,1111,4.321337363122149
+2001,verifica esatta CIS91,blocchi A,più interazione cultura × micro,affluenza,1111,2.5713802026972594
+2001,verifica esatta CIS91,blocchi A,più interazione cultura × micro,saldo,1111,9.192136275651261
+2001,verifica esatta CIS91,blocchi A,più interazione cultura × micro,saldo_senza_lega,1111,9.196396985681186
+2001,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,popolari,1111,3.3922852377465817
+2001,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,lega,1111,4.191705731390117
+2001,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,fi,1111,5.381180167718171
+2001,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,destra,1111,1.8355488680168282
+2001,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,sinistre,1111,4.300177982225305
+2001,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,affluenza,1111,2.5764549452993437
+2001,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,saldo,1111,9.113576795958242
+2001,verifica esatta CIS91,blocchi A,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1111,9.11634571681289
+2001,verifica esatta CIS91,blocchi B,pre-riforma,popolari,1111,3.393535737228512
+2001,verifica esatta CIS91,blocchi B,pre-riforma,lega,1111,4.190792422927482
+2001,verifica esatta CIS91,blocchi B,pre-riforma,fi,1111,5.0696656560912245
+2001,verifica esatta CIS91,blocchi B,pre-riforma,destra,1111,1.8420956698810098
+2001,verifica esatta CIS91,blocchi B,pre-riforma,sinistre,1111,4.377690021944943
+2001,verifica esatta CIS91,blocchi B,pre-riforma,affluenza,1111,2.6251316900636605
+2001,verifica esatta CIS91,blocchi B,pre-riforma,saldo,1111,9.122711028648903
+2001,verifica esatta CIS91,blocchi B,pre-riforma,saldo_senza_lega,1111,8.738014301362956
+2001,verifica esatta CIS91,blocchi B,più classi dimensionali,popolari,1111,3.3969564888312243
+2001,verifica esatta CIS91,blocchi B,più classi dimensionali,lega,1111,4.2162871706842315
+2001,verifica esatta CIS91,blocchi B,più classi dimensionali,fi,1111,5.079576126784234
+2001,verifica esatta CIS91,blocchi B,più classi dimensionali,destra,1111,1.8521200647084461
+2001,verifica esatta CIS91,blocchi B,più classi dimensionali,sinistre,1111,4.387983337956477
+2001,verifica esatta CIS91,blocchi B,più classi dimensionali,affluenza,1111,2.6388735130031726
+2001,verifica esatta CIS91,blocchi B,più classi dimensionali,saldo,1111,9.143284193382835
+2001,verifica esatta CIS91,blocchi B,più classi dimensionali,saldo_senza_lega,1111,8.753533688986355
+2001,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,popolari,1111,3.4000371147243387
+2001,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,lega,1111,4.200622358951852
+2001,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,fi,1111,5.0930074658018905
+2001,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,destra,1111,1.8556916516190585
+2001,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,sinistre,1111,4.379688925028333
+2001,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,affluenza,1111,2.6409474874924443
+2001,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,saldo,1111,9.13590603530533
+2001,verifica esatta CIS91,blocchi B,più evoluzione 1981–1991,saldo_senza_lega,1111,8.763537951581911
+2001,verifica esatta CIS91,blocchi B,più interazione cultura × micro,popolari,1111,3.4015148930611043
+2001,verifica esatta CIS91,blocchi B,più interazione cultura × micro,lega,1111,4.226102244827232
+2001,verifica esatta CIS91,blocchi B,più interazione cultura × micro,fi,1111,5.085240754100132
+2001,verifica esatta CIS91,blocchi B,più interazione cultura × micro,destra,1111,1.8659793658119548
+2001,verifica esatta CIS91,blocchi B,più interazione cultura × micro,sinistre,1111,4.41300210311822
+2001,verifica esatta CIS91,blocchi B,più interazione cultura × micro,affluenza,1111,2.616648675601411
+2001,verifica esatta CIS91,blocchi B,più interazione cultura × micro,saldo,1111,9.189802635145867
+2001,verifica esatta CIS91,blocchi B,più interazione cultura × micro,saldo_senza_lega,1111,8.779244944848323
+2001,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,popolari,1111,3.4090365269537375
+2001,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,lega,1111,4.256966665137545
+2001,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,fi,1111,5.0689285977308955
+2001,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,destra,1111,1.8666936758036794
+2001,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,sinistre,1111,4.374600381908026
+2001,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,affluenza,1111,2.634844524671263
+2001,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,saldo,1111,9.10971802928125
+2001,verifica esatta CIS91,blocchi B,classi dimensionali e coalizioni anteriori,saldo_senza_lega,1111,8.716618218061782

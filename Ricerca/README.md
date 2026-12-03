@@ -8,6 +8,17 @@ Spazio di lavoro condiviso per le analisi esplorative della geografia elettorale
 - [Registro di trasferimento](2026-12-03_traiettorie/TRASFERIMENTO.md)
 - [Aggiornamento bibliografico: Agnew, Shin e Bettoni](2026-12-03_traiettorie/letteratura/Agnew_Shin_Bettoni_2002.md)
 
+## Risultati e ipotesi già esaminate
+
+| Domanda | Riscontro e limite | Dossier |
+| --- | --- | --- |
+| Il Meratese ha cambiato amministratori più rapidamente? | Il ricambio al primo rinnovo è simile a quello delle aree vicine. Olgiate Molgora emerge come caso di ricambio intenso. Le etichette delle liste cambiano anche secondo la provincia. | [Amministratori 1986–2010](../Basi%20di%20lavoro/Amministratori%20locali/README.md) |
+| Che cosa precede il riallineamento? | L'ordine cronologico distingue Meratese e Vimercatese. La composizione sociale migliora la previsione più spesso delle classi dimensionali, delle misure di mobilità o del semplice ricambio. | [Confronto fra meccanismi](2026-12-03_meccanismi/README.md) |
+| Dove va il voto delle aree eticamente conservatrici? | Associazione più robusta con il PPI del 1994. Segnale anche per CCD–CDU. La crescita relativa del Meratese è sensibile al territorio di confronto e alla codifica delle liste popolari. | [Cattolicesimo e riallineamento](2026-12-03_cattolicesimo/README.md) |
+| Le reti cattoliche o le migrazioni spiegano la divergenza? | Il decreto del 1986 documenta la presenza delle parrocchie ambrosiane. Le serie comunali su pratica religiosa, partecipazione associativa e provenienze migratorie prima del 1994 restano da acquisire. | [Fonti e ipotesi](2026-12-03_meccanismi/fonti-e-ipotesi.md) · [Migrazioni interne](2026-12-03_migrazioni_interne/README.md) |
+
+A ogni nuova analisi, aggiornare questo indice con il risultato, il limite principale e il link al dossier. Conservare su GitHub codice, fonti, figure e tabelle aggregabili in sicurezza, così il lavoro è consultabile anche da altre sessioni.
+
 ## Regole di lavoro
 Conservare gli input pubblici con fonte, data e licenza; distinguere elaborazioni, codice, output e appunti; versionare le nuove analisi in sottocartelle datate. Non sovrascrivere l'atlante o trasformare risultati esplorativi in narrazione pubblica prima della discussione scientifica. Questo repository è pubblico: non contiene microdati riservati METROmosaic né PDF editoriali senza licenza di redistribuzione. Per gli archivi ministeriali pubblici conservare riferimenti e condizioni di riuso. Non inferire transizioni individuali dal voto aggregato.
 

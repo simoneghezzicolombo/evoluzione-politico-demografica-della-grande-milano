@@ -1,0 +1,1891 @@
+anno,condizionato,specifica,validazione,blocco,esito,n,rmse,r2
+1994,False,base,provincia,storia,popolari,1204,3.162378835002531,0.6332399772095055
+1994,False,base,provincia,storia,lega,1204,4.598812147604577,0.7022742963025514
+1994,False,base,provincia,storia,fi,1204,4.3540312691803935,0.2719426458442714
+1994,False,base,provincia,storia,destra,1204,1.3675220362682996,0.5520491345043613
+1994,False,base,provincia,storia,sinistre,1204,2.8430339348605154,0.8836473082478502
+1994,False,base,provincia,storia,affluenza,1204,1.7971418179317586,0.7098546316215688
+1994,False,base,provincia,storia,saldo,1204,7.179536128178741,0.7501974998463075
+1994,False,base,provincia,storia,saldo_senza_lega,1204,6.040755016149499,0.5396476013839646
+1994,False,base,provincia,storia,saldo_senza_lega_popolari,1204,6.0407550161494985,0.5396476013839647
+1994,False,base,provincia,storia + referendum,popolari,1204,3.0365821512653324,0.661838414137428
+1994,False,base,provincia,storia + referendum,lega,1204,4.6039812940587375,0.701604622203704
+1994,False,base,provincia,storia + referendum,fi,1204,4.384364329823226,0.26176305222084584
+1994,False,base,provincia,storia + referendum,destra,1204,1.3195221458128994,0.5829433212315485
+1994,False,base,provincia,storia + referendum,sinistre,1204,2.7826353851345127,0.8885384816410667
+1994,False,base,provincia,storia + referendum,affluenza,1204,1.7968851152398977,0.7099375140929824
+1994,False,base,provincia,storia + referendum,saldo,1204,7.0840030514634815,0.7568011654648724
+1994,False,base,provincia,storia + referendum,saldo_senza_lega,1204,6.027839761869201,0.5416139822086175
+1994,False,base,provincia,storia + referendum,saldo_senza_lega_popolari,1204,6.027839761869201,0.5416139822086175
+1994,False,base,provincia,storia + referendum + società,popolari,1204,3.0436944291466532,0.6602524759627205
+1994,False,base,provincia,storia + referendum + società,lega,1204,4.293584253338485,0.7404835033991111
+1994,False,base,provincia,storia + referendum + società,fi,1204,4.463880095941724,0.23474258436316497
+1994,False,base,provincia,storia + referendum + società,destra,1204,1.3262675839901883,0.5786684089662715
+1994,False,base,provincia,storia + referendum + società,sinistre,1204,2.593070104304592,0.9032076878666412
+1994,False,base,provincia,storia + referendum + società,affluenza,1204,1.857650570253639,0.6899876517374643
+1994,False,base,provincia,storia + referendum + società,saldo,1204,6.309292309547855,0.8070853063348359
+1994,False,base,provincia,storia + referendum + società,saldo_senza_lega,1204,5.994096576060949,0.5467316073487903
+1994,False,base,provincia,storia + referendum + società,saldo_senza_lega_popolari,1204,5.994096576060948,0.5467316073487904
+1994,False,base,provincia,storia + referendum + società + produzione,popolari,1204,3.007853624240799,0.668206711413118
+1994,False,base,provincia,storia + referendum + società + produzione,lega,1204,4.35874070459525,0.7325472553167537
+1994,False,base,provincia,storia + referendum + società + produzione,fi,1204,4.502649723218809,0.2213920536980193
+1994,False,base,provincia,storia + referendum + società + produzione,destra,1204,1.358815192179284,0.5577350716580172
+1994,False,base,provincia,storia + referendum + società + produzione,sinistre,1204,2.600560635729533,0.902647677525382
+1994,False,base,provincia,storia + referendum + società + produzione,affluenza,1204,1.8646887819269653,0.6876340703005501
+1994,False,base,provincia,storia + referendum + società + produzione,saldo,1204,6.302396419689083,0.8075067772107882
+1994,False,base,provincia,storia + referendum + società + produzione,saldo_senza_lega,1204,6.019562225677302,0.5428720453945266
+1994,False,base,provincia,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,6.019562225677305,0.5428720453945262
+1994,False,base,provincia,pre-riforma,popolari,1204,3.0221854536720665,0.6650373194010089
+1994,False,base,provincia,pre-riforma,lega,1204,4.3378435276579985,0.735105613326281
+1994,False,base,provincia,pre-riforma,fi,1204,4.572169673433753,0.19716336283250835
+1994,False,base,provincia,pre-riforma,destra,1204,1.3643163759529173,0.554146790277483
+1994,False,base,provincia,pre-riforma,sinistre,1204,2.603197277090559,0.9024501714347966
+1994,False,base,provincia,pre-riforma,affluenza,1204,1.8587777867360546,0.689611308568087
+1994,False,base,provincia,pre-riforma,saldo,1204,6.353507376716607,0.8043719674666147
+1994,False,base,provincia,pre-riforma,saldo_senza_lega,1204,6.088831812259206,0.5322907922341535
+1994,False,base,provincia,pre-riforma,saldo_senza_lega_popolari,1204,6.088831812259208,0.5322907922341533
+1994,False,base,provincia,pre-riforma senza referendum,popolari,1204,3.1445881530633146,0.6373549536669207
+1994,False,base,provincia,pre-riforma senza referendum,lega,1204,4.268002867389889,0.7435667150682308
+1994,False,base,provincia,pre-riforma senza referendum,fi,1204,4.543024031226616,0.20736622540774496
+1994,False,base,provincia,pre-riforma senza referendum,destra,1204,1.3931358170558188,0.5351116860404848
+1994,False,base,provincia,pre-riforma senza referendum,sinistre,1204,2.580855696832944,0.9041174020126446
+1994,False,base,provincia,pre-riforma senza referendum,affluenza,1204,1.8522151341567852,0.6917991733724483
+1994,False,base,provincia,pre-riforma senza referendum,saldo,1204,6.330286977544308,0.8057992925022949
+1994,False,base,provincia,pre-riforma senza referendum,saldo_senza_lega,1204,6.082266805924099,0.5332988209284966
+1994,False,base,provincia,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,6.0822668059241005,0.5332988209284962
+1994,False,base,provincia,pre-riforma senza produzione,popolari,1204,3.0421623658741637,0.6605944181079586
+1994,False,base,provincia,pre-riforma senza produzione,lega,1204,4.2835284916168055,0.7416976778315183
+1994,False,base,provincia,pre-riforma senza produzione,fi,1204,4.528952476748678,0.2122688258385962
+1994,False,base,provincia,pre-riforma senza produzione,destra,1204,1.3359485736901466,0.5724950037229222
+1994,False,base,provincia,pre-riforma senza produzione,sinistre,1204,2.612544426710149,0.9017483807193767
+1994,False,base,provincia,pre-riforma senza produzione,affluenza,1204,1.8414761027247581,0.6953626724025396
+1994,False,base,provincia,pre-riforma senza produzione,saldo,1204,6.398064040888137,0.8016184972274204
+1994,False,base,provincia,pre-riforma senza produzione,saldo_senza_lega,1204,6.0698161465509335,0.5352075796795781
+1994,False,base,provincia,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,6.06981614655093,0.5352075796795785
+1994,False,base,provincia,pre-riforma senza società,popolari,1204,3.0672311649127786,0.654977658573725
+1994,False,base,provincia,pre-riforma senza società,lega,1204,4.386182995198221,0.7291689307269968
+1994,False,base,provincia,pre-riforma senza società,fi,1204,4.491374917533387,0.2252864993236947
+1994,False,base,provincia,pre-riforma senza società,destra,1204,1.349637132703622,0.5636894136703328
+1994,False,base,provincia,pre-riforma senza società,sinistre,1204,2.7149730732979114,0.8938931550331428
+1994,False,base,provincia,pre-riforma senza società,affluenza,1204,1.7954969010975905,0.7103855263752862
+1994,False,base,provincia,pre-riforma senza società,saldo,1204,6.759870200120035,0.7785474303758664
+1994,False,base,provincia,pre-riforma senza società,saldo_senza_lega,1204,6.080901674977756,0.5335082943846514
+1994,False,base,provincia,pre-riforma senza società,saldo_senza_lega_popolari,1204,6.080901674977758,0.5335082943846513
+1994,False,base,provincia,pre-riforma senza mobilità,popolari,1204,3.0078536242408003,0.6682067114131178
+1994,False,base,provincia,pre-riforma senza mobilità,lega,1204,4.358740704595251,0.7325472553167536
+1994,False,base,provincia,pre-riforma senza mobilità,fi,1204,4.502649723218808,0.2213920536980195
+1994,False,base,provincia,pre-riforma senza mobilità,destra,1204,1.358815192179284,0.5577350716580172
+1994,False,base,provincia,pre-riforma senza mobilità,sinistre,1204,2.6005606357295337,0.9026476775253819
+1994,False,base,provincia,pre-riforma senza mobilità,affluenza,1204,1.8646887819269646,0.6876340703005503
+1994,False,base,provincia,pre-riforma senza mobilità,saldo,1204,6.302396419689083,0.8075067772107882
+1994,False,base,provincia,pre-riforma senza mobilità,saldo_senza_lega,1204,6.019562225677305,0.5428720453945262
+1994,False,base,provincia,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,6.019562225677303,0.5428720453945266
+1994,False,base,provincia,pre-riforma + coalizioni anteriori,popolari,1204,3.025947679231985,0.6642028308673393
+1994,False,base,provincia,pre-riforma + coalizioni anteriori,lega,1204,4.348033449736739,0.7338596377548516
+1994,False,base,provincia,pre-riforma + coalizioni anteriori,fi,1204,4.5699839135531946,0.19793078346118298
+1994,False,base,provincia,pre-riforma + coalizioni anteriori,destra,1204,1.3645708422373557,0.5539804576112333
+1994,False,base,provincia,pre-riforma + coalizioni anteriori,sinistre,1204,2.6121003613109712,0.9017817783803604
+1994,False,base,provincia,pre-riforma + coalizioni anteriori,affluenza,1204,1.8596700856791069,0.6893132353073294
+1994,False,base,provincia,pre-riforma + coalizioni anteriori,saldo,1204,6.365252648461665,0.803648011998537
+1994,False,base,provincia,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,6.085301322406085,0.5328330190332462
+1994,False,base,provincia,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,6.085301322406085,0.5328330190332462
+1994,False,base,blocchi A,storia,popolari,1204,3.084680806130672,0.6510407909146032
+1994,False,base,blocchi A,storia,lega,1204,4.524926092128257,0.7117641668726764
+1994,False,base,blocchi A,storia,fi,1204,4.225635529996573,0.3142487992146684
+1994,False,base,blocchi A,storia,destra,1204,1.2809838212323028,0.606948911999768
+1994,False,base,blocchi A,storia,sinistre,1204,2.843967235041864,0.8835709040860428
+1994,False,base,blocchi A,storia,affluenza,1204,1.686272386414463,0.7445497106824237
+1994,False,base,blocchi A,storia,saldo,1204,7.247282621661759,0.7454609576886925
+1994,False,base,blocchi A,storia,saldo_senza_lega,1204,5.93601811740625,0.555472739074248
+1994,False,base,blocchi A,storia,saldo_senza_lega_popolari,1204,5.93601811740625,0.5554727390742479
+1994,False,base,blocchi A,storia + referendum,popolari,1204,2.9941099564549796,0.6712318843476675
+1994,False,base,blocchi A,storia + referendum,lega,1204,4.5068037520723765,0.7140683139890558
+1994,False,base,blocchi A,storia + referendum,fi,1204,4.3050658315181325,0.2882260332729011
+1994,False,base,blocchi A,storia + referendum,destra,1204,1.2567144473799683,0.6217012301056919
+1994,False,base,blocchi A,storia + referendum,sinistre,1204,2.790188761862007,0.8879325427432807
+1994,False,base,blocchi A,storia + referendum,affluenza,1204,1.697129606743782,0.7412496403611748
+1994,False,base,blocchi A,storia + referendum,saldo,1204,7.151039852985927,0.7521765452248571
+1994,False,base,blocchi A,storia + referendum,saldo_senza_lega,1204,5.982975405935779,0.5484119935553894
+1994,False,base,blocchi A,storia + referendum,saldo_senza_lega_popolari,1204,5.98297540593578,0.5484119935553893
+1994,False,base,blocchi A,storia + referendum + società,popolari,1204,3.0638916311354727,0.6557285550329162
+1994,False,base,blocchi A,storia + referendum + società,lega,1204,3.997130058218275,0.7750833793091843
+1994,False,base,blocchi A,storia + referendum + società,fi,1204,4.241021587158905,0.3092458992461822
+1994,False,base,blocchi A,storia + referendum + società,destra,1204,1.2231037191503698,0.641665777680974
+1994,False,base,blocchi A,storia + referendum + società,sinistre,1204,2.5157311537111786,0.9088952955319106
+1994,False,base,blocchi A,storia + referendum + società,affluenza,1204,1.6203683577654442,0.7641268809736942
+1994,False,base,blocchi A,storia + referendum + società,saldo,1204,6.1848623491627395,0.8146194838855936
+1994,False,base,blocchi A,storia + referendum + società,saldo_senza_lega,1204,5.722977107410896,0.5868079267905757
+1994,False,base,blocchi A,storia + referendum + società,saldo_senza_lega_popolari,1204,5.722977107410896,0.5868079267905757
+1994,False,base,blocchi A,storia + referendum + società + produzione,popolari,1204,3.0365388840152883,0.6618480507729108
+1994,False,base,blocchi A,storia + referendum + società + produzione,lega,1204,4.009158034173765,0.7737277256354032
+1994,False,base,blocchi A,storia + referendum + società + produzione,fi,1204,4.2243922119105015,0.31465228003180357
+1994,False,base,blocchi A,storia + referendum + società + produzione,destra,1204,1.2347918678369072,0.6347844716753543
+1994,False,base,blocchi A,storia + referendum + società + produzione,sinistre,1204,2.516656495127773,0.9088282625658403
+1994,False,base,blocchi A,storia + referendum + società + produzione,affluenza,1204,1.6408749732436614,0.7581189057315141
+1994,False,base,blocchi A,storia + referendum + società + produzione,saldo,1204,6.158439154568243,0.8162000791293662
+1994,False,base,blocchi A,storia + referendum + società + produzione,saldo_senza_lega,1204,5.686565770226989,0.5920489108303228
+1994,False,base,blocchi A,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,5.686565770226987,0.5920489108303231
+1994,False,base,blocchi A,pre-riforma,popolari,1204,3.0405393743475946,0.6609564667941006
+1994,False,base,blocchi A,pre-riforma,lega,1204,3.9879061286523467,0.7761202339058086
+1994,False,base,blocchi A,pre-riforma,fi,1204,4.1633929233425375,0.33430191887290006
+1994,False,base,blocchi A,pre-riforma,destra,1204,1.235085176303421,0.6346109468378244
+1994,False,base,blocchi A,pre-riforma,sinistre,1204,2.521500029893226,0.9084769882268974
+1994,False,base,blocchi A,pre-riforma,affluenza,1204,1.6461196795341915,0.7565701921313814
+1994,False,base,blocchi A,pre-riforma,saldo,1204,6.178280211556806,0.8150138502299973
+1994,False,base,blocchi A,pre-riforma,saldo_senza_lega,1204,5.6383600235454505,0.5989361020822574
+1994,False,base,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,5.6383600235454505,0.5989361020822574
+1994,False,base,blocchi A,pre-riforma senza referendum,popolari,1204,3.165345032268708,0.6325516392012924
+1994,False,base,blocchi A,pre-riforma senza referendum,lega,1204,3.987022667139007,0.7762194174081033
+1994,False,base,blocchi A,pre-riforma senza referendum,fi,1204,4.094373302045845,0.3561905025863914
+1994,False,base,blocchi A,pre-riforma senza referendum,destra,1204,1.2485357415043759,0.6266091493400869
+1994,False,base,blocchi A,pre-riforma senza referendum,sinistre,1204,2.5054857958279557,0.909635835439324
+1994,False,base,blocchi A,pre-riforma senza referendum,affluenza,1204,1.6413101611486252,0.7579905867709039
+1994,False,base,blocchi A,pre-riforma senza referendum,saldo,1204,6.178120724876606,0.815023400604893
+1994,False,base,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,5.568632944002204,0.6087943228331463
+1994,False,base,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,5.568632944002204,0.6087943228331463
+1994,False,base,blocchi A,pre-riforma senza produzione,popolari,1204,3.066546367725882,0.6551317023617481
+1994,False,base,blocchi A,pre-riforma senza produzione,lega,1204,3.986269692867144,0.7763039341636185
+1994,False,base,blocchi A,pre-riforma senza produzione,fi,1204,4.17047795325739,0.33203429530890005
+1994,False,base,blocchi A,pre-riforma senza produzione,destra,1204,1.2245002464776589,0.6408470258201625
+1994,False,base,blocchi A,pre-riforma senza produzione,sinistre,1204,2.5240580323160255,0.9082911981529656
+1994,False,base,blocchi A,pre-riforma senza produzione,affluenza,1204,1.6249157565167827,0.7628011155007777
+1994,False,base,blocchi A,pre-riforma senza produzione,saldo,1204,6.208631329383558,0.8131918780681412
+1994,False,base,blocchi A,pre-riforma senza produzione,saldo_senza_lega,1204,5.661782033919552,0.5955971050265338
+1994,False,base,blocchi A,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,5.661782033919552,0.5955971050265337
+1994,False,base,blocchi A,pre-riforma senza società,popolari,1204,3.0391271259007286,0.6612713467849403
+1994,False,base,blocchi A,pre-riforma senza società,lega,1204,4.111621281115959,0.7620141142049645
+1994,False,base,blocchi A,pre-riforma senza società,fi,1204,4.237803544201116,0.31029377555434245
+1994,False,base,blocchi A,pre-riforma senza società,destra,1204,1.262920294253417,0.6179558115587352
+1994,False,base,blocchi A,pre-riforma senza società,sinistre,1204,2.7354119993144663,0.8922895492788709
+1994,False,base,blocchi A,pre-riforma senza società,affluenza,1204,1.705365495762525,0.7387322014721384
+1994,False,base,blocchi A,pre-riforma senza società,saldo,1204,6.793817005481696,0.7763176587783452
+1994,False,base,blocchi A,pre-riforma senza società,saldo_senza_lega,1204,5.898967942197218,0.5610045328425121
+1994,False,base,blocchi A,pre-riforma senza società,saldo_senza_lega_popolari,1204,5.898967942197218,0.5610045328425121
+1994,False,base,blocchi A,pre-riforma senza mobilità,popolari,1204,3.0365388840152883,0.6618480507729108
+1994,False,base,blocchi A,pre-riforma senza mobilità,lega,1204,4.009158034173765,0.7737277256354032
+1994,False,base,blocchi A,pre-riforma senza mobilità,fi,1204,4.2243922119105015,0.31465228003180357
+1994,False,base,blocchi A,pre-riforma senza mobilità,destra,1204,1.2347918678369074,0.6347844716753542
+1994,False,base,blocchi A,pre-riforma senza mobilità,sinistre,1204,2.5166564951277732,0.9088282625658402
+1994,False,base,blocchi A,pre-riforma senza mobilità,affluenza,1204,1.6408749732436614,0.7581189057315141
+1994,False,base,blocchi A,pre-riforma senza mobilità,saldo,1204,6.158439154568243,0.8162000791293662
+1994,False,base,blocchi A,pre-riforma senza mobilità,saldo_senza_lega,1204,5.686565770226987,0.5920489108303231
+1994,False,base,blocchi A,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,5.686565770226989,0.5920489108303228
+1994,False,base,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,3.045745459887082,0.659794435632717
+1994,False,base,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,3.9936831982260603,0.7754711184247103
+1994,False,base,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,4.1681804055794505,0.3327700672452262
+1994,False,base,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.2410610151255004,0.631066594640315
+1994,False,base,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,2.525354388329982,0.9081969706942243
+1994,False,base,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,1.7010691192227767,0.7400469822197764
+1994,False,base,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,6.188655240298659,0.8143920435078856
+1994,False,base,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,5.644130928128761,0.5981146980101494
+1994,False,base,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,5.644130928128762,0.5981146980101493
+1994,False,base,blocchi B,storia,popolari,1204,2.860523388382343,0.6999143641345553
+1994,False,base,blocchi B,storia,lega,1204,4.482305062367865,0.7171684766797916
+1994,False,base,blocchi B,storia,fi,1204,4.177894059011173,0.3296565780323264
+1994,False,base,blocchi B,storia,destra,1204,1.3002726741955093,0.5950227891724962
+1994,False,base,blocchi B,storia,sinistre,1204,2.8912706665617653,0.8796655858258055
+1994,False,base,blocchi B,storia,affluenza,1204,1.6689808335429537,0.7497617806977872
+1994,False,base,blocchi B,storia,saldo,1204,7.294478426299606,0.7421349411156661
+1994,False,base,blocchi B,storia,saldo_senza_lega,1204,5.895105384594893,0.5615792401994084
+1994,False,base,blocchi B,storia,saldo_senza_lega_popolari,1204,5.895105384594892,0.5615792401994086
+1994,False,base,blocchi B,storia + referendum,popolari,1204,2.8041079959537614,0.7116342523463117
+1994,False,base,blocchi B,storia + referendum,lega,1204,4.510622414184269,0.7135835628726294
+1994,False,base,blocchi B,storia + referendum,fi,1204,4.254796775978728,0.3047513588817875
+1994,False,base,blocchi B,storia + referendum,destra,1204,1.2560105401160095,0.6221248946487506
+1994,False,base,blocchi B,storia + referendum,sinistre,1204,2.7931899129739595,0.8876913316402733
+1994,False,base,blocchi B,storia + referendum,affluenza,1204,1.662133981361668,0.751810731337547
+1994,False,base,blocchi B,storia + referendum,saldo,1204,7.190336131224831,0.7494453908289327
+1994,False,base,blocchi B,storia + referendum,saldo_senza_lega,1204,5.896621988810892,0.5613536305593962
+1994,False,base,blocchi B,storia + referendum,saldo_senza_lega_popolari,1204,5.896621988810894,0.561353630559396
+1994,False,base,blocchi B,storia + referendum + società,popolari,1204,2.7836374538014232,0.7158291383183059
+1994,False,base,blocchi B,storia + referendum + società,lega,1204,4.034565517303459,0.7708506997271477
+1994,False,base,blocchi B,storia + referendum + società,fi,1204,4.20896251320946,0.3196496363851967
+1994,False,base,blocchi B,storia + referendum + società,destra,1204,1.2373588438917973,0.6332644195727057
+1994,False,base,blocchi B,storia + referendum + società,sinistre,1204,2.4600161425447205,0.9128859386015094
+1994,False,base,blocchi B,storia + referendum + società,affluenza,1204,1.6087558063170673,0.7674955887415431
+1994,False,base,blocchi B,storia + referendum + società,saldo,1204,6.114814630658867,0.8187948225844478
+1994,False,base,blocchi B,storia + referendum + società,saldo_senza_lega,1204,5.617678727288696,0.6018728813078924
+1994,False,base,blocchi B,storia + referendum + società,saldo_senza_lega_popolari,1204,5.617678727288696,0.6018728813078922
+1994,False,base,blocchi B,storia + referendum + società + produzione,popolari,1204,2.7813679204966046,0.7162923253056875
+1994,False,base,blocchi B,storia + referendum + società + produzione,lega,1204,4.068842807173703,0.7669404977490364
+1994,False,base,blocchi B,storia + referendum + società + produzione,fi,1204,4.185899128178788,0.32708528910333956
+1994,False,base,blocchi B,storia + referendum + società + produzione,destra,1204,1.2541989009496508,0.6232141842892409
+1994,False,base,blocchi B,storia + referendum + società + produzione,sinistre,1204,2.46370852876514,0.9126242328729678
+1994,False,base,blocchi B,storia + referendum + società + produzione,affluenza,1204,1.6385542979514878,0.7588026025980742
+1994,False,base,blocchi B,storia + referendum + società + produzione,saldo,1204,6.128239474797044,0.817998290945198
+1994,False,base,blocchi B,storia + referendum + società + produzione,saldo_senza_lega,1204,5.56332891791515,0.6095392011376957
+1994,False,base,blocchi B,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,5.563328917915149,0.6095392011376959
+1994,False,base,blocchi B,pre-riforma,popolari,1204,2.792431939647648,0.7140307112698574
+1994,False,base,blocchi B,pre-riforma,lega,1204,3.9732790878035953,0.777759536751596
+1994,False,base,blocchi B,pre-riforma,fi,1204,4.120561715003267,0.34792830039702904
+1994,False,base,blocchi B,pre-riforma,destra,1204,1.258770915424682,0.6204621326264482
+1994,False,base,blocchi B,pre-riforma,sinistre,1204,2.464049669851251,0.9126000339651692
+1994,False,base,blocchi B,pre-riforma,affluenza,1204,1.6396015953784693,0.7584941768820934
+1994,False,base,blocchi B,pre-riforma,saldo,1204,6.156485035764481,0.8163167028027748
+1994,False,base,blocchi B,pre-riforma,saldo_senza_lega,1204,5.550117198857062,0.6113915212493954
+1994,False,base,blocchi B,pre-riforma,saldo_senza_lega_popolari,1204,5.550117198857061,0.6113915212493957
+1994,False,base,blocchi B,pre-riforma senza referendum,popolari,1204,2.8682578813121324,0.6982893831277841
+1994,False,base,blocchi B,pre-riforma senza referendum,lega,1204,3.951857082870775,0.7801495033903469
+1994,False,base,blocchi B,pre-riforma senza referendum,fi,1204,4.051937497555513,0.3694667678435223
+1994,False,base,blocchi B,pre-riforma senza referendum,destra,1204,1.2737857698197896,0.6113537343324634
+1994,False,base,blocchi B,pre-riforma senza referendum,sinistre,1204,2.4550578166832877,0.9132367530488517
+1994,False,base,blocchi B,pre-riforma senza referendum,affluenza,1204,1.6374625055887415,0.7591239221221784
+1994,False,base,blocchi B,pre-riforma senza referendum,saldo,1204,6.148086677817415,0.8168175034629986
+1994,False,base,blocchi B,pre-riforma senza referendum,saldo_senza_lega,1204,5.501278490103116,0.6182006142495555
+1994,False,base,blocchi B,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,5.501278490103116,0.6182006142495555
+1994,False,base,blocchi B,pre-riforma senza produzione,popolari,1204,2.792056443369357,0.7141076142606999
+1994,False,base,blocchi B,pre-riforma senza produzione,lega,1204,3.9400782257301876,0.7814581176904061
+1994,False,base,blocchi B,pre-riforma senza produzione,fi,1204,4.142449867271499,0.3409823773339241
+1994,False,base,blocchi B,pre-riforma senza produzione,destra,1204,1.2456741499851656,0.6283187802086404
+1994,False,base,blocchi B,pre-riforma senza produzione,sinistre,1204,2.4692708522982048,0.9122292503367913
+1994,False,base,blocchi B,pre-riforma senza produzione,affluenza,1204,1.6077149616158566,0.7677963462557977
+1994,False,base,blocchi B,pre-riforma senza produzione,saldo,1204,6.166619795988503,0.8157114488540889
+1994,False,base,blocchi B,pre-riforma senza produzione,saldo_senza_lega,1204,5.60692857745356,0.6033951581388367
+1994,False,base,blocchi B,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,5.60692857745356,0.6033951581388367
+1994,False,base,blocchi B,pre-riforma senza società,popolari,1204,2.8413269468651103,0.7039284877757099
+1994,False,base,blocchi B,pre-riforma senza società,lega,1204,3.995979092878399,0.7752128892126843
+1994,False,base,blocchi B,pre-riforma senza società,fi,1204,4.224677163193486,0.3145598183053122
+1994,False,base,blocchi B,pre-riforma senza società,destra,1204,1.2723561084294,0.6122256560645274
+1994,False,base,blocchi B,pre-riforma senza società,sinistre,1204,2.6765549094930527,0.8968748335442008
+1994,False,base,blocchi B,pre-riforma senza società,affluenza,1204,1.676707283640425,0.7474394909751364
+1994,False,base,blocchi B,pre-riforma senza società,saldo,1204,6.752149349792204,0.7790530098206682
+1994,False,base,blocchi B,pre-riforma senza società,saldo_senza_lega,1204,5.865618892927776,0.5659541100250263
+1994,False,base,blocchi B,pre-riforma senza società,saldo_senza_lega_popolari,1204,5.865618892927774,0.5659541100250265
+1994,False,base,blocchi B,pre-riforma senza mobilità,popolari,1204,2.7813679204966046,0.7162923253056875
+1994,False,base,blocchi B,pre-riforma senza mobilità,lega,1204,4.068842807173702,0.7669404977490364
+1994,False,base,blocchi B,pre-riforma senza mobilità,fi,1204,4.1858991281787885,0.32708528910333945
+1994,False,base,blocchi B,pre-riforma senza mobilità,destra,1204,1.2541989009496504,0.623214184289241
+1994,False,base,blocchi B,pre-riforma senza mobilità,sinistre,1204,2.463708528765141,0.9126242328729677
+1994,False,base,blocchi B,pre-riforma senza mobilità,affluenza,1204,1.6385542979514878,0.7588026025980742
+1994,False,base,blocchi B,pre-riforma senza mobilità,saldo,1204,6.12823947479704,0.8179982909451983
+1994,False,base,blocchi B,pre-riforma senza mobilità,saldo_senza_lega,1204,5.563328917915149,0.6095392011376959
+1994,False,base,blocchi B,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,5.56332891791515,0.6095392011376957
+1994,False,base,blocchi B,pre-riforma + coalizioni anteriori,popolari,1204,2.800498277952281,0.7123761988378022
+1994,False,base,blocchi B,pre-riforma + coalizioni anteriori,lega,1204,3.9764138675946583,0.7774087183349923
+1994,False,base,blocchi B,pre-riforma + coalizioni anteriori,fi,1204,4.118322816790087,0.3486367113571327
+1994,False,base,blocchi B,pre-riforma + coalizioni anteriori,destra,1204,1.2603249948689161,0.619524398692087
+1994,False,base,blocchi B,pre-riforma + coalizioni anteriori,sinistre,1204,2.4736873870085154,0.911914996247918
+1994,False,base,blocchi B,pre-riforma + coalizioni anteriori,affluenza,1204,1.6550352535455481,0.753926163464676
+1994,False,base,blocchi B,pre-riforma + coalizioni anteriori,saldo,1204,6.168403528979571,0.8156048202238806
+1994,False,base,blocchi B,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,5.554390438651758,0.6107928828993816
+1994,False,base,blocchi B,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,5.554390438651758,0.6107928828993816
+1994,False,raccordo un ente,blocchi A,storia,popolari,1179,3.0830115673419907,0.6540246988623567
+1994,False,raccordo un ente,blocchi A,storia,lega,1179,4.508330888916993,0.7124581407467991
+1994,False,raccordo un ente,blocchi A,storia,fi,1179,4.226182960791125,0.31669904060673504
+1994,False,raccordo un ente,blocchi A,storia,destra,1179,1.2799398619957896,0.6102749549174721
+1994,False,raccordo un ente,blocchi A,storia,sinistre,1179,2.8560491838273405,0.8821120143706818
+1994,False,raccordo un ente,blocchi A,storia,affluenza,1179,1.6784369589505188,0.7423179033480377
+1994,False,raccordo un ente,blocchi A,storia,saldo,1179,7.272069743862143,0.7421284137210713
+1994,False,raccordo un ente,blocchi A,storia,saldo_senza_lega,1179,5.94179712153948,0.5536562249088364
+1994,False,raccordo un ente,blocchi A,storia,saldo_senza_lega_popolari,1179,5.941797121539479,0.5536562249088365
+1994,False,raccordo un ente,blocchi A,pre-riforma,popolari,1179,3.037967187368218,0.664060597656555
+1994,False,raccordo un ente,blocchi A,pre-riforma,lega,1179,3.95458328762898,0.7787562745835144
+1994,False,raccordo un ente,blocchi A,pre-riforma,fi,1179,4.157128105534995,0.3388465676956157
+1994,False,raccordo un ente,blocchi A,pre-riforma,destra,1179,1.2332284097699577,0.6382019445617353
+1994,False,raccordo un ente,blocchi A,pre-riforma,sinistre,1179,2.5315848564020813,0.9073760791948475
+1994,False,raccordo un ente,blocchi A,pre-riforma,affluenza,1179,1.632055121832982,0.756362674823249
+1994,False,raccordo un ente,blocchi A,pre-riforma,saldo,1179,6.199752647990662,0.8125712768731701
+1994,False,raccordo un ente,blocchi A,pre-riforma,saldo_senza_lega,1179,5.642631820821905,0.5974709099145563
+1994,False,raccordo un ente,blocchi A,pre-riforma,saldo_senza_lega_popolari,1179,5.642631820821905,0.5974709099145563
+1994,False,raccordo un ente,blocchi A,pre-riforma senza referendum,popolari,1179,3.1623218533774815,0.6359953545404207
+1994,False,raccordo un ente,blocchi A,pre-riforma senza referendum,lega,1179,3.955481564889396,0.7786557528523343
+1994,False,raccordo un ente,blocchi A,pre-riforma senza referendum,fi,1179,4.088646047769706,0.36045004586273965
+1994,False,raccordo un ente,blocchi A,pre-riforma senza referendum,destra,1179,1.2469336814123653,0.6301156994933714
+1994,False,raccordo un ente,blocchi A,pre-riforma senza referendum,sinistre,1179,2.515275395563565,0.9085656740196876
+1994,False,raccordo un ente,blocchi A,pre-riforma senza referendum,affluenza,1179,1.628801078524615,0.757333249941422
+1994,False,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo,1179,6.195353260608647,0.8128371839328578
+1994,False,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1179,5.571431382675475,0.6075652866666852
+1994,False,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1179,5.571431382675474,0.6075652866666853
+1994,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,popolari,1179,3.0438978288331344,0.6627476928620317
+1994,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,lega,1179,3.9590599480147888,0.7782550872051122
+1994,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,fi,1179,4.1626575542564055,0.33708658088246823
+1994,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,destra,1179,1.2379457689406377,0.6354287426711117
+1994,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1179,2.5355700130940675,0.907084237215123
+1994,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1179,1.690260271380524,0.7386747678611378
+1994,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo,1179,6.2101826438359415,0.811940114539273
+1994,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1179,5.648052302188323,0.5966971754227284
+1994,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1179,5.648052302188323,0.5966971754227283
+1994,False,ponderato validi,blocchi A,storia,popolari,1204,1.8144722697853983,0.8007572493017455
+1994,False,ponderato validi,blocchi A,storia,lega,1204,2.967533872676031,0.8188595508182854
+1994,False,ponderato validi,blocchi A,storia,fi,1204,2.7223939179014804,0.4282317201176189
+1994,False,ponderato validi,blocchi A,storia,destra,1204,0.7897217652692755,0.7998007997338776
+1994,False,ponderato validi,blocchi A,storia,sinistre,1204,1.8363231256438628,0.9294021320786324
+1994,False,ponderato validi,blocchi A,storia,affluenza,1204,0.9778857184487798,0.8219264399870498
+1994,False,ponderato validi,blocchi A,storia,saldo,1204,4.87444506895394,0.8257745855986927
+1994,False,ponderato validi,blocchi A,storia,saldo_senza_lega,1204,3.855643106253207,0.6566274228468016
+1994,False,ponderato validi,blocchi A,storia,saldo_senza_lega_popolari,1204,3.8556431062532064,0.6566274228468016
+1994,False,ponderato validi,blocchi A,pre-riforma,popolari,1204,1.7549829533733177,0.8136078306448417
+1994,False,ponderato validi,blocchi A,pre-riforma,lega,1204,2.9240521711850262,0.8241289709405009
+1994,False,ponderato validi,blocchi A,pre-riforma,fi,1204,3.0021774409816695,0.3046702022882848
+1994,False,ponderato validi,blocchi A,pre-riforma,destra,1204,0.7623983469436606,0.8134144465952053
+1994,False,ponderato validi,blocchi A,pre-riforma,sinistre,1204,1.7719315231603139,0.9342664258043947
+1994,False,ponderato validi,blocchi A,pre-riforma,affluenza,1204,0.9432495816373924,0.8343175619762201
+1994,False,ponderato validi,blocchi A,pre-riforma,saldo,1204,4.1651771336479575,0.8727879954884241
+1994,False,ponderato validi,blocchi A,pre-riforma,saldo_senza_lega,1204,3.7288848702447743,0.6788337481925475
+1994,False,ponderato validi,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,3.7288848702447743,0.6788337481925475
+1994,False,ponderato validi,blocchi A,pre-riforma senza referendum,popolari,1204,1.8474715156158261,0.7934442160879284
+1994,False,ponderato validi,blocchi A,pre-riforma senza referendum,lega,1204,2.8856299544075306,0.8287205160918673
+1994,False,ponderato validi,blocchi A,pre-riforma senza referendum,fi,1204,3.027760287223509,0.2927693020574803
+1994,False,ponderato validi,blocchi A,pre-riforma senza referendum,destra,1204,0.7569145545357358,0.8160889450709282
+1994,False,ponderato validi,blocchi A,pre-riforma senza referendum,sinistre,1204,1.7544350156861601,0.9355581571454042
+1994,False,ponderato validi,blocchi A,pre-riforma senza referendum,affluenza,1204,0.9427488023729936,0.8344934397210368
+1994,False,ponderato validi,blocchi A,pre-riforma senza referendum,saldo,1204,4.135029710265278,0.8746228441961121
+1994,False,ponderato validi,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,3.729244241594849,0.6787718404022935
+1994,False,ponderato validi,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,3.7292442415948495,0.6787718404022935
+1994,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,1.7676915045124262,0.8108985723640099
+1994,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,3.110173472136251,0.8010273902835836
+1994,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,3.0695539592319454,0.27311003894459207
+1994,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,0.7464313668664703,0.8211479651984572
+1994,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,1.7657747475377825,0.9347224296195713
+1994,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,1.148991661962434,0.7541574860565903
+1994,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,4.192906827044682,0.8710885276814772
+1994,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,3.7695788795174865,0.6717856048190909
+1994,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,3.7695788795174874,0.6717856048190907
+1994,False,OLS,blocchi A,storia,popolari,1204,3.095413649999397,0.6486082277496062
+1994,False,OLS,blocchi A,storia,lega,1204,4.544492445239019,0.7092660409738472
+1994,False,OLS,blocchi A,storia,fi,1204,4.234649736185344,0.31131996357618996
+1994,False,OLS,blocchi A,storia,destra,1204,1.2782902337143536,0.6086001497100475
+1994,False,OLS,blocchi A,storia,sinistre,1204,2.854568454363226,0.8827012802404802
+1994,False,OLS,blocchi A,storia,affluenza,1204,1.6838596640409411,0.7452801854380886
+1994,False,OLS,blocchi A,storia,saldo,1204,7.27606348000629,0.7434352609020984
+1994,False,OLS,blocchi A,storia,saldo_senza_lega,1204,5.951262622558052,0.553186593850366
+1994,False,OLS,blocchi A,storia,saldo_senza_lega_popolari,1204,5.951262622558052,0.553186593850366
+1994,False,OLS,blocchi A,pre-riforma,popolari,1204,3.05034867406829,0.6587653131912475
+1994,False,OLS,blocchi A,pre-riforma,lega,1204,4.015832103548853,0.7729737449604266
+1994,False,OLS,blocchi A,pre-riforma,fi,1204,4.180834564404858,0.32871263733319267
+1994,False,OLS,blocchi A,pre-riforma,destra,1204,1.2347484355055143,0.6348101632648486
+1994,False,OLS,blocchi A,pre-riforma,sinistre,1204,2.534676438999441,0.9075179594443531
+1994,False,OLS,blocchi A,pre-riforma,affluenza,1204,1.650105759569284,0.7553898338167043
+1994,False,OLS,blocchi A,pre-riforma,saldo,1204,6.205584219567312,0.8133751987222703
+1994,False,OLS,blocchi A,pre-riforma,saldo_senza_lega,1204,5.65251795613817,0.5969194289225048
+1994,False,OLS,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,5.652517956138171,0.5969194289225047
+1994,False,OLS,blocchi A,pre-riforma senza referendum,popolari,1204,3.170544434433821,0.6313435049293624
+1994,False,OLS,blocchi A,pre-riforma senza referendum,lega,1204,4.007294910689776,0.7739379818679886
+1994,False,OLS,blocchi A,pre-riforma senza referendum,fi,1204,4.109302778678243,0.35148684614360803
+1994,False,OLS,blocchi A,pre-riforma senza referendum,destra,1204,1.2491236085585684,0.6262574479856357
+1994,False,OLS,blocchi A,pre-riforma senza referendum,sinistre,1204,2.516887258278645,0.9088115419350957
+1994,False,OLS,blocchi A,pre-riforma senza referendum,affluenza,1204,1.644596312083355,0.7570205378268835
+1994,False,OLS,blocchi A,pre-riforma senza referendum,saldo,1204,6.193413815865985,0.8141064987429593
+1994,False,OLS,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,5.579280825753863,0.6072968298910038
+1994,False,OLS,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,5.579280825753862,0.6072968298910039
+1994,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,3.0558759295392144,0.6575275529892033
+1994,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,4.0204657876985985,0.772449532373267
+1994,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,4.186027851511615,0.3270439019826783
+1994,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.2407343528001262,0.6312607845824895
+1994,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,2.53878991970393,0.9072175409969595
+1994,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,1.7068217387139324,0.7382858082081895
+1994,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,6.215569499639275,0.8127741271377238
+1994,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,5.658856063689288,0.5960149823208208
+1994,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,5.658856063689289,0.5960149823208207
+1996,False,base,provincia,storia,popolari,1204,3.409252301669284,-0.2037531335024303
+1996,False,base,provincia,storia,lega,1204,7.018344388616187,0.6827908138053769
+1996,False,base,provincia,storia,fi,1204,4.399804461408777,0.32590430805118664
+1996,False,base,provincia,storia,destra,1204,2.238261525799503,0.5087365117149648
+1996,False,base,provincia,storia,sinistre,1204,4.674293853234628,0.7184971982106825
+1996,False,base,provincia,storia,affluenza,1204,2.2023901473421033,0.6817216690979117
+1996,False,base,provincia,storia,saldo,1204,9.470559184528863,0.7016062379505645
+1996,False,base,provincia,storia,saldo_senza_lega,1204,7.848279822933566,0.39010139540669186
+1996,False,base,provincia,storia,saldo_senza_lega_popolari,1204,7.350843811736821,0.37272246812793186
+1996,False,base,provincia,storia + referendum,popolari,1204,3.296953665116161,-0.12575745920544956
+1996,False,base,provincia,storia + referendum,lega,1204,6.864558016229166,0.6965399219748238
+1996,False,base,provincia,storia + referendum,fi,1204,4.414226658305551,0.32147780467229936
+1996,False,base,provincia,storia + referendum,destra,1204,2.170848477706485,0.5378831000533018
+1996,False,base,provincia,storia + referendum,sinistre,1204,4.581236504559901,0.7295941240520392
+1996,False,base,provincia,storia + referendum,affluenza,1204,2.2108617379985573,0.6792684166608233
+1996,False,base,provincia,storia + referendum,saldo,1204,9.212348167889605,0.7176555980997411
+1996,False,base,provincia,storia + referendum,saldo_senza_lega,1204,7.8236019797150425,0.3939308509317945
+1996,False,base,provincia,storia + referendum,saldo_senza_lega_popolari,1204,7.436634450364946,0.3579952960336945
+1996,False,base,provincia,storia + referendum + società,popolari,1204,3.39475360000155,-0.19353637939148838
+1996,False,base,provincia,storia + referendum + società,lega,1204,6.125647977992503,0.7583535180742345
+1996,False,base,provincia,storia + referendum + società,fi,1204,4.768269468291832,0.20827131264195542
+1996,False,base,provincia,storia + referendum + società,destra,1204,2.0768443910366985,0.5770385906831581
+1996,False,base,provincia,storia + referendum + società,sinistre,1204,4.042903447417099,0.7894101483555142
+1996,False,base,provincia,storia + referendum + società,affluenza,1204,2.3243126071256124,0.6455070222612442
+1996,False,base,provincia,storia + referendum + società,saldo,1204,8.112398843650082,0.7810539654081914
+1996,False,base,provincia,storia + referendum + società,saldo_senza_lega,1204,8.119112998969712,0.34728160332937996
+1996,False,base,provincia,storia + referendum + società,saldo_senza_lega_popolari,1204,7.839568218724097,0.28654000065163643
+1996,False,base,provincia,storia + referendum + società + produzione,popolari,1204,3.33106031714644,-0.14916962830293046
+1996,False,base,provincia,storia + referendum + società + produzione,lega,1204,6.24625508559886,0.7487443494096824
+1996,False,base,provincia,storia + referendum + società + produzione,fi,1204,4.854685846614845,0.17931392829572002
+1996,False,base,provincia,storia + referendum + società + produzione,destra,1204,2.1431145187124754,0.5496153447731686
+1996,False,base,provincia,storia + referendum + società + produzione,sinistre,1204,4.060536308005348,0.7875691945928046
+1996,False,base,provincia,storia + referendum + società + produzione,affluenza,1204,2.3539120501185335,0.6364208038298187
+1996,False,base,provincia,storia + referendum + società + produzione,saldo,1204,8.116328122446571,0.7808418189461956
+1996,False,base,provincia,storia + referendum + società + produzione,saldo_senza_lega,1204,8.193135747048615,0.33532555336591496
+1996,False,base,provincia,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,7.969427114524674,0.2627079551818544
+1996,False,base,provincia,pre-riforma,popolari,1204,3.2944659198740447,-0.12405919987911429
+1996,False,base,provincia,pre-riforma,lega,1204,6.248426934752097,0.7485695937412873
+1996,False,base,provincia,pre-riforma,fi,1204,4.842620060158886,0.18338830829038477
+1996,False,base,provincia,pre-riforma,destra,1204,2.1667274161176975,0.5396359672766187
+1996,False,base,provincia,pre-riforma,sinistre,1204,4.0635160769681455,0.7872573013206279
+1996,False,base,provincia,pre-riforma,affluenza,1204,2.3432694371358314,0.6397010328823264
+1996,False,base,provincia,pre-riforma,saldo,1204,8.124771611025375,0.7803855973406704
+1996,False,base,provincia,pre-riforma,saldo_senza_lega,1204,8.20919534429689,0.33271730523122145
+1996,False,base,provincia,pre-riforma,saldo_senza_lega_popolari,1204,7.987584267527662,0.25934450770742457
+1996,False,base,provincia,pre-riforma senza referendum,popolari,1204,3.326700822087567,-0.14616366589159058
+1996,False,base,provincia,pre-riforma senza referendum,lega,1204,6.1869833762409785,0.7534901350824292
+1996,False,base,provincia,pre-riforma senza referendum,fi,1204,4.7893461694632,0.20125664660432396
+1996,False,base,provincia,pre-riforma senza referendum,destra,1204,2.1844065842736624,0.5320927413828783
+1996,False,base,provincia,pre-riforma senza referendum,sinistre,1204,4.146118716825436,0.7785201780281094
+1996,False,base,provincia,pre-riforma senza referendum,affluenza,1204,2.339960522052109,0.640717865961931
+1996,False,base,provincia,pre-riforma senza referendum,saldo,1204,8.257940708042838,0.7731274169948943
+1996,False,base,provincia,pre-riforma senza referendum,saldo_senza_lega,1204,8.239292487481771,0.32781545617270413
+1996,False,base,provincia,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,7.916197609244157,0.27252412516664315
+1996,False,base,provincia,pre-riforma senza produzione,popolari,1204,3.3170586410428853,-0.1395291639115761
+1996,False,base,provincia,pre-riforma senza produzione,lega,1204,6.130224460385308,0.7579923141721169
+1996,False,base,provincia,pre-riforma senza produzione,fi,1204,4.76259985539371,0.2101529707791997
+1996,False,base,provincia,pre-riforma senza produzione,destra,1204,2.1061209940364023,0.5650298412589783
+1996,False,base,provincia,pre-riforma senza produzione,sinistre,1204,4.065248802319423,0.7870758312572613
+1996,False,base,provincia,pre-riforma senza produzione,affluenza,1204,2.302279838557645,0.6521958325412535
+1996,False,base,provincia,pre-riforma senza produzione,saldo,1204,8.179636350620747,0.7774095704521036
+1996,False,base,provincia,pre-riforma senza produzione,saldo_senza_lega,1204,8.179457441696599,0.33754302691112414
+1996,False,base,provincia,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,7.897705999810728,0.27591880750716613
+1996,False,base,provincia,pre-riforma senza società,popolari,1204,3.1703179262120758,-0.040937797873573656
+1996,False,base,provincia,pre-riforma senza società,lega,1204,6.901408041838917,0.693273134408981
+1996,False,base,provincia,pre-riforma senza società,fi,1204,4.443424362842298,0.312472009289978
+1996,False,base,provincia,pre-riforma senza società,destra,1204,2.207676309572412,0.522070736426729
+1996,False,base,provincia,pre-riforma senza società,sinistre,1204,4.58571943289804,0.7290646585849627
+1996,False,base,provincia,pre-riforma senza società,affluenza,1204,2.2518962214990936,0.667252113810711
+1996,False,base,provincia,pre-riforma senza società,saldo,1204,9.038358891553234,0.7282198967741977
+1996,False,base,provincia,pre-riforma senza società,saldo_senza_lega,1204,7.861198289910369,0.38809192590762354
+1996,False,base,provincia,pre-riforma senza società,saldo_senza_lega_popolari,1204,7.592058726371848,0.33087930928990417
+1996,False,base,provincia,pre-riforma senza mobilità,popolari,1204,3.331060317146439,-0.14916962830292935
+1996,False,base,provincia,pre-riforma senza mobilità,lega,1204,6.246255085598858,0.7487443494096826
+1996,False,base,provincia,pre-riforma senza mobilità,fi,1204,4.854685846614846,0.17931392829571968
+1996,False,base,provincia,pre-riforma senza mobilità,destra,1204,2.1431145187124763,0.5496153447731683
+1996,False,base,provincia,pre-riforma senza mobilità,sinistre,1204,4.060536308005347,0.7875691945928047
+1996,False,base,provincia,pre-riforma senza mobilità,affluenza,1204,2.3539120501185335,0.6364208038298187
+1996,False,base,provincia,pre-riforma senza mobilità,saldo,1204,8.116328122446568,0.7808418189461959
+1996,False,base,provincia,pre-riforma senza mobilità,saldo_senza_lega,1204,8.193135747048615,0.33532555336591496
+1996,False,base,provincia,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,7.969427114524676,0.26270795518185397
+1996,False,base,provincia,pre-riforma + coalizioni anteriori,popolari,1204,3.306538204796766,-0.13231232875542043
+1996,False,base,provincia,pre-riforma + coalizioni anteriori,lega,1204,6.277088267265271,0.7462576972733641
+1996,False,base,provincia,pre-riforma + coalizioni anteriori,fi,1204,4.828171776222907,0.18825387132235893
+1996,False,base,provincia,pre-riforma + coalizioni anteriori,destra,1204,2.1760060919095188,0.5356846490436953
+1996,False,base,provincia,pre-riforma + coalizioni anteriori,sinistre,1204,4.04637534153402,0.7890482996906703
+1996,False,base,provincia,pre-riforma + coalizioni anteriori,affluenza,1204,2.3464140161535973,0.6387333688415856
+1996,False,base,provincia,pre-riforma + coalizioni anteriori,saldo,1204,8.090224528895993,0.7822492574826079
+1996,False,base,provincia,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,8.143036797484603,0.34342933282853894
+1996,False,base,provincia,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,7.9141728038063635,0.2728962252071646
+1996,False,base,blocchi A,storia,popolari,1204,2.9485882785013424,0.09957526771414216
+1996,False,base,blocchi A,storia,lega,1204,6.553127401541051,0.7234500221150616
+1996,False,base,blocchi A,storia,fi,1204,4.288122151160092,0.35969175159339584
+1996,False,base,blocchi A,storia,destra,1204,2.0763295221871965,0.5772482767449421
+1996,False,base,blocchi A,storia,sinistre,1204,4.6114757261828085,0.7260126239121487
+1996,False,base,blocchi A,storia,affluenza,1204,2.0568382930407947,0.7224003851927543
+1996,False,base,blocchi A,storia,saldo,1204,9.383085799331738,0.7070929194968125
+1996,False,base,blocchi A,storia,saldo_senza_lega,1204,7.874231029759983,0.3860613323474834
+1996,False,base,blocchi A,storia,saldo_senza_lega_popolari,1204,6.865572491489364,0.4528091129321846
+1996,False,base,blocchi A,storia + referendum,popolari,1204,2.8670148193115597,0.14870708005926858
+1996,False,base,blocchi A,storia + referendum,lega,1204,6.355168279288558,0.7399058914352721
+1996,False,base,blocchi A,storia + referendum,fi,1204,4.318595965793069,0.35055863081270466
+1996,False,base,blocchi A,storia + referendum,destra,1204,2.0393190006916386,0.5921850336172657
+1996,False,base,blocchi A,storia + referendum,sinistre,1204,4.5348727289300275,0.7350396397618648
+1996,False,base,blocchi A,storia + referendum,affluenza,1204,2.071605646391213,0.7183999464996778
+1996,False,base,blocchi A,storia + referendum,saldo,1204,9.184687299589346,0.7193485793546213
+1996,False,base,blocchi A,storia + referendum,saldo_senza_lega,1204,7.964133356528896,0.3719622793193733
+1996,False,base,blocchi A,storia + referendum,saldo_senza_lega_popolari,1204,7.027854645021942,0.42663539053505883
+1996,False,base,blocchi A,storia + referendum + società,popolari,1204,2.8896877963726606,0.13518942097142328
+1996,False,base,blocchi A,storia + referendum + società,lega,1204,5.322446248833546,0.8175688592130426
+1996,False,base,blocchi A,storia + referendum + società,fi,1204,4.3248511446558195,0.3486759291264966
+1996,False,base,blocchi A,storia + referendum + società,destra,1204,1.8576161457287925,0.66161992459376
+1996,False,base,blocchi A,storia + referendum + società,sinistre,1204,3.953419566661465,0.7986291913213446
+1996,False,base,blocchi A,storia + referendum + società,affluenza,1204,2.0814310118375055,0.7157224245608597
+1996,False,base,blocchi A,storia + referendum + società,saldo,1204,7.863268424308231,0.7942950713619449
+1996,False,base,blocchi A,storia + referendum + società,saldo_senza_lega,1204,7.799525644819277,0.39765534286382564
+1996,False,base,blocchi A,storia + referendum + società,saldo_senza_lega_popolari,1204,7.007541188441221,0.42994513022008096
+1996,False,base,blocchi A,storia + referendum + società + produzione,popolari,1204,2.8140777662282215,0.17985368928987489
+1996,False,base,blocchi A,storia + referendum + società + produzione,lega,1204,5.376590072563346,0.8138383339060353
+1996,False,base,blocchi A,storia + referendum + società + produzione,fi,1204,4.3746495861455434,0.3335902495072808
+1996,False,base,blocchi A,storia + referendum + società + produzione,destra,1204,1.8744092781951942,0.6554742560161302
+1996,False,base,blocchi A,storia + referendum + società + produzione,sinistre,1204,3.941579272276273,0.799833576133484
+1996,False,base,blocchi A,storia + referendum + società + produzione,affluenza,1204,2.114310530266024,0.7066702538269589
+1996,False,base,blocchi A,storia + referendum + società + produzione,saldo,1204,7.819203403306241,0.7965941138237534
+1996,False,base,blocchi A,storia + referendum + società + produzione,saldo_senza_lega,1204,7.752633501944746,0.40487637791456776
+1996,False,base,blocchi A,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,7.026201555161388,0.42690509211451055
+1996,False,base,blocchi A,pre-riforma,popolari,1204,2.8091211304653436,0.18274030916186712
+1996,False,base,blocchi A,pre-riforma,lega,1204,5.313887840834828,0.8181550801996917
+1996,False,base,blocchi A,pre-riforma,fi,1204,4.230335492043724,0.3768330357829004
+1996,False,base,blocchi A,pre-riforma,destra,1204,1.8807137166530985,0.6531527842580711
+1996,False,base,blocchi A,pre-riforma,sinistre,1204,3.9385679742047324,0.800139306641577
+1996,False,base,blocchi A,pre-riforma,affluenza,1204,2.123533692440737,0.704105513535369
+1996,False,base,blocchi A,pre-riforma,saldo,1204,7.813252912666959,0.7969035837811131
+1996,False,base,blocchi A,pre-riforma,saldo_senza_lega,1204,7.660676976100567,0.41891056182757846
+1996,False,base,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,6.971071108721896,0.43586328220542103
+1996,False,base,blocchi A,pre-riforma senza referendum,popolari,1204,2.893337743813819,0.13300336706590377
+1996,False,base,blocchi A,pre-riforma senza referendum,lega,1204,5.322497089252165,0.8175653740036369
+1996,False,base,blocchi A,pre-riforma senza referendum,fi,1204,4.167791407203548,0.39512344722612114
+1996,False,base,blocchi A,pre-riforma senza referendum,destra,1204,1.8783474894021825,0.6540250095531015
+1996,False,base,blocchi A,pre-riforma senza referendum,sinistre,1204,4.015094924589647,0.7922972082559587
+1996,False,base,blocchi A,pre-riforma senza referendum,affluenza,1204,2.1275641139775905,0.7029812448125916
+1996,False,base,blocchi A,pre-riforma senza referendum,saldo,1204,7.951430204365065,0.7896565478150246
+1996,False,base,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,7.59393615156266,0.4289915115198667
+1996,False,base,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,6.839019411304439,0.4570335257955186
+1996,False,base,blocchi A,pre-riforma senza produzione,popolari,1204,2.8597780532804093,0.15299923265319526
+1996,False,base,blocchi A,pre-riforma senza produzione,lega,1204,5.263179560586342,0.8216090660906655
+1996,False,base,blocchi A,pre-riforma senza produzione,fi,1204,4.167706991592425,0.3951479496552329
+1996,False,base,blocchi A,pre-riforma senza produzione,destra,1204,1.8631666629100918,0.6595947587229185
+1996,False,base,blocchi A,pre-riforma senza produzione,sinistre,1204,3.9580428203294433,0.7981579371689764
+1996,False,base,blocchi A,pre-riforma senza produzione,affluenza,1204,2.0909308980163592,0.7131215528272514
+1996,False,base,blocchi A,pre-riforma senza produzione,saldo,1204,7.8736531113521835,0.7937513809334239
+1996,False,base,blocchi A,pre-riforma senza produzione,saldo_senza_lega,1204,7.695126490533107,0.41367257584700723
+1996,False,base,blocchi A,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,6.950582679905261,0.43917447772948015
+1996,False,base,blocchi A,pre-riforma senza società,popolari,1204,2.782947179748131,0.19789897202651996
+1996,False,base,blocchi A,pre-riforma senza società,lega,1204,5.980009523019875,0.7697073079101344
+1996,False,base,blocchi A,pre-riforma senza società,fi,1204,4.092479441428511,0.41678617147538677
+1996,False,base,blocchi A,pre-riforma senza società,destra,1204,1.9699636687744146,0.6194521592907429
+1996,False,base,blocchi A,pre-riforma senza società,sinistre,1204,4.396561503025053,0.7509554713331658
+1996,False,base,blocchi A,pre-riforma senza società,affluenza,1204,2.1273035063790706,0.7030540046446123
+1996,False,base,blocchi A,pre-riforma senza società,saldo,1204,8.745997967057304,0.7455179004795418
+1996,False,base,blocchi A,pre-riforma senza società,saldo_senza_lega,1204,7.603842403061198,0.4275007844306127
+1996,False,base,blocchi A,pre-riforma senza società,saldo_senza_lega_popolari,1204,6.886808515552665,0.44941882607143246
+1996,False,base,blocchi A,pre-riforma senza mobilità,popolari,1204,2.8140777662282215,0.179853689289875
+1996,False,base,blocchi A,pre-riforma senza mobilità,lega,1204,5.376590072563345,0.8138383339060354
+1996,False,base,blocchi A,pre-riforma senza mobilità,fi,1204,4.374649586145544,0.33359024950728056
+1996,False,base,blocchi A,pre-riforma senza mobilità,destra,1204,1.874409278195194,0.6554742560161304
+1996,False,base,blocchi A,pre-riforma senza mobilità,sinistre,1204,3.9415792722762713,0.7998335761334842
+1996,False,base,blocchi A,pre-riforma senza mobilità,affluenza,1204,2.1143105302660237,0.7066702538269591
+1996,False,base,blocchi A,pre-riforma senza mobilità,saldo,1204,7.8192034033062425,0.7965941138237534
+1996,False,base,blocchi A,pre-riforma senza mobilità,saldo_senza_lega,1204,7.752633501944746,0.40487637791456776
+1996,False,base,blocchi A,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,7.026201555161388,0.42690509211451055
+1996,False,base,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,2.822610257801784,0.17487266095357323
+1996,False,base,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,5.3296946624826465,0.8170716304103727
+1996,False,base,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,4.221050195474594,0.3795656511182909
+1996,False,base,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.8834090098263798,0.6521579227804271
+1996,False,base,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,3.9410039997504156,0.7998920003503883
+1996,False,base,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,2.122566810466267,0.7043749040463749
+1996,False,base,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,7.820514346177943,0.7965259033332648
+1996,False,base,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,7.628620884192868,0.42376352278968676
+1996,False,base,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,6.931648309392506,0.44222585199744313
+1996,False,base,blocchi B,storia,popolari,1204,2.8422304458325747,0.16336174155376193
+1996,False,base,blocchi B,storia,lega,1204,6.532937009572788,0.7251515152819565
+1996,False,base,blocchi B,storia,fi,1204,4.062602400863888,0.4252705629857423
+1996,False,base,blocchi B,storia,destra,1204,2.132147111821798,0.5542132443524397
+1996,False,base,blocchi B,storia,sinistre,1204,4.665852935593691,0.719512965127261
+1996,False,base,blocchi B,storia,affluenza,1204,2.0458578922071347,0.7253563966466587
+1996,False,base,blocchi B,storia,saldo,1204,9.513460714093506,0.6988966737120575
+1996,False,base,blocchi B,storia,saldo_senza_lega,1204,7.529733834781376,0.43860578726557464
+1996,False,base,blocchi B,storia,saldo_senza_lega_popolari,1204,6.529994673133634,0.5049933927656743
+1996,False,base,blocchi B,storia + referendum,popolari,1204,2.7783660559255545,0.20053754149806868
+1996,False,base,blocchi B,storia + referendum,lega,1204,6.429200300779813,0.7338108691651805
+1996,False,base,blocchi B,storia + referendum,fi,1204,4.08586614957775,0.4186695514465171
+1996,False,base,blocchi B,storia + referendum,destra,1204,2.0662016287860108,0.5813624041164042
+1996,False,base,blocchi B,storia + referendum,sinistre,1204,4.576120519458035,0.7301977252834555
+1996,False,base,blocchi B,storia + referendum,affluenza,1204,2.05803771629112,0.7220765323023509
+1996,False,base,blocchi B,storia + referendum,saldo,1204,9.302815756179013,0.712082982718228
+1996,False,base,blocchi B,storia + referendum,saldo_senza_lega,1204,7.577047894763752,0.4315284343543485
+1996,False,base,blocchi B,storia + referendum,saldo_senza_lega_popolari,1204,6.6450629327343025,0.487394173218062
+1996,False,base,blocchi B,storia + referendum + società,popolari,1204,2.691802165579604,0.2495782340115955
+1996,False,base,blocchi B,storia + referendum + società,lega,1204,5.358285271518306,0.8151037647738035
+1996,False,base,blocchi B,storia + referendum + società,fi,1204,4.068903823031765,0.4234862773661908
+1996,False,base,blocchi B,storia + referendum + società,destra,1204,1.9144670521391918,0.6405912701259677
+1996,False,base,blocchi B,storia + referendum + società,sinistre,1204,3.8931078655829974,0.8047263819662287
+1996,False,base,blocchi B,storia + referendum + società,affluenza,1204,2.0704251327791225,0.7187207971188896
+1996,False,base,blocchi B,storia + referendum + società,saldo,1204,7.774407765337934,0.7989180324767582
+1996,False,base,blocchi B,storia + referendum + società,saldo_senza_lega,1204,7.362333639671685,0.46329002024773625
+1996,False,base,blocchi B,storia + referendum + società,saldo_senza_lega_popolari,1204,6.519146417696751,0.506636731800773
+1996,False,base,blocchi B,storia + referendum + società + produzione,popolari,1204,2.6635901553994406,0.2652257163241124
+1996,False,base,blocchi B,storia + referendum + società + produzione,lega,1204,5.441852923513881,0.8092915197006297
+1996,False,base,blocchi B,storia + referendum + società + produzione,fi,1204,4.132738068957477,0.4052553258821966
+1996,False,base,blocchi B,storia + referendum + società + produzione,destra,1204,1.9258306529258837,0.6363119607081411
+1996,False,base,blocchi B,storia + referendum + società + produzione,sinistre,1204,3.9218493931330882,0.8018324577583861
+1996,False,base,blocchi B,storia + referendum + società + produzione,affluenza,1204,2.094750538486765,0.7120724761813575
+1996,False,base,blocchi B,storia + referendum + società + produzione,saldo,1204,7.829609934548063,0.7960523301701504
+1996,False,base,blocchi B,storia + referendum + società + produzione,saldo_senza_lega,1204,7.353913309651671,0.4645169928407201
+1996,False,base,blocchi B,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,6.52435198316324,0.5058485119941226
+1996,False,base,blocchi B,pre-riforma,popolari,1204,2.6692987000366215,0.2620728389515431
+1996,False,base,blocchi B,pre-riforma,lega,1204,5.300106181736909,0.8190970928765465
+1996,False,base,blocchi B,pre-riforma,fi,1204,4.002641236190424,0.4421105732253173
+1996,False,base,blocchi B,pre-riforma,destra,1204,1.9445114733572464,0.6292220930036396
+1996,False,base,blocchi B,pre-riforma,sinistre,1204,3.912633216089108,0.8027627337849541
+1996,False,base,blocchi B,pre-riforma,affluenza,1204,2.098652544309775,0.710998800579986
+1996,False,base,blocchi B,pre-riforma,saldo,1204,7.813201454985311,0.7969062589373975
+1996,False,base,blocchi B,pre-riforma,saldo_senza_lega,1204,7.337527488324617,0.4669006362508451
+1996,False,base,blocchi B,pre-riforma,saldo_senza_lega_popolari,1204,6.49719953859685,0.5099529812899184
+1996,False,base,blocchi B,pre-riforma senza referendum,popolari,1204,2.7073802662541464,0.2408673615716771
+1996,False,base,blocchi B,pre-riforma senza referendum,lega,1204,5.234281554865655,0.823562634180599
+1996,False,base,blocchi B,pre-riforma senza referendum,fi,1204,3.9540439693043345,0.4555753395711658
+1996,False,base,blocchi B,pre-riforma senza referendum,destra,1204,1.954076014457698,0.6255656041746058
+1996,False,base,blocchi B,pre-riforma senza referendum,sinistre,1204,3.950574052024858,0.7989189644462018
+1996,False,base,blocchi B,pre-riforma senza referendum,affluenza,1204,2.1022176261923704,0.7100160861578801
+1996,False,base,blocchi B,pre-riforma senza referendum,saldo,1204,7.876872004100708,0.7935827100812738
+1996,False,base,blocchi B,pre-riforma senza referendum,saldo_senza_lega,1204,7.294136823009482,0.47318698860313657
+1996,False,base,blocchi B,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,6.420650533186396,0.5214322741003048
+1996,False,base,blocchi B,pre-riforma senza produzione,popolari,1204,2.6809848894437005,0.2555974051326364
+1996,False,base,blocchi B,pre-riforma senza produzione,lega,1204,5.209861721158125,0.8252050833150874
+1996,False,base,blocchi B,pre-riforma senza produzione,fi,1204,3.929566623105003,0.46229495308565016
+1996,False,base,blocchi B,pre-riforma senza produzione,destra,1204,1.9319517082307143,0.6339963963557737
+1996,False,base,blocchi B,pre-riforma senza produzione,sinistre,1204,3.9034750721768,0.8036849839271298
+1996,False,base,blocchi B,pre-riforma senza produzione,affluenza,1204,2.0742124567161833,0.7176907962879222
+1996,False,base,blocchi B,pre-riforma senza produzione,saldo,1204,7.807205338368031,0.7972178614174203
+1996,False,base,blocchi B,pre-riforma senza produzione,saldo_senza_lega,1204,7.354122720859056,0.4644864954075999
+1996,False,base,blocchi B,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,6.50167583054244,0.5092775059083404
+1996,False,base,blocchi B,pre-riforma senza società,popolari,1204,2.714516083312515,0.23686041027009241
+1996,False,base,blocchi B,pre-riforma senza società,lega,1204,5.8677691328027395,0.7782710288209975
+1996,False,base,blocchi B,pre-riforma senza società,fi,1204,3.9526209105558356,0.4559671454621206
+1996,False,base,blocchi B,pre-riforma senza società,destra,1204,2.026538764724236,0.5972804993213772
+1996,False,base,blocchi B,pre-riforma senza società,sinistre,1204,4.3874125593125655,0.7519908821548502
+1996,False,base,blocchi B,pre-riforma senza società,affluenza,1204,2.0979309866972518,0.7111974948969878
+1996,False,base,blocchi B,pre-riforma senza società,saldo,1204,8.760291840230021,0.7446854037557542
+1996,False,base,blocchi B,pre-riforma senza società,saldo_senza_lega,1204,7.482224531043799,0.44566773824762995
+1996,False,base,blocchi B,pre-riforma senza società,saldo_senza_lega_popolari,1204,6.607459570688265,0.49317926919302457
+1996,False,base,blocchi B,pre-riforma senza mobilità,popolari,1204,2.6635901553994406,0.2652257163241123
+1996,False,base,blocchi B,pre-riforma senza mobilità,lega,1204,5.4418529235138795,0.8092915197006298
+1996,False,base,blocchi B,pre-riforma senza mobilità,fi,1204,4.132738068957478,0.4052553258821965
+1996,False,base,blocchi B,pre-riforma senza mobilità,destra,1204,1.9258306529258828,0.6363119607081416
+1996,False,base,blocchi B,pre-riforma senza mobilità,sinistre,1204,3.9218493931330856,0.8018324577583864
+1996,False,base,blocchi B,pre-riforma senza mobilità,affluenza,1204,2.0947505384867653,0.7120724761813575
+1996,False,base,blocchi B,pre-riforma senza mobilità,saldo,1204,7.829609934548059,0.7960523301701506
+1996,False,base,blocchi B,pre-riforma senza mobilità,saldo_senza_lega,1204,7.35391330965167,0.46451699284072034
+1996,False,base,blocchi B,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,6.524351983163239,0.5058485119941227
+1996,False,base,blocchi B,pre-riforma + coalizioni anteriori,popolari,1204,2.680520580023055,0.2558552232273794
+1996,False,base,blocchi B,pre-riforma + coalizioni anteriori,lega,1204,5.32736520441783,0.8172315010481733
+1996,False,base,blocchi B,pre-riforma + coalizioni anteriori,fi,1204,3.9932979934364554,0.44471206176839684
+1996,False,base,blocchi B,pre-riforma + coalizioni anteriori,destra,1204,1.9552265690010984,0.6251245424951466
+1996,False,base,blocchi B,pre-riforma + coalizioni anteriori,sinistre,1204,3.908377251378484,0.8031915898779695
+1996,False,base,blocchi B,pre-riforma + coalizioni anteriori,affluenza,1204,2.100226166334655,0.7105652374767975
+1996,False,base,blocchi B,pre-riforma + coalizioni anteriori,saldo,1204,7.8037190701239005,0.7973989236686224
+1996,False,base,blocchi B,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,7.291670328539113,0.4735432094198665
+1996,False,base,blocchi B,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,6.448419056041439,0.5172838297435531
+1996,False,raccordo un ente,blocchi A,storia,popolari,1179,2.948789848818531,0.10971317583742957
+1996,False,raccordo un ente,blocchi A,storia,lega,1179,6.562399825274751,0.7228811270136863
+1996,False,raccordo un ente,blocchi A,storia,fi,1179,4.285893708834892,0.3633411380011332
+1996,False,raccordo un ente,blocchi A,storia,destra,1179,2.074020882546881,0.5802498241112578
+1996,False,raccordo un ente,blocchi A,storia,sinistre,1179,4.6145679185979,0.7241441953215355
+1996,False,raccordo un ente,blocchi A,storia,affluenza,1179,2.04118268152286,0.7202013382652834
+1996,False,raccordo un ente,blocchi A,storia,saldo,1179,9.395368138166088,0.7051929788196332
+1996,False,raccordo un ente,blocchi A,storia,saldo_senza_lega,1179,7.85162983911378,0.3871423251846222
+1996,False,raccordo un ente,blocchi A,storia,saldo_senza_lega_popolari,1179,6.833012546511325,0.4563835099979259
+1996,False,raccordo un ente,blocchi A,pre-riforma,popolari,1179,2.811071856061041,0.19092982001134595
+1996,False,raccordo un ente,blocchi A,pre-riforma,lega,1179,5.2751292060391615,0.8209365560497142
+1996,False,raccordo un ente,blocchi A,pre-riforma,fi,1179,4.225814742247322,0.3810651970980736
+1996,False,raccordo un ente,blocchi A,pre-riforma,destra,1179,1.8821357798736282,0.6543261403685031
+1996,False,raccordo un ente,blocchi A,pre-riforma,sinistre,1179,3.9504503037327443,0.7978316122575088
+1996,False,raccordo un ente,blocchi A,pre-riforma,affluenza,1179,2.104548451796871,0.702559747856668
+1996,False,raccordo un ente,blocchi A,pre-riforma,saldo,1179,7.841647814185403,0.7946357300297426
+1996,False,raccordo un ente,blocchi A,pre-riforma,saldo_senza_lega,1179,7.669065615124027,0.4153110280199914
+1996,False,raccordo un ente,blocchi A,pre-riforma,saldo_senza_lega_popolari,1179,6.952700025269479,0.43717268022709543
+1996,False,raccordo un ente,blocchi A,pre-riforma senza referendum,popolari,1179,2.895977221127312,0.14131755655127642
+1996,False,raccordo un ente,blocchi A,pre-riforma senza referendum,lega,1179,5.280543992626023,0.820568759195239
+1996,False,raccordo un ente,blocchi A,pre-riforma senza referendum,fi,1179,4.162829212124664,0.39937807276575044
+1996,False,raccordo un ente,blocchi A,pre-riforma senza referendum,destra,1179,1.8791176270916328,0.6554338819334166
+1996,False,raccordo un ente,blocchi A,pre-riforma senza referendum,sinistre,1179,4.023437352519587,0.790292226616236
+1996,False,raccordo un ente,blocchi A,pre-riforma senza referendum,affluenza,1179,2.1099795600628357,0.7010225871011727
+1996,False,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo,1179,7.973829438525532,0.7876539910936302
+1996,False,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1179,7.599166479678165,0.4259206656947927
+1996,False,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1179,6.814064464503611,0.4593942488279681
+1996,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,popolari,1179,2.822906011423037,0.18410337331382498
+1996,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,lega,1179,5.280409989508669,0.8205778658481021
+1996,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,fi,1179,4.213381977243563,0.38470177446637177
+1996,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,destra,1179,1.8804862912207836,0.6549317664474725
+1996,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1179,3.9536056761610943,0.7975085243706056
+1996,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1179,2.1048414710909276,0.7024769160263613
+1996,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo,1179,7.851741935605386,0.7941066815091176
+1996,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1179,7.633107407167946,0.4207810760973051
+1996,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1179,6.9086618176084205,0.4442799650736978
+1996,False,ponderato validi,blocchi A,storia,popolari,1204,2.023778339847498,0.23981115069610814
+1996,False,ponderato validi,blocchi A,storia,lega,1204,4.435739216881676,0.840804372349641
+1996,False,ponderato validi,blocchi A,storia,fi,1204,3.0488457679099703,0.5622811183467642
+1996,False,ponderato validi,blocchi A,storia,destra,1204,1.515824382196668,0.6506384066379474
+1996,False,ponderato validi,blocchi A,storia,sinistre,1204,3.028623737892984,0.8079873698784501
+1996,False,ponderato validi,blocchi A,storia,affluenza,1204,1.0471985941079827,0.8578305994112162
+1996,False,ponderato validi,blocchi A,storia,saldo,1204,6.24335369038621,0.8035597535237294
+1996,False,ponderato validi,blocchi A,storia,saldo_senza_lega,1204,5.3094409087838725,0.486787393879318
+1996,False,ponderato validi,blocchi A,storia,saldo_senza_lega_popolari,1204,4.869376788414663,0.5142248054909382
+1996,False,ponderato validi,blocchi A,pre-riforma,popolari,1204,1.9169953530819959,0.31791621018661786
+1996,False,ponderato validi,blocchi A,pre-riforma,lega,1204,3.314407552297597,0.9111185881929266
+1996,False,ponderato validi,blocchi A,pre-riforma,fi,1204,3.2370023826406267,0.5065872034826495
+1996,False,ponderato validi,blocchi A,pre-riforma,destra,1204,1.262721966041562,0.7575663759854708
+1996,False,ponderato validi,blocchi A,pre-riforma,sinistre,1204,2.492957583179812,0.8699025060340071
+1996,False,ponderato validi,blocchi A,pre-riforma,affluenza,1204,1.0527322564545603,0.856324111395723
+1996,False,ponderato validi,blocchi A,pre-riforma,saldo,1204,4.920229904504244,0.8779984395716213
+1996,False,ponderato validi,blocchi A,pre-riforma,saldo_senza_lega,1204,5.430968675213727,0.4630246771144122
+1996,False,ponderato validi,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,5.0541840638177575,0.47665186597131126
+1996,False,ponderato validi,blocchi A,pre-riforma senza referendum,popolari,1204,1.9547973811775134,0.29075039078598497
+1996,False,ponderato validi,blocchi A,pre-riforma senza referendum,lega,1204,3.2949867410668263,0.9121571399688467
+1996,False,ponderato validi,blocchi A,pre-riforma senza referendum,fi,1204,3.2129880243260116,0.5138810131397342
+1996,False,ponderato validi,blocchi A,pre-riforma senza referendum,destra,1204,1.2427002138162018,0.7651934925387677
+1996,False,ponderato validi,blocchi A,pre-riforma senza referendum,sinistre,1204,2.50085715443011,0.8690767056132471
+1996,False,ponderato validi,blocchi A,pre-riforma senza referendum,affluenza,1204,1.0443022170883993,0.8586159456385138
+1996,False,ponderato validi,blocchi A,pre-riforma senza referendum,saldo,1204,4.923141245538454,0.8778540181767263
+1996,False,ponderato validi,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,5.376623203642376,0.47371749154733656
+1996,False,ponderato validi,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,4.986919199850555,0.4904893863540737
+1996,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,1.9550286856320862,0.2905825347191775
+1996,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,3.3048270976749397,0.9116316775660082
+1996,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,3.1591850919134097,0.5300252634701496
+1996,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.2660567036941979,0.7562841933957078
+1996,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,2.5218139249920433,0.866873280729955
+1996,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,1.0415606830240767,0.8593573027152204
+1996,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,5.009999150489537,0.8735060083533543
+1996,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,5.376132134831394,0.4738136221905488
+1996,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,5.003403260621631,0.48711548574091856
+1996,False,OLS,blocchi A,storia,popolari,1204,2.9681053195884384,0.08761579033276812
+1996,False,OLS,blocchi A,storia,lega,1204,6.527743264639239,0.7255883557069945
+1996,False,OLS,blocchi A,storia,fi,1204,4.301728789813679,0.35562178092559193
+1996,False,OLS,blocchi A,storia,destra,1204,2.0697323275296924,0.5799304566452232
+1996,False,OLS,blocchi A,storia,sinistre,1204,4.630765934527766,0.7237156030602218
+1996,False,OLS,blocchi A,storia,affluenza,1204,2.0560027992651944,0.7226258629516835
+1996,False,OLS,blocchi A,storia,saldo,1204,9.418838613286685,0.7048565115521326
+1996,False,OLS,blocchi A,storia,saldo_senza_lega,1204,7.93238942597347,0.37695884405955093
+1996,False,OLS,blocchi A,storia,saldo_senza_lega_popolari,1204,6.915558566620707,0.4448122575470348
+1996,False,OLS,blocchi A,pre-riforma,popolari,1204,2.8253668916216315,0.17326019275969162
+1996,False,OLS,blocchi A,pre-riforma,lega,1204,5.336856161254002,0.8165796992485126
+1996,False,OLS,blocchi A,pre-riforma,fi,1204,4.257314500410181,0.36885918241558524
+1996,False,OLS,blocchi A,pre-riforma,destra,1204,1.8815914462160634,0.6528289613465341
+1996,False,OLS,blocchi A,pre-riforma,sinistre,1204,3.961788982836351,0.7977756820845752
+1996,False,OLS,blocchi A,pre-riforma,affluenza,1204,2.131003443715365,0.7020201728297091
+1996,False,OLS,blocchi A,pre-riforma,saldo,1204,7.857809429251741,0.7945805893761583
+1996,False,OLS,blocchi A,pre-riforma,saldo_senza_lega,1204,7.709322774057555,0.41150721877714347
+1996,False,OLS,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,7.011021567107079,0.42937874054242586
+1996,False,OLS,blocchi A,pre-riforma senza referendum,popolari,1204,2.910475777062957,0.12270203049582651
+1996,False,OLS,blocchi A,pre-riforma senza referendum,lega,1204,5.345776891022336,0.8159660006947705
+1996,False,OLS,blocchi A,pre-riforma senza referendum,fi,1204,4.1889346712709985,0.3889707860284892
+1996,False,OLS,blocchi A,pre-riforma senza referendum,destra,1204,1.8791771479789072,0.6537193105147354
+1996,False,OLS,blocchi A,pre-riforma senza referendum,sinistre,1204,4.030220824494409,0.7907293203334987
+1996,False,OLS,blocchi A,pre-riforma senza referendum,affluenza,1204,2.1340825981541145,0.7011584296998856
+1996,False,OLS,blocchi A,pre-riforma senza referendum,saldo,1204,7.980524670745043,0.7881144285633462
+1996,False,OLS,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,7.622729083765317,0.42465326664240466
+1996,False,OLS,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,6.866373896710705,0.4526813603730475
+1996,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,2.8410724269089354,0.16404335100423673
+1996,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,5.353445863828653,0.8154375970157132
+1996,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,4.248764032268224,0.3713918260288853
+1996,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.8845715485396743,0.651728377545171
+1996,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,3.967182761621909,0.7972246705371238
+1996,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,2.1305283343665598,0.7021530278188837
+1996,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,7.86989926244037,0.7939479965533836
+1996,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,7.679208962174323,0.41609572789830884
+1996,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,6.97036008514861,0.4359783560706998
+1996,True,base,provincia,storia,popolari,1204,2.6695180669064364,0.2619515461017744
+1996,True,base,provincia,storia,lega,1204,4.4300512399856125,0.8736154738564811
+1996,True,base,provincia,storia,fi,1204,3.033146808025879,0.6796375085257476
+1996,True,base,provincia,storia,destra,1204,1.4832382984021404,0.7842679401902356
+1996,True,base,provincia,storia,sinistre,1204,2.8573495852420314,0.8948092733985701
+1996,True,base,provincia,storia,affluenza,1204,1.6065376504825097,0.8306440821431611
+1996,True,base,provincia,storia,saldo,1204,5.607149699989171,0.8954021405101419
+1996,True,base,provincia,storia,saldo_senza_lega,1204,5.043662422282079,0.748115928979599
+1996,True,base,provincia,storia,saldo_senza_lega_popolari,1204,4.8142413966251185,0.7309449996469717
+1996,True,base,provincia,storia + referendum,popolari,1204,2.681715063385515,0.25519186954238915
+1996,True,base,provincia,storia + referendum,lega,1204,4.338555059591893,0.8787821345458199
+1996,True,base,provincia,storia + referendum,fi,1204,3.0012689824704895,0.686336026406296
+1996,True,base,provincia,storia + referendum,destra,1204,1.472965424490229,0.787245902150173
+1996,True,base,provincia,storia + referendum,sinistre,1204,2.8528272545744695,0.8951419808839172
+1996,True,base,provincia,storia + referendum,affluenza,1204,1.6133055122363171,0.8292141851345722
+1996,True,base,provincia,storia + referendum,saldo,1204,5.576778800511928,0.8965321719621069
+1996,True,base,provincia,storia + referendum,saldo_senza_lega,1204,5.0418283623423354,0.7482990841754756
+1996,True,base,provincia,storia + referendum,saldo_senza_lega_popolari,1204,4.825461138341937,0.7296894559454252
+1996,True,base,provincia,storia + referendum + società,popolari,1204,2.751138488893134,0.21612998579276244
+1996,True,base,provincia,storia + referendum + società,lega,1204,3.870458395923308,0.9035280154661314
+1996,True,base,provincia,storia + referendum + società,fi,1204,3.0814152997958795,0.6693600936221062
+1996,True,base,provincia,storia + referendum + società,destra,1204,1.3776001080530513,0.8139030887681865
+1996,True,base,provincia,storia + referendum + società,sinistre,1204,2.7621072722740982,0.9017049196575508
+1996,True,base,provincia,storia + referendum + società,affluenza,1204,1.6408694434830797,0.8233284513170271
+1996,True,base,provincia,storia + referendum + società,saldo,1204,5.446446821249985,0.9013118449260537
+1996,True,base,provincia,storia + referendum + società,saldo_senza_lega,1204,5.1779557117004265,0.7345239515193501
+1996,True,base,provincia,storia + referendum + società,saldo_senza_lega_popolari,1204,5.116829741073685,0.696060409101229
+1996,True,base,provincia,storia + referendum + società + produzione,popolari,1204,2.7712337132621556,0.20463687271151687
+1996,True,base,provincia,storia + referendum + società + produzione,lega,1204,3.9830756790545028,0.8978323223204028
+1996,True,base,provincia,storia + referendum + società + produzione,fi,1204,3.1604227661931175,0.6521875181924472
+1996,True,base,provincia,storia + referendum + società + produzione,destra,1204,1.3990290424205698,0.8080684861565939
+1996,True,base,provincia,storia + referendum + società + produzione,sinistre,1204,2.807381809160864,0.898456141378501
+1996,True,base,provincia,storia + referendum + società + produzione,affluenza,1204,1.6629093576447407,0.8185505252882925
+1996,True,base,provincia,storia + referendum + società + produzione,saldo,1204,5.522027251661553,0.8985538461520256
+1996,True,base,provincia,storia + referendum + società + produzione,saldo_senza_lega,1204,5.264966090749945,0.7255268676627948
+1996,True,base,provincia,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,5.234633515800365,0.6819042220240541
+1996,True,base,provincia,pre-riforma,popolari,1204,2.731211181929984,0.2274444629140795
+1996,True,base,provincia,pre-riforma,lega,1204,3.985538595662606,0.8977059334251245
+1996,True,base,provincia,pre-riforma,fi,1204,3.139262615819926,0.6568293821732829
+1996,True,base,provincia,pre-riforma,destra,1204,1.3999594723751705,0.8078131115981197
+1996,True,base,provincia,pre-riforma,sinistre,1204,2.810948274366124,0.8981979772238077
+1996,True,base,provincia,pre-riforma,affluenza,1204,1.6626644894409686,0.8186039592718491
+1996,True,base,provincia,pre-riforma,saldo,1204,5.521695239450943,0.8985660446971305
+1996,True,base,provincia,pre-riforma,saldo_senza_lega,1204,5.260480128065355,0.7259943926800352
+1996,True,base,provincia,pre-riforma,saldo_senza_lega_popolari,1204,5.187417155391792,0.6876167853756543
+1996,True,base,provincia,pre-riforma senza referendum,popolari,1204,2.694299317701875,0.24818527390876666
+1996,True,base,provincia,pre-riforma senza referendum,lega,1204,3.9915112179800234,0.8973991133568341
+1996,True,base,provincia,pre-riforma senza referendum,fi,1204,3.115116221450605,0.6620882381028779
+1996,True,base,provincia,pre-riforma senza referendum,destra,1204,1.3972192608985194,0.8085647295202334
+1996,True,base,provincia,pre-riforma senza referendum,sinistre,1204,2.8419056369942495,0.8959433101855562
+1996,True,base,provincia,pre-riforma senza referendum,affluenza,1204,1.6634885974019962,0.818424094999862
+1996,True,base,provincia,pre-riforma senza referendum,saldo,1204,5.552539375824635,0.8974296614313577
+1996,True,base,provincia,pre-riforma senza referendum,saldo_senza_lega,1204,5.247305169653858,0.7273651769908084
+1996,True,base,provincia,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,5.166290386455832,0.690156087159259
+1996,True,base,provincia,pre-riforma senza produzione,popolari,1204,2.6889375648607876,0.2511745733937212
+1996,True,base,provincia,pre-riforma senza produzione,lega,1204,3.867964501514784,0.9036522970921923
+1996,True,base,provincia,pre-riforma senza produzione,fi,1204,3.065024732349048,0.6728681974470081
+1996,True,base,provincia,pre-riforma senza produzione,destra,1204,1.3827324323851538,0.8125138774046002
+1996,True,base,provincia,pre-riforma senza produzione,sinistre,1204,2.765885206349683,0.9014358451723176
+1996,True,base,provincia,pre-riforma senza produzione,affluenza,1204,1.6388433295486733,0.8237644831890508
+1996,True,base,provincia,pre-riforma senza produzione,saldo,1204,5.461291711918487,0.9007731409048122
+1996,True,base,provincia,pre-riforma senza produzione,saldo_senza_lega,1204,5.191616550290118,0.7331213093740119
+1996,True,base,provincia,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,5.0757592983556385,0.7009199947427676
+1996,True,base,provincia,pre-riforma senza società,popolari,1204,2.609007573863648,0.29503131547119676
+1996,True,base,provincia,pre-riforma senza società,lega,1204,4.415453692250007,0.87444700580224
+1996,True,base,provincia,pre-riforma senza società,fi,1204,3.024153790281823,0.6815343864262996
+1996,True,base,provincia,pre-riforma senza società,destra,1204,1.428683676923955,0.7998456679349399
+1996,True,base,provincia,pre-riforma senza società,sinistre,1204,2.93204608402131,0.8892376189089597
+1996,True,base,provincia,pre-riforma senza società,affluenza,1204,1.6413583018995392,0.8232231653792235
+1996,True,base,provincia,pre-riforma senza società,saldo,1204,5.685406989802695,0.8924620846774993
+1996,True,base,provincia,pre-riforma senza società,saldo_senza_lega,1204,5.115617123605188,0.7408777258431036
+1996,True,base,provincia,pre-riforma senza società,saldo_senza_lega_popolari,1204,4.982173998787838,0.7118470144872501
+1996,True,base,provincia,pre-riforma senza mobilità,popolari,1204,2.7712337132621556,0.20463687271151687
+1996,True,base,provincia,pre-riforma senza mobilità,lega,1204,3.9830756790545037,0.8978323223204028
+1996,True,base,provincia,pre-riforma senza mobilità,fi,1204,3.160422766193116,0.6521875181924476
+1996,True,base,provincia,pre-riforma senza mobilità,destra,1204,1.39902904242057,0.8080684861565938
+1996,True,base,provincia,pre-riforma senza mobilità,sinistre,1204,2.807381809160865,0.898456141378501
+1996,True,base,provincia,pre-riforma senza mobilità,affluenza,1204,1.6629093576447393,0.8185505252882928
+1996,True,base,provincia,pre-riforma senza mobilità,saldo,1204,5.522027251661549,0.8985538461520257
+1996,True,base,provincia,pre-riforma senza mobilità,saldo_senza_lega,1204,5.264966090749941,0.7255268676627953
+1996,True,base,provincia,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,5.2346335158003665,0.6819042220240539
+1996,True,base,provincia,pre-riforma + coalizioni anteriori,popolari,1204,2.7416884314499943,0.2215058650874442
+1996,True,base,provincia,pre-riforma + coalizioni anteriori,lega,1204,3.9907531189955914,0.8974380831791753
+1996,True,base,provincia,pre-riforma + coalizioni anteriori,fi,1204,3.144928242909501,0.6555895806868386
+1996,True,base,provincia,pre-riforma + coalizioni anteriori,destra,1204,1.4064864476019971,0.806016883561967
+1996,True,base,provincia,pre-riforma + coalizioni anteriori,sinistre,1204,2.799324530985849,0.8990381733842217
+1996,True,base,provincia,pre-riforma + coalizioni anteriori,affluenza,1204,1.6655329491438815,0.8179775237215451
+1996,True,base,provincia,pre-riforma + coalizioni anteriori,saldo,1204,5.506729803239751,0.899115131961705
+1996,True,base,provincia,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,5.2506642234906895,0.7270160117941916
+1996,True,base,provincia,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,5.170976693347454,0.6895937175997473
+1996,True,base,blocchi A,storia,popolari,1204,2.301405878096867,0.45146343586059345
+1996,True,base,blocchi A,storia,lega,1204,4.014158866998207,0.8962315049313826
+1996,True,base,blocchi A,storia,fi,1204,2.9035303919201336,0.7064327851234213
+1996,True,base,blocchi A,storia,destra,1204,1.4812085841245566,0.7848579665416049
+1996,True,base,blocchi A,storia,sinistre,1204,2.7495613506316867,0.902595834858045
+1996,True,base,blocchi A,storia,affluenza,1204,1.5730905314257793,0.8376224460706895
+1996,True,base,blocchi A,storia,saldo,1204,5.462772364415872,0.9007193293082717
+1996,True,base,blocchi A,storia,saldo_senza_lega,1204,5.197125378022803,0.7325546385781051
+1996,True,base,blocchi A,storia,saldo_senza_lega_popolari,1204,4.582873760338185,0.7561846015443082
+1996,True,base,blocchi A,storia + referendum,popolari,1204,2.2989424802164673,0.45263710160447945
+1996,True,base,blocchi A,storia + referendum,lega,1204,3.877864619017279,0.9031584589086636
+1996,True,base,blocchi A,storia + referendum,fi,1204,2.8376802516276514,0.7195976069583238
+1996,True,base,blocchi A,storia + referendum,destra,1204,1.4682780594516904,0.788597827100103
+1996,True,base,blocchi A,storia + referendum,sinistre,1204,2.758615632794833,0.9019532764512024
+1996,True,base,blocchi A,storia + referendum,affluenza,1204,1.5745830104919176,0.8373141865542924
+1996,True,base,blocchi A,storia + referendum,saldo,1204,5.4586415337665946,0.9008694203430938
+1996,True,base,blocchi A,storia + referendum,saldo_senza_lega,1204,5.202144896397402,0.732037777777885
+1996,True,base,blocchi A,storia + referendum,saldo_senza_lega_popolari,1204,4.590565947219461,0.7553654441052313
+1996,True,base,blocchi A,storia + referendum + società,popolari,1204,2.30825425470459,0.4481939784276874
+1996,True,base,blocchi A,storia + referendum + società,lega,1204,3.2711060571582284,0.9310926329362817
+1996,True,base,blocchi A,storia + referendum + società,fi,1204,2.685976438915925,0.7487771155838054
+1996,True,base,blocchi A,storia + referendum + società,destra,1204,1.3492251415164438,0.8214903579694293
+1996,True,base,blocchi A,storia + referendum + società,sinistre,1204,2.6842277752341017,0.9071697689822622
+1996,True,base,blocchi A,storia + referendum + società,affluenza,1204,1.6189101024644532,0.8280255111710938
+1996,True,base,blocchi A,storia + referendum + società,saldo,1204,5.299339700602454,0.9065709324498419
+1996,True,base,blocchi A,storia + referendum + società,saldo_senza_lega,1204,5.100107072095689,0.7424466107361671
+1996,True,base,blocchi A,storia + referendum + società,saldo_senza_lega_popolari,1204,4.576311072660233,0.7568823901949305
+1996,True,base,blocchi A,storia + referendum + società + produzione,popolari,1204,2.2966012271699814,0.45375140743349884
+1996,True,base,blocchi A,storia + referendum + società + produzione,lega,1204,3.3161331491292554,0.9291825433387704
+1996,True,base,blocchi A,storia + referendum + società + produzione,fi,1204,2.74912282039695,0.736825936644661
+1996,True,base,blocchi A,storia + referendum + società + produzione,destra,1204,1.3656350402432265,0.8171217185795558
+1996,True,base,blocchi A,storia + referendum + società + produzione,sinistre,1204,2.6932008438787562,0.9065480897727836
+1996,True,base,blocchi A,storia + referendum + società + produzione,affluenza,1204,1.6302621449039825,0.8256052328989043
+1996,True,base,blocchi A,storia + referendum + società + produzione,saldo,1204,5.322897461235273,0.9057384243008024
+1996,True,base,blocchi A,storia + referendum + società + produzione,saldo_senza_lega,1204,5.141765917472008,0.738221916362626
+1996,True,base,blocchi A,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,4.621674521675828,0.752038613272195
+1996,True,base,blocchi A,pre-riforma,popolari,1204,2.2802294771913445,0.4615117179263877
+1996,True,base,blocchi A,pre-riforma,lega,1204,3.3240776186686007,0.9288428217282627
+1996,True,base,blocchi A,pre-riforma,fi,1204,2.7004594521401466,0.7460605810983336
+1996,True,base,blocchi A,pre-riforma,destra,1204,1.3699632237579156,0.8159606688688565
+1996,True,base,blocchi A,pre-riforma,sinistre,1204,2.7025180630598573,0.9059003712328823
+1996,True,base,blocchi A,pre-riforma,affluenza,1204,1.6372876861815961,0.824098901357305
+1996,True,base,blocchi A,pre-riforma,saldo,1204,5.335912623376577,0.9052768976312474
+1996,True,base,blocchi A,pre-riforma,saldo_senza_lega,1204,5.141275691222894,0.7382718308754446
+1996,True,base,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,4.630670620570017,0.7510723590874496
+1996,True,base,blocchi A,pre-riforma senza referendum,popolari,1204,2.2853819005673497,0.4590754242966858
+1996,True,base,blocchi A,pre-riforma senza referendum,lega,1204,3.335585151572989,0.9283492947830683
+1996,True,base,blocchi A,pre-riforma senza referendum,fi,1204,2.6982662577322736,0.7464728904574306
+1996,True,base,blocchi A,pre-riforma senza referendum,destra,1204,1.3633835783625612,0.8177242281164322
+1996,True,base,blocchi A,pre-riforma senza referendum,sinistre,1204,2.698900053814106,0.9061521552559201
+1996,True,base,blocchi A,pre-riforma senza referendum,affluenza,1204,1.6417972712393745,0.8231285973777973
+1996,True,base,blocchi A,pre-riforma senza referendum,saldo,1204,5.326585145654553,0.9056077708899479
+1996,True,base,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,5.101016005304092,0.7423548010210004
+1996,True,base,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,4.591086886842455,0.755309918461661
+1996,True,base,blocchi A,pre-riforma senza produzione,popolari,1204,2.2790516602490456,0.462067869686245
+1996,True,base,blocchi A,pre-riforma senza produzione,lega,1204,3.2744386150774685,0.9309521576574608
+1996,True,base,blocchi A,pre-riforma senza produzione,fi,1204,2.6367408306234217,0.7579028432885486
+1996,True,base,blocchi A,pre-riforma senza produzione,destra,1204,1.3548338848269175,0.8200031402176342
+1996,True,base,blocchi A,pre-riforma senza produzione,sinistre,1204,2.691292474351006,0.9066804806363424
+1996,True,base,blocchi A,pre-riforma senza produzione,affluenza,1204,1.6254521056892515,0.8266328077301238
+1996,True,base,blocchi A,pre-riforma senza produzione,saldo,1204,5.310643577894367,0.9061719253450599
+1996,True,base,blocchi A,pre-riforma senza produzione,saldo_senza_lega,1204,5.098446959257486,0.7426142535303994
+1996,True,base,blocchi A,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,4.584696811852181,0.7559905850985368
+1996,True,base,blocchi A,pre-riforma senza società,popolari,1204,2.244611803851499,0.47820293642657663
+1996,True,base,blocchi A,pre-riforma senza società,lega,1204,3.8179712557532732,0.9061267801769439
+1996,True,base,blocchi A,pre-riforma senza società,fi,1204,2.7742506894005805,0.7319929580440022
+1996,True,base,blocchi A,pre-riforma senza società,destra,1204,1.415877252783215,0.8034178694517248
+1996,True,base,blocchi A,pre-riforma senza società,sinistre,1204,2.767776886392029,0.9013009765201909
+1996,True,base,blocchi A,pre-riforma senza società,affluenza,1204,1.6066287319808725,0.8306248785745296
+1996,True,base,blocchi A,pre-riforma senza società,saldo,1204,5.45391805938843,0.9010409055600832
+1996,True,base,blocchi A,pre-riforma senza società,saldo_senza_lega,1204,5.099142194155419,0.7425440534262638
+1996,True,base,blocchi A,pre-riforma senza società,saldo_senza_lega_popolari,1204,4.603419367919282,0.7539935901805116
+1996,True,base,blocchi A,pre-riforma senza mobilità,popolari,1204,2.2966012271699814,0.45375140743349884
+1996,True,base,blocchi A,pre-riforma senza mobilità,lega,1204,3.3161331491292545,0.9291825433387705
+1996,True,base,blocchi A,pre-riforma senza mobilità,fi,1204,2.7491228203969498,0.736825936644661
+1996,True,base,blocchi A,pre-riforma senza mobilità,destra,1204,1.3656350402432265,0.8171217185795558
+1996,True,base,blocchi A,pre-riforma senza mobilità,sinistre,1204,2.693200843878757,0.9065480897727836
+1996,True,base,blocchi A,pre-riforma senza mobilità,affluenza,1204,1.6302621449039827,0.8256052328989043
+1996,True,base,blocchi A,pre-riforma senza mobilità,saldo,1204,5.322897461235271,0.9057384243008025
+1996,True,base,blocchi A,pre-riforma senza mobilità,saldo_senza_lega,1204,5.141765917472008,0.7382219163626259
+1996,True,base,blocchi A,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,4.621674521675827,0.7520386132721951
+1996,True,base,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,2.289178451898967,0.4572767282351632
+1996,True,base,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,3.3302662087100545,0.9285776218279143
+1996,True,base,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,2.70392806709721,0.7454078153248094
+1996,True,base,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.3711807113582393,0.8156334116645865
+1996,True,base,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,2.698308048591546,0.9061933218939744
+1996,True,base,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,1.6381045751862127,0.823923333531921
+1996,True,base,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,5.334133734775633,0.9053400447520255
+1996,True,base,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,5.141395981034358,0.7382595834869308
+1996,True,base,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,4.631752426417447,0.7509560377788584
+1996,True,base,blocchi B,storia,popolari,1204,2.2845731711955146,0.45945819112425257
+1996,True,base,blocchi B,storia,lega,1204,3.8371074400599783,0.9051834115907281
+1996,True,base,blocchi B,storia,fi,1204,2.710700619898946,0.7441308594818892
+1996,True,base,blocchi B,storia,destra,1204,1.465482288999385,0.7894021287762207
+1996,True,base,blocchi B,storia,sinistre,1204,2.7461955351916667,0.9028341592591911
+1996,True,base,blocchi B,storia,affluenza,1204,1.541744541641708,0.8440291640175798
+1996,True,base,blocchi B,storia,saldo,1204,5.508871442346301,0.8990366458182224
+1996,True,base,blocchi B,storia,saldo_senza_lega,1204,4.942322019116277,0.7581362629043422
+1996,True,base,blocchi B,storia,saldo_senza_lega_popolari,1204,4.389562927074469,0.776319615603036
+1996,True,base,blocchi B,storia + referendum,popolari,1204,2.2849029115218493,0.45930214333590635
+1996,True,base,blocchi B,storia + referendum,lega,1204,3.7566090331292714,0.9091199824118065
+1996,True,base,blocchi B,storia + referendum,fi,1204,2.672542205642694,0.7512838737097152
+1996,True,base,blocchi B,storia + referendum,destra,1204,1.450114779729716,0.7937957621785794
+1996,True,base,blocchi B,storia + referendum,sinistre,1204,2.7463485737305846,0.9028233293438073
+1996,True,base,blocchi B,storia + referendum,affluenza,1204,1.5479615883618276,0.8427687307236639
+1996,True,base,blocchi B,storia + referendum,saldo,1204,5.497412217385887,0.8994562448156062
+1996,True,base,blocchi B,storia + referendum,saldo_senza_lega,1204,4.963348760928448,0.7560739025396761
+1996,True,base,blocchi B,storia + referendum,saldo_senza_lega_popolari,1204,4.403757272303947,0.774870664955064
+1996,True,base,blocchi B,storia + referendum + società,popolari,1204,2.2649185397177076,0.46871895752115444
+1996,True,base,blocchi B,storia + referendum + società,lega,1204,3.221737050620396,0.9331568991391378
+1996,True,base,blocchi B,storia + referendum + società,fi,1204,2.572074440950425,0.7696321507518602
+1996,True,base,blocchi B,storia + referendum + società,destra,1204,1.3440758513008315,0.8228503146953402
+1996,True,base,blocchi B,storia + referendum + società,sinistre,1204,2.6913176663285907,0.9066787335841247
+1996,True,base,blocchi B,storia + referendum + società,affluenza,1204,1.5701204532850839,0.8382350220596808
+1996,True,base,blocchi B,storia + referendum + società,saldo,1204,5.324474768609845,0.9056825519086354
+1996,True,base,blocchi B,storia + referendum + società,saldo_senza_lega,1204,4.959007083453002,0.7565004634339264
+1996,True,base,blocchi B,storia + referendum + società,saldo_senza_lega_popolari,1204,4.384783303894821,0.7768064640264245
+1996,True,base,blocchi B,storia + referendum + società + produzione,popolari,1204,2.262052666702007,0.4700626002967141
+1996,True,base,blocchi B,storia + referendum + società + produzione,lega,1204,3.293114806705555,0.9301622645195557
+1996,True,base,blocchi B,storia + referendum + società + produzione,fi,1204,2.6311950770682078,0.7589201592274246
+1996,True,base,blocchi B,storia + referendum + società + produzione,destra,1204,1.360414037371478,0.8185173811480678
+1996,True,base,blocchi B,storia + referendum + società + produzione,sinistre,1204,2.714739012145521,0.9050473986348134
+1996,True,base,blocchi B,storia + referendum + società + produzione,affluenza,1204,1.5723914438088735,0.8377667364486929
+1996,True,base,blocchi B,storia + referendum + società + produzione,saldo,1204,5.368143047334118,0.9041291329082914
+1996,True,base,blocchi B,storia + referendum + società + produzione,saldo_senza_lega,1204,5.011003960715959,0.7513673414684032
+1996,True,base,blocchi B,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,4.428422715900997,0.7723417036572757
+1996,True,base,blocchi B,pre-riforma,popolari,1204,2.260378933215299,0.47084653060991155
+1996,True,base,blocchi B,pre-riforma,lega,1204,3.274630412899229,0.9309440685678967
+1996,True,base,blocchi B,pre-riforma,fi,1204,2.5918629150998824,0.7660738055854384
+1996,True,base,blocchi B,pre-riforma,destra,1204,1.3615818584990833,0.8182056669223486
+1996,True,base,blocchi B,pre-riforma,sinistre,1204,2.7139424230438207,0.9051031145690396
+1996,True,base,blocchi B,pre-riforma,affluenza,1204,1.5755440009739736,0.8371155470092645
+1996,True,base,blocchi B,pre-riforma,saldo,1204,5.365122716255302,0.9042369840953364
+1996,True,base,blocchi B,pre-riforma,saldo_senza_lega,1204,5.019359974049498,0.7505374438907169
+1996,True,base,blocchi B,pre-riforma,saldo_senza_lega_popolari,1204,4.412781008330861,0.7739470949460341
+1996,True,base,blocchi B,pre-riforma senza referendum,popolari,1204,2.2603144497658136,0.47087672125963476
+1996,True,base,blocchi B,pre-riforma senza referendum,lega,1204,3.268479742448576,0.9312032375933841
+1996,True,base,blocchi B,pre-riforma senza referendum,fi,1204,2.58809639508743,0.7667531991482947
+1996,True,base,blocchi B,pre-riforma senza referendum,destra,1204,1.3601505654753698,0.8185876699544996
+1996,True,base,blocchi B,pre-riforma senza referendum,sinistre,1204,2.7168705377250575,0.9048982326528676
+1996,True,base,blocchi B,pre-riforma senza referendum,affluenza,1204,1.5772622046115485,0.8367600872260763
+1996,True,base,blocchi B,pre-riforma senza referendum,saldo,1204,5.362614971011333,0.9043264855422024
+1996,True,base,blocchi B,pre-riforma senza referendum,saldo_senza_lega,1204,4.992583305479612,0.753191949243146
+1996,True,base,blocchi B,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,4.395402740172475,0.7757240571979122
+1996,True,base,blocchi B,pre-riforma senza produzione,popolari,1204,2.249027638306285,0.4761478497082302
+1996,True,base,blocchi B,pre-riforma senza produzione,lega,1204,3.202330996257304,0.9339597294883886
+1996,True,base,blocchi B,pre-riforma senza produzione,fi,1204,2.530536363903845,0.7770127841141108
+1996,True,base,blocchi B,pre-riforma senza produzione,destra,1204,1.3475927035592954,0.8219220570525081
+1996,True,base,blocchi B,pre-riforma senza produzione,sinistre,1204,2.6915138069691307,0.9066651307603539
+1996,True,base,blocchi B,pre-riforma senza produzione,affluenza,1204,1.5741063896253094,0.837412660521571
+1996,True,base,blocchi B,pre-riforma senza produzione,saldo,1204,5.3322617824954275,0.9054064727176252
+1996,True,base,blocchi B,pre-riforma senza produzione,saldo_senza_lega,1204,4.967108930668889,0.7557041719381727
+1996,True,base,blocchi B,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,4.364786356878947,0.7788375847201687
+1996,True,base,blocchi B,pre-riforma senza società,popolari,1204,2.250062677357485,0.4756655682193738
+1996,True,base,blocchi B,pre-riforma senza società,lega,1204,3.6710396815867097,0.9132130225375561
+1996,True,base,blocchi B,pre-riforma senza società,fi,1204,2.6298354780538196,0.7591692378556996
+1996,True,base,blocchi B,pre-riforma senza società,destra,1204,1.4049161852379712,0.8064497840719653
+1996,True,base,blocchi B,pre-riforma senza società,sinistre,1204,2.757263343567728,0.9020493790244266
+1996,True,base,blocchi B,pre-riforma senza società,affluenza,1204,1.5689394035472106,0.8384782908219495
+1996,True,base,blocchi B,pre-riforma senza società,saldo,1204,5.465600033883315,0.9006165223231994
+1996,True,base,blocchi B,pre-riforma senza società,saldo_senza_lega,1204,4.9827568775493765,0.7541625308794448
+1996,True,base,blocchi B,pre-riforma senza società,saldo_senza_lega_popolari,1204,4.44607851213414,0.7705227710701485
+1996,True,base,blocchi B,pre-riforma senza mobilità,popolari,1204,2.262052666702008,0.47006260029671365
+1996,True,base,blocchi B,pre-riforma senza mobilità,lega,1204,3.2931148067055527,0.9301622645195559
+1996,True,base,blocchi B,pre-riforma senza mobilità,fi,1204,2.631195077068207,0.7589201592274248
+1996,True,base,blocchi B,pre-riforma senza mobilità,destra,1204,1.3604140373714781,0.8185173811480678
+1996,True,base,blocchi B,pre-riforma senza mobilità,sinistre,1204,2.71473901214552,0.9050473986348134
+1996,True,base,blocchi B,pre-riforma senza mobilità,affluenza,1204,1.5723914438088733,0.837766736448693
+1996,True,base,blocchi B,pre-riforma senza mobilità,saldo,1204,5.36814304733412,0.9041291329082913
+1996,True,base,blocchi B,pre-riforma senza mobilità,saldo_senza_lega,1204,5.011003960715961,0.751367341468403
+1996,True,base,blocchi B,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,4.428422715900998,0.7723417036572755
+1996,True,base,blocchi B,pre-riforma + coalizioni anteriori,popolari,1204,2.2684781765356083,0.4670476800392811
+1996,True,base,blocchi B,pre-riforma + coalizioni anteriori,lega,1204,3.267786323040097,0.9312324254444094
+1996,True,base,blocchi B,pre-riforma + coalizioni anteriori,fi,1204,2.5891232964318505,0.7665680677348524
+1996,True,base,blocchi B,pre-riforma + coalizioni anteriori,destra,1204,1.364935518996031,0.8173090226184172
+1996,True,base,blocchi B,pre-riforma + coalizioni anteriori,sinistre,1204,2.703853425752228,0.9058073556263911
+1996,True,base,blocchi B,pre-riforma + coalizioni anteriori,affluenza,1204,1.5818571842049705,0.8358075802023154
+1996,True,base,blocchi B,pre-riforma + coalizioni anteriori,saldo,1204,5.3503416404960635,0.9047639172605504
+1996,True,base,blocchi B,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,5.0015798420442055,0.7523016613534994
+1996,True,base,blocchi B,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,4.394089997378923,0.77585800290412
+1996,True,raccordo un ente,blocchi A,storia,popolari,1179,2.310072599534755,0.45362155461079423
+1996,True,raccordo un ente,blocchi A,storia,lega,1179,4.034823351803224,0.8952413769306997
+1996,True,raccordo un ente,blocchi A,storia,fi,1179,2.914034466225957,0.7056843442408083
+1996,True,raccordo un ente,blocchi A,storia,destra,1179,1.4815429727540501,0.7858129827576932
+1996,True,raccordo un ente,blocchi A,storia,sinistre,1179,2.7460672923971123,0.9023117357646651
+1996,True,raccordo un ente,blocchi A,storia,affluenza,1179,1.5718566193916532,0.8340765612731628
+1996,True,raccordo un ente,blocchi A,storia,saldo,1179,5.459184279057831,0.9004673130824292
+1996,True,raccordo un ente,blocchi A,storia,saldo_senza_lega,1179,5.188493976878513,0.7323774963308016
+1996,True,raccordo un ente,blocchi A,storia,saldo_senza_lega_popolari,1179,4.56003782876364,0.7578942652353531
+1996,True,raccordo un ente,blocchi A,pre-riforma,popolari,1179,2.284196271209414,0.4657935382857259
+1996,True,raccordo un ente,blocchi A,pre-riforma,lega,1179,3.332035626023871,0.9285569474165751
+1996,True,raccordo un ente,blocchi A,pre-riforma,fi,1179,2.700301362772375,0.7472748474519131
+1996,True,raccordo un ente,blocchi A,pre-riforma,destra,1179,1.3766007961753888,0.8150813688491899
+1996,True,raccordo un ente,blocchi A,pre-riforma,sinistre,1179,2.703342373087365,0.9053278705887207
+1996,True,raccordo un ente,blocchi A,pre-riforma,affluenza,1179,1.6373448411663154,0.8199628229083268
+1996,True,raccordo un ente,blocchi A,pre-riforma,saldo,1179,5.34293710597443,0.9046610547323061
+1996,True,raccordo un ente,blocchi A,pre-riforma,saldo_senza_lega,1179,5.133075952825894,0.7380638882844782
+1996,True,raccordo un ente,blocchi A,pre-riforma,saldo_senza_lega_popolari,1179,4.602327199399342,0.7533829102924388
+1996,True,raccordo un ente,blocchi A,pre-riforma senza referendum,popolari,1179,2.290544637148711,0.46282001902461345
+1996,True,raccordo un ente,blocchi A,pre-riforma senza referendum,lega,1179,3.342168863691552,0.9281217478363664
+1996,True,raccordo un ente,blocchi A,pre-riforma senza referendum,fi,1179,2.6965431289262884,0.7479778351089149
+1996,True,raccordo un ente,blocchi A,pre-riforma senza referendum,destra,1179,1.36936896158484,0.8170191684908883
+1996,True,raccordo un ente,blocchi A,pre-riforma senza referendum,sinistre,1179,2.6958102518322784,0.9058546914322444
+1996,True,raccordo un ente,blocchi A,pre-riforma senza referendum,affluenza,1179,1.6414054409988288,0.8190687345985413
+1996,True,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo,1179,5.328574202885855,0.9051729467746431
+1996,True,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1179,5.0867793561650565,0.7427675254053427
+1996,True,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1179,4.555431827516506,0.7583831103582988
+1996,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,popolari,1179,2.2926722160947746,0.46182163323561
+1996,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,lega,1179,3.3440050488547963,0.9280427464208698
+1996,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,fi,1179,2.704996937741606,0.7463951518083771
+1996,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,destra,1179,1.3778263041296972,0.8147519776022829
+1996,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1179,2.7001975696669454,0.9055480070147843
+1996,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1179,1.6411026153880655,0.8191354890583191
+1996,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo,1179,5.343890801721494,0.9046270163524158
+1996,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1179,5.135293139800155,0.7378375574186598
+1996,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1179,4.605824833082094,0.7530079243478769
+1996,True,ponderato validi,blocchi A,storia,popolari,1204,1.647680160587659,0.4961033941355377
+1996,True,ponderato validi,blocchi A,storia,lega,1204,2.8659359819765995,0.9335443217491248
+1996,True,ponderato validi,blocchi A,storia,fi,1204,2.018213177471736,0.8081956531169813
+1996,True,ponderato validi,blocchi A,storia,destra,1204,1.0142179807773417,0.8435988312045606
+1996,True,ponderato validi,blocchi A,storia,sinistre,1204,1.6999665756948399,0.939504939206057
+1996,True,ponderato validi,blocchi A,storia,affluenza,1204,0.8445984822523832,0.9075198288739591
+1996,True,ponderato validi,blocchi A,storia,saldo,1204,3.2590246170707178,0.9464733732746846
+1996,True,ponderato validi,blocchi A,storia,saldo_senza_lega,1204,3.563027946481255,0.7688796483849454
+1996,True,ponderato validi,blocchi A,storia,saldo_senza_lega_popolari,1204,3.313550763429334,0.775055267069927
+1996,True,ponderato validi,blocchi A,pre-riforma,popolari,1204,1.7486642189910764,0.4324443448310814
+1996,True,ponderato validi,blocchi A,pre-riforma,lega,1204,2.218297260248263,0.9601857434786473
+1996,True,ponderato validi,blocchi A,pre-riforma,fi,1204,1.7745484535222495,0.8517140189750012
+1996,True,ponderato validi,blocchi A,pre-riforma,destra,1204,0.9936061210865139,0.8498912877254187
+1996,True,ponderato validi,blocchi A,pre-riforma,sinistre,1204,1.6726744773446653,0.9414317816412602
+1996,True,ponderato validi,blocchi A,pre-riforma,affluenza,1204,0.8080630900373079,0.9153477372612162
+1996,True,ponderato validi,blocchi A,pre-riforma,saldo,1204,3.2298428097333645,0.9474276529629861
+1996,True,ponderato validi,blocchi A,pre-riforma,saldo_senza_lega,1204,3.383973665240502,0.7915251445881069
+1996,True,ponderato validi,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,3.1559157937246787,0.7959486907845318
+1996,True,ponderato validi,blocchi A,pre-riforma senza referendum,popolari,1204,1.7391115563437722,0.43862833237182597
+1996,True,ponderato validi,blocchi A,pre-riforma senza referendum,lega,1204,2.217660680139612,0.9602085910271709
+1996,True,ponderato validi,blocchi A,pre-riforma senza referendum,fi,1204,1.7694189243473541,0.8525700541102343
+1996,True,ponderato validi,blocchi A,pre-riforma senza referendum,destra,1204,0.9752540486808088,0.8553851449661687
+1996,True,ponderato validi,blocchi A,pre-riforma senza referendum,sinistre,1204,1.652061679113541,0.9428663897826028
+1996,True,ponderato validi,blocchi A,pre-riforma senza referendum,affluenza,1204,0.8089063083812409,0.9151709748658803
+1996,True,ponderato validi,blocchi A,pre-riforma senza referendum,saldo,1204,3.1952339342614136,0.9485482782047587
+1996,True,ponderato validi,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,3.341841174402751,0.7966840999981728
+1996,True,ponderato validi,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,3.133318690028086,0.7988603405756418
+1996,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,1.8219139255288253,0.3838998440190672
+1996,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,2.1996511104640604,0.9608522569466694
+1996,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,1.7689916636119127,0.8526412451900106
+1996,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,0.9874522464450618,0.851744918790122
+1996,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,1.6636926513389534,0.9420590850160482
+1996,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,0.8057761190895135,0.9158262229377554
+1996,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,3.2310125164522687,0.94738956729354
+1996,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,3.330013135549172,0.7981207766331702
+1996,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,3.095729360008677,0.8036573971234617
+1996,True,OLS,blocchi A,storia,popolari,1204,2.3140999859579385,0.4453955048119902
+1996,True,OLS,blocchi A,storia,lega,1204,3.9854490548286345,0.8977105297389831
+1996,True,OLS,blocchi A,storia,fi,1204,2.9086717381567007,0.7053922125828982
+1996,True,OLS,blocchi A,storia,destra,1204,1.475928231462821,0.7863891498131209
+1996,True,OLS,blocchi A,storia,sinistre,1204,2.754035137103912,0.9022786061108081
+1996,True,OLS,blocchi A,storia,affluenza,1204,1.576110540890394,0.836998384764839
+1996,True,OLS,blocchi A,storia,saldo,1204,5.467702830766953,0.900540035398715
+1996,True,OLS,blocchi A,storia,saldo_senza_lega,1204,5.223895782778678,0.7297923191556369
+1996,True,OLS,blocchi A,storia,saldo_senza_lega_popolari,1204,4.601380780507637,0.7542114258745058
+1996,True,OLS,blocchi A,pre-riforma,popolari,1204,2.30373584311608,0.450352186442188
+1996,True,OLS,blocchi A,pre-riforma,lega,1204,3.3318487985821417,0.9285097238386629
+1996,True,OLS,blocchi A,pre-riforma,fi,1204,2.716483232756622,0.7430380273602472
+1996,True,OLS,blocchi A,pre-riforma,destra,1204,1.3689109934124963,0.8162432711991416
+1996,True,OLS,blocchi A,pre-riforma,sinistre,1204,2.722170887095951,0.9045268021529969
+1996,True,OLS,blocchi A,pre-riforma,affluenza,1204,1.6420959525871186,0.8230642374288804
+1996,True,OLS,blocchi A,pre-riforma,saldo,1204,5.378310399154177,0.903765626971353
+1996,True,OLS,blocchi A,pre-riforma,saldo_senza_lega,1204,5.181254395945801,0.7341855938151225
+1996,True,OLS,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,4.652149678607408,0.748757734742844
+1996,True,OLS,blocchi A,pre-riforma senza referendum,popolari,1204,2.304314998173333,0.450075790755728
+1996,True,OLS,blocchi A,pre-riforma senza referendum,lega,1204,3.345092589796124,0.9279402598116394
+1996,True,OLS,blocchi A,pre-riforma senza referendum,fi,1204,2.71080746480396,0.7441106884216127
+1996,True,OLS,blocchi A,pre-riforma senza referendum,destra,1204,1.3630028415120374,0.8178260181251431
+1996,True,OLS,blocchi A,pre-riforma senza referendum,sinistre,1204,2.7134750396857767,0.9051357972121526
+1996,True,OLS,blocchi A,pre-riforma senza referendum,affluenza,1204,1.6446595339081316,0.8225113546587338
+1996,True,OLS,blocchi A,pre-riforma senza referendum,saldo,1204,5.357252322244594,0.9045177381022854
+1996,True,OLS,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,5.124033210697832,0.7400244213561589
+1996,True,OLS,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,4.599260183120573,0.7544379224537844
+1996,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,2.3130204368700884,0.4459128403857926
+1996,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,3.3406146703864463,0.9281330567066676
+1996,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,2.720927773259069,0.742196489168863
+1996,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.3705766398513397,0.8157958207035167
+1996,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,2.7167982158748303,0.9049032957165176
+1996,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,1.6432557929326668,0.8228142036718495
+1996,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,5.374451332895688,0.9039036783514907
+1996,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,5.1808226958629415,0.7342298870738032
+1996,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,4.653128659243289,0.7486519826887719
+2001,False,base,provincia,storia,popolari,1204,4.288144588914783,-0.08669148251828962
+2001,False,base,provincia,storia,lega,1204,5.125079478570639,0.6077570166645119
+2001,False,base,provincia,storia,fi,1204,5.925255347484854,0.017759305183405294
+2001,False,base,provincia,storia,destra,1204,1.9424035414687317,0.44370117422445854
+2001,False,base,provincia,storia,sinistre,1204,5.037019707676463,0.5366394410182012
+2001,False,base,provincia,storia,affluenza,1204,2.6423710899039867,0.5699195329299083
+2001,False,base,provincia,storia,saldo,1204,10.57136987927743,0.45200866974413545
+2001,False,base,provincia,storia,saldo_senza_lega,1204,10.075275160303766,0.15691359055397358
+2001,False,base,provincia,storia,saldo_senza_lega_popolari,1204,7.987805954274411,0.32577099614512706
+2001,False,base,provincia,storia + referendum,popolari,1204,4.260140228454683,-0.07254423132441867
+2001,False,base,provincia,storia + referendum,lega,1204,5.082210392364597,0.6142914607849733
+2001,False,base,provincia,storia + referendum,fi,1204,5.974060973153861,0.0015114636151460914
+2001,False,base,provincia,storia + referendum,destra,1204,1.913382034725006,0.4602003424889015
+2001,False,base,provincia,storia + referendum,sinistre,1204,4.972705377063312,0.5483965804217821
+2001,False,base,provincia,storia + referendum,affluenza,1204,2.645527445427615,0.5688914429442371
+2001,False,base,provincia,storia + referendum,saldo,1204,10.513814687420691,0.4579594383532972
+2001,False,base,provincia,storia + referendum,saldo_senza_lega,1204,10.13476435128265,0.1469282361781572
+2001,False,base,provincia,storia + referendum,saldo_senza_lega_popolari,1204,8.054271966779039,0.314503882750488
+2001,False,base,provincia,storia + referendum + società,popolari,1204,3.7665060691611463,0.1616125570004482
+2001,False,base,provincia,storia + referendum + società,lega,1204,4.704261633271962,0.6695262952476546
+2001,False,base,provincia,storia + referendum + società,fi,1204,6.6289899543395965,-0.2294149875231728
+2001,False,base,provincia,storia + referendum + società,destra,1204,1.8754160769268864,0.4814095795186123
+2001,False,base,provincia,storia + referendum + società,sinistre,1204,4.813161299298859,0.5769101603069862
+2001,False,base,provincia,storia + referendum + società,affluenza,1204,2.6396875544751355,0.5707926503486322
+2001,False,base,provincia,storia + referendum + società,saldo,1204,10.417848265225953,0.46780939201364313
+2001,False,base,provincia,storia + referendum + società,saldo_senza_lega,1204,11.064046298215192,-0.016684554751689173
+2001,False,base,provincia,storia + referendum + società,saldo_senza_lega_popolari,1204,8.957480018660329,0.15214006229513288
+2001,False,base,provincia,storia + referendum + società + produzione,popolari,1204,3.6233228009941323,0.22414336985316263
+2001,False,base,provincia,storia + referendum + società + produzione,lega,1204,4.783543432804211,0.6582933607508537
+2001,False,base,provincia,storia + referendum + società + produzione,fi,1204,6.6493835516177136,-0.23699103174456804
+2001,False,base,provincia,storia + referendum + società + produzione,destra,1204,1.896644843859106,0.4696027664311184
+2001,False,base,provincia,storia + referendum + società + produzione,sinistre,1204,4.737128956457827,0.5901714788735866
+2001,False,base,provincia,storia + referendum + società + produzione,affluenza,1204,2.6097349315672664,0.5804778479685266
+2001,False,base,provincia,storia + referendum + società + produzione,saldo,1204,10.229119114700941,0.4869170037240407
+2001,False,base,provincia,storia + referendum + società + produzione,saldo_senza_lega,1204,10.960181353731537,0.0023143225411661472
+2001,False,base,provincia,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,8.938014492377041,0.1558210322506718
+2001,False,base,provincia,pre-riforma,popolari,1204,3.7014244711199047,0.19033529918533698
+2001,False,base,provincia,pre-riforma,lega,1204,4.792958760371741,0.6569468918701414
+2001,False,base,provincia,pre-riforma,fi,1204,6.698277376015476,-0.2552494417628246
+2001,False,base,provincia,pre-riforma,destra,1204,1.9186005863786693,0.45725183158556604
+2001,False,base,provincia,pre-riforma,sinistre,1204,4.750793745098605,0.5878036744889206
+2001,False,base,provincia,pre-riforma,affluenza,1204,2.606116642949672,0.5816403414619882
+2001,False,base,provincia,pre-riforma,saldo,1204,10.265810076959053,0.48322963409364394
+2001,False,base,provincia,pre-riforma,saldo_senza_lega,1204,10.947906159110996,0.004547849046303787
+2001,False,base,provincia,pre-riforma,saldo_senza_lega_popolari,1204,8.865670014886383,0.16943133208287575
+2001,False,base,provincia,pre-riforma senza referendum,popolari,1204,3.661693859568941,0.20762368523565944
+2001,False,base,provincia,pre-riforma senza referendum,lega,1204,4.740314346670871,0.664441489166607
+2001,False,base,provincia,pre-riforma senza referendum,fi,1204,6.628626019656216,-0.22928000030028062
+2001,False,base,provincia,pre-riforma senza referendum,destra,1204,1.918789415212051,0.4571449916861574
+2001,False,base,provincia,pre-riforma senza referendum,sinistre,1204,4.698704902144348,0.5967929613940188
+2001,False,base,provincia,pre-riforma senza referendum,affluenza,1204,2.593329237700619,0.5857357911149428
+2001,False,base,provincia,pre-riforma senza referendum,saldo,1204,10.153475256407637,0.4944773952157666
+2001,False,base,provincia,pre-riforma senza referendum,saldo_senza_lega,1204,10.837796627143376,0.024470849648202564
+2001,False,base,provincia,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,8.794913503648386,0.18263589039575756
+2001,False,base,provincia,pre-riforma senza produzione,popolari,1204,3.8736756145811335,0.11322401944066418
+2001,False,base,provincia,pre-riforma senza produzione,lega,1204,4.708664661435378,0.6689073815486658
+2001,False,base,provincia,pre-riforma senza produzione,fi,1204,6.715558695605444,-0.2617347956291576
+2001,False,base,provincia,pre-riforma senza produzione,destra,1204,1.8991576082096078,0.4681964450334356
+2001,False,base,provincia,pre-riforma senza produzione,sinistre,1204,4.868474272276785,0.5671299656910294
+2001,False,base,provincia,pre-riforma senza produzione,affluenza,1204,2.6194102142958475,0.5773614245305061
+2001,False,base,provincia,pre-riforma senza produzione,saldo,1204,10.552554428340112,0.45395761833901926
+2001,False,base,provincia,pre-riforma senza produzione,saldo_senza_lega,1204,11.136531144708616,-0.03004957900630867
+2001,False,base,provincia,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,8.918807824346805,0.15944520279276053
+2001,False,base,provincia,pre-riforma senza società,popolari,1204,3.6186179622906782,0.22615694169363287
+2001,False,base,provincia,pre-riforma senza società,lega,1204,5.287898089270521,0.5824388093637433
+2001,False,base,provincia,pre-riforma senza società,fi,1204,6.011703109778566,-0.011110989705209073
+2001,False,base,provincia,pre-riforma senza società,destra,1204,1.9481338154530494,0.44041406452277987
+2001,False,base,provincia,pre-riforma senza società,sinistre,1204,4.669705521923784,0.6017546144028914
+2001,False,base,provincia,pre-riforma senza società,affluenza,1204,2.6223485684172765,0.5764126931482721
+2001,False,base,provincia,pre-riforma senza società,saldo,1204,9.880600263071692,0.5212841471328344
+2001,False,base,provincia,pre-riforma senza società,saldo_senza_lega,1204,9.64664996286901,0.22712137380853015
+2001,False,base,provincia,pre-riforma senza società,saldo_senza_lega_popolari,1204,7.969394217652428,0.32887558336569067
+2001,False,base,provincia,pre-riforma senza mobilità,popolari,1204,3.623322800994132,0.22414336985316274
+2001,False,base,provincia,pre-riforma senza mobilità,lega,1204,4.783543432804211,0.6582933607508537
+2001,False,base,provincia,pre-riforma senza mobilità,fi,1204,6.649383551617713,-0.2369910317445676
+2001,False,base,provincia,pre-riforma senza mobilità,destra,1204,1.896644843859106,0.4696027664311184
+2001,False,base,provincia,pre-riforma senza mobilità,sinistre,1204,4.737128956457828,0.5901714788735866
+2001,False,base,provincia,pre-riforma senza mobilità,affluenza,1204,2.609734931567265,0.580477847968527
+2001,False,base,provincia,pre-riforma senza mobilità,saldo,1204,10.229119114700945,0.4869170037240401
+2001,False,base,provincia,pre-riforma senza mobilità,saldo_senza_lega,1204,10.960181353731537,0.0023143225411661472
+2001,False,base,provincia,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,8.93801449237704,0.15582103225067212
+2001,False,base,provincia,pre-riforma + coalizioni anteriori,popolari,1204,3.710369481382049,0.18641723449309733
+2001,False,base,provincia,pre-riforma + coalizioni anteriori,lega,1204,4.810383849403011,0.654447977337087
+2001,False,base,provincia,pre-riforma + coalizioni anteriori,fi,1204,6.680858625054174,-0.24872942278406307
+2001,False,base,provincia,pre-riforma + coalizioni anteriori,destra,1204,1.9229500587636315,0.4547882192968544
+2001,False,base,provincia,pre-riforma + coalizioni anteriori,sinistre,1204,4.734657491930807,0.5905990004552881
+2001,False,base,provincia,pre-riforma + coalizioni anteriori,affluenza,1204,2.6060040168814322,0.5816765003848416
+2001,False,base,provincia,pre-riforma + coalizioni anteriori,saldo,1204,10.223309622857782,0.48749963552435105
+2001,False,base,provincia,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,10.926517264499903,0.008433673814384868
+2001,False,base,provincia,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,8.836405752413324,0.1749054506190889
+2001,False,base,blocchi A,storia,popolari,1204,4.151665079260819,-0.018619636535260664
+2001,False,base,blocchi A,storia,lega,1204,4.704685255423627,0.6694667737770564
+2001,False,base,blocchi A,storia,fi,1204,5.312976443343616,0.21026831621318032
+2001,False,base,blocchi A,storia,destra,1204,1.910574862038577,0.46178308890460984
+2001,False,base,blocchi A,storia,sinistre,1204,5.069733398494581,0.5306011649442335
+2001,False,base,blocchi A,storia,affluenza,1204,2.597593544777477,0.5843722911215874
+2001,False,base,blocchi A,storia,saldo,1204,10.641850401400943,0.4446772705916383
+2001,False,base,blocchi A,storia,saldo_senza_lega,1204,9.655732064009815,0.22566539351188986
+2001,False,base,blocchi A,storia,saldo_senza_lega_popolari,1204,7.305806833127947,0.43598742214867703
+2001,False,base,blocchi A,storia + referendum,popolari,1204,4.127226247483076,-0.006662696652735667
+2001,False,base,blocchi A,storia + referendum,lega,1204,4.642204750733541,0.6781877606918789
+2001,False,base,blocchi A,storia + referendum,fi,1204,5.394403237856374,0.18587592802857145
+2001,False,base,blocchi A,storia + referendum,destra,1204,1.887395724159868,0.4747631906469467
+2001,False,base,blocchi A,storia + referendum,sinistre,1204,5.048484091734815,0.5345278000080115
+2001,False,base,blocchi A,storia + referendum,affluenza,1204,2.624422884140335,0.5757423007105724
+2001,False,base,blocchi A,storia + referendum,saldo,1204,10.648408592827861,0.4439926086548519
+2001,False,base,blocchi A,storia + referendum,saldo_senza_lega,1204,9.77175435512856,0.2069449424626073
+2001,False,base,blocchi A,storia + referendum,saldo_senza_lega_popolari,1204,7.442736063152659,0.41464726071351066
+2001,False,base,blocchi A,storia + referendum + società,popolari,1204,3.4716535013288743,0.2877373566705116
+2001,False,base,blocchi A,storia + referendum + società,lega,1204,4.10895792146334,0.7478741579924699
+2001,False,base,blocchi A,storia + referendum + società,fi,1204,5.52193296757008,0.14692730365324025
+2001,False,base,blocchi A,storia + referendum + società,destra,1204,1.794961847781888,0.5249496254733614
+2001,False,base,blocchi A,storia + referendum + società,sinistre,1204,4.419575100564308,0.643275613074447
+2001,False,base,blocchi A,storia + referendum + società,affluenza,1204,2.558700338956039,0.5967253213576151
+2001,False,base,blocchi A,storia + referendum + società,saldo,1204,9.413550268168427,0.5654717238084799
+2001,False,base,blocchi A,storia + referendum + società,saldo_senza_lega,1204,9.446104539394463,0.25892228771268344
+2001,False,base,blocchi A,storia + referendum + società,saldo_senza_lega_popolari,1204,7.549778103052472,0.39768900172953014
+2001,False,base,blocchi A,storia + referendum + società + produzione,popolari,1204,3.3273726024508807,0.3457099822211046
+2001,False,base,blocchi A,storia + referendum + società + produzione,lega,1204,4.128444293106911,0.7454771182904181
+2001,False,base,blocchi A,storia + referendum + società + produzione,fi,1204,5.536987970314519,0.14226932628938294
+2001,False,base,blocchi A,storia + referendum + società + produzione,destra,1204,1.7911900524485846,0.5269439967964966
+2001,False,base,blocchi A,storia + referendum + società + produzione,sinistre,1204,4.293326575153812,0.663364732071208
+2001,False,base,blocchi A,storia + referendum + società + produzione,affluenza,1204,2.5394740771016746,0.6027630229225247
+2001,False,base,blocchi A,storia + referendum + società + produzione,saldo,1204,9.1304098647946,0.5912180627284537
+2001,False,base,blocchi A,storia + referendum + società + produzione,saldo_senza_lega,1204,9.257036672002236,0.2882913807769665
+2001,False,base,blocchi A,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,7.504969709067578,0.4048172904512266
+2001,False,base,blocchi A,pre-riforma,popolari,1204,3.336317241804044,0.3421875306454124
+2001,False,base,blocchi A,pre-riforma,lega,1204,4.123797271778488,0.7460497831999069
+2001,False,base,blocchi A,pre-riforma,fi,1204,5.494013436476289,0.15553196367842015
+2001,False,base,blocchi A,pre-riforma,destra,1204,1.8004503550645357,0.5220400330730591
+2001,False,base,blocchi A,pre-riforma,sinistre,1204,4.283649336732945,0.6648805861454643
+2001,False,base,blocchi A,pre-riforma,affluenza,1204,2.5384726060182072,0.6030762711707982
+2001,False,base,blocchi A,pre-riforma,saldo,1204,9.115144794339509,0.5925837995984403
+2001,False,base,blocchi A,pre-riforma,saldo_senza_lega,1204,9.179224310514229,0.30020598717965663
+2001,False,base,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,7.430776013279147,0.4165270057200754
+2001,False,base,blocchi A,pre-riforma senza referendum,popolari,1204,3.33235381358503,0.34374951872283366
+2001,False,base,blocchi A,pre-riforma senza referendum,lega,1204,4.096838777532272,0.7493592271216696
+2001,False,base,blocchi A,pre-riforma senza referendum,fi,1204,5.4231583657899955,0.17717333924429535
+2001,False,base,blocchi A,pre-riforma senza referendum,destra,1204,1.78562053772148,0.5298812576698482
+2001,False,base,blocchi A,pre-riforma senza referendum,sinistre,1204,4.282335761175375,0.6650860825071923
+2001,False,base,blocchi A,pre-riforma senza referendum,affluenza,1204,2.5196608480108673,0.6089374067487539
+2001,False,base,blocchi A,pre-riforma senza referendum,saldo,1204,9.107361616860539,0.5932792660675564
+2001,False,base,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,9.112469255656528,0.3103473502549007
+2001,False,base,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,7.36162205298742,0.42733656680873777
+2001,False,base,blocchi A,pre-riforma senza produzione,popolari,1204,3.474862340516692,0.28642006360637773
+2001,False,base,blocchi A,pre-riforma senza produzione,lega,1204,4.108923162537575,0.7478784235929097
+2001,False,base,blocchi A,pre-riforma senza produzione,fi,1204,5.486090639804441,0.15796578532012306
+2001,False,base,blocchi A,pre-riforma senza produzione,destra,1204,1.8045318925510951,0.5198705506252548
+2001,False,base,blocchi A,pre-riforma senza produzione,sinistre,1204,4.4108397272092015,0.6446843644128561
+2001,False,base,blocchi A,pre-riforma senza produzione,affluenza,1204,2.546264113003635,0.600635921635663
+2001,False,base,blocchi A,pre-riforma senza produzione,saldo,1204,9.401841746956034,0.5665519792653801
+2001,False,base,blocchi A,pre-riforma senza produzione,saldo_senza_lega,1204,9.37068646322832,0.27070863593805705
+2001,False,base,blocchi A,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,7.482015717180521,0.40845246214145303
+2001,False,base,blocchi A,pre-riforma senza società,popolari,1204,3.532274750918123,0.26264543086560277
+2001,False,base,blocchi A,pre-riforma senza società,lega,1204,4.601904782620211,0.6837509489830732
+2001,False,base,blocchi A,pre-riforma senza società,fi,1204,5.2710707480864025,0.22267708234412653
+2001,False,base,blocchi A,pre-riforma senza società,destra,1204,1.8469346675674538,0.4970413435130753
+2001,False,base,blocchi A,pre-riforma senza società,sinistre,1204,4.688668708339519,0.5985135811534047
+2001,False,base,blocchi A,pre-riforma senza società,affluenza,1204,2.6104219677024996,0.5802569329524876
+2001,False,base,blocchi A,pre-riforma senza società,saldo,1204,9.843453345872867,0.5248769228150525
+2001,False,base,blocchi A,pre-riforma senza società,saldo_senza_lega,1204,9.077103649512408,0.31569006349520523
+2001,False,base,blocchi A,pre-riforma senza società,saldo_senza_lega_popolari,1204,7.219848554488617,0.4491814034798587
+2001,False,base,blocchi A,pre-riforma senza mobilità,popolari,1204,3.3273726024508807,0.3457099822211045
+2001,False,base,blocchi A,pre-riforma senza mobilità,lega,1204,4.128444293106914,0.7454771182904179
+2001,False,base,blocchi A,pre-riforma senza mobilità,fi,1204,5.536987970314519,0.14226932628938294
+2001,False,base,blocchi A,pre-riforma senza mobilità,destra,1204,1.791190052448585,0.5269439967964966
+2001,False,base,blocchi A,pre-riforma senza mobilità,sinistre,1204,4.293326575153813,0.6633647320712079
+2001,False,base,blocchi A,pre-riforma senza mobilità,affluenza,1204,2.5394740771016737,0.602763022922525
+2001,False,base,blocchi A,pre-riforma senza mobilità,saldo,1204,9.130409864794602,0.5912180627284536
+2001,False,base,blocchi A,pre-riforma senza mobilità,saldo_senza_lega,1204,9.257036672002235,0.2882913807769666
+2001,False,base,blocchi A,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,7.504969709067575,0.40481729045122705
+2001,False,base,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,3.346411105345938,0.3382011509826408
+2001,False,base,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,4.131994872483703,0.7450391362148676
+2001,False,base,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,5.47473941935314,0.16144667118936962
+2001,False,base,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.808247337363237,0.5178913881001894
+2001,False,base,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,4.277112538401248,0.6659025823138419
+2001,False,base,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,2.533947071275093,0.6044902639200689
+2001,False,base,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,9.086446934404547,0.5951451561060446
+2001,False,base,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,9.157954280560977,0.3034453446292711
+2001,False,base,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,7.398472642717987,0.4215889738387897
+2001,False,base,blocchi B,storia,popolari,1204,4.130467251196063,-0.008244329622905555
+2001,False,base,blocchi B,storia,lega,1204,4.594586141062954,0.6847560427921169
+2001,False,base,blocchi B,storia,fi,1204,5.123735356767264,0.26552475674703235
+2001,False,base,blocchi B,storia,destra,1204,1.896006245444371,0.46995987473406176
+2001,False,base,blocchi B,storia,sinistre,1204,5.119163540474683,0.5214032203066599
+2001,False,base,blocchi B,storia,affluenza,1204,2.5991110425337736,0.5838865351059481
+2001,False,base,blocchi B,storia,saldo,1204,10.663817793803858,0.4423822593474669
+2001,False,base,blocchi B,storia,saldo_senza_lega,1204,9.434916261822664,0.260676761807066
+2001,False,base,blocchi B,storia,saldo_senza_lega_popolari,1204,7.0881831123177195,0.46908832541494483
+2001,False,base,blocchi B,storia + referendum,popolari,1204,4.122963601745051,-0.004584385324110984
+2001,False,base,blocchi B,storia + referendum,lega,1204,4.5340945266561645,0.6930023054616996
+2001,False,base,blocchi B,storia + referendum,fi,1204,5.218349026109597,0.23814902452356157
+2001,False,base,blocchi B,storia + referendum,destra,1204,1.859695743703285,0.4900671209076971
+2001,False,base,blocchi B,storia + referendum,sinistre,1204,5.062939376092673,0.5318584181632202
+2001,False,base,blocchi B,storia + referendum,affluenza,1204,2.6062994517914597,0.5815816468312507
+2001,False,base,blocchi B,storia + referendum,saldo,1204,10.572957694291095,0.4518440412775402
+2001,False,base,blocchi B,storia + referendum,saldo_senza_lega,1204,9.52859711566344,0.24592214619288633
+2001,False,base,blocchi B,storia + referendum,saldo_senza_lega_popolari,1204,7.159517644574498,0.45834850494203805
+2001,False,base,blocchi B,storia + referendum + società,popolari,1204,3.441972659077398,0.2998642493703686
+2001,False,base,blocchi B,storia + referendum + società,lega,1204,4.047364840684372,0.7553762140435409
+2001,False,base,blocchi B,storia + referendum + società,fi,1204,5.176035025941058,0.2504541663598202
+2001,False,base,blocchi B,storia + referendum + società,destra,1204,1.7971947017536238,0.5237670066223796
+2001,False,base,blocchi B,storia + referendum + società,sinistre,1204,4.330289457993385,0.6575433378426825
+2001,False,base,blocchi B,storia + referendum + società,affluenza,1204,2.552639484172958,0.598633551425003
+2001,False,base,blocchi B,storia + referendum + società,saldo,1204,9.077034185381821,0.5959835087076049
+2001,False,base,blocchi B,storia + referendum + società,saldo_senza_lega,1204,8.882051462985324,0.3447834972273156
+2001,False,base,blocchi B,storia + referendum + società,saldo_senza_lega_popolari,1204,7.009001229803547,0.4808836696617169
+2001,False,base,blocchi B,storia + referendum + società + produzione,popolari,1204,3.360230137426076,0.33272405789448867
+2001,False,base,blocchi B,storia + referendum + società + produzione,lega,1204,4.075389173566485,0.7519768900593775
+2001,False,base,blocchi B,storia + referendum + società + produzione,fi,1204,5.158221783833952,0.25560438897749127
+2001,False,base,blocchi B,storia + referendum + società + produzione,destra,1204,1.8038896419102097,0.5202122553887455
+2001,False,base,blocchi B,storia + referendum + società + produzione,sinistre,1204,4.290694356695352,0.6637773845537837
+2001,False,base,blocchi B,storia + referendum + società + produzione,affluenza,1204,2.578329423143308,0.5905141398597322
+2001,False,base,blocchi B,storia + referendum + società + produzione,saldo,1204,8.972879351448045,0.6052021243327435
+2001,False,base,blocchi B,storia + referendum + società + produzione,saldo_senza_lega,1204,8.75492026412245,0.3634058443719834
+2001,False,base,blocchi B,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,6.949035881101722,0.4897282479583952
+2001,False,base,blocchi B,pre-riforma,popolari,1204,3.38867486678235,0.3213791090230811
+2001,False,base,blocchi B,pre-riforma,lega,1204,4.079150077911326,0.7515189109278728
+2001,False,base,blocchi B,pre-riforma,fi,1204,5.14370944882061,0.2597871179384683
+2001,False,base,blocchi B,pre-riforma,destra,1204,1.8117465615806212,0.5160236807378022
+2001,False,base,blocchi B,pre-riforma,sinistre,1204,4.281634039301551,0.6651958343713431
+2001,False,base,blocchi B,pre-riforma,affluenza,1204,2.579355524008025,0.5901881478433959
+2001,False,base,blocchi B,pre-riforma,saldo,1204,8.959783041293564,0.606353732866969
+2001,False,base,blocchi B,pre-riforma,saldo_senza_lega,1204,8.68837631871733,0.3730462513579602
+2001,False,base,blocchi B,pre-riforma,saldo_senza_lega_popolari,1204,6.881769573413503,0.4995592430840985
+2001,False,base,blocchi B,pre-riforma senza referendum,popolari,1204,3.366885449359581,0.3300782108913556
+2001,False,base,blocchi B,pre-riforma senza referendum,lega,1204,4.044201933687995,0.7557583984983288
+2001,False,base,blocchi B,pre-riforma senza referendum,fi,1204,5.056946626019149,0.28454796854060194
+2001,False,base,blocchi B,pre-riforma senza referendum,destra,1204,1.816090166764586,0.5137002630198735
+2001,False,base,blocchi B,pre-riforma senza referendum,sinistre,1204,4.260321136253278,0.6685206813432287
+2001,False,base,blocchi B,pre-riforma senza referendum,affluenza,1204,2.5709998488769576,0.5928389715322928
+2001,False,base,blocchi B,pre-riforma senza referendum,saldo,1204,8.915418703268845,0.610242358263887
+2001,False,base,blocchi B,pre-riforma senza referendum,saldo_senza_lega,1204,8.594813837183871,0.386476495180163
+2001,False,base,blocchi B,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,6.820911705903615,0.5083712474856006
+2001,False,base,blocchi B,pre-riforma senza produzione,popolari,1204,3.4756926949363347,0.2860789881963085
+2001,False,base,blocchi B,pre-riforma senza produzione,lega,1204,4.057113699071106,0.7541963477010012
+2001,False,base,blocchi B,pre-riforma senza produzione,fi,1204,5.1709918611205925,0.25191406438481
+2001,False,base,blocchi B,pre-riforma senza produzione,destra,1204,1.8071323176272982,0.5184857701495937
+2001,False,base,blocchi B,pre-riforma senza produzione,sinistre,1204,4.341978110265847,0.6556920716436714
+2001,False,base,blocchi B,pre-riforma senza produzione,affluenza,1204,2.5509587734871895,0.5991619133846149
+2001,False,base,blocchi B,pre-riforma senza produzione,saldo,1204,9.109445352343604,0.5930931319459243
+2001,False,base,blocchi B,pre-riforma senza produzione,saldo_senza_lega,1204,8.83633535304792,0.3515109662104481
+2001,False,base,blocchi B,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,6.948039459502346,0.4898745731036347
+2001,False,base,blocchi B,pre-riforma senza società,popolari,1204,3.5944830045242226,0.23644506063295834
+2001,False,base,blocchi B,pre-riforma senza società,lega,1204,4.426235166878435,0.7074346139020202
+2001,False,base,blocchi B,pre-riforma senza società,fi,1204,5.181158155561538,0.24896966294036726
+2001,False,base,blocchi B,pre-riforma senza società,destra,1204,1.8342581106224525,0.5039218291696614
+2001,False,base,blocchi B,pre-riforma senza società,sinistre,1204,4.72193709774148,0.5927958843480621
+2001,False,base,blocchi B,pre-riforma senza società,affluenza,1204,2.631330437620966,0.5735060456828551
+2001,False,base,blocchi B,pre-riforma senza società,saldo,1204,9.815294467741865,0.5275913759643653
+2001,False,base,blocchi B,pre-riforma senza società,saldo_senza_lega,1204,9.00597320240929,0.3263728887290642
+2001,False,base,blocchi B,pre-riforma senza società,saldo_senza_lega_popolari,1204,7.028512031019737,0.4779895418783452
+2001,False,base,blocchi B,pre-riforma senza mobilità,popolari,1204,3.3602301374260763,0.33272405789448856
+2001,False,base,blocchi B,pre-riforma senza mobilità,lega,1204,4.075389173566485,0.7519768900593775
+2001,False,base,blocchi B,pre-riforma senza mobilità,fi,1204,5.158221783833951,0.2556043889774916
+2001,False,base,blocchi B,pre-riforma senza mobilità,destra,1204,1.8038896419102095,0.5202122553887456
+2001,False,base,blocchi B,pre-riforma senza mobilità,sinistre,1204,4.29069435669535,0.663777384553784
+2001,False,base,blocchi B,pre-riforma senza mobilità,affluenza,1204,2.578329423143309,0.590514139859732
+2001,False,base,blocchi B,pre-riforma senza mobilità,saldo,1204,8.972879351448041,0.6052021243327439
+2001,False,base,blocchi B,pre-riforma senza mobilità,saldo_senza_lega,1204,8.754920264122449,0.36340584437198376
+2001,False,base,blocchi B,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,6.949035881101722,0.4897282479583952
+2001,False,base,blocchi B,pre-riforma + coalizioni anteriori,popolari,1204,3.394893473737015,0.3188861293655495
+2001,False,base,blocchi B,pre-riforma + coalizioni anteriori,lega,1204,4.118716641947046,0.7466751448095486
+2001,False,base,blocchi B,pre-riforma + coalizioni anteriori,fi,1204,5.134428138966234,0.26245598830901895
+2001,False,base,blocchi B,pre-riforma + coalizioni anteriori,destra,1204,1.823462234624644,0.5097441697536202
+2001,False,base,blocchi B,pre-riforma + coalizioni anteriori,sinistre,1204,4.266500594206007,0.6675583839069315
+2001,False,base,blocchi B,pre-riforma + coalizioni anteriori,affluenza,1204,2.5746702910215413,0.5916755893022339
+2001,False,base,blocchi B,pre-riforma + coalizioni anteriori,saldo,1204,8.92011986681225,0.6098312059505091
+2001,False,base,blocchi B,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,8.652944261592554,0.37814938323151204
+2001,False,base,blocchi B,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,6.842129023735343,0.5053079423161722
+2001,False,raccordo un ente,blocchi A,storia,popolari,1179,4.151799609885634,-0.015286820054000616
+2001,False,raccordo un ente,blocchi A,storia,lega,1179,4.708236164430345,0.6695591489499206
+2001,False,raccordo un ente,blocchi A,storia,fi,1179,5.2942898351278105,0.21613747870917654
+2001,False,raccordo un ente,blocchi A,storia,destra,1179,1.919905060672868,0.46033881380713293
+2001,False,raccordo un ente,blocchi A,storia,sinistre,1179,5.075490820666661,0.5278896439187194
+2001,False,raccordo un ente,blocchi A,storia,affluenza,1179,2.591136707504543,0.5762915238478314
+2001,False,raccordo un ente,blocchi A,storia,saldo,1179,10.656646264531734,0.4410400226940635
+2001,False,raccordo un ente,blocchi A,storia,saldo_senza_lega,1179,9.634628980048896,0.22733666359345606
+2001,False,raccordo un ente,blocchi A,storia,saldo_senza_lega_popolari,1179,7.288035218071821,0.43511504807244905
+2001,False,raccordo un ente,blocchi A,pre-riforma,popolari,1179,3.328303264522385,0.3475281748275939
+2001,False,raccordo un ente,blocchi A,pre-riforma,lega,1179,4.10162662807504,0.749221960944471
+2001,False,raccordo un ente,blocchi A,pre-riforma,fi,1179,5.474266474576405,0.16193762731658812
+2001,False,raccordo un ente,blocchi A,pre-riforma,destra,1179,1.808237671570651,0.5212897765563764
+2001,False,raccordo un ente,blocchi A,pre-riforma,sinistre,1179,4.283251490386708,0.6637714535425701
+2001,False,raccordo un ente,blocchi A,pre-riforma,affluenza,1179,2.527827069773064,0.59674364624848
+2001,False,raccordo un ente,blocchi A,pre-riforma,saldo,1179,9.132005346930315,0.5895389737684957
+2001,False,raccordo un ente,blocchi A,pre-riforma,saldo_senza_lega,1179,9.155086859114185,0.30233770382456315
+2001,False,raccordo un ente,blocchi A,pre-riforma,saldo_senza_lega_popolari,1179,7.417940936675455,0.4147979719631928
+2001,False,raccordo un ente,blocchi A,pre-riforma senza referendum,popolari,1179,3.3238287872034764,0.3492813251412178
+2001,False,raccordo un ente,blocchi A,pre-riforma senza referendum,lega,1179,4.075258955545464,0.7524358950739393
+2001,False,raccordo un ente,blocchi A,pre-riforma senza referendum,fi,1179,5.3991168868949115,0.1847891832700168
+2001,False,raccordo un ente,blocchi A,pre-riforma senza referendum,destra,1179,1.7936472234289997,0.5289839175115137
+2001,False,raccordo un ente,blocchi A,pre-riforma senza referendum,sinistre,1179,4.280490056414696,0.6642048502912903
+2001,False,raccordo un ente,blocchi A,pre-riforma senza referendum,affluenza,1179,2.5093772857692365,0.6026086373118902
+2001,False,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo,1179,9.118681061420583,0.5907358872133728
+2001,False,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1179,9.082105706455831,0.31341640930317083
+2001,False,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1179,7.339931933017971,0.4270415280855324
+2001,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,popolari,1179,3.3395059843806885,0.3431284792906182
+2001,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,lega,1179,4.095520799985504,0.7499680395267763
+2001,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,fi,1179,5.443168478308916,0.1714322452704129
+2001,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,destra,1179,1.8132741398352923,0.5186193681614881
+2001,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1179,4.276334836220599,0.664856469864918
+2001,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1179,2.523353658613146,0.5981696419711184
+2001,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo,1179,9.100997451386572,0.5923216975746057
+2001,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1179,9.122038931141248,0.3073654396604941
+2001,False,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1179,7.368324725354578,0.42260024571252386
+2001,False,ponderato validi,blocchi A,storia,popolari,1204,2.9347999991205316,0.02708954354269555
+2001,False,ponderato validi,blocchi A,storia,lega,1204,2.9819868763816086,0.7966033657473872
+2001,False,ponderato validi,blocchi A,storia,fi,1204,3.7915369341559506,0.16873113544701823
+2001,False,ponderato validi,blocchi A,storia,destra,1204,1.1086490241957137,0.7395472796895659
+2001,False,ponderato validi,blocchi A,storia,sinistre,1204,3.5068755025849194,0.6606357357632816
+2001,False,ponderato validi,blocchi A,storia,affluenza,1204,1.3041884066305134,0.8026447266860823
+2001,False,ponderato validi,blocchi A,storia,saldo,1204,7.341133725602109,0.5932245349734073
+2001,False,ponderato validi,blocchi A,storia,saldo_senza_lega,1204,6.92672925122294,0.2770924519388446
+2001,False,ponderato validi,blocchi A,storia,saldo_senza_lega_popolari,1204,5.363744437174079,0.44697630543430955
+2001,False,ponderato validi,blocchi A,pre-riforma,popolari,1204,2.588588856723865,0.24309390031010647
+2001,False,ponderato validi,blocchi A,pre-riforma,lega,1204,2.550247241794793,0.8512363314902813
+2001,False,ponderato validi,blocchi A,pre-riforma,fi,1204,4.067335939702968,0.04339858081839609
+2001,False,ponderato validi,blocchi A,pre-riforma,destra,1204,1.0133186672515038,0.7824130592201901
+2001,False,ponderato validi,blocchi A,pre-riforma,sinistre,1204,3.2384395309949117,0.7106010199917384
+2001,False,ponderato validi,blocchi A,pre-riforma,affluenza,1204,1.2843768782466864,0.8085951130827376
+2001,False,ponderato validi,blocchi A,pre-riforma,saldo,1204,6.846904047481003,0.6461518224207068
+2001,False,ponderato validi,blocchi A,pre-riforma,saldo_senza_lega,1204,7.166169125381632,0.22625039294204685
+2001,False,ponderato validi,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,5.540561715576404,0.40991417988162115
+2001,False,ponderato validi,blocchi A,pre-riforma senza referendum,popolari,1204,2.5861239507383456,0.24453469620261326
+2001,False,ponderato validi,blocchi A,pre-riforma senza referendum,lega,1204,2.535596181081236,0.8529407033692127
+2001,False,ponderato validi,blocchi A,pre-riforma senza referendum,fi,1204,4.021588315590532,0.06479643605848251
+2001,False,ponderato validi,blocchi A,pre-riforma senza referendum,destra,1204,1.0107486898707525,0.783515347022231
+2001,False,ponderato validi,blocchi A,pre-riforma senza referendum,sinistre,1204,3.220781650911328,0.7137483633965657
+2001,False,ponderato validi,blocchi A,pre-riforma senza referendum,affluenza,1204,1.276149444691676,0.8110394535234219
+2001,False,ponderato validi,blocchi A,pre-riforma senza referendum,saldo,1204,6.813297711885344,0.649616850462567
+2001,False,ponderato validi,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,7.100152278115289,0.24044074330633358
+2001,False,ponderato validi,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,5.480364684687488,0.4226668392069284
+2001,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,2.5774993604827423,0.24956516980844
+2001,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,2.557081742796154,0.8504379086514382
+2001,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,4.045102569314452,0.05382818083771834
+2001,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.0075772774669498,0.7848717376112223
+2001,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,3.30257305301043,0.6990251007837291
+2001,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,1.2862129283854542,0.8080474854143085
+2001,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,6.943253813028756,0.6361230360621595
+2001,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,7.222555744221107,0.21402607333135237
+2001,False,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,5.583229680184355,0.4007906615891421
+2001,False,OLS,blocchi A,storia,popolari,1204,4.159541729958526,-0.022488408191121856
+2001,False,OLS,blocchi A,storia,lega,1204,4.705621285772764,0.6693352368550647
+2001,False,OLS,blocchi A,storia,fi,1204,5.330871495177182,0.20493944280219212
+2001,False,OLS,blocchi A,storia,destra,1204,1.9078986638532813,0.46328982529223006
+2001,False,OLS,blocchi A,storia,sinistre,1204,5.104430483172527,0.5241540787171283
+2001,False,OLS,blocchi A,storia,affluenza,1204,2.5984119930316014,0.5841103383895077
+2001,False,OLS,blocchi A,storia,saldo,1204,10.71728617132569,0.43677645053953906
+2001,False,OLS,blocchi A,storia,saldo_senza_lega,1204,9.707155644842317,0.21739567553652683
+2001,False,OLS,blocchi A,storia,saldo_senza_lega_popolari,1204,7.345906769358821,0.42977895308181036
+2001,False,OLS,blocchi A,pre-riforma,popolari,1204,3.3460404309801195,0.3383477547767457
+2001,False,OLS,blocchi A,pre-riforma,lega,1204,4.142407768586807,0.7437524810744549
+2001,False,OLS,blocchi A,pre-riforma,fi,1204,5.524920225061815,0.14600406278044065
+2001,False,OLS,blocchi A,pre-riforma,destra,1204,1.8053329922878811,0.5194441608747231
+2001,False,OLS,blocchi A,pre-riforma,sinistre,1204,4.299458090152433,0.662402514047822
+2001,False,OLS,blocchi A,pre-riforma,affluenza,1204,2.546700530134914,0.6004990118306734
+2001,False,OLS,blocchi A,pre-riforma,saldo,1204,9.160480360931498,0.5885210276970873
+2001,False,OLS,blocchi A,pre-riforma,saldo_senza_lega,1204,9.224274889993547,0.2933201135963751
+2001,False,OLS,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,7.469844166635911,0.4103755252837723
+2001,False,OLS,blocchi A,pre-riforma senza referendum,popolari,1204,3.3418125802888103,0.3400187445150584
+2001,False,OLS,blocchi A,pre-riforma senza referendum,lega,1204,4.11946461873199,0.7465831266725895
+2001,False,OLS,blocchi A,pre-riforma senza referendum,fi,1204,5.442390658252236,0.17132696635625078
+2001,False,OLS,blocchi A,pre-riforma senza referendum,destra,1204,1.787203124613885,0.5290475604231624
+2001,False,OLS,blocchi A,pre-riforma senza referendum,sinistre,1204,4.291552345942947,0.6636429055126887
+2001,False,OLS,blocchi A,pre-riforma senza referendum,affluenza,1204,2.5259443151031222,0.6069845305704975
+2001,False,OLS,blocchi A,pre-riforma senza referendum,saldo,1204,9.139194363277195,0.5904310943863038
+2001,False,OLS,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,9.138244372980171,0.3064403921118357
+2001,False,OLS,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,7.38389455930741,0.42386615108530623
+2001,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,3.356745492541308,0.33410730484311435
+2001,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,4.15127094255684,0.742654763910015
+2001,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,5.507013994783896,0.15153068285706328
+2001,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.813663497096825,0.5149989875239377
+2001,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,4.2945962012541905,0.6631656025101716
+2001,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,2.5425773676153085,0.6017915659016662
+2001,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,9.134087718834161,0.5908886704832588
+2001,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,9.205180638654864,0.29624274062762845
+2001,False,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,7.43998660420059,0.41507965709209094
+2001,True,base,provincia,storia,popolari,1204,3.8968684761957184,0.10257344118866085
+2001,True,base,provincia,storia,lega,1204,2.8182988582675996,0.8813881544514317
+2001,True,base,provincia,storia,fi,1204,4.075726107547859,0.5352560294089928
+2001,True,base,provincia,storia,destra,1204,1.5349373395382664,0.6526154310393143
+2001,True,base,provincia,storia,sinistre,1204,3.387231799367836,0.790462576398336
+2001,True,base,provincia,storia,affluenza,1204,2.1702233023810096,0.7098844915465248
+2001,True,base,provincia,storia,saldo,1204,6.905826555587273,0.7661472487750665
+2001,True,base,provincia,storia,saldo_senza_lega,1204,6.75620846040703,0.620890786486616
+2001,True,base,provincia,storia,saldo_senza_lega_popolari,1204,4.593928308634702,0.7769917931619579
+2001,True,base,provincia,storia + referendum,popolari,1204,3.9234604797578996,0.09028367830266959
+2001,True,base,provincia,storia + referendum,lega,1204,2.829640294743406,0.8804315948222619
+2001,True,base,provincia,storia + referendum,fi,1204,4.093798606830358,0.5311253756916272
+2001,True,base,provincia,storia + referendum,destra,1204,1.5356381095341165,0.6522981643382733
+2001,True,base,provincia,storia + referendum,sinistre,1204,3.3927904841223375,0.7897742808984454
+2001,True,base,provincia,storia + referendum,affluenza,1204,2.169968680337331,0.7099525633160859
+2001,True,base,provincia,storia + referendum,saldo,1204,6.901839547345146,0.7664171958092463
+2001,True,base,provincia,storia + referendum,saldo_senza_lega,1204,6.786760742228136,0.6174542908303455
+2001,True,base,provincia,storia + referendum,saldo_senza_lega_popolari,1204,4.5929575236732365,0.7770860350065755
+2001,True,base,provincia,storia + referendum + società,popolari,1204,3.5033494329693005,0.2746721784559747
+2001,True,base,provincia,storia + referendum + società,lega,1204,2.8464551056787486,0.8790063297293249
+2001,True,base,provincia,storia + referendum + società,fi,1204,4.148429089102308,0.518527903050297
+2001,True,base,provincia,storia + referendum + società,destra,1204,1.5720809498411488,0.635599444052904
+2001,True,base,provincia,storia + referendum + società,sinistre,1204,3.474751885720622,0.779494532434109
+2001,True,base,provincia,storia + referendum + società,affluenza,1204,2.142713608067816,0.7171928690207219
+2001,True,base,provincia,storia + referendum + società,saldo,1204,7.215467571787877,0.7447062933714018
+2001,True,base,provincia,storia + referendum + società,saldo_senza_lega,1204,7.086496249406128,0.5829180645128813
+2001,True,base,provincia,storia + referendum + società,saldo_senza_lega_popolari,1204,5.142704798362994,0.7205297328656217
+2001,True,base,provincia,storia + referendum + società + produzione,popolari,1204,3.4396037223391334,0.3008276542012466
+2001,True,base,provincia,storia + referendum + società + produzione,lega,1204,2.8625466216443556,0.8776344655738277
+2001,True,base,provincia,storia + referendum + società + produzione,fi,1204,4.1669112311160035,0.5142282232698965
+2001,True,base,provincia,storia + referendum + società + produzione,destra,1204,1.5901149897072762,0.6271910893706343
+2001,True,base,provincia,storia + referendum + società + produzione,sinistre,1204,3.431182872135919,0.7849895864087646
+2001,True,base,provincia,storia + referendum + società + produzione,affluenza,1204,2.141703436747433,0.7174594621013787
+2001,True,base,provincia,storia + referendum + società + produzione,saldo,1204,7.066663180303716,0.7551275455055517
+2001,True,base,provincia,storia + referendum + società + produzione,saldo_senza_lega,1204,7.025863583865444,0.5900247084996151
+2001,True,base,provincia,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,5.144432422261859,0.7203419326204654
+2001,True,base,provincia,pre-riforma,popolari,1204,3.4867839131219163,0.28151535826627283
+2001,True,base,provincia,pre-riforma,lega,1204,2.8238999677223586,0.8809162257184648
+2001,True,base,provincia,pre-riforma,fi,1204,4.126122243626888,0.5236919049671651
+2001,True,base,provincia,pre-riforma,destra,1204,1.6472891300054513,0.5998996916262707
+2001,True,base,provincia,pre-riforma,sinistre,1204,3.4529483315553495,0.7822531286949981
+2001,True,base,provincia,pre-riforma,affluenza,1204,2.147752466572289,0.7158611925205063
+2001,True,base,provincia,pre-riforma,saldo,1204,7.111755112010268,0.7519925438400343
+2001,True,base,provincia,pre-riforma,saldo_senza_lega,1204,7.001314840661741,0.5928846545526971
+2001,True,base,provincia,pre-riforma,saldo_senza_lega_popolari,1204,5.12209593233286,0.7227651420848197
+2001,True,base,provincia,pre-riforma senza referendum,popolari,1204,3.4675971042499083,0.28940084766903906
+2001,True,base,provincia,pre-riforma senza referendum,lega,1204,2.8279608227663373,0.8805734871980944
+2001,True,base,provincia,pre-riforma senza referendum,fi,1204,4.08443680677682,0.5332673918889992
+2001,True,base,provincia,pre-riforma senza referendum,destra,1204,1.6414009841702633,0.6027548534728062
+2001,True,base,provincia,pre-riforma senza referendum,sinistre,1204,3.429815165756979,0.7851609631701965
+2001,True,base,provincia,pre-riforma senza referendum,affluenza,1204,2.141949370562186,0.7173945695857276
+2001,True,base,provincia,pre-riforma senza referendum,saldo,1204,7.089048052052118,0.7535737371384734
+2001,True,base,provincia,pre-riforma senza referendum,saldo_senza_lega,1204,6.935979257667524,0.6004475220602365
+2001,True,base,provincia,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,5.0792271521032974,0.7273862918904772
+2001,True,base,provincia,pre-riforma senza produzione,popolari,1204,3.570631489457857,0.2465447153693633
+2001,True,base,provincia,pre-riforma senza produzione,lega,1204,2.7925560643516643,0.8835450975754346
+2001,True,base,provincia,pre-riforma senza produzione,fi,1204,4.123360938429149,0.5243292064563928
+2001,True,base,provincia,pre-riforma senza produzione,destra,1204,1.6299590995683326,0.6082737866332224
+2001,True,base,provincia,pre-riforma senza produzione,sinistre,1204,3.5094265212298574,0.7750717152001877
+2001,True,base,provincia,pre-riforma senza produzione,affluenza,1204,2.1428639076215483,0.7171531929051722
+2001,True,base,provincia,pre-riforma senza produzione,saldo,1204,7.292288469294701,0.7392412857583102
+2001,True,base,provincia,pre-riforma senza produzione,saldo_senza_lega,1204,7.101606083908611,0.5811375632879738
+2001,True,base,provincia,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,5.1319178179485085,0.7217008981438271
+2001,True,base,provincia,pre-riforma senza società,popolari,1204,3.4957755933779517,0.2778049395465765
+2001,True,base,provincia,pre-riforma senza società,lega,1204,2.8174971650842644,0.8814556254955812
+2001,True,base,provincia,pre-riforma senza società,fi,1204,3.865800283754241,0.5818976499158095
+2001,True,base,provincia,pre-riforma senza società,destra,1204,1.6066663836115727,0.6193896141866712
+2001,True,base,provincia,pre-riforma senza società,sinistre,1204,3.214980399663037,0.811231978874544
+2001,True,base,provincia,pre-riforma senza società,affluenza,1204,2.1760730342625516,0.708318399098852
+2001,True,base,provincia,pre-riforma senza società,saldo,1204,6.472634258050368,0.794565544377612
+2001,True,base,provincia,pre-riforma senza società,saldo_senza_lega,1204,6.277549266627298,0.672705643738229
+2001,True,base,provincia,pre-riforma senza società,saldo_senza_lega_popolari,1204,4.574569679595097,0.7788673283235235
+2001,True,base,provincia,pre-riforma senza mobilità,popolari,1204,3.4396037223391334,0.3008276542012466
+2001,True,base,provincia,pre-riforma senza mobilità,lega,1204,2.862546621644355,0.8776344655738277
+2001,True,base,provincia,pre-riforma senza mobilità,fi,1204,4.166911231116002,0.5142282232698969
+2001,True,base,provincia,pre-riforma senza mobilità,destra,1204,1.5901149897072762,0.6271910893706343
+2001,True,base,provincia,pre-riforma senza mobilità,sinistre,1204,3.4311828721359214,0.7849895864087643
+2001,True,base,provincia,pre-riforma senza mobilità,affluenza,1204,2.141703436747433,0.7174594621013787
+2001,True,base,provincia,pre-riforma senza mobilità,saldo,1204,7.066663180303722,0.7551275455055514
+2001,True,base,provincia,pre-riforma senza mobilità,saldo_senza_lega,1204,7.025863583865446,0.5900247084996149
+2001,True,base,provincia,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,5.144432422261856,0.7203419326204659
+2001,True,base,provincia,pre-riforma + coalizioni anteriori,popolari,1204,3.4993392389746054,0.2763317562798273
+2001,True,base,provincia,pre-riforma + coalizioni anteriori,lega,1204,2.8250058682021506,0.8808229358768347
+2001,True,base,provincia,pre-riforma + coalizioni anteriori,fi,1204,4.146114035303887,0.5190651294408957
+2001,True,base,provincia,pre-riforma + coalizioni anteriori,destra,1204,1.6462611357971844,0.6003989026702637
+2001,True,base,provincia,pre-riforma + coalizioni anteriori,sinistre,1204,3.4740775509912662,0.7795801098055783
+2001,True,base,provincia,pre-riforma + coalizioni anteriori,affluenza,1204,2.1425186676318417,0.7172443253024767
+2001,True,base,provincia,pre-riforma + coalizioni anteriori,saldo,1204,7.153137488642888,0.7490979003299989
+2001,True,base,provincia,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,7.061679533002909,0.5858341686014839
+2001,True,base,provincia,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,5.17420055294871,0.7170960997978139
+2001,True,base,blocchi A,storia,popolari,1204,3.3293585795398593,0.34492870947418297
+2001,True,base,blocchi A,storia,lega,1204,2.647177870471497,0.895354581009656
+2001,True,base,blocchi A,storia,fi,1204,3.373085388866795,0.6816840121301216
+2001,True,base,blocchi A,storia,destra,1204,1.4817001740922535,0.6762946444764879
+2001,True,base,blocchi A,storia,sinistre,1204,2.946202939330814,0.8414752485679853
+2001,True,base,blocchi A,storia,affluenza,1204,2.190277141033427,0.704498124408398
+2001,True,base,blocchi A,storia,saldo,1204,5.944437961822524,0.8267262603921042
+2001,True,base,blocchi A,storia,saldo_senza_lega,1204,5.55302060947844,0.743895725176078
+2001,True,base,blocchi A,storia,saldo_senza_lega_popolari,1204,3.996941040272587,0.8311862168473647
+2001,True,base,blocchi A,storia + referendum,popolari,1204,3.358886406359607,0.33325762857085994
+2001,True,base,blocchi A,storia + referendum,lega,1204,2.6665125326774035,0.8938203639413
+2001,True,base,blocchi A,storia + referendum,fi,1204,3.423596309296844,0.6720792636723242
+2001,True,base,blocchi A,storia + referendum,destra,1204,1.483371812826397,0.675563830426125
+2001,True,base,blocchi A,storia + referendum,sinistre,1204,2.965900419544205,0.8393484593257
+2001,True,base,blocchi A,storia + referendum,affluenza,1204,2.2042923331197453,0.7007042977008466
+2001,True,base,blocchi A,storia + referendum,saldo,1204,5.9832074740047085,0.8244587138609595
+2001,True,base,blocchi A,storia + referendum,saldo_senza_lega,1204,5.6024281474520246,0.7393181180585717
+2001,True,base,blocchi A,storia + referendum,saldo_senza_lega_popolari,1204,4.027491445904877,0.8285957160688286
+2001,True,base,blocchi A,storia + referendum + società,popolari,1204,2.9842859526087815,0.4736819174787581
+2001,True,base,blocchi A,storia + referendum + società,lega,1204,2.682876714475279,0.8925131325447573
+2001,True,base,blocchi A,storia + referendum + società,fi,1204,3.410756203751536,0.6745343668637264
+2001,True,base,blocchi A,storia + referendum + società,destra,1204,1.4833990652662408,0.675551909263356
+2001,True,base,blocchi A,storia + referendum + società,sinistre,1204,2.8547613530143567,0.8511628376190221
+2001,True,base,blocchi A,storia + referendum + società,affluenza,1204,2.196151772111868,0.702910843493219
+2001,True,base,blocchi A,storia + referendum + società,saldo,1204,5.792974355573168,0.8354437573475223
+2001,True,base,blocchi A,storia + referendum + società,saldo_senza_lega,1204,5.4340267446250134,0.754754074862839
+2001,True,base,blocchi A,storia + referendum + società,saldo_senza_lega_popolari,1204,4.160571984474503,0.8170811343356361
+2001,True,base,blocchi A,storia + referendum + società + produzione,popolari,1204,2.9349553500339045,0.4909383050783096
+2001,True,base,blocchi A,storia + referendum + società + produzione,lega,1204,2.702544666352933,0.8909314009078907
+2001,True,base,blocchi A,storia + referendum + società + produzione,fi,1204,3.4733120853751536,0.662486307453526
+2001,True,base,blocchi A,storia + referendum + società + produzione,destra,1204,1.4899486674464733,0.6726805347208673
+2001,True,base,blocchi A,storia + referendum + società + produzione,sinistre,1204,2.797465904376402,0.8570772486535013
+2001,True,base,blocchi A,storia + referendum + società + produzione,affluenza,1204,2.1907146486978486,0.7043800596710483
+2001,True,base,blocchi A,storia + referendum + società + produzione,saldo,1204,5.638735258129251,0.8440897887747772
+2001,True,base,blocchi A,storia + referendum + società + produzione,saldo_senza_lega,1204,5.379731369058519,0.7596304571989395
+2001,True,base,blocchi A,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,4.185892366950588,0.8148479466562437
+2001,True,base,blocchi A,pre-riforma,popolari,1204,2.966064147517708,0.48008960519353705
+2001,True,base,blocchi A,pre-riforma,lega,1204,2.6941464513609286,0.8916082136461815
+2001,True,base,blocchi A,pre-riforma,fi,1204,3.4642253241324976,0.6642499811441418
+2001,True,base,blocchi A,pre-riforma,destra,1204,1.5068177455674103,0.6652268080537014
+2001,True,base,blocchi A,pre-riforma,sinistre,1204,2.8117772472476346,0.855611172880643
+2001,True,base,blocchi A,pre-riforma,affluenza,1204,2.1960613572021703,0.702935305132586
+2001,True,base,blocchi A,pre-riforma,saldo,1204,5.670018719709455,0.8423550235436308
+2001,True,base,blocchi A,pre-riforma,saldo_senza_lega,1204,5.383064829846404,0.7593324829563622
+2001,True,base,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,4.161482388345013,0.8170010740632918
+2001,True,base,blocchi A,pre-riforma senza referendum,popolari,1204,2.9519750573628936,0.4850171230629521
+2001,True,base,blocchi A,pre-riforma senza referendum,lega,1204,2.67720495409278,0.8929671193760547
+2001,True,base,blocchi A,pre-riforma senza referendum,fi,1204,3.4216338545854366,0.6724550937034595
+2001,True,base,blocchi A,pre-riforma senza referendum,destra,1204,1.4947361601694882,0.6705736740044722
+2001,True,base,blocchi A,pre-riforma senza referendum,sinistre,1204,2.803752769079592,0.8564341339985582
+2001,True,base,blocchi A,pre-riforma senza referendum,affluenza,1204,2.1806987346312696,0.7070770200593932
+2001,True,base,blocchi A,pre-riforma senza referendum,saldo,1204,5.675388576396633,0.8420562831579859
+2001,True,base,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,5.365775889574315,0.7608759176506334
+2001,True,base,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,4.145829347440541,0.8183751528873731
+2001,True,base,blocchi A,pre-riforma senza produzione,popolari,1204,3.0208399103226284,0.4607094096547406
+2001,True,base,blocchi A,pre-riforma senza produzione,lega,1204,2.664502403366156,0.8939803889537611
+2001,True,base,blocchi A,pre-riforma senza produzione,fi,1204,3.4155922140685933,0.6736107763765549
+2001,True,base,blocchi A,pre-riforma senza produzione,destra,1204,1.5013818549424947,0.6676378600689077
+2001,True,base,blocchi A,pre-riforma senza produzione,sinistre,1204,2.8719457600797624,0.8493655760501894
+2001,True,base,blocchi A,pre-riforma senza produzione,affluenza,1204,2.1943425489329766,0.7034001349842707
+2001,True,base,blocchi A,pre-riforma senza produzione,saldo,1204,5.83065232391535,0.8332962221994525
+2001,True,base,blocchi A,pre-riforma senza produzione,saldo_senza_lega,1204,5.451550909926342,0.7531697396367026
+2001,True,base,blocchi A,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,4.143559357992935,0.8185739906016386
+2001,True,base,blocchi A,pre-riforma senza società,popolari,1204,3.10642691018345,0.4297179509830843
+2001,True,base,blocchi A,pre-riforma senza società,lega,1204,2.6547391500114004,0.8947559183172281
+2001,True,base,blocchi A,pre-riforma senza società,fi,1204,3.362952967727746,0.6835935204950407
+2001,True,base,blocchi A,pre-riforma senza società,destra,1204,1.4910437108654413,0.6721992285543211
+2001,True,base,blocchi A,pre-riforma senza società,sinistre,1204,2.8321184323839588,0.8535145177832635
+2001,True,base,blocchi A,pre-riforma senza società,affluenza,1204,2.2105259487472946,0.6990091210867633
+2001,True,base,blocchi A,pre-riforma senza società,saldo,1204,5.658537784317946,0.8429927919459058
+2001,True,base,blocchi A,pre-riforma senza società,saldo_senza_lega,1204,5.301291418208585,0.7665888415159747
+2001,True,base,blocchi A,pre-riforma senza società,saldo_senza_lega_popolari,1204,4.0123153499992394,0.8298850282729142
+2001,True,base,blocchi A,pre-riforma senza mobilità,popolari,1204,2.934955350033904,0.4909383050783098
+2001,True,base,blocchi A,pre-riforma senza mobilità,lega,1204,2.702544666352932,0.8909314009078908
+2001,True,base,blocchi A,pre-riforma senza mobilità,fi,1204,3.473312085375152,0.6624863074535263
+2001,True,base,blocchi A,pre-riforma senza mobilità,destra,1204,1.4899486674464733,0.6726805347208673
+2001,True,base,blocchi A,pre-riforma senza mobilità,sinistre,1204,2.7974659043764025,0.8570772486535012
+2001,True,base,blocchi A,pre-riforma senza mobilità,affluenza,1204,2.1907146486978477,0.7043800596710486
+2001,True,base,blocchi A,pre-riforma senza mobilità,saldo,1204,5.638735258129248,0.8440897887747774
+2001,True,base,blocchi A,pre-riforma senza mobilità,saldo_senza_lega,1204,5.3797313690585185,0.7596304571989396
+2001,True,base,blocchi A,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,4.18589236695059,0.8148479466562436
+2001,True,base,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,2.9728790619847554,0.47769773832175144
+2001,True,base,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,2.6900606207981945,0.8919367293092637
+2001,True,base,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,3.4719295923057474,0.6627549372029611
+2001,True,base,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.5101379690163235,0.66374985915773
+2001,True,base,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,2.8212199801085296,0.8546397484870547
+2001,True,base,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,2.1906982248108933,0.7043844922065998
+2001,True,base,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,5.681015238741784,0.8417429525427311
+2001,True,base,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,5.413273727329086,0.7566237285717572
+2001,True,base,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,4.190437869941877,0.8144456113382327
+2001,True,base,blocchi B,storia,popolari,1204,3.3486964289431183,0.3372969339516737
+2001,True,base,blocchi B,storia,lega,1204,2.613369261024493,0.8980104839424136
+2001,True,base,blocchi B,storia,fi,1204,3.3616072151403986,0.6838467025320127
+2001,True,base,blocchi B,storia,destra,1204,1.5054358293544658,0.6658405735373825
+2001,True,base,blocchi B,storia,sinistre,1204,2.9917694590459485,0.83653378272482
+2001,True,base,blocchi B,storia,affluenza,1204,2.174824175095172,0.708653098079576
+2001,True,base,blocchi B,storia,saldo,1204,5.9959964138354005,0.823707482600928
+2001,True,base,blocchi B,storia,saldo_senza_lega,1204,5.5484332920476875,0.7443186828511391
+2001,True,base,blocchi B,storia,saldo_senza_lega_popolari,1204,4.015169592704522,0.8296429126476442
+2001,True,base,blocchi B,storia + referendum,popolari,1204,3.390789959288197,0.3205317017245517
+2001,True,base,blocchi B,storia + referendum,lega,1204,2.6185868504528753,0.8976028334533115
+2001,True,base,blocchi B,storia + referendum,fi,1204,3.4161683223352357,0.673500662887548
+2001,True,base,blocchi B,storia + referendum,destra,1204,1.5028317771041189,0.6669956091693392
+2001,True,base,blocchi B,storia + referendum,sinistre,1204,2.9896791387993615,0.8367621274406694
+2001,True,base,blocchi B,storia + referendum,affluenza,1204,2.179818557900017,0.7073134323205239
+2001,True,base,blocchi B,storia + referendum,saldo,1204,5.979540888394465,0.824673795802223
+2001,True,base,blocchi B,storia + referendum,saldo_senza_lega,1204,5.587713929379725,0.7406856297433559
+2001,True,base,blocchi B,storia + referendum,saldo_senza_lega_popolari,1204,4.020550480144708,0.8291860021611023
+2001,True,base,blocchi B,storia + referendum + società,popolari,1204,3.050073129223651,0.4502212793951258
+2001,True,base,blocchi B,storia + referendum + società,lega,1204,2.6516923116494198,0.8949973564969975
+2001,True,base,blocchi B,storia + referendum + società,fi,1204,3.3078154390177814,0.6938837945587669
+2001,True,base,blocchi B,storia + referendum + società,destra,1204,1.5024326662815937,0.6671724593135915
+2001,True,base,blocchi B,storia + referendum + società,sinistre,1204,2.8976223533628906,0.8466600453224796
+2001,True,base,blocchi B,storia + referendum + società,affluenza,1204,2.1472448878446007,0.7159954778020086
+2001,True,base,blocchi B,storia + referendum + società,saldo,1204,5.794255485857067,0.8353709652775496
+2001,True,base,blocchi B,storia + referendum + società,saldo_senza_lega,1204,5.298808860237312,0.7668073999797884
+2001,True,base,blocchi B,storia + referendum + società,saldo_senza_lega_popolari,1204,4.043191823893393,0.8272567399510475
+2001,True,base,blocchi B,storia + referendum + società + produzione,popolari,1204,3.0118421027522655,0.4639172633808739
+2001,True,base,blocchi B,storia + referendum + società + produzione,lega,1204,2.6241384219237984,0.8971681961376388
+2001,True,base,blocchi B,storia + referendum + società + produzione,fi,1204,3.3053068948731377,0.6943479164850935
+2001,True,base,blocchi B,storia + referendum + società + produzione,destra,1204,1.5158342959524191,0.6612083652602045
+2001,True,base,blocchi B,storia + referendum + società + produzione,sinistre,1204,2.858391933578077,0.8507840256271207
+2001,True,base,blocchi B,storia + referendum + società + produzione,affluenza,1204,2.167521890447044,0.7106062916695425
+2001,True,base,blocchi B,storia + referendum + società + produzione,saldo,1204,5.6854534129556535,0.8414955859455631
+2001,True,base,blocchi B,storia + referendum + società + produzione,saldo_senza_lega,1204,5.229442627544627,0.772872844237059
+2001,True,base,blocchi B,storia + referendum + società + produzione,saldo_senza_lega_popolari,1204,4.017244115730859,0.8294668299240726
+2001,True,base,blocchi B,pre-riforma,popolari,1204,3.027396081271269,0.45836600968945396
+2001,True,base,blocchi B,pre-riforma,lega,1204,2.6196606191808938,0.897518838974919
+2001,True,base,blocchi B,pre-riforma,fi,1204,3.263628151050348,0.7020076448752594
+2001,True,base,blocchi B,pre-riforma,destra,1204,1.5417713874236703,0.6495152031292496
+2001,True,base,blocchi B,pre-riforma,sinistre,1204,2.8696921111707785,0.8496018924278244
+2001,True,base,blocchi B,pre-riforma,affluenza,1204,2.169448351847954,0.7100916453698377
+2001,True,base,blocchi B,pre-riforma,saldo,1204,5.71062212855819,0.8400891254983511
+2001,True,base,blocchi B,pre-riforma,saldo_senza_lega,1204,5.201822793404615,0.7752656988894561
+2001,True,base,blocchi B,pre-riforma,saldo_senza_lega_popolari,1204,4.009905332182001,0.8300893277602472
+2001,True,base,blocchi B,pre-riforma senza referendum,popolari,1204,3.0131451660105064,0.4634532942840819
+2001,True,base,blocchi B,pre-riforma senza referendum,lega,1204,2.63058300632203,0.8966624895779844
+2001,True,base,blocchi B,pre-riforma senza referendum,fi,1204,3.220284286413904,0.7098702878194385
+2001,True,base,blocchi B,pre-riforma senza referendum,destra,1204,1.5345493491601057,0.6527910275698212
+2001,True,base,blocchi B,pre-riforma senza referendum,sinistre,1204,2.875509626501059,0.8489914923454815
+2001,True,base,blocchi B,pre-riforma senza referendum,affluenza,1204,2.162512685044591,0.7119423404193739
+2001,True,base,blocchi B,pre-riforma senza referendum,saldo,1204,5.74062204476612,0.8384045756481362
+2001,True,base,blocchi B,pre-riforma senza referendum,saldo_senza_lega,1204,5.184888083924316,0.7767265772311164
+2001,True,base,blocchi B,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,3.994515129796829,0.8313910749332447
+2001,True,base,blocchi B,pre-riforma senza produzione,popolari,1204,3.0715262736343063,0.4424601793093209
+2001,True,base,blocchi B,pre-riforma senza produzione,lega,1204,2.634450891336218,0.8963583809790568
+2001,True,base,blocchi B,pre-riforma senza produzione,fi,1204,3.2729797703498003,0.7002974600997631
+2001,True,base,blocchi B,pre-riforma senza produzione,destra,1204,1.5320810816886978,0.6539070755904877
+2001,True,base,blocchi B,pre-riforma senza produzione,sinistre,1204,2.913989986741011,0.8449228274455276
+2001,True,base,blocchi B,pre-riforma senza produzione,affluenza,1204,2.14666845664051,0.7161479402394775
+2001,True,base,blocchi B,pre-riforma senza produzione,saldo,1204,5.832715187921104,0.8331782429282572
+2001,True,base,blocchi B,pre-riforma senza produzione,saldo_senza_lega,1204,5.288476554237454,0.7677159317899913
+2001,True,base,blocchi B,pre-riforma senza produzione,saldo_senza_lega_popolari,1204,4.037619308122846,0.8277325774688417
+2001,True,base,blocchi B,pre-riforma senza società,popolari,1204,3.107943230910618,0.4291610786896064
+2001,True,base,blocchi B,pre-riforma senza società,lega,1204,2.582647869868151,0.9003942598503155
+2001,True,base,blocchi B,pre-riforma senza società,fi,1204,3.2607425826587937,0.7025343575684145
+2001,True,base,blocchi B,pre-riforma senza società,destra,1204,1.5318776802437044,0.6539989651501732
+2001,True,base,blocchi B,pre-riforma senza società,sinistre,1204,2.876122599545129,0.8489271044472639
+2001,True,base,blocchi B,pre-riforma senza società,affluenza,1204,2.2074182167522736,0.6998548396871231
+2001,True,base,blocchi B,pre-riforma senza società,saldo,1204,5.6863480776299555,0.8414456974152479
+2001,True,base,blocchi B,pre-riforma senza società,saldo_senza_lega,1204,5.221279135442936,0.7735814105798093
+2001,True,base,blocchi B,pre-riforma senza società,saldo_senza_lega_popolari,1204,3.993578233764224,0.8314701586279372
+2001,True,base,blocchi B,pre-riforma senza mobilità,popolari,1204,3.011842102752265,0.46391726338087413
+2001,True,base,blocchi B,pre-riforma senza mobilità,lega,1204,2.624138421923799,0.8971681961376388
+2001,True,base,blocchi B,pre-riforma senza mobilità,fi,1204,3.3053068948731386,0.6943479164850934
+2001,True,base,blocchi B,pre-riforma senza mobilità,destra,1204,1.5158342959524191,0.6612083652602045
+2001,True,base,blocchi B,pre-riforma senza mobilità,sinistre,1204,2.8583919335780807,0.8507840256271204
+2001,True,base,blocchi B,pre-riforma senza mobilità,affluenza,1204,2.1675218904470435,0.7106062916695426
+2001,True,base,blocchi B,pre-riforma senza mobilità,saldo,1204,5.68545341295566,0.8414955859455627
+2001,True,base,blocchi B,pre-riforma senza mobilità,saldo_senza_lega,1204,5.2294426275446275,0.772872844237059
+2001,True,base,blocchi B,pre-riforma senza mobilità,saldo_senza_lega_popolari,1204,4.017244115730859,0.8294668299240726
+2001,True,base,blocchi B,pre-riforma + coalizioni anteriori,popolari,1204,3.032975096815659,0.4563678774945161
+2001,True,base,blocchi B,pre-riforma + coalizioni anteriori,lega,1204,2.630048621659879,0.8967044699081856
+2001,True,base,blocchi B,pre-riforma + coalizioni anteriori,fi,1204,3.2780683824933163,0.6993648203464103
+2001,True,base,blocchi B,pre-riforma + coalizioni anteriori,destra,1204,1.551870409639799,0.6449086235815984
+2001,True,base,blocchi B,pre-riforma + coalizioni anteriori,sinistre,1204,2.8794575371802154,0.8485765555656422
+2001,True,base,blocchi B,pre-riforma + coalizioni anteriori,affluenza,1204,2.1583781738280443,0.7130427631977758
+2001,True,base,blocchi B,pre-riforma + coalizioni anteriori,saldo,1204,5.732195437043487,0.8388786364121561
+2001,True,base,blocchi B,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,5.223591963468997,0.7733807765098881
+2001,True,base,blocchi B,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,4.032190896028637,0.8281954789268746
+2001,True,raccordo un ente,blocchi A,storia,popolari,1179,3.341834238528415,0.3422122378017938
+2001,True,raccordo un ente,blocchi A,storia,lega,1179,2.667343705049938,0.8939440065706559
+2001,True,raccordo un ente,blocchi A,storia,fi,1179,3.3712803154860143,0.6821558638471232
+2001,True,raccordo un ente,blocchi A,storia,destra,1179,1.4869654677049393,0.6762845387289179
+2001,True,raccordo un ente,blocchi A,storia,sinistre,1179,2.961313202057968,0.8392851085270705
+2001,True,raccordo un ente,blocchi A,storia,affluenza,1179,2.2044753962519845,0.6933118395449678
+2001,True,raccordo un ente,blocchi A,storia,saldo,1179,5.977121343409209,0.8241575371859235
+2001,True,raccordo un ente,blocchi A,storia,saldo_senza_lega,1179,5.574116530489612,0.7413738693661368
+2001,True,raccordo un ente,blocchi A,storia,saldo_senza_lega_popolari,1179,4.012099903157616,0.8288083579540593
+2001,True,raccordo un ente,blocchi A,pre-riforma,popolari,1179,2.961567934232323,0.4833940791800776
+2001,True,raccordo un ente,blocchi A,pre-riforma,lega,1179,2.712979484181864,0.8902839222745887
+2001,True,raccordo un ente,blocchi A,pre-riforma,fi,1179,3.45739403126258,0.6657108893063715
+2001,True,raccordo un ente,blocchi A,pre-riforma,destra,1179,1.512572819678154,0.6650389872595213
+2001,True,raccordo un ente,blocchi A,pre-riforma,sinistre,1179,2.8099211515280245,0.8552976111995501
+2001,True,raccordo un ente,blocchi A,pre-riforma,affluenza,1179,2.2075210189432513,0.692463835841836
+2001,True,raccordo un ente,blocchi A,pre-riforma,saldo,1179,5.675919800989145,0.8414332542930886
+2001,True,raccordo un ente,blocchi A,pre-riforma,saldo_senza_lega,1179,5.378962477993404,0.7591662519884521
+2001,True,raccordo un ente,blocchi A,pre-riforma,saldo_senza_lega_popolari,1179,4.175508831462731,0.8145794377848669
+2001,True,raccordo un ente,blocchi A,pre-riforma senza referendum,popolari,1179,2.9464086323120036,0.4886692186641486
+2001,True,raccordo un ente,blocchi A,pre-riforma senza referendum,lega,1179,2.69551157820139,0.8916922191520703
+2001,True,raccordo un ente,blocchi A,pre-riforma senza referendum,fi,1179,3.4127064008740318,0.6742965730355737
+2001,True,raccordo un ente,blocchi A,pre-riforma senza referendum,destra,1179,1.5012013465740792,0.670056507247337
+2001,True,raccordo un ente,blocchi A,pre-riforma senza referendum,sinistre,1179,2.802463194427976,0.8560647160331096
+2001,True,raccordo un ente,blocchi A,pre-riforma senza referendum,affluenza,1179,2.1913605236321527,0.6969500854451665
+2001,True,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo,1179,5.682110559596248,0.8410871663196688
+2001,True,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1179,5.361977370154953,0.7606848083235127
+2001,True,raccordo un ente,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1179,4.158307059409599,0.8161040386808299
+2001,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,popolari,1179,2.9645704525933643,0.4823460498385903
+2001,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,lega,1179,2.7053413395430255,0.890900843693519
+2001,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,fi,1179,3.4664633870781905,0.6639547901639349
+2001,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,destra,1179,1.5157499169675335,0.663630365644817
+2001,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1179,2.8161408722857244,0.8546563088421407
+2001,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1179,2.2028958593932515,0.6937511746409546
+2001,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo,1179,5.682146854848281,0.8410851361586185
+2001,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1179,5.410021809630332,0.7563769664093174
+2001,True,raccordo un ente,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1179,4.207814548967464,0.8116991579056692
+2001,True,ponderato validi,blocchi A,storia,popolari,1204,2.1764516173577193,0.4649259551384187
+2001,True,ponderato validi,blocchi A,storia,lega,1204,1.5581774625409857,0.9444650809301935
+2001,True,ponderato validi,blocchi A,storia,fi,1204,1.949715254595107,0.7801870313366182
+2001,True,ponderato validi,blocchi A,storia,destra,1204,0.9336204502826694,0.8152938092844795
+2001,True,ponderato validi,blocchi A,storia,sinistre,1204,1.6879301724670341,0.9213797601153056
+2001,True,ponderato validi,blocchi A,storia,affluenza,1204,1.0883311823441744,0.8625672585538895
+2001,True,ponderato validi,blocchi A,storia,saldo,1204,3.4480746391458967,0.9102608820925575
+2001,True,ponderato validi,blocchi A,storia,saldo_senza_lega,1204,3.1781346474862655,0.8478153253070406
+2001,True,ponderato validi,blocchi A,storia,saldo_senza_lega_popolari,1204,2.453290718057021,0.8843073906297378
+2001,True,ponderato validi,blocchi A,pre-riforma,popolari,1204,2.2116226710275,0.447492831863624
+2001,True,ponderato validi,blocchi A,pre-riforma,lega,1204,1.628333420947342,0.9393516514074773
+2001,True,ponderato validi,blocchi A,pre-riforma,fi,1204,2.3547318825290926,0.6793776000926156
+2001,True,ponderato validi,blocchi A,pre-riforma,destra,1204,0.9639088390475254,0.8031149840381674
+2001,True,ponderato validi,blocchi A,pre-riforma,sinistre,1204,2.0362848669089626,0.8855798588605952
+2001,True,ponderato validi,blocchi A,pre-riforma,affluenza,1204,1.0764146658751188,0.8655603797159592
+2001,True,ponderato validi,blocchi A,pre-riforma,saldo,1204,4.021097776540675,0.8779556308763165
+2001,True,ponderato validi,blocchi A,pre-riforma,saldo_senza_lega,1204,3.9524804244868688,0.7646220425897817
+2001,True,ponderato validi,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,2.8664515010945397,0.8420583098010683
+2001,True,ponderato validi,blocchi A,pre-riforma senza referendum,popolari,1204,2.1893732627916247,0.4585535998466552
+2001,True,ponderato validi,blocchi A,pre-riforma senza referendum,lega,1204,1.6243175875552744,0.9396504272374084
+2001,True,ponderato validi,blocchi A,pre-riforma senza referendum,fi,1204,2.3503138684764706,0.6805795929198764
+2001,True,ponderato validi,blocchi A,pre-riforma senza referendum,destra,1204,0.9645558009007346,0.8028506025189242
+2001,True,ponderato validi,blocchi A,pre-riforma senza referendum,sinistre,1204,2.0348401926823008,0.8857421555945372
+2001,True,ponderato validi,blocchi A,pre-riforma senza referendum,affluenza,1204,1.0720473131468569,0.8666490942134211
+2001,True,ponderato validi,blocchi A,pre-riforma senza referendum,saldo,1204,4.025612627969385,0.8776814164400395
+2001,True,ponderato validi,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,3.961870144081728,0.7635023617639964
+2001,True,ponderato validi,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,2.895832797042022,0.8388038926929533
+2001,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,2.1895219948949283,0.4584800324941588
+2001,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,1.6473466839387811,0.9379270595922204
+2001,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,2.4389234488948706,0.6560405302188604
+2001,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,0.956903558970596,0.805966338394811
+2001,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,2.0699545587195125,0.881764733425823
+2001,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,1.0777958499296072,0.8652151503250546
+2001,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,4.084037061592202,0.8741051893779772
+2001,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,4.045459388323865,0.7534176280589896
+2001,True,ponderato validi,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,2.9447371772776383,0.8333134093800598
+2001,True,OLS,blocchi A,storia,popolari,1204,3.293656043951978,0.3589027563759495
+2001,True,OLS,blocchi A,storia,lega,1204,2.629298292062888,0.8967634001020857
+2001,True,OLS,blocchi A,storia,fi,1204,3.37770525608133,0.6808114669688756
+2001,True,OLS,blocchi A,storia,destra,1204,1.4761290244821443,0.6787243135961509
+2001,True,OLS,blocchi A,storia,sinistre,1204,2.9495931696874744,0.8411102060693586
+2001,True,OLS,blocchi A,storia,affluenza,1204,2.2020419911453204,0.7013150822846331
+2001,True,OLS,blocchi A,storia,saldo,1204,5.947743179611991,0.8265335199956996
+2001,True,OLS,blocchi A,storia,saldo_senza_lega,1204,5.566198121949357,0.7426787941423987
+2001,True,OLS,blocchi A,storia,saldo_senza_lega_popolari,1204,3.9583395813991107,0.8344311939828457
+2001,True,OLS,blocchi A,pre-riforma,popolari,1204,2.9802435510291896,0.47510681315285785
+2001,True,OLS,blocchi A,pre-riforma,lega,1204,2.686558477791237,0.89221791752795
+2001,True,OLS,blocchi A,pre-riforma,fi,1204,3.4758817821412333,0.6619867101483433
+2001,True,OLS,blocchi A,pre-riforma,destra,1204,1.5026613253860732,0.6670711438399024
+2001,True,OLS,blocchi A,pre-riforma,sinistre,1204,2.8172301469480963,0.8550506012793024
+2001,True,OLS,blocchi A,pre-riforma,affluenza,1204,2.2167757857437946,0.6973047274169656
+2001,True,OLS,blocchi A,pre-riforma,saldo,1204,5.673141690372784,0.8421813182199422
+2001,True,OLS,blocchi A,pre-riforma,saldo_senza_lega,1204,5.367258697140605,0.7607437377018337
+2001,True,OLS,blocchi A,pre-riforma,saldo_senza_lega_popolari,1204,4.10077084695836,0.8223016392486058
+2001,True,OLS,blocchi A,pre-riforma senza referendum,popolari,1204,2.968981442600831,0.47906637854727385
+2001,True,OLS,blocchi A,pre-riforma senza referendum,lega,1204,2.6696923918756625,0.8935669710870675
+2001,True,OLS,blocchi A,pre-riforma senza referendum,fi,1204,3.4260336921303196,0.6716121800471788
+2001,True,OLS,blocchi A,pre-riforma senza referendum,destra,1204,1.4896225746836025,0.6728237944597253
+2001,True,OLS,blocchi A,pre-riforma senza referendum,sinistre,1204,2.8067987054318513,0.8561220308576728
+2001,True,OLS,blocchi A,pre-riforma senza referendum,affluenza,1204,2.1989161787686875,0.702162450652094
+2001,True,OLS,blocchi A,pre-riforma senza referendum,saldo,1204,5.6714617621227035,0.842274770780153
+2001,True,OLS,blocchi A,pre-riforma senza referendum,saldo_senza_lega,1204,5.338968754986993,0.7632592519531899
+2001,True,OLS,blocchi A,pre-riforma senza referendum,saldo_senza_lega_popolari,1204,4.073938970785816,0.8246194384291043
+2001,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,popolari,1204,2.98786909111043,0.47241729152241185
+2001,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,lega,1204,2.6819843046814293,0.8925846277270043
+2001,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,fi,1204,3.484302564319511,0.660346962724005
+2001,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,destra,1204,1.5059329286404386,0.665619856275143
+2001,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,sinistre,1204,2.8263448029275624,0.8541111671313988
+2001,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,affluenza,1204,2.211834011556918,0.6986527973223071
+2001,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo,1204,5.6830723523212,0.8416283210377926
+2001,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega,1204,5.397026846370988,0.7580824287123503
+2001,True,OLS,blocchi A,pre-riforma + coalizioni anteriori,saldo_senza_lega_popolari,1204,4.128692884351155,0.8198735141469669

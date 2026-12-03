@@ -1,0 +1,937 @@
+area,donatori,specifica,indicatore,n_area,n_abbinati,n_controlli_distinti,target,confronto,scarto
+Meratese,Brianza centrale allargata,DC e storia politica,dc_1992,24,22,22,30.081231985755906,29.18381546054276,0.8974165252131445
+Meratese,Brianza centrale allargata,DC e storia politica,lega_storica_1992,24,22,22,29.014903173079514,30.19023983297021,-1.1753366598906965
+Meratese,Brianza centrale allargata,DC e storia politica,si_divorzio_1974,24,22,22,58.04601198955438,54.682848326862796,3.3631636626915804
+Meratese,Brianza centrale allargata,DC e storia politica,si_aborto_1981_mpv,24,22,22,54.33113449172604,49.63487295569644,4.696261536029598
+Meratese,Brianza centrale allargata,DC e storia politica,si_aborto_1981_radicale,24,22,22,10.877257034938435,10.7525974536309,0.12465958130753263
+Meratese,Brianza centrale allargata,DC e storia politica,ref_1978_finanziamento,24,22,22,31.8756105240607,35.09565471618709,-3.220044192126389
+Meratese,Brianza centrale allargata,DC e storia politica,ref_1985_scala_mobile,24,22,22,31.76525816216906,31.978080845611238,-0.21282268344217356
+Meratese,Brianza centrale allargata,DC e storia politica,autonomi,24,22,22,0.225282273389161,0.24131719730358359,-0.016034923914422593
+Meratese,Brianza centrale allargata,DC e storia politica,log_addetti_ul_manif,24,22,22,2.371393070099214,2.433241445084034,-0.06184837498481929
+Meratese,Brianza centrale allargata,DC e storia politica,manif_residenti,24,22,22,0.490667066583687,0.49622307430235035,-0.005556007718663322
+Meratese,Brianza centrale allargata,DC e storia politica,pendolari_milano_1991,24,22,22,12.601384999999999,14.62003181818182,-2.0186468181818182
+Meratese,Brianza centrale allargata,DC e storia politica,saldo_interno_91_92_per_mille,24,22,22,9.62502066480395,12.608505468869817,-2.983484804065867
+Meratese,Brianza centrale allargata,DC e storia politica,popolari_1994,24,22,22,15.315497946219114,13.78925729424542,1.5262406519736942
+Meratese,Brianza centrale allargata,DC e storia politica,popolari_1996,24,22,22,9.155161355132918,7.195256963875251,1.95990439125767
+Meratese,Brianza centrale allargata,DC e storia politica,popolari_2001,24,22,22,19.601282103196706,16.223420554509346,3.3778615486873607
+Meratese,Brianza centrale allargata,DC e storia politica,lega_1994,24,22,22,24.09509269346463,26.160039891472852,-2.0649471980082263
+Meratese,Brianza centrale allargata,DC e storia politica,lega_1996,24,22,22,31.81296147056863,30.91864462438548,0.8943168461831502
+Meratese,Brianza centrale allargata,DC e storia politica,lega_2001,24,22,22,14.640019219342253,15.65359548668848,-1.0135762673462265
+Meratese,Brianza centrale allargata,DC e storia politica,fi_1994,24,22,22,23.693970824684666,26.341375914609447,-2.6474050899247827
+Meratese,Brianza centrale allargata,DC e storia politica,fi_1996,24,22,22,20.356242645858256,24.958335965125766,-4.60209331926751
+Meratese,Brianza centrale allargata,DC e storia politica,fi_2001,24,22,22,31.14236884086929,35.903433671161245,-4.761064830291954
+Meratese,Brianza centrale allargata,DC e storia politica,destra_1994,24,22,22,3.666765866545248,3.8248897767618217,-0.15812391021657451
+Meratese,Brianza centrale allargata,DC e storia politica,destra_1996,24,22,22,6.065013149969837,6.106793465927575,-0.041780315957739074
+Meratese,Brianza centrale allargata,DC e storia politica,destra_2001,24,22,22,5.998698165715283,6.552292299625706,-0.5535941339104226
+Meratese,Brianza centrale allargata,DC e storia politica,sinistre_1994,24,22,22,19.779825633423794,18.07412874378858,1.7056968896352105
+Meratese,Brianza centrale allargata,DC e storia politica,sinistre_1996,24,22,22,33.70845371338533,29.24560018453601,4.462853528849326
+Meratese,Brianza centrale allargata,DC e storia politica,sinistre_2001,24,22,22,36.17381946971902,30.86727719845179,5.306542271267229
+Meratese,Brianza centrale allargata,DC e storia politica,affluenza_1994,24,21,22,93.7883386098846,93.61302690181958,0.1753117080649965
+Meratese,Brianza centrale allargata,DC e storia politica,affluenza_1996,24,22,22,91.68702345496058,91.87709374297411,-0.19007028801352988
+Meratese,Brianza centrale allargata,DC e storia politica,affluenza_2001,24,22,22,89.25358892317571,89.31616629695085,-0.06257737377514203
+Meratese,Brianza centrale allargata,DC e storia politica,saldo_1994,24,22,22,-31.676003751270752,-38.252176839055544,6.576173087784794
+Meratese,Brianza centrale allargata,DC e storia politica,saldo_1996,24,22,22,-30.070599441462242,-38.790243516476615,8.71964407501437
+Meratese,Brianza centrale allargata,DC e storia politica,saldo_2001,24,22,22,-18.15585345521264,-30.090069212452843,11.934215757240203
+Meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_1994,24,22,22,-7.580911057806123,-12.092136947582691,4.5112258897765685
+Meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_1996,24,22,22,1.7423620291063877,-7.871598892091132,9.613960921197519
+Meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_2001,24,22,22,-3.5158342358703822,-14.436473725764358,10.920639489893977
+Meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_1994,24,22,22,-7.580911057806123,-12.092136947582691,4.5112258897765685
+Meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_1996,24,22,22,-7.412799326026533,-15.066855855966383,7.654056529939851
+Meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_2001,24,22,22,-23.117116339067092,-30.659894280273704,7.542777941206617
+Meratese,Brianza centrale allargata,"Storia, società e produzione",dc_1992,24,22,14,30.081231985755906,29.678625924781286,0.4026060609746169
+Meratese,Brianza centrale allargata,"Storia, società e produzione",lega_storica_1992,24,22,14,29.014903173079514,30.046539220679392,-1.0316360475998794
+Meratese,Brianza centrale allargata,"Storia, società e produzione",si_divorzio_1974,24,22,14,58.04601198955438,54.857481139691636,3.1885308498627363
+Meratese,Brianza centrale allargata,"Storia, società e produzione",si_aborto_1981_mpv,24,22,14,54.33113449172604,49.82009416041687,4.511040331309173
+Meratese,Brianza centrale allargata,"Storia, società e produzione",si_aborto_1981_radicale,24,22,14,10.877257034938435,10.411681535498593,0.46557549943984067
+Meratese,Brianza centrale allargata,"Storia, società e produzione",ref_1978_finanziamento,24,22,14,31.8756105240607,34.47471301496898,-2.5991024909082765
+Meratese,Brianza centrale allargata,"Storia, società e produzione",ref_1985_scala_mobile,24,22,14,31.76525816216906,32.256488450937546,-0.4912302887684815
+Meratese,Brianza centrale allargata,"Storia, società e produzione",autonomi,24,22,14,0.225282273389161,0.23546733337662606,-0.010185059987465068
+Meratese,Brianza centrale allargata,"Storia, società e produzione",log_addetti_ul_manif,24,22,14,2.371393070099214,2.4709522186109187,-0.09955914851170476
+Meratese,Brianza centrale allargata,"Storia, società e produzione",manif_residenti,24,22,14,0.490667066583687,0.5034965963927299,-0.01282952980904297
+Meratese,Brianza centrale allargata,"Storia, società e produzione",pendolari_milano_1991,24,22,14,12.601384999999999,13.004453636363637,-0.4030686363636363
+Meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_interno_91_92_per_mille,24,22,14,9.62502066480395,13.716325415876035,-4.091304751072085
+Meratese,Brianza centrale allargata,"Storia, società e produzione",popolari_1994,24,22,14,15.315497946219114,14.227874347028017,1.087623599191098
+Meratese,Brianza centrale allargata,"Storia, società e produzione",popolari_1996,24,22,14,9.155161355132918,7.627362271768885,1.5277990833640347
+Meratese,Brianza centrale allargata,"Storia, società e produzione",popolari_2001,24,22,14,19.601282103196706,16.82524848652704,2.7760336166696664
+Meratese,Brianza centrale allargata,"Storia, società e produzione",lega_1994,24,22,14,24.09509269346463,26.28188370430485,-2.186791010840226
+Meratese,Brianza centrale allargata,"Storia, società e produzione",lega_1996,24,22,14,31.81296147056863,30.843860042070176,0.9691014284984519
+Meratese,Brianza centrale allargata,"Storia, società e produzione",lega_2001,24,22,14,14.640019219342253,15.40396031282421,-0.7639410934819579
+Meratese,Brianza centrale allargata,"Storia, società e produzione",fi_1994,24,22,14,23.693970824684666,25.457227863626485,-1.7632570389418156
+Meratese,Brianza centrale allargata,"Storia, società e produzione",fi_1996,24,22,14,20.356242645858256,24.718510857674293,-4.362268211816039
+Meratese,Brianza centrale allargata,"Storia, società e produzione",fi_2001,24,22,14,31.14236884086929,35.341112113164364,-4.198743272295073
+Meratese,Brianza centrale allargata,"Storia, società e produzione",destra_1994,24,22,14,3.666765866545248,3.588282892169948,0.0784829743752999
+Meratese,Brianza centrale allargata,"Storia, società e produzione",destra_1996,24,22,14,6.065013149969837,5.7931802431830555,0.27183290678678207
+Meratese,Brianza centrale allargata,"Storia, società e produzione",destra_2001,24,22,14,5.998698165715283,6.387324312495622,-0.3886261467803387
+Meratese,Brianza centrale allargata,"Storia, società e produzione",sinistre_1994,24,22,14,19.779825633423794,18.433742674451835,1.3460829589719592
+Meratese,Brianza centrale allargata,"Storia, società e produzione",sinistre_1996,24,22,14,33.70845371338533,30.06037859621298,3.648075117172358
+Meratese,Brianza centrale allargata,"Storia, società e produzione",sinistre_2001,24,22,14,36.17381946971902,31.822353537667865,4.351465932051162
+Meratese,Brianza centrale allargata,"Storia, società e produzione",affluenza_1994,24,21,14,93.7883386098846,93.66358664903598,0.12475196084861032
+Meratese,Brianza centrale allargata,"Storia, società e produzione",affluenza_1996,24,22,14,91.68702345496058,91.94339978356662,-0.256376328606023
+Meratese,Brianza centrale allargata,"Storia, società e produzione",affluenza_2001,24,22,14,89.25358892317571,89.34209782708996,-0.08850890391424394
+Meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_1994,24,22,14,-31.676003751270752,-36.89365178564946,5.2176480343787
+Meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_1996,24,22,14,-30.070599441462242,-37.20632234821628,7.1357229067540455
+Meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_2001,24,22,14,-18.15585345521264,-28.112353748464646,9.956500293252008
+Meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_1994,24,22,14,-7.580911057806123,-10.611768081344598,3.030857023538475
+Meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_1996,24,22,14,1.7423620291063877,-6.362462306146107,8.104824335252495
+Meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_2001,24,22,14,-3.5158342358703822,-12.708393435640431,9.192559199770049
+Meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_1994,24,22,14,-7.580911057806123,-10.611768081344598,3.030857023538475
+Meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_1996,24,22,14,-7.412799326026533,-13.989824577914993,6.577025251888458
+Meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_2001,24,22,14,-23.117116339067092,-29.533641922167476,6.416525583100384
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_1992,24,22,14,30.081231985755906,29.88009919615561,0.20113278960029649
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_storica_1992,24,22,14,29.014903173079514,30.415070580715465,-1.4001674076359552
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_divorzio_1974,24,22,14,58.04601198955438,55.96096356128758,2.085048428266795
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_mpv,24,22,14,54.33113449172604,50.40938795573429,3.9217465359917494
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_radicale,24,22,14,10.877257034938435,10.662867490905137,0.21438954403329635
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",ref_1978_finanziamento,24,22,14,31.8756105240607,34.686959642913706,-2.8113491188530024
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",ref_1985_scala_mobile,24,22,14,31.76525816216906,31.378497856216345,0.38676030595271965
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",autonomi,24,22,14,0.225282273389161,0.23726788133658008,-0.011985607947419086
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",log_addetti_ul_manif,24,22,14,2.371393070099214,2.523535333726666,-0.15214226362745212
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",manif_residenti,24,22,14,0.490667066583687,0.5101551116223271,-0.01948804503864009
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",pendolari_milano_1991,24,22,14,12.601384999999999,12.834060303030304,-0.23267530303030332
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_interno_91_92_per_mille,24,22,14,9.62502066480395,14.643245435366566,-5.018224770562614
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_1994,24,22,14,15.315497946219114,13.807307639088577,1.5081903071305367
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_1996,24,22,14,9.155161355132918,7.369609095188087,1.7855522599448326
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_2001,24,22,14,19.601282103196706,16.584268280515417,3.0170138226812893
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_1994,24,22,14,24.09509269346463,26.84000465476131,-2.7449119612966815
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_1996,24,22,14,31.81296147056863,31.801937083222764,0.011024387345868273
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_2001,24,22,14,14.640019219342253,15.837469013120854,-1.1974497937785993
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_1994,24,22,14,23.693970824684666,25.79967573627869,-2.1057049115940227
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_1996,24,22,14,20.356242645858256,24.56123551800705,-4.204992872148793
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_2001,24,22,14,31.14236884086929,35.67613601494183,-4.53376717407254
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_1994,24,22,14,3.666765866545248,3.6839166728053088,-0.0171508062600609
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_1996,24,22,14,6.065013149969837,5.953191318485196,0.11182183148464044
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_2001,24,22,14,5.998698165715283,6.391819315603893,-0.39312114988860924
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_1994,24,22,14,19.779825633423794,17.737544536322293,2.0422810971015
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_1996,24,22,14,33.70845371338533,29.099259045186773,4.609194668198563
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_2001,24,22,14,36.17381946971902,31.055086007494978,5.11873346222404
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_1994,24,21,14,93.7883386098846,93.7307872405366,0.05755136934797771
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_1996,24,22,14,91.68702345496058,92.15999334891659,-0.4729698939559926
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_2001,24,22,14,89.25358892317571,89.37809832829507,-0.1245094051193497
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_1994,24,22,14,-31.676003751270752,-38.586052527523016,6.910048776252265
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_1996,24,22,14,-30.070599441462242,-39.11015160651339,9.039552165051147
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_2001,24,22,14,-18.15585345521264,-29.53988659678057,11.384033141567928
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_1994,24,22,14,-7.580911057806123,-11.746047872761709,4.165136814955583
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_1996,24,22,14,1.7423620291063877,-7.308214523290626,9.050576552397015
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_2001,24,22,14,-3.5158342358703822,-13.702417583659713,10.18658334778933
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1994,24,22,14,-7.580911057806123,-11.746047872761709,4.165136814955583
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1996,24,22,14,-7.412799326026533,-14.677823618478714,7.265024292452179
+Meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_2001,24,22,14,-23.117116339067092,-30.28668586417513,7.169569525108042
+Meratese,Fuori dalle tre aree,DC e storia politica,dc_1992,24,24,52,30.488145523260417,30.40725800326213,0.08088751999829291
+Meratese,Fuori dalle tre aree,DC e storia politica,lega_storica_1992,24,24,52,27.859235450306986,28.119565561021677,-0.26033011071469264
+Meratese,Fuori dalle tre aree,DC e storia politica,si_divorzio_1974,24,24,52,59.08154558918042,56.86043486019998,2.2211107289804346
+Meratese,Fuori dalle tre aree,DC e storia politica,si_aborto_1981_mpv,24,24,52,54.96623977801531,50.19053295351929,4.775706824496022
+Meratese,Fuori dalle tre aree,DC e storia politica,si_aborto_1981_radicale,24,24,52,10.974200684594168,11.35587164355699,-0.38167095896282066
+Meratese,Fuori dalle tre aree,DC e storia politica,ref_1978_finanziamento,24,24,52,31.63993791969678,35.91129931309893,-4.271361393402146
+Meratese,Fuori dalle tre aree,DC e storia politica,ref_1985_scala_mobile,24,24,52,30.890993733277927,31.430304594263276,-0.5393108609853511
+Meratese,Fuori dalle tre aree,DC e storia politica,autonomi,24,24,52,0.23026064806830485,0.24794853333982422,-0.017687885271519405
+Meratese,Fuori dalle tre aree,DC e storia politica,log_addetti_ul_manif,24,24,51,2.37098770180876,2.25079859341714,0.12018910839162067
+Meratese,Fuori dalle tre aree,DC e storia politica,manif_residenti,24,24,52,0.4912917953782041,0.46200776665852117,0.02928402871968294
+Meratese,Fuori dalle tre aree,DC e storia politica,pendolari_milano_1991,24,24,52,12.295237499999999,11.970183472222223,0.325054027777778
+Meratese,Fuori dalle tre aree,DC e storia politica,saldo_interno_91_92_per_mille,24,24,52,9.294184102133176,10.715498773584628,-1.421314671451449
+Meratese,Fuori dalle tre aree,DC e storia politica,popolari_1994,24,24,52,15.509995212275419,13.793757908432795,1.7162373038426193
+Meratese,Fuori dalle tre aree,DC e storia politica,popolari_1996,24,24,52,9.14150806049063,7.03184270316419,2.1096653573264392
+Meratese,Fuori dalle tre aree,DC e storia politica,popolari_2001,24,24,52,19.444311561149362,15.951521440395325,3.492790120754036
+Meratese,Fuori dalle tre aree,DC e storia politica,lega_1994,24,24,52,24.371664729554954,26.79622239482568,-2.4245576652707315
+Meratese,Fuori dalle tre aree,DC e storia politica,lega_1996,24,24,52,32.216856937697656,34.19042273948157,-1.9735658017839084
+Meratese,Fuori dalle tre aree,DC e storia politica,lega_2001,24,24,52,14.864184425603929,16.624054933982688,-1.7598705083787614
+Meratese,Fuori dalle tre aree,DC e storia politica,fi_1994,24,24,52,23.88743127042122,26.450271912741197,-2.5628406423199728
+Meratese,Fuori dalle tre aree,DC e storia politica,fi_1996,24,24,52,20.55145391234836,22.59208082165973,-2.040626909311373
+Meratese,Fuori dalle tre aree,DC e storia politica,fi_2001,24,24,52,31.547142774578663,34.092089502105566,-2.5449467275269027
+Meratese,Fuori dalle tre aree,DC e storia politica,destra_1994,24,24,52,3.6615989620110434,4.50081242158011,-0.8392134595690673
+Meratese,Fuori dalle tre aree,DC e storia politica,destra_1996,24,24,52,6.073339066438012,7.323313780486668,-1.249974714048655
+Meratese,Fuori dalle tre aree,DC e storia politica,destra_2001,24,24,52,6.006716659720528,7.1900916769221555,-1.1833750172016289
+Meratese,Fuori dalle tre aree,DC e storia politica,sinistre_1994,24,24,52,19.07398371674618,17.012138020361338,2.0618456963848435
+Meratese,Fuori dalle tre aree,DC e storia politica,sinistre_1996,24,24,52,32.99585980455517,28.26428557063956,4.731574233915605
+Meratese,Fuori dalle tre aree,DC e storia politica,sinistre_2001,24,24,52,35.534294259416406,29.988545671147083,5.545748588269319
+Meratese,Fuori dalle tre aree,DC e storia politica,affluenza_1994,24,23,52,93.82178083404467,92.58386868934346,1.237912144701231
+Meratese,Fuori dalle tre aree,DC e storia politica,affluenza_1996,24,24,51,91.73279018904142,90.52572249039872,1.2070676986426792
+Meratese,Fuori dalle tre aree,DC e storia politica,affluenza_2001,24,24,52,89.16932974966805,87.37248890334604,1.7968408463219845
+Meratese,Fuori dalle tre aree,DC e storia politica,saldo_1994,24,24,52,-32.84671124524104,-40.73516870878566,7.888457463544615
+Meratese,Fuori dalle tre aree,DC e storia politica,saldo_1996,24,24,52,-31.46674664243925,-41.22829365990323,9.761547017463979
+Meratese,Fuori dalle tre aree,DC e storia politica,saldo_2001,24,24,52,-19.442465524975457,-30.15251989570409,10.71005437072863
+Meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_1994,24,24,52,-8.475046515686083,-13.938946313959969,5.463899798273883
+Meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_1996,24,24,52,0.750110295258405,-7.037870920421668,7.787981215680072
+Meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_2001,24,24,52,-4.578281099371532,-13.528464961721399,8.950183862349869
+Meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_1994,24,24,52,-8.475046515686083,-13.938946313959969,5.463899798273883
+Meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_1996,24,24,52,-8.391397765232226,-14.069713623585855,5.678315858353632
+Meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_2001,24,24,52,-24.022592660520896,-29.479986402116726,5.457393741595833
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",dc_1992,24,24,51,30.488145523260417,29.694303368448036,0.7938421548123804
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",lega_storica_1992,24,24,51,27.859235450306986,29.03443245287039,-1.1751970025634053
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",si_divorzio_1974,24,24,51,59.08154558918042,57.13145657179768,1.9500890173827437
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",si_aborto_1981_mpv,24,24,51,54.96623977801531,50.823100234883015,4.1431395431322935
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",si_aborto_1981_radicale,24,24,51,10.974200684594168,11.271044820283473,-0.2968441356893033
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",ref_1978_finanziamento,24,24,51,31.63993791969678,35.971290395144756,-4.331352475447972
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",ref_1985_scala_mobile,24,24,51,30.890993733277927,30.90252723551508,-0.011533502237152696
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",autonomi,24,24,51,0.23026064806830485,0.22133770941162342,0.008922938656681437
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",log_addetti_ul_manif,24,24,51,2.3709877018087586,2.4079503244889877,-0.03696262268022876
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",manif_residenti,24,24,51,0.4912917953782041,0.493254920849818,-0.0019631254716138435
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",pendolari_milano_1991,24,24,51,12.295237499999999,9.071112916666666,3.2241245833333334
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_interno_91_92_per_mille,24,24,51,9.294184102133176,11.349189490071543,-2.055005387938367
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",popolari_1994,24,24,51,15.509995212275419,13.02108852775668,2.4889066845187355
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",popolari_1996,24,24,51,9.14150806049063,7.211276296364019,1.9302317641266107
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",popolari_2001,24,24,51,19.444311561149362,17.244515036363463,2.1997965247859006
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",lega_1994,24,24,51,24.371664729554954,28.006740963328483,-3.63507623377353
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",lega_1996,24,24,51,32.216856937697656,35.52310665137665,-3.306249713678991
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",lega_2001,24,24,51,14.864184425603929,17.041340805455956,-2.1771563798520286
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",fi_1994,24,24,51,23.88743127042122,25.24714912050507,-1.3597178500838514
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",fi_1996,24,24,51,20.55145391234836,21.688953009402297,-1.1374990970539391
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",fi_2001,24,24,51,31.547142774578663,33.31570739639612,-1.7685646218174578
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",destra_1994,24,24,51,3.6615989620110434,4.542211621473169,-0.8806126594621254
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",destra_1996,24,24,51,6.073339066438012,6.870089838207441,-0.7967507717694285
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",destra_2001,24,24,51,6.006716659720528,6.998484346330753,-0.9917676866102259
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",sinistre_1994,24,24,51,19.07398371674618,16.632369375545707,2.4416143412004754
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",sinistre_1996,24,24,51,32.99585980455517,28.158409262230567,4.8374505423245955
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",sinistre_2001,24,24,51,35.534294259416406,30.602362465561697,4.931931793854708
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",affluenza_1994,24,23,51,93.82178083404467,93.39722318619795,0.42455764784674127
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",affluenza_1996,24,24,50,91.73279018904142,91.1728724919111,0.5599176971303197
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",affluenza_2001,24,24,51,89.16932974966805,88.1629530867853,1.0063766628827493
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_1994,24,24,51,-32.84671124524104,-41.16373232976102,8.317021084519983
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_1996,24,24,51,-31.46674664243925,-41.23272510404363,9.765978461604377
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_2001,24,24,51,-19.442465524975457,-28.74505281645934,9.30258729148388
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_1994,24,24,51,-8.475046515686083,-13.156991366432536,4.6819448507464525
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_1996,24,24,51,0.750110295258405,-5.709618452666983,6.459728747925387
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_2001,24,24,51,-4.578281099371532,-11.70371201100338,7.12543091163185
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_1994,24,24,51,-8.475046515686083,-13.156991366432536,4.6819448507464525
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_1996,24,24,51,-8.391397765232226,-12.920894749031001,4.529496983798777
+Meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_2001,24,24,51,-24.022592660520896,-28.94822704736684,4.92563438684595
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_1992,24,24,46,30.488145523260417,29.670098149549222,0.8180473737111935
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_storica_1992,24,24,46,27.859235450306986,28.916550612026175,-1.0573151617191885
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_divorzio_1974,24,24,46,59.08154558918042,57.4287304225607,1.6528151666197264
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_mpv,24,24,46,54.96623977801531,51.968180534812625,2.9980592432026896
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_radicale,24,24,46,10.974200684594168,11.006782526339856,-0.03258184174568865
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",ref_1978_finanziamento,24,24,46,31.63993791969678,35.18192696344921,-3.5419890437524235
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",ref_1985_scala_mobile,24,24,46,30.890993733277927,30.621149663868547,0.26984406940938577
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",autonomi,24,24,46,0.23026064806830485,0.22438058025298727,0.00588006781531755
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_addetti_ul_manif,24,24,46,2.3709877018087586,2.4350088101845935,-0.06402110837583454
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",manif_residenti,24,24,46,0.4912917953782041,0.4928563247071865,-0.0015645293289824605
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",pendolari_milano_1991,24,24,46,12.295237499999999,9.34506625,2.95017125
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_interno_91_92_per_mille,24,24,46,9.294184102133176,10.936005461281416,-1.6418213591482396
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_1994,24,24,46,15.509995212275419,13.376784519035354,2.1332106932400645
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_1996,24,24,46,9.14150806049063,7.387165674098714,1.7543423863919159
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_2001,24,24,46,19.444311561149362,17.392945863365494,2.051365697783871
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_1994,24,24,46,24.371664729554954,27.658340379322325,-3.28667564976737
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_1996,24,24,46,32.216856937697656,34.979530575219286,-2.7626736375216248
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_2001,24,24,46,14.864184425603929,16.69055124492832,-1.826366819324394
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_1994,24,24,46,23.88743127042122,24.78224367523117,-0.8948124048099508
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_1996,24,24,46,20.55145391234836,21.654575476968546,-1.1031215646201873
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_2001,24,24,46,31.547142774578663,33.17490753243646,-1.6277647578577907
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_1994,24,24,46,3.6615989620110434,4.51279307886178,-0.8511941168507362
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_1996,24,24,46,6.073339066438012,6.906571593540609,-0.8332325271025969
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_2001,24,24,46,6.006716659720528,6.915814309494931,-0.9090976497744044
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_1994,24,24,46,19.07398371674618,16.87744701024626,2.196536706499922
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_1996,24,24,46,32.99585980455517,28.6712461206945,4.324613683860663
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_2001,24,24,46,35.534294259416406,31.101209183562087,4.4330850758543185
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_1994,24,23,46,93.82178083404467,93.37165756451039,0.4501232695343102
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_1996,24,24,45,91.73279018904142,91.21378516693669,0.5190050221047305
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_2001,24,24,46,89.16932974966805,88.14835891286862,1.020970836799411
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_1994,24,24,46,-32.84671124524104,-40.075930123169016,7.22921887792798
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_1996,24,24,46,-31.46674664243925,-40.206496929255756,8.739750286816502
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_2001,24,24,46,-19.442465524975457,-27.775160097964235,8.332694572988778
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_1994,24,24,46,-8.475046515686083,-12.417589743846696,3.9425432281606105
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_1996,24,24,46,0.750110295258405,-5.226966354036475,5.9770766492948795
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_2001,24,24,46,-4.578281099371532,-11.084608853035917,6.506327753664384
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1994,24,24,46,-8.475046515686083,-12.417589743846696,3.9425432281606105
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1996,24,24,46,-8.391397765232226,-12.614132028135188,4.222734262902963
+Meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_2001,24,24,46,-24.022592660520896,-28.477554716401404,4.4549620558805145
+Vimercatese,Brianza centrale allargata,DC e storia politica,dc_1992,30,24,18,26.544091768230523,26.089644410481444,0.45444735774908823
+Vimercatese,Brianza centrale allargata,DC e storia politica,lega_storica_1992,30,24,18,23.87596039713666,27.74129144157207,-3.8653310444353974
+Vimercatese,Brianza centrale allargata,DC e storia politica,si_divorzio_1974,30,24,18,48.85674343363623,47.04436577338401,1.8123776602522388
+Vimercatese,Brianza centrale allargata,DC e storia politica,si_aborto_1981_mpv,30,24,18,42.40421274919496,43.15656445905548,-0.7523517098605235
+Vimercatese,Brianza centrale allargata,DC e storia politica,si_aborto_1981_radicale,30,24,18,10.051475674562894,10.585443856730132,-0.5339681821672367
+Vimercatese,Brianza centrale allargata,DC e storia politica,ref_1978_finanziamento,30,24,18,30.275666936107044,37.83768993384357,-7.562022997736524
+Vimercatese,Brianza centrale allargata,DC e storia politica,ref_1985_scala_mobile,30,24,18,39.46500416961612,37.912687651934604,1.5523165176815166
+Vimercatese,Brianza centrale allargata,DC e storia politica,autonomi,30,24,18,0.20216179833718512,0.2296006748378575,-0.027438876500672383
+Vimercatese,Brianza centrale allargata,DC e storia politica,log_addetti_ul_manif,30,24,18,2.710037605319092,2.3493005572897023,0.36073704802938983
+Vimercatese,Brianza centrale allargata,DC e storia politica,manif_residenti,30,24,18,0.45536303948995605,0.4645514340426158,-0.009188394552659624
+Vimercatese,Brianza centrale allargata,DC e storia politica,pendolari_milano_1991,30,24,18,24.74414750000002,21.56577270833334,3.178374791666669
+Vimercatese,Brianza centrale allargata,DC e storia politica,saldo_interno_91_92_per_mille,30,24,18,15.939937166349104,5.7612474079644915,10.178689758384616
+Vimercatese,Brianza centrale allargata,DC e storia politica,popolari_1994,30,24,18,14.318924616559102,12.421765585926824,1.8971590306322774
+Vimercatese,Brianza centrale allargata,DC e storia politica,popolari_1996,30,24,18,8.19133318940903,6.599217919957083,1.5921152694519496
+Vimercatese,Brianza centrale allargata,DC e storia politica,popolari_2001,30,24,18,18.495838410799937,16.5022896385143,1.9935487722856353
+Vimercatese,Brianza centrale allargata,DC e storia politica,lega_1994,30,24,18,18.865090464042044,23.110210529453518,-4.245120065411473
+Vimercatese,Brianza centrale allargata,DC e storia politica,lega_1996,30,24,18,21.505738922422044,27.117239935197563,-5.611501012775521
+Vimercatese,Brianza centrale allargata,DC e storia politica,lega_2001,30,24,18,9.739455495110452,13.20971101039822,-3.4702555152877705
+Vimercatese,Brianza centrale allargata,DC e storia politica,fi_1994,30,24,18,25.856959322539982,27.366283130220857,-1.5093238076808886
+Vimercatese,Brianza centrale allargata,DC e storia politica,fi_1996,30,24,18,24.521976189974836,25.830379339595357,-1.3084031496205306
+Vimercatese,Brianza centrale allargata,DC e storia politica,fi_2001,30,24,18,31.87609827578022,35.208335682830736,-3.332237407050516
+Vimercatese,Brianza centrale allargata,DC e storia politica,destra_1994,30,24,18,4.167407090842802,4.378488795324622,-0.21108170448181898
+Vimercatese,Brianza centrale allargata,DC e storia politica,destra_1996,30,24,18,7.2049456321508325,6.689458884177944,0.5154867479728854
+Vimercatese,Brianza centrale allargata,DC e storia politica,destra_2001,30,24,18,7.51441595283795,7.353075690577328,0.1613402622606195
+Vimercatese,Brianza centrale allargata,DC e storia politica,sinistre_1994,30,24,18,25.984798779069372,21.312986337530358,4.6718124415390205
+Vimercatese,Brianza centrale allargata,DC e storia politica,sinistre_1996,30,24,18,38.49357643683902,32.06213061984315,6.431445816995881
+Vimercatese,Brianza centrale allargata,DC e storia politica,sinistre_2001,30,24,18,39.756603480025916,33.60980608340596,6.14679739661994
+Vimercatese,Brianza centrale allargata,DC e storia politica,affluenza_1994,30,24,18,93.9133546141927,93.50405269519814,0.40930191899456697
+Vimercatese,Brianza centrale allargata,DC e storia politica,affluenza_1996,30,24,18,91.62313804984107,91.01757120198664,0.6055668478544785
+Vimercatese,Brianza centrale allargata,DC e storia politica,affluenza_2001,30,24,18,89.3250134698709,88.55172162740598,0.7732918424648985
+Vimercatese,Brianza centrale allargata,DC e storia politica,saldo_1994,30,24,18,-22.904658098355448,-33.54199611746864,10.637338019113203
+Vimercatese,Brianza centrale allargata,DC e storia politica,saldo_1996,30,24,18,-20.17581398288357,-33.04481571431898,12.869001731435402
+Vimercatese,Brianza centrale allargata,DC e storia politica,saldo_2001,30,24,18,-11.871810159128628,-24.666187022070247,12.794376862941624
+Vimercatese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_1994,30,24,18,-4.0395676343134,-10.431785588015131,6.3922179537017305
+Vimercatese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_1996,30,24,18,1.3299249395384656,-5.927575779121417,7.257500718659884
+Vimercatese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_2001,30,24,18,-2.132354664018177,-11.456476011672036,9.324121347653858
+Vimercatese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_1994,30,24,18,-4.0395676343134,-10.431785588015131,6.3922179537017305
+Vimercatese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_1996,30,24,18,-6.861408249870565,-12.5267936990785,5.6653854492079345
+Vimercatese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_2001,30,24,18,-20.62819307481811,-27.95876565018634,7.330572575368221
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",dc_1992,30,25,20,26.49825891224868,26.645009758343264,-0.14675084609458047
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",lega_storica_1992,30,25,20,22.92092198125119,26.820309900286343,-3.8993879190351537
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",si_divorzio_1974,30,25,20,48.588724453407664,49.599633816553414,-1.0109093631457435
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",si_aborto_1981_mpv,30,25,20,42.20569682138677,44.59952146843074,-2.393824647043975
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",si_aborto_1981_radicale,30,25,20,10.16492977407202,10.534626145309538,-0.3696963712375186
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",ref_1978_finanziamento,30,25,20,29.96929142145345,36.27593900905567,-6.306647587602217
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",ref_1985_scala_mobile,30,25,20,39.96640400283146,36.01534666022111,3.9510573426103446
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",autonomi,30,25,20,0.20155551657802412,0.22590264852669215,-0.024347131948668027
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",log_addetti_ul_manif,30,25,20,2.6942693138960903,2.5027025123370477,0.1915668015590423
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",manif_residenti,30,25,20,0.4601225541023326,0.4767416360006271,-0.01661908189829447
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",pendolari_milano_1991,30,25,20,24.450852,16.702576733333334,7.748275266666666
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",saldo_interno_91_92_per_mille,30,25,20,16.28548574711087,8.448000725890584,7.837485021220283
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",popolari_1994,30,25,20,14.303586986735443,12.822286910064202,1.4813000766712405
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",popolari_1996,30,25,20,8.230543767158112,6.908435183720144,1.3221085834379673
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",popolari_2001,30,25,20,18.480607077550303,16.77782910820066,1.7027779693496439
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",lega_1994,30,25,20,18.662744909996483,23.69516046067447,-5.0324155506779835
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",lega_1996,30,25,20,21.37416532495034,27.731722364665007,-6.3575570397146635
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",lega_2001,30,25,20,9.664850755518186,13.60768287615058,-3.9428321206323926
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",fi_1994,30,25,20,25.677734713079232,26.986511279257996,-1.30877656617877
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",fi_1996,30,25,20,24.374571360465428,25.81188764641391,-1.4373162859484845
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",fi_2001,30,25,20,31.683061688690245,35.54788510294435,-3.8648234142541082
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",destra_1994,30,25,20,4.085011882477906,4.006473473450343,0.07853840902756337
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",destra_1996,30,25,20,7.116240621742225,6.1620255647942,0.9542150569480239
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",destra_2001,30,25,20,7.3868299307994985,6.902122989760848,0.4847069410386509
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",sinistre_1994,30,25,20,26.55917026876681,20.70419738895306,5.854972879813749
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",sinistre_1996,30,25,20,38.93354597446266,31.95263270678335,6.98091326767931
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",sinistre_2001,30,25,20,40.21937891650825,33.18852043187328,7.030858484634961
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",affluenza_1994,30,25,20,93.93710870387504,93.72771234114511,0.20939636272993592
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",affluenza_1996,30,25,20,91.67935195813224,91.42031734822812,0.2590346099041463
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",affluenza_2001,30,25,20,89.35974579575088,89.04008030635228,0.31966548939857764
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",saldo_1994,30,25,20,-21.866321236786806,-33.98394782442975,12.11762658764294
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",saldo_1996,30,25,20,-19.35356586989113,-33.2389312945271,13.885365424635959
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",saldo_2001,30,25,20,-11.00526088617841,-25.38700603252081,14.381745146342398
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_1994,30,25,20,-3.203576326790325,-10.288787363755283,7.085211036964955
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_1996,30,25,20,2.020599455059209,-5.507208929862088,7.527808384921298
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_2001,30,25,20,-1.3404101306602243,-11.77932315637023,10.438913025710002
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_1994,30,25,20,-3.203576326790325,-10.288787363755283,7.085211036964955
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_1996,30,25,20,-6.209944312098903,-12.415644113582232,6.205699801483329
+Vimercatese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_2001,30,25,20,-19.821017208210527,-28.55715226457089,8.736135056360363
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_1992,30,25,20,26.49825891224868,26.377567228434227,0.1206916838144539
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_storica_1992,30,25,20,22.92092198125119,26.911782023527998,-3.990860042276808
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_divorzio_1974,30,25,20,48.588724453407664,48.82664061686285,-0.23791616345517996
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_mpv,30,25,20,42.20569682138677,43.92671802591917,-1.7210212045324038
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_radicale,30,25,20,10.16492977407202,10.393149645246192,-0.22821987117417403
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",ref_1978_finanziamento,30,25,20,29.96929142145345,36.435243312111204,-6.465951890657756
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",ref_1985_scala_mobile,30,25,20,39.96640400283146,36.41987216997622,3.546531832855233
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",autonomi,30,25,20,0.20155551657802412,0.22512680681984765,-0.023571290241823525
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",log_addetti_ul_manif,30,25,20,2.6942693138960903,2.477592181847757,0.21667713204833344
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",manif_residenti,30,25,20,0.4601225541023326,0.4758290881125288,-0.015706534010196137
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",pendolari_milano_1991,30,25,20,24.450852,17.744562199999997,6.7062897999999995
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_interno_91_92_per_mille,30,25,20,16.28548574711087,8.069586822509956,8.215898924600909
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_1994,30,25,20,14.303586986735443,12.642038755455571,1.6615482312798713
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_1996,30,25,20,8.230543767158112,6.891126106161747,1.3394176609963646
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_2001,30,25,20,18.480607077550303,16.872964874846797,1.6076422027035087
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_1994,30,25,20,18.662744909996483,23.766685612875698,-5.103940702879218
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_1996,30,25,20,21.37416532495034,27.848455498559883,-6.474290173609539
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_2001,30,25,20,9.664850755518186,13.643486015208937,-3.9786352596907495
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_1994,30,25,20,25.677734713079232,26.93089582757526,-1.2531611144960322
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_1996,30,25,20,24.374571360465428,25.62704783089374,-1.2524764704283111
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_2001,30,25,20,31.683061688690245,35.23618337188514,-3.553121683194895
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_1994,30,25,20,4.085011882477906,4.048117443814479,0.03689443866342679
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_1996,30,25,20,7.116240621742225,6.239788311550273,0.8764523101919518
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_2001,30,25,20,7.3868299307994985,6.967412306313383,0.4194176244861154
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_1994,30,25,20,26.55917026876681,20.8844771800905,5.6746930886763085
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_1996,30,25,20,38.93354597446266,32.07255866188617,6.860987312576493
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_2001,30,25,20,40.21937891650825,33.4547262978019,6.764652618706345
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_1994,30,25,20,93.93710870387504,93.77189305017166,0.16521565370337932
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_1996,30,25,20,91.67935195813224,91.44628831272101,0.23306364541125799
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_2001,30,25,20,89.35974579575088,88.97328422460144,0.386461571149421
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_1994,30,25,20,-21.866321236786806,-33.86122170417494,11.994900467388131
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_1996,30,25,20,-19.35356586989113,-33.029244402761336,13.67567853287019
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_2001,30,25,20,-11.00526088617841,-24.896168469544268,13.890907583365856
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_1994,30,25,20,-3.203576326790325,-10.09453609129924,6.890959764508914
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_1996,30,25,20,2.020599455059209,-5.180788904201447,7.201388359260655
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_2001,30,25,20,-1.3404101306602243,-11.252682454335334,9.912272323675108
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1994,30,25,20,-3.203576326790325,-10.09453609129924,6.890959764508914
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1996,30,25,20,-6.209944312098903,-12.071915010363194,5.86197069826429
+Vimercatese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_2001,30,25,20,-19.821017208210527,-28.12564732918213,8.3046301209716
+Vimercatese,Fuori dalle tre aree,DC e storia politica,dc_1992,30,30,70,26.752917136699622,27.10302752331771,-0.3501103866180829
+Vimercatese,Fuori dalle tre aree,DC e storia politica,lega_storica_1992,30,30,70,20.506425872740373,21.569627262622227,-1.0632013898818495
+Vimercatese,Fuori dalle tre aree,DC e storia politica,si_divorzio_1974,30,30,70,48.30391363180959,46.65969064023953,1.6442229915700706
+Vimercatese,Fuori dalle tre aree,DC e storia politica,si_aborto_1981_mpv,30,30,70,41.89771280089937,40.92362398380056,0.9740888170987974
+Vimercatese,Fuori dalle tre aree,DC e storia politica,si_aborto_1981_radicale,30,30,70,10.124203321613471,11.034737539335001,-0.9105342177215296
+Vimercatese,Fuori dalle tre aree,DC e storia politica,ref_1978_finanziamento,30,30,70,29.828344115107193,34.669249026308435,-4.840904911201258
+Vimercatese,Fuori dalle tre aree,DC e storia politica,ref_1985_scala_mobile,30,30,70,40.27844626021537,40.62644845896557,-0.34800219875020166
+Vimercatese,Fuori dalle tre aree,DC e storia politica,autonomi,30,30,70,0.1993842292683043,0.2595331635867855,-0.06014893431848115
+Vimercatese,Fuori dalle tre aree,DC e storia politica,log_addetti_ul_manif,30,30,70,2.6747405773344743,2.250006299736661,0.4247342775978129
+Vimercatese,Fuori dalle tre aree,DC e storia politica,manif_residenti,30,30,70,0.4622149173833284,0.38469314559584233,0.07752177178748612
+Vimercatese,Fuori dalle tre aree,DC e storia politica,pendolari_milano_1991,30,30,70,24.120684333333333,19.906018222222222,4.214666111111111
+Vimercatese,Fuori dalle tre aree,DC e storia politica,saldo_interno_91_92_per_mille,30,30,70,16.76340621951614,11.143258591623914,5.6201476278922256
+Vimercatese,Fuori dalle tre aree,DC e storia politica,popolari_1994,30,30,70,14.612597148095093,13.127121369216848,1.4854757788782444
+Vimercatese,Fuori dalle tre aree,DC e storia politica,popolari_1996,30,30,70,8.616290265630935,6.894015311089163,1.722274954541771
+Vimercatese,Fuori dalle tre aree,DC e storia politica,popolari_2001,30,30,70,18.896096772368953,14.635493912558372,4.260602859810578
+Vimercatese,Fuori dalle tre aree,DC e storia politica,lega_1994,30,30,70,18.559999317899123,20.658370137579038,-2.0983708196799067
+Vimercatese,Fuori dalle tre aree,DC e storia politica,lega_1996,30,30,70,21.466715652731832,24.534353278053917,-3.0676376253220874
+Vimercatese,Fuori dalle tre aree,DC e storia politica,lega_2001,30,30,70,9.776450106782924,10.74287311822854,-0.9664230114456135
+Vimercatese,Fuori dalle tre aree,DC e storia politica,fi_1994,30,30,70,25.42378664001389,27.612049129978818,-2.1882624899649357
+Vimercatese,Fuori dalle tre aree,DC e storia politica,fi_1996,30,30,70,24.112682239683803,24.314708861657188,-0.20202662197338012
+Vimercatese,Fuori dalle tre aree,DC e storia politica,fi_2001,30,30,70,31.215926459737595,34.27234644922097,-3.0564199894833752
+Vimercatese,Fuori dalle tre aree,DC e storia politica,destra_1994,30,30,70,4.012681503133382,5.545803488785462,-1.53312198565208
+Vimercatese,Fuori dalle tre aree,DC e storia politica,destra_1996,30,30,70,6.939907693236612,9.125170850626544,-2.185263157389933
+Vimercatese,Fuori dalle tre aree,DC e storia politica,destra_2001,30,30,70,7.313530819285347,8.347257718986707,-1.0337268997013622
+Vimercatese,Fuori dalle tre aree,DC e storia politica,sinistre_1994,30,30,70,26.64528687894824,23.597690768799865,3.047596110148373
+Vimercatese,Fuori dalle tre aree,DC e storia politica,sinistre_1996,30,30,70,39.30515338832932,35.05111954255437,4.254033845774957
+Vimercatese,Fuori dalle tre aree,DC e storia politica,sinistre_2001,30,30,70,40.57247625244047,35.194949455566196,5.377526796874276
+Vimercatese,Fuori dalle tre aree,DC e storia politica,affluenza_1994,30,30,70,93.85824206375746,92.7259935707808,1.1322484929766532
+Vimercatese,Fuori dalle tre aree,DC e storia politica,affluenza_1996,30,30,70,91.5228255689375,90.83703071958966,0.6857948493478574
+Vimercatese,Fuori dalle tre aree,DC e storia politica,affluenza_2001,30,30,70,89.24533740172865,88.34297929174404,0.9023581099846124
+Vimercatese,Fuori dalle tre aree,DC e storia politica,saldo_1994,30,30,70,-21.351180582098163,-30.218531987543464,8.867351405445296
+Vimercatese,Fuori dalle tre aree,DC e storia politica,saldo_1996,30,30,70,-18.581800481573943,-28.01365747233428,9.431856990760341
+Vimercatese,Fuori dalle tre aree,DC e storia politica,saldo_2001,30,30,70,-10.25129500313279,-20.63436016067631,10.38306515754352
+Vimercatese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_1994,30,30,70,-2.791181264199033,-9.560161849964421,6.768980585765387
+Vimercatese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_1996,30,30,70,2.88491517115789,-3.4793041942803646,6.364219365438254
+Vimercatese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_2001,30,30,70,-0.4748448963498666,-9.891487042447773,9.416642146097905
+Vimercatese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_1994,30,30,70,-2.791181264199033,-9.560161849964421,6.768980585765387
+Vimercatese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_1996,30,30,70,-5.731375094473043,-10.373319505369526,4.641944410896484
+Vimercatese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_2001,30,30,70,-19.37094166871882,-24.526980955006145,5.156039286287329
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",dc_1992,30,30,57,26.752917136699622,26.698159458412064,0.05475767828756429
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",lega_storica_1992,30,30,57,20.506425872740373,23.083894268145798,-2.5774683954054236
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",si_divorzio_1974,30,30,57,48.30391363180959,48.554585479015195,-0.2506718472056129
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",si_aborto_1981_mpv,30,30,57,41.89771280089937,44.55776086304608,-2.6600480621467133
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",si_aborto_1981_radicale,30,30,57,10.124203321613471,10.816805318934724,-0.6926019973212564
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",ref_1978_finanziamento,30,30,57,29.828344115107193,35.766734893187625,-5.938390778080432
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",ref_1985_scala_mobile,30,30,57,40.27844626021537,38.39964044830707,1.8788058119083055
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",autonomi,30,30,57,0.1993842292683043,0.2051535767898295,-0.005769347521525191
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",log_addetti_ul_manif,30,30,57,2.6747405773344743,2.615137202222956,0.05960337511151827
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",manif_residenti,30,30,57,0.4622149173833284,0.4653569285845568,-0.0031420112012283596
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",pendolari_milano_1991,30,30,57,24.120684333333333,17.78357333333333,6.337110999999999
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",saldo_interno_91_92_per_mille,30,30,57,16.76340621951614,7.8632261202931115,8.90018009922303
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",popolari_1994,30,30,57,14.612597148095093,12.434956866762638,2.1776402813324536
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",popolari_1996,30,30,57,8.616290265630935,7.1511069333064645,1.465183332324469
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",popolari_2001,30,30,57,18.896096772368953,16.689928697278337,2.2061680750906185
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",lega_1994,30,30,57,18.559999317899123,23.08864580478337,-4.528646486884237
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",lega_1996,30,30,57,21.466715652731832,28.176809123503833,-6.710093470772004
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",lega_2001,30,30,57,9.776450106782924,12.921184594502309,-3.144734487719384
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",fi_1994,30,30,57,25.42378664001389,25.797121040505722,-0.37333440049183475
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",fi_1996,30,30,57,24.112682239683803,22.860993875842457,1.2516883638413476
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",fi_2001,30,30,57,31.215926459737595,32.37266223482827,-1.1567357750906795
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",destra_1994,30,30,57,4.012681503133382,4.879317145684967,-0.866635642551584
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",destra_1996,30,30,57,6.939907693236612,7.62800785933753,-0.6881001661009163
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",destra_2001,30,30,57,7.313530819285347,7.673652196796499,-0.36012137751115336
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",sinistre_1994,30,30,57,26.64528687894824,22.2478276366671,4.397459242281136
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",sinistre_1996,30,30,57,39.30515338832932,33.76295209138623,5.542201296943097
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",sinistre_2001,30,30,57,40.57247625244047,34.988300229533,5.584176022907468
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",affluenza_1994,30,30,57,93.85824206375746,93.32959133363941,0.5286507301180501
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",affluenza_1996,30,30,57,91.5228255689375,91.07994989779587,0.4428756711416398
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",affluenza_2001,30,30,57,89.24533740172865,88.04118134791112,1.2041560538175362
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",saldo_1994,30,30,57,-21.351180582098163,-31.51725635430695,10.166075772208792
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",saldo_1996,30,30,57,-18.581800481573943,-29.883587520811556,11.301787039237617
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",saldo_2001,30,30,57,-10.25129500313279,-20.196045149311452,9.944750146178665
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_1994,30,30,57,-2.791181264199033,-8.42861054952359,5.637429285324556
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_1996,30,30,57,2.88491517115789,-1.7067783973077215,4.591693568465612
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_2001,30,30,57,-0.4748448963498666,-7.2748605548091465,6.800015658459279
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_1994,30,30,57,-2.791181264199033,-8.42861054952359,5.637429285324556
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_1996,30,30,57,-5.731375094473043,-8.857885330614186,3.1265102361411428
+Vimercatese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_2001,30,30,57,-19.37094166871882,-23.964789252087485,4.593847583368661
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_1992,30,30,61,26.752917136699622,26.525232450048826,0.22768468665079425
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_storica_1992,30,30,61,20.506425872740373,22.997105457482128,-2.490679584741761
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_divorzio_1974,30,30,61,48.30391363180959,47.292795868213666,1.0111177635959319
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_mpv,30,30,61,41.89771280089937,43.33779624175086,-1.4400834408514867
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_radicale,30,30,61,10.124203321613471,10.703464866462484,-0.5792615448490148
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",ref_1978_finanziamento,30,30,61,29.828344115107193,35.93242478051741,-6.104080665410218
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",ref_1985_scala_mobile,30,30,61,40.27844626021537,39.52900111702376,0.7494451431916132
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",autonomi,30,30,61,0.1993842292683043,0.2045033866562868,-0.005119157387982514
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_addetti_ul_manif,30,30,61,2.6747405773344743,2.5955122536392117,0.07922832369526309
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",manif_residenti,30,30,61,0.4622149173833284,0.45527936947906916,0.006935547904259325
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",pendolari_milano_1991,30,30,61,24.120684333333333,20.888246,3.2324383333333335
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_interno_91_92_per_mille,30,30,61,16.76340621951614,7.815551102003907,8.947855117512233
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_1994,30,30,61,14.612597148095093,12.256450940970844,2.3561462071242483
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_1996,30,30,61,8.616290265630935,7.126745669666788,1.4895445959641453
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_2001,30,30,61,18.896096772368953,16.489809503175795,2.40628726919316
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_1994,30,30,61,18.559999317899123,22.507127334388755,-3.9471280164896263
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_1996,30,30,61,21.466715652731832,27.109851260213205,-5.643135607481381
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_2001,30,30,61,9.776450106782924,12.43771175258569,-2.661261645802765
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_1994,30,30,61,25.42378664001389,26.263281292390314,-0.8394946523764265
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_1996,30,30,61,24.112682239683803,23.233282552759672,0.8793996869241295
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_2001,30,30,61,31.215926459737595,32.60040107508668,-1.3844746153490854
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_1994,30,30,61,4.012681503133382,4.777580284174408,-0.7648987810410262
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_1996,30,30,61,6.939907693236612,7.623097636597759,-0.6831899433611457
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_2001,30,30,61,7.313530819285347,7.838498546703611,-0.5249677274182648
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_1994,30,30,61,26.64528687894824,23.00388751393501,3.641399365013224
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_1996,30,30,61,39.30515338832932,34.44243369579476,4.862719692534566
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_2001,30,30,61,40.57247625244047,35.41234616985633,5.1601300825841365
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_1994,30,30,61,93.85824206375746,93.471760987388,0.38648107636947593
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_1996,30,30,61,91.5228255689375,91.2462974706357,0.27652809830182257
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_2001,30,30,61,89.24533740172865,88.25153253835744,0.9938048633712131
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_1994,30,30,61,-21.351180582098163,-30.544101397018462,9.192920814920305
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_1996,30,30,61,-18.581800481573943,-28.56020302180715,9.978402540233217
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_2001,30,30,61,-10.25129500313279,-19.662346206715593,9.411051203582803
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_1994,30,30,61,-2.791181264199033,-8.036974062629708,5.245792798430677
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_1996,30,30,61,2.88491517115789,-1.4503517615939452,4.335266932751835
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_2001,30,30,61,-0.4748448963498666,-7.2246344541299035,6.749789557780037
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1994,30,30,61,-2.791181264199033,-8.036974062629708,5.245792798430677
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1996,30,30,61,-5.731375094473043,-8.577097431260734,2.845722336787689
+Vimercatese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_2001,30,30,61,-19.37094166871882,-23.714443957305697,4.343502288586877
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,dc_1992,1,1,3,30.988839865040227,31.216515630910948,-0.22767576587072114
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,lega_storica_1992,1,1,3,30.391902413703605,31.20124990647647,-0.8093474927728674
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,si_divorzio_1974,1,1,3,58.13528336380256,58.92689958303849,-0.7916162192359337
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,si_aborto_1981_mpv,1,1,3,55.822036843934654,52.634458866160344,3.1875779777743127
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,si_aborto_1981_radicale,1,1,3,10.21505376344086,10.725034581738575,-0.5099808182977157
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,ref_1978_finanziamento,1,1,3,38.342696629213485,34.50911421575928,3.8335824134541983
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,ref_1985_scala_mobile,1,1,3,30.524992140836208,28.24884494302718,2.276147197809032
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,autonomi,1,1,3,0.2265386294194674,0.24106219216883812,-0.01452356274937074
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,log_addetti_ul_manif,1,1,3,1.902785722421558,2.6544978099972827,-0.7517120875757248
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,manif_residenti,1,1,3,0.4513043478260869,0.5115692288315018,-0.060264881005414876
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,pendolari_milano_1991,1,1,3,15.96026,12.307139999999999,3.6531199999999995
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,saldo_interno_91_92_per_mille,1,1,3,-2.7624309392265194,20.2688017849812,-23.03123272420772
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,popolari_1994,1,1,3,16.60795168595873,13.22897873570617,3.378972950252562
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,popolari_1996,1,1,3,10.025062656641603,7.633580928303813,2.3914817283377903
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,popolari_2001,1,1,3,19.68608672519287,17.25486225303596,2.431224472156911
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,lega_1994,1,1,3,23.125314544539503,28.845659607923363,-5.7203450633838635
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,lega_1996,1,1,3,31.854636591478695,35.33348074623994,-3.4788441547612514
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,lega_2001,1,1,3,15.16360734237829,17.15176216380146,-1.9881548214231697
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,fi_1994,1,1,3,24.056366381479613,25.20458673852739,-1.1482203570477718
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,fi_1996,1,1,3,20.451127819548876,22.92310844363962,-2.4719806240907425
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,fi_2001,1,1,3,30.779462623038043,34.962891702709456,-4.183429079671417
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,destra_1994,1,1,3,3.6738802214393558,3.942698145091917,-0.2688179236525611
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,destra_1996,1,1,3,5.93984962406015,6.205653812299561,-0.26580418823941176
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,destra_2001,1,1,3,5.613194998669859,6.341527979014945,-0.7283329803450864
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,sinistre_1994,1,1,3,18.52038248616004,15.593822016908382,2.926560469251659
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,sinistre_1996,1,1,3,34.56140350877193,27.014902142667438,7.546501366104492
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,sinistre_2001,1,1,3,35.72758712423517,30.006464120516874,5.721123003718295
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,affluenza_1994,1,1,3,93.04540420819492,93.23203082025641,-0.18662661206149284
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,affluenza_1996,1,1,3,90.43721731639026,92.42679246757092,-1.9895751511806592
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,affluenza_2001,1,1,3,87.65112262521589,88.40870468383574,-0.7575820586198555
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,saldo_1994,1,1,3,-32.33517866129844,-42.39912247463428,10.063943813335843
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,saldo_1996,1,1,3,-28.796992481203006,-43.350984938095166,14.553992456892164
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,saldo_2001,1,1,3,-18.54216546953977,-31.0440235292286,12.501858059688828
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_1994,1,1,3,-9.209864116758933,-13.553462866710921,4.3435987499519895
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_1996,1,1,3,3.057644110275689,-8.017504191855226,11.075148302130915
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_2001,1,1,3,-3.3785581271614777,-13.892261365427137,10.51370323826566
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_1994,1,1,3,-9.209864116758933,-13.553462866710921,4.3435987499519895
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_1996,1,1,3,-6.967418546365914,-15.651085120159038,8.683666573793124
+Olgiate Molgora,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_2001,1,1,3,-23.06464485235435,-31.147123618463095,8.082478766108746
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",dc_1992,1,1,3,30.988839865040227,30.309881933219376,0.6789579318208514
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",lega_storica_1992,1,1,3,30.391902413703605,29.10566557648041,1.2862368372231963
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",si_divorzio_1974,1,1,3,58.13528336380256,55.08402350761731,3.0512598561852444
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",si_aborto_1981_mpv,1,1,3,55.822036843934654,51.06173893382797,4.760297910106679
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",si_aborto_1981_radicale,1,1,3,10.21505376344086,9.931903354821637,0.2831504086192223
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",ref_1978_finanziamento,1,1,3,38.342696629213485,32.57018476150451,5.772511867708976
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",ref_1985_scala_mobile,1,1,3,30.524992140836208,33.63171480804313,-3.1067226672069164
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",autonomi,1,1,3,0.2265386294194674,0.22670309345121537,-0.00016446403174800528
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",log_addetti_ul_manif,1,1,3,1.902785722421558,2.389653652862532,-0.486867930440974
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",manif_residenti,1,1,3,0.4513043478260869,0.49601859195734166,-0.04471424413125478
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",pendolari_milano_1991,1,1,3,15.96026,12.075579999999999,3.8846799999999995
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",saldo_interno_91_92_per_mille,1,1,3,-2.7624309392265194,12.401441423756033,-15.163872362982552
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",popolari_1994,1,1,3,16.60795168595873,16.22443690370111,0.3835147822576186
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",popolari_1996,1,1,3,10.025062656641603,9.170611289951765,0.8544513666898395
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",popolari_2001,1,1,3,19.68608672519287,17.969255846095454,1.7168308790974152
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",lega_1994,1,1,3,23.125314544539503,24.67035558708969,-1.5450410425501897
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",lega_1996,1,1,3,31.854636591478695,28.833782079683733,3.0208545117949606
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",lega_2001,1,1,3,15.16360734237829,13.990801404537677,1.1728059378406126
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",fi_1994,1,1,3,24.056366381479613,24.07574398323709,-0.019377601757475077
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",fi_1996,1,1,3,20.451127819548876,24.386811319571343,-3.9356835000224693
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",fi_2001,1,1,3,30.779462623038043,34.09669023436528,-3.31722761132724
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",destra_1994,1,1,3,3.6738802214393558,3.2498787733495504,0.4240014480898056
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",destra_1996,1,1,3,5.93984962406015,5.08885874353196,0.8509908805281896
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",destra_2001,1,1,3,5.613194998669859,6.083607239123119,-0.4704122404532607
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",sinistre_1994,1,1,3,18.52038248616004,19.998897589284432,-1.4785151031243906
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",sinistre_1996,1,1,3,34.56140350877193,33.00466357474251,1.556739934029423
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",sinistre_2001,1,1,3,35.72758712423517,34.73900335325103,0.9885837709841402
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",affluenza_1994,1,1,3,93.04540420819492,93.61785334625844,-0.572449138063528
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",affluenza_1996,1,1,3,90.43721731639026,91.38853734215317,-0.9513200257629203
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",affluenza_2001,1,1,3,87.65112262521589,88.79137734745932,-1.1402547222434312
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",saldo_1994,1,1,3,-32.33517866129844,-31.997080754391902,-0.3380979069065415
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",saldo_1996,1,1,3,-28.796992481203006,-31.41945520614167,2.6224627249386616
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",saldo_2001,1,1,3,-18.54216546953977,-22.75422630156149,4.212060832021722
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_1994,1,1,3,-9.209864116758933,-7.326725167302208,-1.883138949456724
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_1996,1,1,3,3.057644110275689,-2.5856731264579356,5.643317236733624
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_2001,1,1,3,-3.3785581271614777,-8.763424897023814,5.384866769862335
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_1994,1,1,3,-9.209864116758933,-7.326725167302208,-1.883138949456724
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_1996,1,1,3,-6.967418546365914,-11.756284416409699,4.788865870043785
+Olgiate Molgora,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_2001,1,1,3,-23.06464485235435,-26.732680743119264,3.668035890764919
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_1992,1,1,3,30.988839865040227,30.309881933219376,0.6789579318208514
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_storica_1992,1,1,3,30.391902413703605,29.10566557648041,1.2862368372231963
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",si_divorzio_1974,1,1,3,58.13528336380256,55.08402350761731,3.0512598561852444
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_mpv,1,1,3,55.822036843934654,51.06173893382797,4.760297910106679
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_radicale,1,1,3,10.21505376344086,9.931903354821637,0.2831504086192223
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",ref_1978_finanziamento,1,1,3,38.342696629213485,32.57018476150451,5.772511867708976
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",ref_1985_scala_mobile,1,1,3,30.524992140836208,33.63171480804313,-3.1067226672069164
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",autonomi,1,1,3,0.2265386294194674,0.22670309345121537,-0.00016446403174800528
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",log_addetti_ul_manif,1,1,3,1.902785722421558,2.389653652862532,-0.486867930440974
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",manif_residenti,1,1,3,0.4513043478260869,0.49601859195734166,-0.04471424413125478
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",pendolari_milano_1991,1,1,3,15.96026,12.075579999999999,3.8846799999999995
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_interno_91_92_per_mille,1,1,3,-2.7624309392265194,12.401441423756033,-15.163872362982552
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_1994,1,1,3,16.60795168595873,16.22443690370111,0.3835147822576186
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_1996,1,1,3,10.025062656641603,9.170611289951765,0.8544513666898395
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_2001,1,1,3,19.68608672519287,17.969255846095454,1.7168308790974152
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_1994,1,1,3,23.125314544539503,24.67035558708969,-1.5450410425501897
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_1996,1,1,3,31.854636591478695,28.833782079683733,3.0208545117949606
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_2001,1,1,3,15.16360734237829,13.990801404537677,1.1728059378406126
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_1994,1,1,3,24.056366381479613,24.07574398323709,-0.019377601757475077
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_1996,1,1,3,20.451127819548876,24.386811319571343,-3.9356835000224693
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_2001,1,1,3,30.779462623038043,34.09669023436528,-3.31722761132724
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_1994,1,1,3,3.6738802214393558,3.2498787733495504,0.4240014480898056
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_1996,1,1,3,5.93984962406015,5.08885874353196,0.8509908805281896
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_2001,1,1,3,5.613194998669859,6.083607239123119,-0.4704122404532607
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_1994,1,1,3,18.52038248616004,19.998897589284432,-1.4785151031243906
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_1996,1,1,3,34.56140350877193,33.00466357474251,1.556739934029423
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_2001,1,1,3,35.72758712423517,34.73900335325103,0.9885837709841402
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_1994,1,1,3,93.04540420819492,93.61785334625844,-0.572449138063528
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_1996,1,1,3,90.43721731639026,91.38853734215317,-0.9513200257629203
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_2001,1,1,3,87.65112262521589,88.79137734745932,-1.1402547222434312
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_1994,1,1,3,-32.33517866129844,-31.997080754391902,-0.3380979069065415
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_1996,1,1,3,-28.796992481203006,-31.41945520614167,2.6224627249386616
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_2001,1,1,3,-18.54216546953977,-22.75422630156149,4.212060832021722
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_1994,1,1,3,-9.209864116758933,-7.326725167302208,-1.883138949456724
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_1996,1,1,3,3.057644110275689,-2.5856731264579356,5.643317236733624
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_2001,1,1,3,-3.3785581271614777,-8.763424897023814,5.384866769862335
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1994,1,1,3,-9.209864116758933,-7.326725167302208,-1.883138949456724
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1996,1,1,3,-6.967418546365914,-11.756284416409699,4.788865870043785
+Olgiate Molgora,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_2001,1,1,3,-23.06464485235435,-26.732680743119264,3.668035890764919
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,dc_1992,1,1,3,30.988839865040227,30.97877944051006,0.010060424530169122
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,lega_storica_1992,1,1,3,30.391902413703605,28.904061824685602,1.4878405890180062
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,si_divorzio_1974,1,1,3,58.13528336380256,53.58458606690384,4.550697296898716
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,si_aborto_1981_mpv,1,1,3,55.822036843934654,46.94135278128295,8.880684062651696
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,si_aborto_1981_radicale,1,1,3,10.21505376344086,11.079509863448786,-0.864456100007926
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,ref_1978_finanziamento,1,1,3,38.342696629213485,38.807364549314784,-0.464667920101301
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,ref_1985_scala_mobile,1,1,3,30.524992140836208,27.749778832853885,2.7752133079823227
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,autonomi,1,1,3,0.2265386294194674,0.21914039517398076,0.007398234245486607
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,log_addetti_ul_manif,1,1,3,1.902785722421558,1.9146455831381832,-0.011859860716625065
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,manif_residenti,1,1,3,0.4513043478260869,0.42557876976700254,0.025725578059084354
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,pendolari_milano_1991,1,1,3,15.96026,15.18372,0.7765400000000002
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,saldo_interno_91_92_per_mille,1,1,3,-2.7624309392265194,21.268484320961097,-24.030915260187616
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,popolari_1994,1,1,3,16.60795168595873,12.285542855481538,4.322408830477194
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,popolari_1996,1,1,3,10.025062656641603,5.7016946400274815,4.323368016614121
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,popolari_2001,1,1,3,19.68608672519287,16.70639203650331,2.9796946886895563
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,lega_1994,1,1,3,23.125314544539503,27.639202613409346,-4.5138880688698455
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,lega_1996,1,1,3,31.854636591478695,33.228660124232846,-1.3740235327541521
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,lega_2001,1,1,3,15.16360734237829,17.831671438445703,-2.668064096067411
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,fi_1994,1,1,3,24.056366381479613,26.412531191855372,-2.356164810375759
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,fi_1996,1,1,3,20.451127819548876,22.674585913882108,-2.2234580943332327
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,fi_2001,1,1,3,30.779462623038043,34.78376495077464,-4.004302327736598
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,destra_1994,1,1,3,3.6738802214393558,4.70357613607037,-1.0296959146310138
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,destra_1996,1,1,3,5.93984962406015,7.718246097307327,-1.7783964732471769
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,destra_2001,1,1,3,5.613194998669859,8.019175580926003,-2.405980582256145
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,sinistre_1994,1,1,3,18.52038248616004,16.49950241682243,2.020880069337613
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,sinistre_1996,1,1,3,34.56140350877193,25.600780819291263,8.960622689480665
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,sinistre_2001,1,1,3,35.72758712423517,27.99057622488674,7.737010899348427
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,affluenza_1994,1,1,3,93.04540420819492,90.32036214678023,2.725042061414697
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,affluenza_1996,1,1,3,90.43721731639026,87.46790571995916,2.969311596431102
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,affluenza_2001,1,1,3,87.65112262521589,83.81083810417913,3.8402845210367595
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,saldo_1994,1,1,3,-32.33517866129844,-42.25580752451266,9.92062886321422
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,saldo_1996,1,1,3,-28.796992481203006,-45.74328327853568,16.94629079733267
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,saldo_2001,1,1,3,-18.54216546953977,-34.71490503780227,16.172739568262497
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_1994,1,1,3,-9.209864116758933,-14.616604911103316,5.406740794344385
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_1996,1,1,3,3.057644110275689,-12.514623154302832,15.572267264578521
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_2001,1,1,3,-3.3785581271614777,-16.883233599356558,13.504675472195078
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_1994,1,1,3,-9.209864116758933,-14.616604911103316,5.406740794344385
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_1996,1,1,3,-6.967418546365914,-18.216317794330312,11.248899247964399
+Olgiate Molgora,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_2001,1,1,3,-23.06464485235435,-33.589625635859875,10.524980783505526
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",dc_1992,1,1,3,30.988839865040227,29.996069529979387,0.9927703350608443
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",lega_storica_1992,1,1,3,30.391902413703605,29.342888172035465,1.0490142416681416
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",si_divorzio_1974,1,1,3,58.13528336380256,54.91323194223867,3.2220514215638802
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",si_aborto_1981_mpv,1,1,3,55.822036843934654,47.97039283589449,7.851644008040157
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",si_aborto_1981_radicale,1,1,3,10.21505376344086,11.329608136114793,-1.1145543726739326
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",ref_1978_finanziamento,1,1,3,38.342696629213485,39.62128163710155,-1.2785850078880732
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",ref_1985_scala_mobile,1,1,3,30.524992140836208,28.32118160637444,2.203810534461765
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",autonomi,1,1,3,0.2265386294194674,0.24084779981949134,-0.014309170400023958
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",log_addetti_ul_manif,1,1,3,1.902785722421558,2.127636397794394,-0.22485067537283593
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",manif_residenti,1,1,3,0.4513043478260869,0.4310127610037816,0.020291586822305287
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",pendolari_milano_1991,1,1,3,15.96026,14.915899999999999,1.0443599999999997
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",saldo_interno_91_92_per_mille,1,1,3,-2.7624309392265194,14.586578374444132,-17.349009313670653
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",popolari_1994,1,1,3,16.60795168595873,12.839298087755761,3.7686535982029703
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",popolari_1996,1,1,3,10.025062656641603,5.935453755519644,4.089608901121959
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",popolari_2001,1,1,3,19.68608672519287,17.094656561020876,2.591430164171991
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",lega_1994,1,1,3,23.125314544539503,27.93807163460619,-4.812757090066689
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",lega_1996,1,1,3,31.854636591478695,33.44159402451446,-1.5869574330357716
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",lega_2001,1,1,3,15.16360734237829,17.099727584036316,-1.9361202416580263
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",fi_1994,1,1,3,24.056366381479613,25.050595211098326,-0.9942288296187128
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",fi_1996,1,1,3,20.451127819548876,22.43981337119327,-1.9886855516443966
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",fi_2001,1,1,3,30.779462623038043,33.52366462335882,-2.7442020003207803
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",destra_1994,1,1,3,3.6738802214393558,4.956646667370792,-1.2827664459314359
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",destra_1996,1,1,3,5.93984962406015,7.713607169998605,-1.7737575459384547
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",destra_2001,1,1,3,5.613194998669859,8.574523730218463,-2.961328731548604
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",sinistre_1994,1,1,3,18.52038248616004,16.15753132569644,2.3628511604636007
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",sinistre_1996,1,1,3,34.56140350877193,26.15932194088397,8.402081567887958
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",sinistre_2001,1,1,3,35.72758712423517,28.92281731392697,6.8047698103081995
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",affluenza_1994,1,1,3,93.04540420819492,92.65353882219739,0.39186538599752885
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",affluenza_1996,1,1,3,90.43721731639026,89.7632179237861,0.6739993926041496
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",affluenza_2001,1,1,3,87.65112262521589,86.44843670190042,1.2026859233154663
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",saldo_1994,1,1,3,-32.33517866129844,-41.787782187378866,9.452603526080427
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",saldo_1996,1,1,3,-28.796992481203006,-44.82347677176213,16.026484290559118
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",saldo_2001,1,1,3,-18.54216546953977,-32.08668147959763,13.544516010057864
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_1994,1,1,3,-9.209864116758933,-13.84971055277268,4.639846436013747
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_1996,1,1,3,3.057644110275689,-11.381882747247666,14.439526857523354
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_2001,1,1,3,-3.3785581271614777,-14.98695389556131,11.60839576839983
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_1994,1,1,3,-9.209864116758933,-13.84971055277268,4.639846436013747
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_1996,1,1,3,-6.967418546365914,-17.317336502767308,10.349917956401395
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_2001,1,1,3,-23.06464485235435,-32.08161045658219,9.016965604227842
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_1992,1,1,3,30.988839865040227,30.168390533571674,0.8204493314685569
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_storica_1992,1,1,3,30.391902413703605,28.674523243032127,1.7173791706714767
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_divorzio_1974,1,1,3,58.13528336380256,56.80716984533329,1.3281135184692683
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_mpv,1,1,3,55.822036843934654,51.74855194077436,4.073484903160292
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_radicale,1,1,3,10.21505376344086,10.596672834154724,-0.38161907071386314
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",ref_1978_finanziamento,1,1,3,38.342696629213485,36.25177385415039,2.090922775063089
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",ref_1985_scala_mobile,1,1,3,30.524992140836208,27.502801449785643,3.0221906910505654
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",autonomi,1,1,3,0.2265386294194674,0.2376571245030026,-0.011118495083535221
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_addetti_ul_manif,1,1,3,1.902785722421558,2.1862115825606487,-0.28342586013909066
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",manif_residenti,1,1,3,0.4513043478260869,0.4340589163485641,0.01724543147752281
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",pendolari_milano_1991,1,1,3,15.96026,9.98549,5.974769999999999
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_interno_91_92_per_mille,1,1,3,-2.7624309392265194,15.772533443252565,-18.53496438247908
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_1994,1,1,3,16.60795168595873,14.030635658339666,2.577316027619064
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_1996,1,1,3,10.025062656641603,7.145695372653396,2.8793672839882065
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_2001,1,1,3,19.68608672519287,18.480464440845267,1.2056222843476
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_1994,1,1,3,23.125314544539503,27.316142533204708,-4.190827988665206
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_1996,1,1,3,31.854636591478695,34.05849502357208,-2.203858432093386
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_2001,1,1,3,15.16360734237829,16.53754220970462,-1.3739348673263276
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_1994,1,1,3,24.056366381479613,21.924915522421006,2.1314508590586088
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_1996,1,1,3,20.451127819548876,20.528510504718152,-0.0773826851692784
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_2001,1,1,3,30.779462623038043,31.015403184641897,-0.23594056160385674
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_1994,1,1,3,3.6738802214393558,4.627424708129951,-0.9535444866905951
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_1996,1,1,3,5.93984962406015,7.143103361190942,-1.2032537371307912
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_2001,1,1,3,5.613194998669859,7.618023640226304,-2.0048286415564456
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_1994,1,1,3,18.52038248616004,17.821809885031243,0.6985726011287964
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_1996,1,1,3,34.56140350877193,29.64602353450489,4.915379974267037
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_2001,1,1,3,35.72758712423517,32.43405761201905,3.2935295122161117
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_1994,1,1,3,93.04540420819492,92.94296352441978,0.10244068377513807
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_1996,1,1,3,90.43721731639026,90.70447503986287,-0.26725772347260585
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_2001,1,1,3,87.65112262521589,87.27488207881231,0.3762405464035794
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_1994,1,1,3,-32.33517866129844,-36.04667287872442,3.711494217425977
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_1996,1,1,3,-28.796992481203006,-37.90067635076743,9.103683869564422
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_2001,1,1,3,-18.54216546953977,-24.734087445720938,6.191921976181169
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_1994,1,1,3,-9.209864116758933,-8.730530345519712,-0.4793337712392205
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_1996,1,1,3,3.057644110275689,-3.8421813271953558,6.899825437471045
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_2001,1,1,3,-3.3785581271614777,-8.196545236016316,4.8179871088548385
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1994,1,1,3,-9.209864116758933,-8.730530345519712,-0.4793337712392205
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1996,1,1,3,-6.967418546365914,-10.987876699848751,4.020458153482838
+Olgiate Molgora,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_2001,1,1,3,-23.06464485235435,-26.677009676861584,3.6123648245072384
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,dc_1992,7,6,11,28.793498264489884,29.07965704630519,-0.2861587818153078
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,lega_storica_1992,7,6,11,27.15370875982572,29.960625814707,-2.806917054881284
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,si_divorzio_1974,7,6,11,54.44435589171088,54.45591400671324,-0.011558115002358298
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,si_aborto_1981_mpv,7,6,11,51.5608915701638,49.55174776347735,2.0091438066864327
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,si_aborto_1981_radicale,7,6,11,10.354064507040722,10.712663140592657,-0.35859863355193533
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,ref_1978_finanziamento,7,6,11,32.80483141855252,35.160560104837195,-2.3557286862846865
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,ref_1985_scala_mobile,7,6,11,33.26791240516554,32.53028660314077,0.737625802024764
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,autonomi,7,6,11,0.19904206814125783,0.2433727765854284,-0.04433070844417053
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,log_addetti_ul_manif,7,6,11,2.3864350725266155,2.473917377763058,-0.08748230523644202
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,manif_residenti,7,6,11,0.4613241894706069,0.4904515679384805,-0.02912737846787371
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,pendolari_milano_1991,7,6,11,17.801628333333337,14.712307222222222,3.0893211111111114
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,saldo_interno_91_92_per_mille,7,6,11,10.698084473732905,10.629295064865207,0.0687894088676994
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,popolari_1994,7,6,11,15.051623199241993,13.943834688818074,1.1077885104239173
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,popolari_1996,7,6,11,10.034470065462802,7.0988221530200315,2.9356479124427706
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,popolari_2001,7,6,11,20.84378280549074,16.077186043264195,4.766596762226542
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,lega_1994,7,6,11,21.994666509186636,25.94875316481457,-3.954086655627938
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,lega_1996,7,6,11,27.878726301123084,30.797375908398866,-2.918649607275783
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,lega_2001,7,6,11,12.096112313821916,15.637316165319099,-3.541203851497183
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,fi_1994,7,6,11,22.970865290834006,26.288531858357263,-3.3176665675232617
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,fi_1996,7,6,11,19.801151533257933,24.87197933053268,-5.070827797274745
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,fi_2001,7,6,11,29.928954557975796,35.946473105720365,-6.017518547744566
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,destra_1994,7,6,11,3.9858504527862046,3.858977085239316,0.12687336754688838
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,destra_1996,7,6,11,6.461694669668626,6.077572360160369,0.384122309508257
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,destra_2001,7,6,11,6.409065174621082,6.402889843374172,0.0061753312469102215
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,sinistre_1994,7,6,11,21.89081286168043,18.083781324001773,3.807031537678656
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,sinistre_1996,7,6,11,37.6816972418005,29.266288266974616,8.415408974825883
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,sinistre_2001,7,6,11,39.214021729602514,31.017741162868035,8.19628056673448
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,affluenza_1994,7,6,11,93.70439419744443,93.59857801702736,0.10581618041706048
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,affluenza_1996,7,6,11,91.89851100368531,91.75460951817769,0.14390148550762424
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,affluenza_2001,7,6,11,88.96787977144794,89.0276092601124,-0.05972948866445194
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,saldo_1994,7,6,11,-27.060569391126414,-38.012480784409384,10.951911393282966
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,saldo_1996,7,6,11,-21.85730788668645,-38.76224452044508,16.904936633758627
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,saldo_2001,7,6,11,-11.632411299242744,-29.90706484311733,18.274653543874585
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_1994,7,6,11,-5.065902881939781,-12.06372761959481,6.997824737655028
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_1996,7,6,11,6.021418414436642,-7.964868612046209,13.986287026482852
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_2001,7,6,11,0.46370101457917606,-14.269748677798226,14.733449692377404
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_1994,7,6,11,-5.065902881939781,-12.06372761959481,6.997824737655028
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_1996,7,6,11,-4.013051651026161,-15.06369076506624,11.050639114040077
+Nucleo meratese,Brianza centrale allargata,DC e storia politica,saldo_senza_lega_popolari_2001,7,6,11,-20.380081790911564,-30.346934721062425,9.966852930150859
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",dc_1992,7,6,9,28.793498264489884,28.981401516285146,-0.1879032517952586
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",lega_storica_1992,7,6,9,27.15370875982572,29.467005536409797,-2.3132967765840764
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",si_divorzio_1974,7,6,9,54.44435589171088,53.544155143250606,0.900200748460272
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",si_aborto_1981_mpv,7,6,9,51.5608915701638,49.28753328606737,2.273358284096426
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",si_aborto_1981_radicale,7,6,9,10.354064507040722,10.250354295609828,0.10371021143089237
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",ref_1978_finanziamento,7,6,9,32.80483141855252,34.56597311343352,-1.761141694881007
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",ref_1985_scala_mobile,7,6,9,33.26791240516554,33.27686794307221,-0.008955537906672141
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",autonomi,7,6,9,0.19904206814125783,0.2338208935824803,-0.03477882544122245
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",log_addetti_ul_manif,7,6,9,2.3864350725266155,2.473962690039557,-0.0875276175129412
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",manif_residenti,7,6,9,0.4613241894706069,0.4857308707572907,-0.02440668128668382
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",pendolari_milano_1991,7,6,9,17.801628333333337,13.19858,4.603048333333334
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_interno_91_92_per_mille,7,6,9,10.698084473732905,10.210208468041115,0.4878760056917903
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",popolari_1994,7,6,9,15.051623199241993,14.710443876399145,0.3411793228428476
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",popolari_1996,7,6,9,10.034470065462802,7.888874253043148,2.1455958124196557
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",popolari_2001,7,6,9,20.84378280549074,16.80926877027498,4.03451403521576
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",lega_1994,7,6,9,21.994666509186636,25.15555955051652,-3.160893041329891
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",lega_1996,7,6,9,27.878726301123084,29.03448306911416,-1.1557567679910703
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",lega_2001,7,6,9,12.096112313821916,14.34980313507522,-2.2536908212533016
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",fi_1994,7,6,9,22.970865290834006,25.376414362568543,-2.405549071734534
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",fi_1996,7,6,9,19.801151533257933,25.117571472895563,-5.316419939637626
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",fi_2001,7,6,9,29.928954557975796,35.53010181491614,-5.60114725694034
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",destra_1994,7,6,9,3.9858504527862046,3.6009060854116792,0.38494436737452487
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",destra_1996,7,6,9,6.461694669668626,5.722922066145456,0.7387726035231714
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",destra_2001,7,6,9,6.409065174621082,6.302240746183783,0.10682442843729924
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",sinistre_1994,7,6,9,21.89081286168043,19.272476344770467,2.6183365169099617
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",sinistre_1996,7,6,9,37.6816972418005,31.285487973142832,6.396209268657671
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",sinistre_2001,7,6,9,39.214021729602514,32.90574696119859,6.308274768403931
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",affluenza_1994,7,6,9,93.70439419744443,93.77791774336443,-0.07352354591998912
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",affluenza_1996,7,6,9,91.89851100368531,91.52076653454975,0.37774446913556325
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",affluenza_2001,7,6,9,88.96787977144794,88.87594970639333,0.09193006505462778
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_1994,7,6,9,-27.060569391126414,-34.86040365372627,7.79983426259986
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_1996,7,6,9,-21.85730788668645,-34.6622886020346,12.804980715348151
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_2001,7,6,9,-11.632411299242744,-26.25056959672353,14.618158297480782
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_1994,7,6,9,-5.065902881939781,-9.70484410320975,4.63894122126997
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_1996,7,6,9,6.021418414436642,-5.627805532920439,11.649223947357083
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_2001,7,6,9,0.46370101457917606,-11.900766461648306,12.364467476227478
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_1994,7,6,9,-5.065902881939781,-9.70484410320975,4.63894122126997
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_1996,7,6,9,-4.013051651026161,-13.516679785963584,9.503628134937426
+Nucleo meratese,Brianza centrale allargata,"Storia, società e produzione",saldo_senza_lega_popolari_2001,7,6,9,-20.380081790911564,-28.710035231923285,8.329953441011723
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",dc_1992,7,6,9,28.793498264489884,29.154774078331684,-0.3612758138417985
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_storica_1992,7,6,9,27.15370875982572,29.833530770564547,-2.679822010738825
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_divorzio_1974,7,6,9,54.44435589171088,54.47704251994623,-0.03268662823536469
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_mpv,7,6,9,51.5608915701638,49.3640084742498,2.196883095913983
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",si_aborto_1981_radicale,7,6,9,10.354064507040722,10.35117039185786,0.0028941151828606026
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",ref_1978_finanziamento,7,6,9,32.80483141855252,34.70321820566824,-1.89838678711573
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",ref_1985_scala_mobile,7,6,9,33.26791240516554,32.527253891273645,0.740658513891894
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",autonomi,7,6,9,0.19904206814125783,0.23565900314718158,-0.03661693500592376
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",log_addetti_ul_manif,7,6,9,2.3864350725266155,2.530601542034988,-0.14416646950837167
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",manif_residenti,7,6,9,0.4613241894706069,0.49188057884700864,-0.030556389376401694
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",pendolari_milano_1991,7,6,9,17.801628333333337,12.40515,5.396478333333334
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_interno_91_92_per_mille,7,6,9,10.698084473732905,9.902070859479295,0.7960136142536107
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_1994,7,6,9,15.051623199241993,14.138708940075446,0.9129142591665459
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_1996,7,6,9,10.034470065462802,7.493757380158775,2.540712685304028
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",popolari_2001,7,6,9,20.84378280549074,16.36078785205535,4.48299495343539
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_1994,7,6,9,21.994666509186636,25.984841532942543,-3.990175023755906
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_1996,7,6,9,27.878726301123084,30.122915328382017,-2.2441890272589347
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",lega_2001,7,6,9,12.096112313821916,14.752843662685876,-2.6567313488639583
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_1994,7,6,9,22.970865290834006,25.32770434195439,-2.3568390511203874
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_1996,7,6,9,19.801151533257933,24.968802933883907,-5.167651400625971
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",fi_2001,7,6,9,29.928954557975796,36.06687547495229,-6.1379209169764986
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_1994,7,6,9,3.9858504527862046,3.63253542829877,0.35331502448743485
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_1996,7,6,9,6.461694669668626,5.767245004495058,0.6944496651735693
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",destra_2001,7,6,9,6.409065174621082,6.156854635996735,0.25221053862434556
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_1994,7,6,9,21.89081286168043,18.717880857976958,3.1729320037034725
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_1996,7,6,9,37.6816972418005,30.30357332930896,7.378123912491542
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",sinistre_2001,7,6,9,39.214021729602514,32.21534691502348,6.998674814579028
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_1994,7,6,9,93.70439419744443,93.95495726259176,-0.25056306514732934
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_1996,7,6,9,91.89851100368531,91.57119127710338,0.32731972658192315
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",affluenza_2001,7,6,9,88.96787977144794,88.65358839867645,0.3142913727714942
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_1994,7,6,9,-27.060569391126414,-36.22720044521875,9.166631054092328
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_1996,7,6,9,-21.85730788668645,-36.61396449715748,14.756656610471033
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_2001,7,6,9,-11.632411299242744,-27.585173933346923,15.952762634104177
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_1994,7,6,9,-5.065902881939781,-10.242358912276204,5.176456030336425
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_1996,7,6,9,6.021418414436642,-6.491049168775458,12.512467583212102
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_2001,7,6,9,0.46370101457917606,-12.832330270661048,13.29603128524022
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1994,7,6,9,-5.065902881939781,-10.242358912276204,5.176456030336425
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1996,7,6,9,-4.013051651026161,-13.984806548934232,9.971754897908072
+Nucleo meratese,Brianza centrale allargata,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_2001,7,6,9,-20.380081790911564,-29.193118122716395,8.813036331804833
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,dc_1992,7,7,17,30.27233627881223,30.852539640483723,-0.5802033616714933
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,lega_storica_1992,7,7,17,27.60229050836754,28.345354472633808,-0.7430639642662681
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,si_divorzio_1974,7,7,17,57.02334072503398,54.435951796921316,2.587388928112656
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,si_aborto_1981_mpv,7,7,17,53.329553745885626,49.11543808834499,4.214115657540644
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,si_aborto_1981_radicale,7,7,17,10.65458710041403,10.906827444878555,-0.2522403444645252
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,ref_1978_finanziamento,7,7,17,32.11025468439186,37.156132544587905,-5.045877860196044
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,ref_1985_scala_mobile,7,7,17,31.081849057104105,30.971805685376403,0.11004337172769518
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,autonomi,7,7,17,0.2059338219850672,0.25715694578970233,-0.051223123804635104
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,log_addetti_ul_manif,7,7,17,2.393889114425264,2.067051185239555,0.3268379291857099
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,manif_residenti,7,7,17,0.46625823496862256,0.43390986895621486,0.032348366012407544
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,pendolari_milano_1991,7,7,17,16.816681428571435,13.844208571428572,2.9724728571428582
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,saldo_interno_91_92_per_mille,7,7,17,9.404363281027454,14.185388647737774,-4.7810253667103195
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,popolari_1994,7,7,17,15.96109280617331,13.467112174411007,2.4939806317623034
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,popolari_1996,7,7,17,10.329587298635895,6.672027523857801,3.6575597747780932
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,popolari_2001,7,7,17,21.059436968368733,15.876906795125374,5.182530173243351
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,lega_1994,7,7,17,22.338712018535247,26.175077600797152,-3.836365582261912
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,lega_1996,7,7,17,29.48679031790617,32.83491697912505,-3.3481266612188745
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,lega_2001,7,7,17,13.004515643607016,15.727189152208988,-2.7226735086019707
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,fi_1994,7,7,17,23.196775792996316,26.32523838805978,-3.1284625950634664
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,fi_1996,7,7,17,19.42258171289219,22.506450390903666,-3.083868678011475
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,fi_2001,7,7,17,29.945235114684344,34.62231139120704,-4.677076276522694
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,destra_1994,7,7,17,3.9121788529212256,4.982315611083747,-1.0701367581625219
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,destra_1996,7,7,17,6.332823005895367,7.887501672965031,-1.5546786670696633
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,destra_2001,7,7,17,6.2752134360026215,7.768907842764089,-1.49369440676147
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,sinistre_1994,7,7,17,20.368031493380663,17.385802935567078,2.9822285578135888
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,sinistre_1996,7,7,17,36.37874713749014,28.359517573869432,8.019229563620705
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,sinistre_2001,7,7,17,38.37903272715163,29.89023844293619,8.48879428421545
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,affluenza_1994,7,7,17,93.66090931209524,91.89482709528708,1.766082216808184
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,affluenza_1996,7,7,17,91.76455358921626,89.65597320899843,2.1085803802178296
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,affluenza_2001,7,7,17,89.00029549216389,86.3126888893174,2.687606602846466
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,saldo_1994,7,7,17,-29.07963517107211,-40.096828664373604,11.017193493301484
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,saldo_1996,7,7,17,-24.470923371312647,-40.91433997030906,16.44341659899642
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,saldo_2001,7,7,17,-13.373458612103835,-30.483289415283064,17.109830803179225
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_1994,7,7,17,-6.740923152536869,-13.921751063576446,7.180827911039578
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_1996,7,7,17,5.015866946593533,-8.079422991184014,13.095289937777551
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_2001,7,7,17,-0.3689429684968192,-14.756100263074073,14.387157294577252
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_1994,7,7,17,-6.740923152536869,-13.921751063576446,7.180827911039578
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_1996,7,7,17,-5.313720352042358,-14.75145051504181,9.437730162999456
+Nucleo meratese,Fuori dalle tre aree,DC e storia politica,saldo_senza_lega_popolari_2001,7,7,17,-21.428379936865547,-30.63300705819945,9.204627121333901
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",dc_1992,7,7,16,30.27233627881223,29.63059625019216,0.641740028620073
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",lega_storica_1992,7,7,16,27.60229050836754,29.548733138673356,-1.9464426303058182
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",si_divorzio_1974,7,7,16,57.02334072503398,55.655381255518904,1.3679594695150659
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",si_aborto_1981_mpv,7,7,16,53.329553745885626,50.35817763586211,2.971376110023505
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",si_aborto_1981_radicale,7,7,16,10.65458710041403,10.903092613580775,-0.2485055131667429
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",ref_1978_finanziamento,7,7,16,32.11025468439186,37.03250736189486,-4.922252677503
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",ref_1985_scala_mobile,7,7,16,31.081849057104105,31.942138453867983,-0.860289396763881
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",autonomi,7,7,16,0.2059338219850672,0.21786517218851945,-0.011931350203452245
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",log_addetti_ul_manif,7,7,16,2.393889114425264,2.393364763999879,0.0005243504253856026
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",manif_residenti,7,7,16,0.46625823496862256,0.4741845391674686,-0.007926304198846169
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",pendolari_milano_1991,7,7,16,16.816681428571435,12.229487142857145,4.587194285714286
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_interno_91_92_per_mille,7,7,16,9.404363281027454,7.7922060412379475,1.6121572397895072
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",popolari_1994,7,7,16,15.96109280617331,13.28628412025451,2.6748086859188005
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",popolari_1996,7,7,16,10.329587298635895,7.382367429622813,2.9472198690130798
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",popolari_2001,7,7,16,21.059436968368733,17.642469388103454,3.4169675802652706
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",lega_1994,7,7,16,22.338712018535247,27.406528710290612,-5.067816691755369
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",lega_1996,7,7,16,29.48679031790617,34.14989125509375,-4.663100937187581
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",lega_2001,7,7,16,13.004515643607016,16.64634089395117,-3.641825250344151
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",fi_1994,7,7,16,23.196775792996316,24.566266992234244,-1.3694911992379315
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",fi_1996,7,7,16,19.42258171289219,21.216736680822805,-1.7941549679306172
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",fi_2001,7,7,16,29.945235114684344,32.17105411625074,-2.22581900156639
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",destra_1994,7,7,16,3.9121788529212256,4.911262043994454,-0.99908319107323
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",destra_1996,7,7,16,6.332823005895367,7.1929547819677655,-0.860131776072398
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",destra_2001,7,7,16,6.2752134360026215,7.4215871899875765,-1.1463737539849561
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",sinistre_1994,7,7,16,20.368031493380663,17.267367999068796,3.1006634943118754
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",sinistre_1996,7,7,16,36.37874713749014,29.305282507413896,7.073464630076241
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",sinistre_2001,7,7,16,38.37903272715163,31.446573759053845,6.932458968097795
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",affluenza_1994,7,7,16,93.66090931209524,93.0926944707032,0.5682148413920488
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",affluenza_1996,7,7,16,91.76455358921626,90.89123792911407,0.8733156601022172
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",affluenza_2001,7,7,16,89.00029549216389,87.54542516830485,1.4548703238590295
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_1994,7,7,16,-29.07963517107211,-39.61668974745052,10.537054576378406
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_1996,7,7,16,-24.470923371312647,-38.7484155138256,14.277492142512964
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_2001,7,7,16,-13.373458612103835,-26.9185983705207,13.545139758416864
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_1994,7,7,16,-6.740923152536869,-12.21016103715991,5.469237884623038
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_1996,7,7,16,5.015866946593533,-4.598524258731849,9.614391205325385
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_2001,7,7,16,-0.3689429684968192,-10.272257476569528,9.90331450807271
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_1994,7,7,16,-6.740923152536869,-12.21016103715991,5.469237884623038
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_1996,7,7,16,-5.313720352042358,-11.980891688354664,6.667171336312304
+Nucleo meratese,Fuori dalle tre aree,"Storia, società e produzione",saldo_senza_lega_popolari_2001,7,7,16,-21.428379936865547,-27.91472686467299,6.48634692780744
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",dc_1992,7,7,15,30.27233627881223,29.678252034412843,0.5940842443993922
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_storica_1992,7,7,15,27.60229050836754,29.233275247532397,-1.6309847391648582
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_divorzio_1974,7,7,15,57.02334072503398,54.988882008461616,2.034458716572336
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_mpv,7,7,15,53.329553745885626,50.726259927259406,2.6032938186262116
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",si_aborto_1981_radicale,7,7,15,10.65458710041403,10.895541224876803,-0.2409541244627726
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",ref_1978_finanziamento,7,7,15,32.11025468439186,36.3807031276424,-4.27044844325054
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",ref_1985_scala_mobile,7,7,15,31.081849057104105,32.34524981529817,-1.2634007581940643
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",autonomi,7,7,15,0.2059338219850672,0.21538651945720763,-0.009452697472140474
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",log_addetti_ul_manif,7,7,15,2.393889114425264,2.429126860866292,-0.035237746441027354
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",manif_residenti,7,7,15,0.46625823496862256,0.46840559943854665,-0.0021473644699241596
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",pendolari_milano_1991,7,7,15,16.816681428571435,13.534949047619053,3.2817323809523815
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_interno_91_92_per_mille,7,7,15,9.404363281027454,11.611477721709756,-2.207114440682302
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_1994,7,7,15,15.96109280617331,13.706484204587712,2.254608601585597
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_1996,7,7,15,10.329587298635895,7.31401772089633,3.015569577739564
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",popolari_2001,7,7,15,21.059436968368733,17.421483432215005,3.637953536153719
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_1994,7,7,15,22.338712018535247,27.04901891468854,-4.710306896153304
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_1996,7,7,15,29.48679031790617,33.329545712780146,-3.842755394873981
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",lega_2001,7,7,15,13.004515643607016,16.136134441737532,-3.1316187981305177
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_1994,7,7,15,23.196775792996316,24.32578145196047,-1.1290056589641582
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_1996,7,7,15,19.42258171289219,21.427258870967314,-2.0046771580751224
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",fi_2001,7,7,15,29.945235114684344,32.11659154961023,-2.1713564349258747
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_1994,7,7,15,3.9121788529212256,4.843421747805121,-0.9312428948838953
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_1996,7,7,15,6.332823005895367,7.051148302131321,-0.7183252962359546
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",destra_2001,7,7,15,6.2752134360026215,7.374183984074855,-1.098970548072235
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_1994,7,7,15,20.368031493380663,17.69137713315138,2.6766543602292905
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_1996,7,7,15,36.37874713749014,29.852959291544742,6.525787845945395
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",sinistre_2001,7,7,15,38.37903272715163,31.638154980075676,6.7408777470759675
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_1994,7,7,15,93.66090931209524,93.18511028633635,0.475799025758886
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_1996,7,7,15,91.76455358921626,90.91228455139685,0.8522690378194108
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",affluenza_2001,7,7,15,89.00029549216389,87.60441222470074,1.395883267463161
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_1994,7,7,15,-29.07963517107211,-38.52684498130276,9.447209810230644
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_1996,7,7,15,-24.470923371312647,-37.69808123639845,13.22715786508581
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_2001,7,7,15,-13.373458612103835,-26.25820565840633,12.884747046302497
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_1994,7,7,15,-6.740923152536869,-11.477826066614213,4.736902914077342
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_1996,7,7,15,5.015866946593533,-4.368535523618295,9.384402470211828
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_2001,7,7,15,-0.3689429684968192,-10.122071216668797,9.753128248171976
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1994,7,7,15,-6.740923152536869,-11.477826066614213,4.736902914077342
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_1996,7,7,15,-5.313720352042358,-11.682553244514626,6.368832892472266
+Nucleo meratese,Fuori dalle tre aree,"Storia, società, produzione e referendum",saldo_senza_lega_popolari_2001,7,7,15,-21.428379936865547,-27.543554648883806,6.115174712018257

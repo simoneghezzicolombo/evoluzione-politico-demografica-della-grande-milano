@@ -1,0 +1,1104 @@
+numero,pagina_pdf,colonna,riga_ocr,provincia_1986,luogo_ocr,istat2026,qualita_ocr
+1,1,a,22,BG,Brumano:,016041,testata esatta
+2,1,a,25,BG,Canonica d'Adda:,016049,testata esatta
+3,1,a,28,BG,Castel Rozzone:,016063,testata esatta
+4,1,a,31,BG,Fara Gera d'Adda:,016096,testata esatta
+5,1,a,34,BG,Pontirolo Nuovo:,016172,testata esatta
+6,1,a,37,BG,Treviglio:,016219,testata esatta
+7,1,a,39,BG,Treviglio:,016219,testata esatta
+8,1,a,41,BG,Treviglio:,016219,testata esatta
+9,1,b,2,BG,Treviglio:,016219,testata esatta
+10,1,b,4,BG,Treviglio:,016219,testata esatta
+11,1,b,6,BG,Vedeseta:,016230,testata esatta
+12,1,b,10,CO,A iruno:,097002,testata OCR simile
+13,1,b,13,CO,Albavilla:,013003,testata esatta
+14,1,b,15,CO,Albavilla:,013003,testata esatta
+15,1,b,18,CO,Albese con Cassano:,013004,testata esatta
+16,1,b,21,CO,Alserio:,013006,testata esatta
+17,1,b,24,CO,Alzate Brianza:,013007,testata esatta
+18,1,b,26,CO,Alzate Brianza:,013007,testata esatta
+19,1,b,29,CO,Annone di Brianza:,097003,testata esatta
+20,1,b,32,CO,Anzano del Parco:,013009,testata esatta
+21,1,b,35,CO,Appiano Gentile:,013010,testata esatta
+22,1,b,38,CO,Arosio:,013012,testata esatta
+23,1,b,41,CO,Asso:,013013,testata esatta
+24,2,a,2,CO,Ballabio:,097004,testata esatta
+25,2,a,4,CO,Ballabio:,097004,testata esatta
+26,2,a,8,CO,Barni:,013015,testata esatta
+27,2,a,11,CO,Barzago:,097005,testata esatta
+28,2,a,12,CO,Barzago:,097005,testata esatta
+29,2,a,15,CO,Barzanò:,097006,testata esatta
+30,2,a,18,CO,Barzio:,097007,testata esatta
+31,2,a,21,CO,Bellano:,097008,testata esatta
+32,2,a,24,CO,Beregazzo con Figliaro:,013022,testata esatta
+33,2,a,26,CO,Beregazzo con Figliaro:,013022,testata esatta
+34,2,a,29,CO,Binago:,013023,testata esatta
+35,2,a,32,CO,Bosisio Parini:,097009,testata esatta
+36,2,a,34,CO,Bosisio Parini:,097009,testata esatta
+37,2,a,37,CO,Brenna:,013029,testata esatta
+38,2,a,40,CO,Brivio:,097010,testata esatta
+39,2,a,42,CO,Brivio:,097010,testata esatta
+40,2,a,45,CO,Bulciago:,097011,testata esatta
+41,2,b,2,CO,Bulgarograsso:,013034,testata esatta
+42,2,b,5,CO,Cabiate:,013035,testata esatta
+43,2,b,8,CO,Caglio:,013037,testata esatta
+44,2,b,11,CO,Calco:,097012,testata esatta
+45,2,b,13,CO,Calco:,097012,testata esatta
+46,2,b,15,CO,Campione d'Italia:,013040,testata esatta
+47,2,b,17,CO,Cantù:,013041,testata esatta
+48,2,b,19,CO,Cantù:,013041,testata esatta
+49,2,b,21,CO,Cantù:,013041,testata esatta
+50,2,b,23,CO,Cantù:,013041,testata esatta
+51,2,b,25,CO,Cantù:,013041,testata esatta
+52,2,b,26,CO,Cantù:,013041,testata esatta
+53,2,b,28,CO,Cantù:,013041,testata esatta
+54,2,b,31,CO,Canzo:,013042,testata esatta
+55,2,b,34,CO,Capiago Intimiano:,013043,testata esatta
+56,2,b,37,CO,Carbonate:,013045,testata esatta
+57,2,b,40,CO,Carimate:,013046,testata esatta
+58,2,b,42,CO,Carimate:,013046,testata esatta
+59,3,a,2,CO,Carlazzo:,013047,testata esatta
+60,3,a,4,CO,Carlazzo:,013047,testata esatta
+61,3,a,6,CO,Carlazzo:,013047,testata esatta
+62,3,a,8,CO,Carlazzo:,013047,testata esatta
+63,3,a,11,CO,Carugo:,013048,testata esatta
+64,3,a,14,CO,Casargo:,097015,testata esatta
+65,3,a,16,CO,Casargo:,097015,testata esatta
+66,3,a,19,CO,Casatenovo:,097016,testata esatta
+67,3,a,21,CO,Casatenovo:,097016,testata esatta
+68,3,a,23,CO,Casatenovo:,097016,testata esatta
+69,3,a,25,CO,Casatenovo:,097016,testata esatta
+70,3,a,27,CO,Casatenovo:,097016,testata esatta
+71,3,a,30,CO,Caslino d'Erba:,013052,testata esatta
+72,3,a,33,CO,Cassago Brianza:,097017,testata esatta
+73,3,a,36,CO,Castello di Brianza:,097019,testata esatta
+74,3,a,39,CO,Castelmarte:,013058,testata esatta
+75,3,a,42,CO,Castelnuovo Bozzente:,013059,testata esatta
+76,3,a,46,CO,Cavargna:,013062,testata esatta
+77,3,b,2,CO,Cernusco Lombardone:,097020,testata esatta
+78,3,b,5,CO,Cesana Brianza:,097021,testata esatta
+79,3,b,8,CO,Cirimido:,013068,testata esatta
+80,3,b,11,CO,Civate:,097022,testata esatta
+81,3,b,14,CO,Civenna:,013250,testata esatta
+82,3,b,17,CO,Claino con Osteno:,013071,testata esatta
+83,3,b,19,CO,Claino con Osteno:,013071,testata esatta
+84,3,b,22,CO,Colle Brianza:,097024,testata esatta
+85,3,b,24,CO,Colle Brianza:,097024,testata esatta
+86,3,b,26,CO,Colle Brianza:,097024,testata esatta
+87,3,b,29,CO,Corrido:,013077,testata esatta
+88,3,b,32,CO,Cortenova:,097025,testata esatta
+89,3,b,35,CO,Costa Masnaga:,097026,testata esatta
+90,3,b,38,CO,Cremella:,097028,testata esatta
+91,3,b,41,CO,Cremeno:,097029,testata esatta
+92,3,b,43,CO,Cremeno:,097029,testata esatta
+93,3,b,46,CO,Cucciago:,013084,testata esatta
+94,4,a,2,CO,Cusino:,013085,testata esatta
+95,4,a,5,CO,Dervio:,097030,testata esatta
+96,4,a,7,CO,Dervio:,097030,testata esatta
+97,4,a,10,CO,Dolzago:,097031,testata esatta
+98,4,a,13,CO,Dorio:,097032,testata esatta
+99,4,a,16,CO,Ello:,097033,testata esatta
+100,4,a,19,CO,Erba:,013095,testata esatta
+101,4,a,21,CO,Erba:,013095,testata esatta
+102,4,a,23,CO,Erba:,013095,testata esatta
+103,4,a,25,CO,Erba:,013095,testata esatta
+104,4,a,27,CO,Erba:,013095,testata esatta
+105,4,a,29,CO,Erba:,013095,testata esatta
+106,4,a,31,CO,Erba:,013095,testata esatta
+107,4,a,34,CO,Esino Lario:,097035,testata esatta
+108,4,a,37,CO,Eupilio:,013097,testata esatta
+109,4,a,39,CO,Eupilio:,013097,testata esatta
+110,4,a,42,CO,Fenegrò:,013100,"testata esatta, numero verificato"
+111,4,a,45,CO,Figino Serenza:,013101,testata esatta
+112,4,b,2,CO,Galbiate:,097036,testata esatta
+113,4,b,4,CO,Galbiate:,097036,testata esatta
+114,4,b,6,CO,Galbiate:,097036,testata esatta
+115,4,b,8,CO,Galbiate:,097036,testata esatta
+116,4,b,11,CO,Garbagnate Monastero:,097037,testata esatta
+117,4,b,14,CO,Garlate:,097038,testata esatta
+118,4,b,17,CO,Guanzate:,013114,testata esatta
+119,4,b,20,CO,Imbersago:,097039,testata esatta
+120,4,b,23,CO,Introbio:,097040,testata esatta
+121,4,b,25,CO,Inverigo:,013118,testata esatta
+122,4,b,27,CO,Inverigo:,013118,testata esatta
+123,4,b,30,CO,Inverigo:,013118,testata esatta
+124,4,b,32,CO,Inverigo:,013118,testata esatta
+125,4,b,36,CO,Lambrugo:,013121,testata esatta
+126,4,b,39,CO,Lasnigo:,013123,testata esatta
+127,4,b,42,CO,Lecco:,097042,testata esatta
+128,4,b,44,CO,Lecco:,097042,testata esatta
+129,4,b,46,CO,Lecco:,097042,testata esatta
+130,4,b,48,CO,Lecco:,097042,testata esatta
+131,5,a,1,CO,Lecco:,097042,testata esatta
+132,5,a,3,CO,Lecco:,097042,testata esatta
+133,5,a,5,CO,Lecco:,097042,testata esatta
+134,5,a,7,CO,Lecco:,097042,testata esatta
+135,5,a,9,CO,Lecco:,097042,testata esatta
+136,5,a,11,CO,Lecco:,097042,testata esatta
+137,5,a,13,CO,Lecco:,097042,testata esatta
+138,5,a,15,CO,Lecco:,097042,testata esatta
+139,5,a,17,CO,Lecco:,097042,testata esatta
+140,5,a,19,CO,Lecco:,097042,testata esatta
+141,5,a,21,CO,Lecco:,097042,testata esatta
+142,5,a,24,CO,Limido Comasco:,013128,testata esatta
+143,5,a,26,CO,Limido Comasco:,013128,testata esatta
+144,5,a,29,CO,Locate Varesino:,013131,testata esatta
+145,5,a,32,CO,Lomagna:,097044,testata esatta
+146,5,a,35,CO,Longone al Segrino:,013134,testata esatta
+147,5,a,38,CO,Lurago d'Erba:,013136,testata esatta
+148,5,a,41,CO,Lurago Marinone:,013137,"testata esatta, numero verificato"
+149,5,a,44,CO,Lurate Caccivio:,013138,testata esatta
+150,5,a,46,CO,Lurate Caccivio:,013138,testata esatta
+151,5,a,48,CO,Lurate Caccivio:,013138,testata esatta
+152,5,b,2,CO,Magreglio:,013139,testata esatta
+153,5,b,5,CO,Malgrate:,097045,testata esatta
+154,5,b,7,CO,Malgrate:,097045,testata esatta
+155,5,b,10,CO,Margno:,097047,testata esatta
+156,5,b,13,CO,Mariano Comense:,013143,testata esatta
+157,5,b,15,CO,Mariano Comense:,013143,testata esatta
+158,5,b,17,CO,Mariano Comense:,013143,testata esatta
+159,5,b,20,CO,Merate:,097048,testata esatta
+160,5,b,22,CO,Merate:,097048,testata esatta
+161,5,b,25,CO,Merate:,097048,testata esatta
+162,5,b,27,CO,Merate:,097048,testata esatta
+163,5,b,30,CO,Merone:,013147,testata esatta
+164,5,b,33,CO,Missaglia:,097049,testata esatta
+165,5,b,35,CO,Missaglia:,097049,testata esatta
+166,5,b,37,CO,Missaglia:,097049,testata esatta
+167,5,b,40,CO,Moggio:,097050,testata esatta
+168,5,b,43,CO,Molteno:,097051,testata esatta
+169,5,b,46,CO,Monguzzo:,013153,testata esatta
+170,6,a,2,CO,Montevecchia:,097053,testata esatta
+171,6,a,5,CO,Monticello Brianza:,097054,testata esatta
+172,6,a,7,CO,Monticello Brianza:,097054,testata esatta
+173,6,a,9,CO,Monticello Brianza:,097054,testata esatta
+174,6,a,12,CO,Morterone:,097055,testata esatta
+175,6,a,14,CO,Mozzate:,013159,testata esatta
+176,6,a,16,CO,Mozzate:,013159,testata esatta
+177,6,a,19,CO,Nibionno:,097056,testata esatta
+178,6,a,21,CO,Nibionno:,097056,testata esatta
+179,6,a,24,CO,Novedrate:,013163,testata esatta
+180,6,a,27,CO,Oggiono:,097057,testata esatta
+181,6,a,29,CO,Oggiono:,097057,testata esatta
+182,6,a,33,CO,Olgiate Molgora:,097058,testata esatta
+183,6,a,35,CO,Olgiate Molgora:,097058,testata esatta
+184,6,a,38,CO,Olginate:,097059,testata esatta
+185,6,a,41,CO,Oliveto Lario:,097060,testata esatta
+186,6,a,43,CO,Oliveto Lario:,097060,testata esatta
+187,6,a,47,CO,Oltrona di San Mamete:,013169,testata OCR simile
+188,6,b,2,CO,Orsenigo:,013170,testata esatta
+189,6,b,5,CO,Osnago:,097061,testata esatta
+190,6,b,8,CO,PadernQ d'Adda:,097062,testata OCR simile
+191,6,b,11,CO,Pagnona:,097063,testata esatta
+192,6,b,14,CO,Parlasco:,097064,testata esatta
+193,6,b,16,CO,Pasturo:,097065,testata esatta
+194,6,b,19,CO,Perego:,097092,testata esatta
+195,6,b,22,CO,Perledo:,097067,testata esatta
+196,6,b,24,CO,Perledo:,097067,testata esatta
+197,6,b,27,CO,Pescate:,097068,testata esatta
+198,6,b,30,CO,Ponte Lambro:,013188,testata esatta
+199,6,b,33,CO,Porlezza:,013189,testata esatta
+200,6,b,35,CO,Porlezza:,013189,testata esatta
+201,6,b,38,CO,Premana:,097069,testata esatta
+202,6,b,41,CO,Primaluna:,097070,testata esatta
+203,7,a,2,CO,Proserpio:,013192,testata esatta
+204,7,a,5,CO,Pusiano:,013193,testata esatta
+205,7,a,8,CO,Rezzago:,013195,testata esatta
+206,7,a,11,CO,Robbiate:,097071,testata esatta
+207,7,a,14,CO,Rogeno:,097072,testata esatta
+208,7,a,16,CO,Rogeno:,097072,testata esatta
+209,7,a,19,CO,Rovagnate:,097092,testata esatta
+210,7,a,21,CO,Rovagnate:,097092,testata esatta
+211,7,a,24,CO,Rovello Porro:,013202,testata esatta
+212,7,a,27,CO,San Bartolomeo Val Cavargna:,013204,testata esatta
+213,7,a,30,CO,San Nazzaro Val Cavargna:,013207,testata esatta
+214,7,a,33,CO,Santa Maria Hoè:,097074,testata esatta
+215,7,a,36,CO,Senna Comasco:,013212,testata esatta
+216,7,a,39,CO,Sirone:,097075,testata esatta
+217,7,a,42,CO,Sirtori:,097076,testata esatta
+218,7,b,2,CO,Sormano:,013217,testata esatta
+219,7,b,4,CO,Sueglio:,097077,testata esatta
+220,7,b,7,CO,Suello:,097078,testata esatta
+221,7,b,10,CO,Taceno:,097079,testata esatta
+222,7,b,13,CO,Tremenico:,097093,testata esatta
+223,7,b,16,CO,Turate:,013227,testata esatta
+224,7,b,19,CO,Valbrona:,013229,testata esatta
+225,7,b,21,CO,Valbrona:,013229,testata esatta
+226,7,b,24,CO,Valgreghentino:,097082,testata esatta
+227,7,b,26,CO,Valgreghentino:,097082,testata esatta
+228,7,b,29,CO,Valmadrera:,097083,testata esatta
+229,7,b,32,CO,Val Rezzo:,013233,testata esatta
+230,7,b,35,CO,Valsolda:,013234,testata esatta
+231,7,b,37,CO,Valsolda:,013234,testata esatta
+232,7,b,39,CO,Valsolda:,013234,testata esatta
+233,7,b,41,CO,Valsolda:,013234,testata esatta
+234,7,b,43,CO,Valsolda:,013234,testata esatta
+235,7,b,45,CO,Valsolda.,013234,testata senza due punti
+236,8,a,2,CO,Varenna:,097084,testata esatta
+237,8,a,5,CO,Vendrogno:,097008,testata esatta
+238,8,a,8,CO,Veniano:,013238,testata esatta
+239,8,a,11,CO,Verderio Inferiore:,097091,testata esatta
+240,8,a,14,CO,Verderio Superiore:,097091,testata esatta
+241,8,a,17,CO,Viganò:,097090,testata esatta
+242,8,a,21,MI,Abbiategrasso:,015002,testata esatta
+243,8,a,23,MI,Abbiategrasso:,015002,testata esatta
+244,8,a,25,MI,Abbiategrasso:,015002,testata esatta
+245,8,a,27,MI,Abbiategrasso:,015002,testata esatta
+246,8,a,30,MI,Agrate Brianza:,108001,testata esatta
+247,8,a,32,MI,Agrate Brianza:,108001,testata esatta
+248,8,a,35,MI,Aicurzio:,108002,testata esatta
+249,8,a,38,MI,Albairate:,015005,testata esatta
+250,8,a,41,MI,Albiate:,108003,testata esatta
+251,8,b,2,MI,Arconate:,015007,testata esatta
+252,8,b,5,MI,Arcore:,108004,testata esatta
+253,8,b,7,MI,Arcore:,108004,testata esatta
+254,8,b,9,MI,Arcore:,108004,testata esatta
+255,8,b,12,MI,Arese:,015009,testata esatta
+256,8,b,14,MI,Arese:,015009,testata esatta
+257,8,b,15,MI,Arese:,015009,testata esatta
+258,8,b,18,MI,Arluno:,015010,testata esatta
+259,8,b,21,MI,Assago:,015011,testata esatta
+260,8,b,24,MI,Bareggio:,015012,testata esatta
+261,8,b,26,MI,Bareggio:,015012,testata esatta
+262,8,b,29,MI,Barlassina:,108005,testata esatta
+263,8,b,32,MI,Basiano:,015014,testata esatta
+264,8,b,35,MI,Basiglio:,015015,testata esatta
+265,8,b,37,MI,Basiglio:,015015,testata esatta
+266,8,b,41,MI,Bellinzago Lombardo:,015016,testata esatta
+267,8,b,44,MI,Bellusco:,108006,testata esatta
+268,9,a,2,MI,Bernareggio:,108007,testata esatta
+269,9,a,4,MI,Bernareggio:,108007,testata esatta
+270,9,a,7,MI,Bernate Ticino:,015019,testata esatta
+271,9,a,9,MI,Bernate Ticino:,015019,testata esatta
+272,9,a,12,MI,Besana in Brianza:,108008,testata esatta
+273,9,a,14,MI,Besana in Brianza:,108008,testata esatta
+274,9,a,16,MI,Besana in Brianza:,108008,testata esatta
+275,9,a,18,MI,Besana in Brianza:,108008,testata esatta
+276,9,a,20,MI,Besana in Brianza:,108008,testata esatta
+277,9,a,22,MI,Besana in Brianza:,108008,testata esatta
+278,9,a,25,MI,Besate:,015022,testata esatta
+279,9,a,28,MI,Biassono:,108009,testata esatta
+280,9,a,30,MI,Biassono:,108009,testata esatta
+281,9,a,33,MI,Boffalora Sopra Ticino:,015026,testata esatta
+282,9,a,36,MI,Bollate:,015027,testata esatta
+283,9,a,38,MI,Bollate:,015027,testata esatta
+284,9,a,40,MI,Bollate:,015027,testata esatta
+285,9,a,42,MI,Bollate:,015027,testata esatta
+286,9,a,44,MI,Bollate:,015027,testata esatta
+287,9,a,46,MI,Bollate:,015027,testata esatta
+288,9,a,48,MI,Bollate:,015027,testata esatta
+289,9,b,2,MI,Bovisio-Masciago:,108010,testata esatta
+290,9,b,4,MI,Bovisio-Masciago:,108010,testata esatta
+291,9,b,7,MI,Bresso:,015032,testata esatta
+292,9,b,9,MI,Bresso:,015032,testata esatta
+293,9,b,11,MI,Bresso:,015032,testata esatta
+294,9,b,14,MI,Briosco:,108011,testata esatta
+295,9,b,16,MI,Briosco:,108011,testata esatta
+296,9,b,18,MI,Briosco:,108011,testata esatta
+297,9,b,21,MI,Brugherio:,108012,testata esatta
+298,9,b,23,MI,Brugherio:,108012,testata esatta
+299,9,b,26,MI,Bubbiano:,015035,testata esatta
+300,9,b,29,MI,Buccinasco:,015036,testata esatta
+301,9,b,31,MI,Buccinasco:,015036,testata esatta
+302,9,b,33,MI,Buccinasco:,015036,testata esatta
+303,9,b,37,MI,Burago di Molgora:,108013,testata esatta
+304,9,b,40,MI,Buscate:,015038,testata esatta
+305,9,b,43,MI,Busnago:,108051,testata esatta
+306,9,b,46,MI,Bussero:,015040,testata esatta
+307,10,a,2,MI,Busto Garolfo:,015041,testata esatta
+308,10,a,4,MI,Busto Garolfo:,015041,testata esatta
+309,10,a,7,MI,Cambiago:,015044,testata esatta
+310,10,a,9,MI,Canegrate:,015046,testata esatta
+311,10,a,12,MI,Caponago:,108052,testata esatta
+312,10,a,15,MI,Carate Brianza:,108015,testata esatta
+313,10,a,17,MI,Carate Brianza:,108015,testata esatta
+314,10,a,19,MI,Carate Brianza:,108015,testata esatta
+315,10,a,22,MI,Carnate:,108016,testata esatta
+316,10,a,25,MI,Carpiano:,015050,testata esatta
+317,10,a,28,MI,Carugate:,015051,testata esatta
+318,10,a,31,MI,Casorezzo:,015058,testata esatta
+319,10,a,34,MI,Cassano d'Adda:,015059,testata esatta
+320,10,a,37,MI,Cassina de' Pecchi:,015060,testata esatta
+321,10,a,39,MI,Cassina de' Pecchi:,015060,testata esatta
+322,10,a,41,MI,Cassina de' Pecchi:,015060,testata esatta
+323,10,a,44,MI,Cassinetta di Lugagnano:,015061,testata esatta
+324,10,b,2,MI,Castano Primo:,015062,testata esatta
+325,10,b,4,MI,Castano Primo:,015062,testata esatta
+326,10,b,7,MI,Cavenago di Brianza:,108017,testata esatta
+327,10,b,10,MI,Ceriano Laghetto:,108018,testata esatta
+328,10,b,14,MI,Cernusco sul Naviglio:,015070,testata esatta
+329,10,b,16,MI,Cernusco sul Naviglio:,015070,testata esatta
+330,10,b,18,MI,Cernusco sul Naviglio:,015070,testata esatta
+331,10,b,21,MI,Cerro Maggiore:,015072,testata esatta
+332,10,b,23,MI,Cerro Maggiore:,015072,testata esatta
+333,10,b,26,MI,Cesano Boscone:,015074,testata esatta
+334,10,b,28,MI,Cesano Boscone:,015074,testata esatta
+335,10,b,30,MI,Cesano Boscone:,015074,"testata esatta, numero verificato"
+336,10,b,33,MI,Cesano Maderno:,108019,testata esatta
+337,10,b,35,MI,Cesano Maderno:,108019,testata esatta
+338,10,b,37,MI,Cesano Maderno:,108019,testata esatta
+339,10,b,39,MI,Cesano Maderno:,108019,testata esatta
+340,10,b,41,MI,Cesano Maderno:,108019,testata esatta
+341,10,b,43,MI,Cesano Maderno:,108019,testata esatta
+342,10,b,45,MI,Cesano Maderno:,108019,testata esatta
+343,10,b,48,MI,Cesate:,015076,testata esatta
+344,10,b,50,MI,Cesate:,015076,testata esatta
+345,11,a,2,MI,Cinisello Balsamo:,015077,testata esatta
+346,11,a,4,MI,Cinisello Balsamo:,015077,testata esatta
+347,11,a,6,MI,Cinisello Balsamo:,015077,testata esatta
+348,11,a,8,MI,Cinisello Balsamo:,015077,testata esatta
+349,11,a,10,MI,Cinisello Balsamo:,015077,testata esatta
+350,11,a,12,MI,Cinisello Balsamo:,015077,testata esatta
+351,11,a,14,MI,Cinisello Balsamo:,015077,testata esatta
+352,11,a,17,MI,Cisliano:,015078,testata esatta
+353,11,a,19,MI,Cisliano:,015078,testata esatta
+354,11,a,22,MI,Cogliate:,108020,testata esatta
+355,11,a,24,MI,Cogliate:,108020,testata esatta
+356,11,a,27,MI,Cologno Monzese:,015081,testata esatta
+357,11,a,29,MI,Cologno Monzese:,015081,testata esatta
+358,11,a,31,MI,Cologno Monzese:,015081,testata esatta
+359,11,a,33,MI,Cologno Monzese:,015081,testata esatta
+360,11,a,35,MI,Cologno Monzese:,015081,testata esatta
+361,11,a,38,MI,Colturano:,015082,testata esatta
+362,11,a,40,MI,Colturano:,015082,testata esatta
+363,11,a,43,MI,Concorezzo:,108021,testata esatta
+364,11,a,46,MI,Corbetta:,015085,testata esatta
+365,11,a,48,MI,Corbetta:,015085,testata esatta
+366,11,b,2,MI,Cormano:,015086,testata esatta
+367,11,b,4,MI,Cormano:,015086,testata esatta
+368,11,b,6,MI,Cormano:,015086,testata esatta
+369,11,b,8,MI,Cormano:,015086,testata esatta
+370,11,b,11,MI,Cornaredo:,015087,testata esatta
+371,11,b,13,MI,Cornaredo:,015087,testata esatta
+372,11,b,16,MI,Cornate d'Adda:,108053,testata esatta
+373,11,b,18,MI,Cornate d'Adda:,108053,testata esatta
+374,11,b,20,MI,Cornate d'Adda:,108053,testata esatta
+375,11,b,23,MI,Correzzana:,108022,testata esatta
+376,11,b,26,MI,Corsico:,015093,testata esatta
+377,11,b,28,MI,Corsico:,015093,testata esatta
+378,11,b,30,MI,Corsico:,015093,testata esatta
+379,11,b,33,MI,Cuggiono:,015096,testata esatta
+380,11,b,35,MI,Cuggiono:,015096,testata esatta
+381,11,b,38,MI,Cusago:,015097,testata esatta
+382,11,b,41,MI,Cusano Milanino:,015098,testata esatta
+383,11,b,43,MI,Cusano Milanino:,015098,testata esatta
+384,11,b,46,MI,Dairago:,015099,testata esatta
+385,12,a,2,MI,Desio:,108023,testata esatta
+386,12,a,4,MI,Desio:,108023,testata esatta
+387,12,a,6,MI,Desio:,108023,testata esatta
+388,12,a,8,MI,Desio:,108023,testata esatta
+389,12,a,10,MI,Desio:,108023,testata esatta
+390,12,a,13,MI,Gaggiano:,015103,testata esatta
+391,12,a,15,MI,Gaggiano:,015103,testata esatta
+392,12,a,17,MI,Gaggiano:,015103,testata esatta
+393,12,a,19,MI,Gaggiano:,015103,testata esatta
+394,12,a,22,MI,Garbagnate Milanese:,015105,testata esatta
+395,12,a,24,MI,Garbagnate Milanese:,015105,testata esatta
+396,12,a,26,MI,Garbagnate Milanese:,015105,testata esatta
+397,12,a,28,MI,Garbagnate Milanese:,015105,testata esatta
+398,12,a,31,MI,Garbagnate Milanese:,015105,testata esatta
+399,12,a,34,MI,Giussano:,108024,testata esatta
+400,12,a,36,MI,Giussano:,108024,testata esatta
+401,12,a,38,MI,Giussano:,108024,testata esatta
+402,12,a,40,MI,Giussano:,108024,testata esatta
+403,12,a,43,MI,Gorgonzola:,015108,testata esatta
+404,12,a,46,MI,Gorgonzola:,015108,testata esatta
+405,12,a,49,MI,Grezzago:,015110,testata esatta
+406,12,b,2,MI,Gudo Visconti:,015112,testata esatta
+407,12,b,5,MI,Inveruno:,015113,testata esatta
+408,12,b,7,MI,Inveruno:,015113,testata esatta
+409,12,b,10,MI,Inzago:,015114,testata esatta
+410,12,b,12,MI,Inzago:,015114,testata esatta
+411,12,b,15,MI,Lacchiarella:,015115,testata esatta
+412,12,b,17,MI,Lacchiarella:,015115,testata esatta
+413,12,b,20,MI,Lainate:,015116,testata esatta
+414,12,b,22,MI,Lainate:,015116,testata esatta
+415,12,b,24,MI,Lainate:,015116,testata esatta
+416,12,b,27,MI,Lazzate:,108025,testata esatta
+417,12,b,30,MI,Legnano:,015118,testata esatta
+418,12,b,32,MI,Legnano:,015118,testata esatta
+419,12,b,34,MI,Legnano:,015118,testata esatta
+420,12,b,36,MI,Legnano:,015118,testata esatta
+421,12,b,38,MI,Legnano:,015118,testata esatta
+422,12,b,40,MI,Legnano:,015118,testata esatta
+423,12,b,42,MI,Legnano:,015118,testata esatta
+424,12,b,44,MI,Legnano:,015118,testata esatta
+425,12,b,47,MI,Lentate sul Seveso:,108054,testata esatta
+426,12,b,49,MI,Lentate sul Seveso:,108054,testata esatta
+427,13,a,1,MI,Lentate sul Seveso:,108054,testata esatta
+428,13,a,3,MI,Lentate sul Seveso:,108054,testata esatta
+429,13,a,5,MI,Lentate sul Seveso:,108054,testata esatta
+430,13,a,8,MI,Lesmo:,108026,testata esatta
+431,13,a,10,MI,Lesmo:,108026,testata esatta
+432,13,a,12,MI,Lesmo:,108026,testata esatta
+433,13,a,15,MI,Limbiate:,108027,testata esatta
+434,13,a,17,MI,Limbiate:,108027,testata esatta
+435,13,a,19,MI,Limbiate:,108027,testata esatta
+436,13,a,21,MI,Limbiate:,108027,testata esatta
+437,13,a,23,MI,Limbiate:,108027,testata esatta
+438,13,a,26,MI,Liscate:,015122,testata esatta
+439,13,a,29,MI,Lissone:,108028,testata esatta
+440,13,a,31,MI,Lissone:,108028,testata esatta
+441,13,a,33,MI,Lissone:,108028,testata esatta
+442,13,a,35,MI,Lissone:,108028,testata esatta
+443,13,a,38,MI,Lissone:,108028,testata esatta
+444,13,a,40,MI,Lissone:,108028,testata esatta
+445,13,a,42,MI,Lissone:,108028,testata esatta
+446,13,a,45,MI,Locate di Triulzi:,015125,testata esatta
+447,13,a,47,MI,Locate di Triulzi:,015125,testata esatta
+448,13,a,50,MI,Macherio:,108029,testata esatta
+449,13,b,2,MI,Magenta:,015130,testata esatta
+450,13,b,4,MI,Magenta:,015130,testata esatta
+451,13,b,6,MI,Magenta:,015130,testata esatta
+452,13,b,8,MI,Magenta:,015130,testata esatta
+453,13,b,10,MI,Magenta:,015130,testata esatta
+454,13,b,13,MI,Magnago:,015131,testata esatta
+455,13,b,15,MI,Magnago:,015131,testata esatta
+456,13,b,18,MI,Marcallo con Casone:,015134,testata esatta
+457,13,b,20,MI,Marcallo con Casone:,015134,testata esatta
+458,13,b,23,MI,Masate:,015136,testata esatta
+459,13,b,26,MI,Meda:,108030,testata esatta
+460,13,b,28,MI,Meda:,108030,testata esatta
+461,13,b,30,MI,Meda:,108030,testata esatta
+462,13,b,33,MI,Mediglia:,015139,testata esatta
+463,13,b,35,MI,Mediglia:,015139,testata esatta
+464,13,b,37,MI,Mediglia:,015139,testata esatta
+465,13,b,39,MI,Mediglia:,015139,testata esatta
+466,13,b,41,MI,Mediglia:,015139,testata esatta
+467,13,b,44,MI,Melegnano:,015140,testata esatta
+468,13,b,46,MI,Melegnano:,015140,testata esatta
+469,13,b,48,MI,Melegnano:,015140,testata esatta
+470,14,a,2,MI,Melzo:,015142,testata esatta
+471,14,a,4,MI,Melzo:,015142,testata esatta
+472,14,a,6,MI,Melzo:,015142,testata esatta
+473,14,a,9,MI,Mesero:,015144,testata esatta
+474,14,a,12,MI,Mezzago:,108031,testata esatta
+475,14,a,15,MI,Milano:,015146,testata esatta
+476,14,a,17,MI,Milano:,015146,testata esatta
+477,14,a,19,MI,Milano:,015146,testata esatta
+478,14,a,21,MI,Milano:,015146,testata esatta
+479,14,a,23,MI,Milano:,015146,testata esatta
+480,14,a,25,MI,Milano:,015146,testata esatta
+481,14,a,27,MI,Milano:,015146,testata esatta
+482,14,a,29,MI,Milano:,015146,testata esatta
+483,14,a,31,MI,Milano:,015146,testata esatta
+484,14,a,33,MI,Milano:,015146,testata esatta
+485,14,a,35,MI,Milano:,015146,testata esatta
+486,14,a,37,MI,Milano:,015146,testata esatta
+487,14,a,39,MI,Milano:,015146,testata esatta
+488,14,a,41,MI,Milano:,015146,testata esatta
+489,14,a,43,MI,Milano:,015146,testata esatta
+490,14,a,45,MI,Milano:,015146,testata esatta
+491,14,a,47,MI,Milano:,015146,testata esatta
+492,14,a,49,MI,Milano:,015146,testata esatta
+493,14,a,51,MI,Milano:,015146,testata esatta
+494,14,b,1,MI,Milano:,015146,testata esatta
+495,14,b,3,MI,Milano:,015146,testata esatta
+496,14,b,4,MI,Milano:,015146,testata esatta
+497,14,b,6,MI,Milano:,015146,testata esatta
+498,14,b,8,MI,Milano:,015146,testata esatta
+499,14,b,10,MI,Milano:,015146,testata esatta
+500,14,b,12,MI,Milano:,015146,testata esatta
+501,14,b,14,MI,Milano:,015146,testata esatta
+502,14,b,16,MI,Milano:,015146,testata esatta
+503,14,b,18,MI,Milano:,015146,testata esatta
+504,14,b,20,MI,Milano:,015146,testata esatta
+505,14,b,22,MI,Milano:,015146,testata esatta
+506,14,b,24,MI,Milano:,015146,testata esatta
+507,14,b,26,MI,Milano:,015146,testata esatta
+508,14,b,28,MI,Milano:,015146,testata esatta
+509,14,b,30,MI,Milano:,015146,testata esatta
+510,14,b,32,MI,Milano:,015146,testata esatta
+511,14,b,35,MI,Milano:,015146,testata esatta
+512,14,b,37,MI,Milano:,015146,testata esatta
+513,14,b,39,MI,Milano:,015146,testata esatta
+514,14,b,41,MI,Milano:,015146,testata esatta
+515,14,b,43,MI,Milano:,015146,testata esatta
+516,14,b,45,MI,Milano:,015146,testata esatta
+517,14,b,47,MI,Milano:,015146,testata esatta
+518,14,b,49,MI,Milano:,015146,testata esatta
+519,14,b,51,MI,Milano:,015146,testata esatta
+520,14,b,53,MI,Milano:,015146,testata esatta
+521,15,a,1,MI,Milano:,015146,testata esatta
+522,15,a,3,MI,Milano:,015146,testata esatta
+523,15,a,5,MI,Milano:,015146,testata esatta
+524,15,a,7,MI,Milano:,015146,testata esatta
+525,15,a,9,MI,Milano:,015146,testata esatta
+526,15,a,11,MI,Milano:,015146,testata esatta
+527,15,a,13,MI,Milano:,015146,testata esatta
+528,15,a,15,MI,Milano:,015146,testata esatta
+529,15,a,17,MI,Milano:,015146,testata esatta
+530,15,a,19,MI,Milano:,015146,testata esatta
+531,15,a,21,MI,Milano:,015146,testata esatta
+532,15,a,23,MI,Milano:,015146,testata esatta
+533,15,a,25,MI,Milano:,015146,testata esatta
+534,15,a,27,MI,Milano:,015146,testata esatta
+535,15,a,29,MI,Milano:,015146,testata esatta
+536,15,a,31,MI,Milano:,015146,testata esatta
+537,15,a,33,MI,Milano:,015146,testata esatta
+538,15,a,35,MI,Milano:,015146,testata esatta
+539,15,a,37,MI,Milano:,015146,testata esatta
+540,15,a,39,MI,Milano:,015146,testata esatta
+541,15,a,41,MI,Milano:,015146,testata esatta
+542,15,a,43,MI,Milano:,015146,testata esatta
+543,15,a,45,MI,Milano:,015146,testata esatta
+544,15,a,47,MI,Milano:,015146,testata esatta
+545,15,a,49,MI,Milano:,015146,testata esatta
+546,15,a,51,MI,Milano:,015146,testata esatta
+547,15,a,53,MI,Milano:,015146,testata esatta
+548,15,b,1,MI,Milano:,015146,testata esatta
+549,15,b,3,MI,Milano:,015146,testata esatta
+550,15,b,5,MI,Milano:,015146,testata esatta
+551,15,b,7,MI,Milano:,015146,testata esatta
+552,15,b,9,MI,Milano:,015146,testata esatta
+553,15,b,11,MI,Milano:,015146,testata esatta
+554,15,b,13,MI,Milano:,015146,testata esatta
+555,15,b,15,MI,Milano:,015146,testata esatta
+556,15,b,17,MI,Milano:,015146,testata esatta
+557,15,b,19,MI,Milano:,015146,testata esatta
+558,15,b,21,MI,Milano:,015146,testata esatta
+559,15,b,23,MI,Milano:,015146,testata esatta
+560,15,b,25,MI,Milano:,015146,testata esatta
+561,15,b,27,MI,Milano:,015146,testata esatta
+562,15,b,29,MI,Milano:,015146,testata esatta
+563,15,b,31,MI,Milano:,015146,testata esatta
+564,15,b,33,MI,Milano:,015146,testata esatta
+565,15,b,36,MI,Milano:,015146,testata esatta
+566,15,b,38,MI,Milano:,015146,testata esatta
+567,15,b,40,MI,Milano:,015146,testata esatta
+568,15,b,42,MI,Milano:,015146,testata esatta
+569,15,b,44,MI,Milano:,015146,testata esatta
+570,15,b,46,MI,Milano:,015146,testata esatta
+571,15,b,48,MI,Milano:,015146,testata esatta
+572,15,b,50,MI,Milano:,015146,testata esatta
+573,15,b,52,MI,Milano:,015146,testata esatta
+574,15,b,54,MI,Milano:,015146,testata esatta
+575,16,a,1,MI,Milano:,015146,testata esatta
+576,16,a,3,MI,Milano:,015146,testata esatta
+577,16,a,5,MI,Milano:,015146,testata esatta
+578,16,a,7,MI,Milano:,015146,testata esatta
+579,16,a,9,MI,Milano:,015146,testata esatta
+580,16,a,11,MI,Milano:,015146,testata esatta
+581,16,a,13,MI,Milano:,015146,testata esatta
+582,16,a,15,MI,Milano:,015146,testata esatta
+583,16,a,17,MI,Milano:,015146,testata esatta
+584,16,a,19,MI,Milano:,015146,testata esatta
+585,16,a,21,MI,Milano:,015146,testata esatta
+586,16,a,23,MI,Milano:,015146,testata esatta
+587,16,a,25,MI,Milano:,015146,testata esatta
+588,16,a,27,MI,Milano:,015146,testata esatta
+589,16,a,29,MI,Milano:,015146,testata esatta
+590,16,a,31,MI,Milano:,015146,testata esatta
+591,16,a,33,MI,Milano:,015146,testata esatta
+592,16,a,35,MI,Milano:,015146,testata esatta
+593,16,a,37,MI,Milano:,015146,testata esatta
+594,16,a,39,MI,Milano:,015146,testata esatta
+595,16,a,41,MI,Milano:,015146,testata esatta
+596,16,a,43,MI,Milano:,015146,testata esatta
+597,16,a,45,MI,Milano:,015146,testata esatta
+598,16,a,47,MI,Milano:,015146,testata esatta
+599,16,a,49,MI,Milano:,015146,testata esatta
+600,16,a,51,MI,Milano:,015146,testata esatta
+601,16,a,53,MI,Milano:,015146,testata esatta
+602,16,b,1,MI,Milano:,015146,testata esatta
+603,16,b,3,MI,Milano:,015146,testata esatta
+604,16,b,5,MI,Milano:,015146,testata esatta
+605,16,b,7,MI,Milano:,015146,testata esatta
+606,16,b,9,MI,Milano:,015146,testata esatta
+607,16,b,11,MI,Milano:,015146,testata esatta
+608,16,b,13,MI,Milano:,015146,testata esatta
+609,16,b,15,MI,Milano:,015146,testata esatta
+610,16,b,17,MI,Milano:,015146,testata esatta
+611,16,b,19,MI,Milano:,015146,testata esatta
+612,16,b,21,MI,Milano:,015146,testata esatta
+613,16,b,24,MI,Milano:,015146,testata esatta
+614,16,b,26,MI,Milano:,015146,testata esatta
+615,16,b,28,MI,Milano:,015146,testata esatta
+616,16,b,30,MI,Milano:,015146,testata esatta
+617,16,b,32,MI,Milano:,015146,testata esatta
+618,16,b,34,MI,Milano:,015146,testata esatta
+619,16,b,36,MI,Milano:,015146,testata esatta
+620,16,b,38,MI,Milano:,015146,testata esatta
+621,16,b,40,MI,Milano:,015146,testata esatta
+622,16,b,42,MI,Milano:,015146,testata esatta
+623,16,b,44,MI,Milano:,015146,testata esatta
+624,16,b,46,MI,Milano:,015146,testata esatta
+625,16,b,48,MI,Milano:,015146,testata esatta
+626,16,b,50,MI,Milano:,015146,testata esatta
+627,16,b,52,MI,Milano:,015146,testata esatta
+628,16,b,54,MI,Milano:,015146,testata esatta
+629,16,b,56,MI,Milano:,015146,testata esatta
+630,17,a,1,MI,Milano:,015146,testata esatta
+631,17,a,3,MI,Milano:,015146,testata esatta
+632,17,a,5,MI,Milano:,015146,testata esatta
+633,17,a,7,MI,Milano:,015146,testata esatta
+634,17,a,9,MI,Milano:,015146,testata esatta
+635,17,a,11,MI,Milano:,015146,testata esatta
+636,17,a,13,MI,Milano:,015146,testata esatta
+637,17,a,15,MI,Milano:,015146,testata esatta
+638,17,a,17,MI,Milano:,015146,testata esatta
+639,17,a,19,MI,Milano:,015146,testata esatta
+640,17,a,21,MI,Milano:,015146,testata esatta
+641,17,a,23,MI,Milano:,015146,testata esatta
+642,17,a,25,MI,Milano:,015146,testata esatta
+643,17,a,27,MI,Milano:,015146,testata esatta
+644,17,a,30,MI,Misinto:,108032,testata esatta
+645,17,a,32,MI,Monza:,108033,testata esatta
+646,17,a,34,MI,Monza:,108033,testata esatta
+647,17,a,36,MI,Monza:,108033,testata esatta
+648,17,a,38,MI,Monza:,108033,testata esatta
+649,17,a,40,MI,Monza:,108033,testata esatta
+650,17,a,42,MI,Monza:,108033,testata esatta
+651,17,a,44,MI,Monza:,108033,testata esatta
+652,17,a,46,MI,Monza:,108033,testata esatta
+653,17,a,48,MI,Monza:,108033,testata esatta
+654,17,a,50,MI,Monza:,108033,testata esatta
+655,17,b,1,MI,Monza:,108033,testata esatta
+656,17,b,3,MI,Monza:,108033,testata esatta
+657,17,b,5,MI,Monza:,108033,testata esatta
+658,17,b,7,MI,Monza:,108033,testata esatta
+659,17,b,9,MI,Monza:,108033,testata esatta
+660,17,b,11,MI,Monza:,108033,testata esatta
+661,17,b,13,MI,Monza:,108033,testata esatta
+662,17,b,16,MI,Morimondo:,015150,testata esatta
+663,17,b,18,MI,Morimondo:,015150,testata esatta
+664,17,b,21,MI,Motta Visconti:,015151,testata esatta
+665,17,b,24,MI,Muggiò:,108034,testata esatta
+666,17,b,26,MI,Muggiò:,108034,testata esatta
+667,17,b,28,MI,Muggiò:,108034,testata esatta
+668,17,b,31,MI,Nerviano:,015154,testata esatta
+669,17,b,33,MI,Nerviano:,015154,testata esatta
+670,17,b,35,MI,Nerviano:,015154,testata esatta
+671,17,b,37,MI,Nerviano:,015154,testata esatta
+672,17,b,40,MI,Nosate:,015155,testata esatta
+673,17,b,43,MI,Nova Milanese:,108035,testata esatta
+674,17,b,45,MI,Nova Milanese:,108035,testata esatta
+675,17,b,48,MI,Nova Milanese:,108035,testata esatta
+676,18,a,2,MI,Novate Milanese:,015157,testata esatta
+677,18,a,4,MI,Novate Milanese:,015157,testata esatta
+678,18,a,6,MI,Novate Milanese:,015157,testata esatta
+679,18,a,9,MI,Noviglio:,015158,testata esatta
+680,18,a,11,MI,Noviglio:,015158,testata esatta
+681,18,a,13,MI,Opera:,015159,testata esatta
+682,18,a,15,MI,Opera:,015159,testata esatta
+683,18,a,18,MI,Ornago:,108036,testata esatta
+684,18,a,21,MI,Ossona.,015164,testata senza due punti
+685,18,a,24,MI,Ozzero:,015165,testata esatta
+686,18,a,27,MI,Paderno Dugnano:,015166,testata esatta
+687,18,a,29,MI,Paderno Dugnano:,015166,testata esatta
+688,18,a,31,MI,Paderno Dugnano:,015166,testata esatta
+689,18,a,33,MI,Paderno Dugnano:,015166,testata esatta
+690,18,a,35,MI,Paderno Dugnano:,015166,testata esatta
+691,18,a,37,MI,Paderno Dugnano:,015166,testata esatta
+692,18,a,39,MI,Paderno Dugnano:,015166,testata esatta
+693,18,a,42,MI,Pantigliate:,015167,testata esatta
+694,18,a,45,MI,Parabiago:,015168,testata esatta
+695,18,a,47,MI,Parabiago:,015168,testata esatta
+696,18,b,1,MI,Parabiago:,015168,testata esatta
+697,18,b,3,MI,Parabiago:,015168,testata esatta
+698,18,b,6,MI,Pero:,015170,testata esatta
+699,18,b,8,MI,Pero:,015170,testata esatta
+700,18,b,11,MI,Peschiera Borromeo:,015171,testata esatta
+701,18,b,13,MI,Peschiera Borromeo:,015171,testata esatta
+702,18,b,15,MI,Peschiera Borromeo:,015171,testata esatta
+703,18,b,17,MI,Peschiera Borromeo:,015171,testata esatta
+704,18,b,20,MI,Peschiera Borromeo:,015171,testata esatta
+705,18,b,23,MI,Pessano con bornago:,015172,testata esatta
+706,18,b,25,MI,Pessano con bornago:,015172,testata esatta
+707,18,b,28,MI,Pieve Emanuele:,015173,testata esatta
+708,18,b,30,MI,Pieve Emanuele:,015173,testata esatta
+709,18,b,32,MI,Pieve Emanuele:,015173,testata esatta
+710,18,b,35,MI,Pioltello:,015175,testata esatta
+711,18,b,37,MI,Pioltello:,015175,testata esatta
+712,18,b,39,MI,Pioltello:,015175,testata esatta
+713,18,b,41,MI,Pioltello:,015175,testata esatta
+714,18,b,44,MI,Pogliano Milanese:,015176,testata esatta
+715,18,b,46,MI,Pogliano Milanese:,015176,testata esatta
+716,18,b,49,MI,Pozzo d'Adda:,015177,testata esatta
+717,18,b,51,MI,Pozzo d'Adda:,015177,testata esatta
+718,19,a,2,MI,Pozzuolò Martesana:,015178,testata esatta
+719,19,a,4,MI,Pozzuolò Martesana:,015178,testata esatta
+720,19,a,7,MI,Pregnana Milanese:,015179,testata esatta
+721,19,a,10,MI,Renate:,108037,testata esatta
+722,19,a,13,MI,Rescaldina:,015181,testata esatta
+723,19,a,15,MI,Rescaldina:,015181,testata esatta
+724,19,a,18,MI,Rho:,015182,testata esatta
+725,19,a,20,MI,Rho:,015182,testata esatta
+726,19,a,22,MI,Rho:,015182,testata esatta
+727,19,a,24,MI,Rho:,015182,testata esatta
+728,19,a,27,MI,Rho:,015182,testata esatta
+729,19,a,29,MI,Rho:,015182,testata esatta
+730,19,a,31,MI,Rho:,015182,testata esatta
+731,19,a,33,MI,Rho:,015182,testata esatta
+732,19,a,35,MI,Rho:,015182,testata esatta
+733,19,a,38,MI,Robecchetto con Induno:,015183,testata esatta
+734,19,a,40,MI,Robecchetto con Induno:,015183,testata esatta
+735,19,a,43,MI,Robecco sul Naviglio:,015184,testata esatta
+736,19,a,45,MI,Robecco sul Naviglio:,015184,testata esatta
+737,19,a,48,MI,Rodano:,015185,testata esatta
+738,19,b,1,MI,Rodano:,015185,testata esatta
+739,19,b,4,MI,Roncello:,108055,testata esatta
+740,19,b,7,MI,Ronco Briantino:,108038,testata esatta
+741,19,b,10,MI,Rosate:,015188,testata esatta
+742,19,b,13,MI,Rozzano:,015189,testata esatta
+743,19,b,15,MI,Rozzano:,015189,testata esatta
+744,19,b,17,MI,Rozzano:,015189,testata esatta
+745,19,b,19,MI,Rozzano:,015189,testata esatta
+746,19,b,21,MI,Rozzano:,015189,testata esatta
+747,19,b,23,MI,Rozzano:,015189,testata esatta
+748,19,b,26,MI,San Donato Milanese:,015192,testata esatta
+749,19,b,28,MI,San Donato Milanese:,015192,testata esatta
+750,19,b,30,MI,San Donato Milanese:,015192,testata esatta
+751,19,b,32,MI,San Donato Milanese:,015192,testata esatta
+752,19,b,34,MI,San Donato Milanese:,015192,testata esatta
+753,19,b,36,MI,San Donato Milanese:,015192,testata esatta
+754,19,b,39,MI,San Giorgio su 'Legnano:,015194,testata esatta
+755,19,b,42,MI,San Giuliano Milanese:,015195,testata esatta
+756,19,b,44,MI,San Giuliano Milanese:,015195,testata esatta
+757,19,b,46,MI,San Giuliano Milanese:,015195,testata esatta
+758,19,b,48,MI,San Giuliano Milanese:,015195,testata esatta
+759,20,a,1,MI,San Giuliano Milanese:,015195,testata esatta
+760,20,a,3,MI,San Giuliano Milanese:,015195,testata esatta
+761,20,a,6,MI,Santo Stefano Ticino:,015200,testata esatta
+762,20,a,9,MI,San Vittore Olona:,015201,testata esatta
+763,20,a,12,MI,Sedriano:,015204,testata esatta
+764,20,a,15,MI,Segrate:,015205,testata esatta
+765,20,a,17,MI,Segrate:,015205,testata esatta
+766,20,a,19,MI,Segrate:,015205,testata esatta
+767,20,a,21,MI,Segrate:,015205,testata esatta
+768,20,a,23,MI,Segrate:,015205,testata esatta
+769,20,a,25,MI,Segrate:,015205,testata esatta
+770,20,a,27,MI,Segrate:,015205,testata esatta
+771,20,a,30,MI,Segrate:,015205,testata esatta
+772,20,a,32,MI,Segrate:,015205,testata esatta
+773,20,a,35,MI,Seregno:,108039,testata esatta
+774,20,a,37,MI,Seregno:,108039,testata esatta
+775,20,a,39,MI,Seregno:,108039,testata esatta
+776,20,a,41,MI,Seregno:,108039,testata esatta
+777,20,a,43,MI,Seregno:,108039,testata esatta
+778,20,a,45,MI,Seregno:,108039,testata esatta
+779,20,a,48,MI,Sesto San Giovanni:,015209,testata esatta
+780,20,b,1,MI,Sesto San Giovanni:,015209,testata esatta
+781,20,b,3,MI,Sesto San Giovanni:,015209,testata esatta
+782,20,b,5,MI,Sesto San Giovanni:,015209,testata esatta
+783,20,b,7,MI,Sesto San Giovanni:,015209,testata esatta
+784,20,b,9,MI,Sesto San Giovanni:,015209,testata esatta
+785,20,b,11,MI,Sesto San Giovanni:,015209,testata esatta
+786,20,b,13,MI,Sesto San Giovanni:,015209,testata esatta
+787,20,b,15,MI,Sesto San Giovanni:,015209,testata esatta
+788,20,b,17,MI,Sesto San Giovanni:,015209,testata esatta
+789,20,b,20,MI,Settala:,015210,testata esatta
+790,20,b,22,MI,Settala:,015210,testata esatta
+791,20,b,24,MI,Settala:,015210,testata esatta
+792,20,b,27,MI,Settimo Milanese:,015211,testata esatta
+793,20,b,29,MI,Settimo Milanese:,015211,testata esatta
+794,20,b,31,MI,Settimo Milanese:,015211,testata esatta
+795,20,b,33,MI,Settimo Milanese:,015211,testata esatta
+796,20,b,36,MI,Seveso:,108040,testata esatta
+797,20,b,38,MI,Seveso:,108040,testata esatta
+798,20,b,40,MI,Seveso:,108040,testata esatta
+799,20,b,42,MI,Seveso:,108040,testata esatta
+800,20,b,45,MI,Solaro:,015213,testata esatta
+801,20,b,47,MI,Solaro:,015213,testata esatta
+802,20,b,50,MI,Sovico:,108041,testata esatta
+803,21,a,2,MI,Sulbiate:,108042,testata esatta
+804,21,a,5,MI,Trezzano Rosa:,015219,testata esatta
+805,21,a,8,MI,Trezzano sul Naviglio:,015220,testata esatta
+806,21,a,10,MI,Trezzano sul Naviglio:,015220,testata esatta
+807,21,a,13,MI,Trezzo sull'Adda:,015221,testata esatta
+808,21,a,15,MI,Trezzo sull'Adda:,015221,testata esatta
+809,21,a,18,MI,Triuggio:,108043,testata esatta
+810,21,a,21,MI,Triuggio:,108043,testata esatta
+811,21,a,23,MI,Triuggio:,108043,testata esatta
+812,21,a,25,MI,Triuggio:,108043,testata esatta
+813,21,a,28,MI,Truccazzano:,015224,testata esatta
+814,21,a,30,MI,Truccazzano:,015224,testata esatta
+815,21,a,32,MI,Truccazzano:,015224,testata esatta
+816,21,a,34,MI,Truccazzano:,015224,testata esatta
+817,21,a,37,MI,Turbigo:,015226,testata esatta
+818,21,a,40,MI,Usmate Velate:,108044,testata esatta
+819,21,a,42,MI,Usmate Velate:,108044,testata esatta
+820,21,a,45,MI,Vanzaghello:,015249,testata esatta
+821,21,b,2,MI,Vanzago:,015229,testata esatta
+822,21,b,4,MI,Vanzago:,015229,testata esatta
+823,21,b,7,MI,Vaprio d'Adda:,015230,testata esatta
+824,21,b,10,MI,Varedo:,108045,testata esatta
+825,21,b,12,MI,Varedo:,108045,testata esatta
+826,21,b,15,MI,Vedano al Lambro:,108046,testata esatta
+827,21,b,18,MI,Veduggio con Colzano:,108047,testata esatta
+828,21,b,22,MI,Verano Brianza:,108048,testata esatta
+829,21,b,25,MI,Vermezzo:,015251,testata esatta
+830,21,b,28,MI,Vernate:,015236,testata esatta
+831,21,b,30,MI,Vernate:,015236,testata esatta
+832,21,b,32,MI,Vernate:,015236,testata esatta
+833,21,b,35,MI,Vignate:,015237,testata esatta
+834,21,b,38,MI,Villa Cortese:,015248,testata esatta
+835,21,b,41,MI,Villasanta:,108049,testata esatta
+836,21,b,43,MI,Villasanta:,108049,testata esatta
+837,22,a,2,MI,Vimercate:,108050,testata esatta
+838,22,a,4,MI,Vimercate:,108050,testata esatta
+839,22,a,6,MI,Vimercate:,108050,"testata esatta, numero verificato"
+840,22,a,8,MI,Vimercate:,108050,"testata esatta, numero verificato"
+841,22,a,10,MI,Vimercate:,108050,testata esatta
+842,22,a,13,MI,Vimodrone:,015242,testata esatta
+843,22,a,15,MI,Vimodrone:,015242,testata esatta
+844,22,a,18,MI,Vittuone:,015243,testata esatta
+845,22,a,21,MI,Vizzolo Predabissi:,015244,testata esatta
+846,22,a,24,MI,Zelo Surrigone:,015251,testata esatta
+847,22,a,27,MI,Zibido San Giacomo:,015247,testata esatta
+848,22,a,29,MI,Zibido San Giacomo:,015247,testata esatta
+849,22,a,31,MI,Zibido San Giacomo:,015247,testata esatta
+850,22,a,33,MI,Zibido San Giacomo:,015247,"testata esatta, numero verificato"
+851,22,a,37,PV,Casorate Primo:,018034,testata esatta
+852,22,a,39,PV,Siziano:,018150,testata esatta
+853,22,a,41,PV,Siziano:,018150,testata esatta
+854,22,a,45,VA,Agra:,012001,testata esatta
+855,22,b,2,VA,Albizzate:,012002,testata esatta
+856,22,b,5,VA,Angera:,012003,testata esatta
+857,22,b,8,VA,Arcisate:,012004,testata esatta
+858,22,b,10,VA,Arcisate:,012004,testata esatta
+859,22,b,13,VA,Arsago Seprio:,012005,testata esatta
+860,22,b,16,VA,Azzate:,012006,testata esatta
+861,22,b,19,VA,Barasso:,012008,testata esatta
+862,22,b,22,VA,Bardello:,012144,testata esatta
+863,22,b,25,VA,Besano:,012011,testata esatta
+864,22,b,27,VA,Besnate:,012012,testata esatta
+865,22,b,30,VA,Besozzo:,012013,testata esatta
+866,22,b,32,VA,Besozzo:,012013,testata esatta
+867,22,b,34,VA,Besozzo:,012013,testata esatta
+868,22,b,36,VA,Besozzo:,012013,testata esatta
+869,22,b,39,VA,Biandronno:,012014,testata esatta
+870,22,b,41,VA,Biandronno:,012014,testata esatta
+871,22,b,44,VA,Bisuschio:,012015,testata esatta
+872,22,b,46,VA,Bisuschio:,012015,testata esatta
+873,23,a,2,VA,Bodio Lomnago:,012016,testata esatta
+874,23,a,5,VA,Brebbia:,012017,testata esatta
+875,23,a,8,VA,Bregano:,012144,testata esatta
+876,23,a,11,VA,Brezzo di Bedero:,012020,testata esatta
+877,23,a,14,VA,Brissago- Valtravaglia:,012022,testata esatta
+878,23,a,16,VA,Brissago- Valtravaglia:,012022,testata esatta
+879,23,a,19,VA,Brunello:,012023,testata esatta
+880,23,a,22,VA,Brusimpiano:,012024,testata esatta
+881,23,a,25,VA,Buguggiate:,012025,testata esatta
+882,23,a,29,VA,Busto Arsizio:,012026,testata esatta
+883,23,a,31,VA,Busto Arsizio:,012026,testata esatta
+884,23,a,33,VA,Busto Arsizio:,012026,testata esatta
+885,23,a,35,VA,Busto Arsizio:,012026,testata esatta
+886,23,a,37,VA,Busto Arsizio:,012026,testata esatta
+887,23,a,39,VA,Busto Arsizio:,012026,testata esatta
+888,23,a,41,VA,Busto Arsizio:,012026,testata esatta
+889,23,a,43,VA,Busto Arsizio:,012026,testata esatta
+890,23,a,45,VA,Busto Arsizio:,012026,testata esatta
+891,23,a,47,VA,Busto Arsizio:,012026,testata esatta
+892,23,a,49,VA,Busto Arsizio:,012026,testata esatta
+893,23,b,2,VA,Cadrezzate:,012143,testata esatta
+894,23,b,5,VA,Cairate:,012029,testata esatta
+895,23,b,7,VA,Cairate:,012029,testata esatta
+896,23,b,9,VA,Cairate:,012029,testata esatta
+897,23,b,12,VA,Cantello:,012030,testata esatta
+898,23,b,14,VA,Cantello:,012030,testata esatta
+899,23,b,17,VA,Cardano al Campo:,012032,testata esatta
+900,23,b,19,VA,Cardano al Campo:,012032,testata esatta
+901,23,b,23,VA,Carnago:,012033,testata esatta
+902,23,b,25,VA,Carnago:,012033,testata esatta
+903,23,b,28,VA,Caronno Pertusella:,012034,testata esatta
+904,23,b,31,VA,Caronno Pertusella:,012034,testata esatta
+905,23,b,34,VA,Caronno Varesino:,012035,testata esatta
+906,23,b,36,VA,Caronno Varesino:,012035,testata esatta
+907,23,b,40,VA,Casale Litta:,012036,testata esatta
+908,23,b,42,VA,Casale Litta:,012036,testata esatta
+909,23,b,44,VA,Casale Litta:,012036,testata esatta
+910,23,b,47,VA,Casciago:,012038,testata esatta
+911,23,b,49,VA,Casciago:,012038,testata esatta
+912,24,a,2,VA,Casorate Sempione:,012039,testata esatta
+913,24,a,5,VA,Cassano Magnago:,012040,testata esatta
+914,24,a,7,VA,Cassano Magnago:,012040,testata esatta
+915,24,a,9,VA,Cassano Magnago:,012040,testata esatta
+916,24,a,12,VA,Castellanza:,012042,testata esatta
+917,24,a,13,VA,Castellanza:,012042,testata esatta
+918,24,a,16,VA,Castelseprio:,012044,testata esatta
+919,24,a,19,VA,Castelveccana:,012045,testata esatta
+920,24,a,21,VA,Castelveccana:,012045,testata esatta
+921,24,a,24,VA,Castiglione Olona:,012046,testata esatta
+922,24,a,26,VA,Castiglione Olona:,012046,testata esatta
+923,24,a,29,VA,Castronno:,012047,testata esatta
+924,24,a,31,VA,Cavaria con Premezzo:,012048,testata esatta
+925,24,a,33,VA,Cavaria con Premezzo:,012048,testata esatta
+926,24,a,36,VA,Cazzago Brabbia:,012049,testata esatta
+927,24,a,39,VA,Cislago:,012050,testata esatta
+928,24,a,42,VA,Clivio:,012052,testata esatta
+929,24,a,45,VA,Cocquio Trevisago:,012053,testata esatta
+930,24,b,1,VA,Cocquio Trevisago:,012053,testata esatta
+931,24,b,3,VA,Cocquio Trevisago:,012053,testata esatta
+932,24,b,6,VA,Comabbio:,012054,testata esatta
+933,24,b,9,VA,Comerio:,012055,testata esatta
+934,24,b,12,VA,Crosio della Valle:,012057,testata esatta
+935,24,b,15,VA,Cuasso al Monte:,012058,testata esatta
+936,24,b,17,VA,Cuasso al Monte:,012058,testata esatta
+937,24,b,19,VA,Cuasso al Monte:,012058,testata esatta
+938,24,b,22,VA,Curiglia con Monteviasco:,012061,testata esatta
+939,24,b,25,VA,Daverio:,012064,testata esatta
+940,24,b,27,VA,Daverio:,012064,testata esatta
+941,24,b,29,VA,Daverio:,012064,testata esatta
+942,24,b,32,VA,Fagnano Olona:,012067,testata esatta
+943,24,b,34,VA,Fagnano Olona:,012067,testata esatta
+944,24,b,36,VA,Fagnano Olona:,012067,testata esatta
+945,24,b,39,VA,Ferno:,012068,testata esatta
+946,24,b,42,VA,Gallarate:,012070,testata esatta
+947,24,b,44,VA,Gallarate:,012070,testata esatta
+948,25,a,1,VA,Gallarate:,012070,testata esatta
+949,25,a,3,VA,Gallarate:,012070,testata esatta
+950,25,a,5,VA,Gallarate:,012070,testata esatta
+951,25,a,7,VA,Gallarate:,012070,testata esatta
+952,25,a,9,VA,Gallarate:,012070,testata esatta
+953,25,a,11,VA,Gallarate:,012070,testata esatta
+954,25,a,13,VA,Gallarate:,012070,testata esatta
+955,25,a,15,VA,Gallarate:,012070,testata esatta
+956,25,a,18,VA,Galliate Lombardo:,012071,testata esatta
+957,25,a,21,VA,Gavirate:,012072,testata esatta
+958,25,a,23,VA,Gavirate:,012072,testata esatta
+959,25,a,25,VA,Gavirate:,012072,testata esatta
+960,25,a,28,VA,Gazzada Schianno:,012073,testata esatta
+961,25,a,30,VA,Gazzada Schianno:,012073,testata esatta
+962,25,a,34,VA,Gerenzano:,012075,testata esatta
+963,25,a,37,VA,Germignaga:,012076,testata esatta
+964,25,a,40,VA,Golasecca:,012077,testata esatta
+965,25,a,43,VA,Gorla Maggiore:,012078,testata esatta
+966,25,a,46,VA,Gorla Minore:,012079,testata esatta
+967,25,a,48,VA,Gorla Minore:,012079,testata esatta
+968,25,b,2,VA,Gornate-Olona:,012080,testata esatta
+969,25,b,5,VA,Grantola:,012081,testata esatta
+970,25,b,8,VA,Inarzo:,012082,testata esatta
+971,25,b,10,VA,Induno Olona.,012083,testata senza due punti
+972,25,b,12,VA,Induno Olona.,012083,testata senza due punti
+973,25,b,15,VA,Ispra:,012084,testata esatta
+974,25,b,19,VA,Jerago con Orago:,012085,testata esatta
+975,25,b,21,VA,Jerago con Orago:,012085,testata esatta
+976,25,b,24,VA,Laveno-Mombello:,012087,testata esatta
+977,25,b,26,VA,Laveno-Mombello:,012087,testata esatta
+978,25,b,28,VA,Laveno-Mombello:,012087,testata esatta
+979,25,b,30,VA,Laveno-Mombello:,012087,testata esatta
+980,25,b,33,VA,Leggiuno:,012088,testata esatta
+981,25,b,35,VA,Leggiuno:,012088,testata esatta
+982,25,b,38,VA,Lonate Ceppino:,012089,testata esatta
+983,25,b,41,VA,Lonate Pozzolo:,012090,testata esatta
+984,25,b,43,VA,Lonate Pozzolo:,012090,testata esatta
+985,25,b,45,VA,Lonate Pozzolo:,012090,testata esatta
+986,26,a,2,VA,Lozza:,012091,testata esatta
+987,26,a,5,VA,Luino:,012092,testata esatta
+988,26,a,7,VA,Luino:,012092,testata esatta
+989,26,a,9,VA,Luino:,012092,testata esatta
+990,26,a,11,VA,Luino:,012092,testata esatta
+991,26,a,13,VA,Luino:,012092,testata esatta
+992,26,a,16,VA,Luvinate:,012093,testata esatta
+993,26,a,19,VA,Maccagno:,012142,testata esatta
+994,26,a,21,VA,Maccagno:,012142,testata esatta
+995,26,a,24,VA,Malgesso:,012144,testata esatta
+996,26,a,27,VA,Malnate:,012096,testata esatta
+997,26,a,30,VA,Malnate:,012096,testata esatta
+998,26,a,32,VA,Malnate:,012096,testata esatta
+999,26,a,35,VA,Marnate:,012098,testata esatta
+1000,26,a,37,VA,Marnate:,012098,testata esatta
+1001,26,a,40,VA,Mercallo:,012101,testata esatta
+1002,26,a,43,VA,Mesenzana:,012102,testata esatta
+1003,26,a,46,VA,Mon tegrino- Valtravaglia:,012103,testata OCR simile
+1004,26,a,48,VA,Mon tegrino- Valtravaglia:,012103,testata OCR simile
+1005,26,b,2,VA,Monvalle:,012104,testata esatta
+1006,26,b,5,VA,Morazzone:,012105,testata esatta
+1007,26,b,8,VA,Mornago:,012106,testata esatta
+1008,26,b,10,VA,Mornago:,012106,testata esatta
+1009,26,b,12,VA,Mornago:,012106,testata esatta
+1010,26,b,14,VA,Mornago:,012106,testata esatta
+1011,26,b,17,VA,Oggiona con S. Stefano:,012107,testata OCR simile
+1012,26,b,19,VA,Oggiona con S. Stefano:,012107,testata OCR simile
+1013,26,b,22,VA,Olgiate Olona:,012108,testata esatta
+1014,26,b,24,VA,Olgiate Olona:,012108,testata esatta
+1015,26,b,26,VA,Olgiate Olona:,012108,testata esatta
+1016,26,b,29,VA,Origgio:,012109,testata esatta
+1017,26,b,32,VA,Osmate:,012143,testata esatta
+1018,26,b,35,VA,Pino sulla Sponda del Lago Maggiore:,012142,testata esatta
+1019,26,b,37,VA,Porto Ceresio:,012113,testata esatta
+1020,26,b,40,VA,Porto Valtravaglia:,012114,testata esatta
+1021,26,b,42,VA,Porto Valtravaglia:,012114,testata esatta
+1022,26,b,45,VA,Ranco:,012116,testata esatta
+1023,27,a,2,VA,Saltrio:,012117,testata esatta
+1024,27,a,5,VA,Samarate:,012118,testata esatta
+1025,27,a,7,VA,Samarate:,012118,testata esatta
+1026,27,a,9,VA,Samarate:,012118,testata esatta
+1027,27,a,11,VA,Samarate:,012118,testata esatta
+1028,27,a,14,VA,Sangiano:,012141,testata esatta
+1029,27,a,17,VA,Saronno:,012119,testata esatta
+1030,27,a,19,VA,Saronno:,012119,testata esatta
+1031,27,a,21,VA,Saronno:,012119,testata esatta
+1032,27,a,23,VA,Saronno:,012119,testata esatta
+1033,27,a,25,VA,Saronno:,012119,testata esatta
+1034,27,a,27,VA,Saronno:,012119,testata esatta
+1035,27,a,30,VA,Sesto Calende:,012120,testata esatta
+1036,27,a,32,VA,Sesto Calende:,012120,testata esatta
+1037,27,a,34,VA,Sesto Calende:,012120,testata esatta
+1038,27,a,36,VA,Sesto Calende:,012120,testata esatta
+1039,27,a,38,VA,Sesto Calende:,012120,testata esatta
+1040,27,a,41,VA,Solbiate Arno:,012121,testata esatta
+1041,27,a,44,VA,Solbiate Olona:,012122,testata esatta
+1042,27,a,47,VA,Somma Lombardo:,012123,testata esatta
+1043,27,a,49,VA,Somma Lombardo:,012123,testata esatta
+1044,27,b,1,VA,Somma Lombardo:,012123,testata esatta
+1045,27,b,4,VA,Somma Lombardo:,012123,testata esatta
+1046,27,b,6,VA,Somma Lombardo:,012123,testata esatta
+1047,27,b,9,VA,Sumirago:,012124,testata esatta
+1048,27,b,11,VA,Sumirago:,012124,testata esatta
+1049,27,b,13,VA,Sumirago:,012124,testata esatta
+1050,27,b,15,VA,Sumirago:,012124,testata esatta
+1051,27,b,17,VA,Sumirago:,012124,testata esatta
+1052,27,b,20,VA,Taino:,012125,testata esatta
+1053,27,b,23,VA,Ternate:,012126,testata esatta
+1054,27,b,26,VA,Tradate:,012127,testata esatta
+1055,27,b,28,VA,Tradate:,012127,testata esatta
+1056,27,b,30,VA,Tradate:,012127,testata esatta
+1057,27,b,33,VA,Travedona-Monate:,012128,testata esatta
+1058,27,b,35,VA,Travedona-Monate:,012128,testata esatta
+1059,27,b,38,VA,Uboldo:,012130,testata esatta
+1060,27,b,41,VA,Valganna:,012131,testata esatta
+1061,27,b,44,VA,Valganna:,012131,testata esatta
+1062,27,b,47,VA,Varano Borghi:,012132,testata esatta
+1063,28,a,2,VA,Varese:,012133,testata esatta
+1064,28,a,4,VA,Varese:,012133,testata esatta
+1065,28,a,6,VA,Varese:,012133,testata esatta
+1066,28,a,8,VA,Varese:,012133,testata esatta
+1067,28,a,10,VA,Varese:,012133,testata esatta
+1068,28,a,12,VA,Varese:,012133,testata esatta
+1069,28,a,14,VA,Varese:,012133,testata esatta
+1070,28,a,16,VA,Varese:,012133,testata esatta
+1071,28,a,18,VA,Varese:,012133,"testata esatta, numero verificato"
+1072,28,a,20,VA,Varese:,012133,testata esatta
+1073,28,a,22,VA,Varese:,012133,testata esatta
+1074,28,a,24,VA,Varese:,012133,testata esatta
+1075,28,a,26,VA,Varese:,012133,testata esatta
+1076,28,a,28,VA,Varese:,012133,testata esatta
+1077,28,a,30,VA,Varese:,012133,testata esatta
+1078,28,a,32,VA,Varese:,012133,"testata esatta, numero verificato"
+1079,28,a,34,VA,Varese:,012133,testata esatta
+1080,28,a,36,VA,Varese:,012133,testata esatta
+1081,28,a,38,VA,Varese:,012133,testata esatta
+1082,28,a,40,VA,Varese:,012133,testata esatta
+1083,28,a,42,VA,Varese:,012133,testata esatta
+1084,28,a,44,VA,Varese:,012133,testata esatta
+1085,28,a,46,VA,Varese:,012133,testata esatta
+1086,28,a,48,VA,Varese:,012133,testata esatta
+1087,28,a,50,VA,Varese:,012133,testata esatta
+1088,28,a,52,VA,Varese:,012133,testata esatta
+1089,28,b,1,VA,Varese:,012133,testata esatta
+1090,28,b,3,VA,Varese:,012133,testata esatta
+1091,28,b,6,VA,Vedano Olona:,012134,testata esatta
+1092,28,b,9,VA,Veddasca:,012142,testata esatta
+1093,28,b,11,VA,Venegono Inferiore:,012136,testata esatta
+1094,28,b,14,VA,Venegono Superiore:,012137,testata esatta
+1095,28,b,17,VA,Vergiate:,012138,testata esatta
+1096,28,b,19,VA,Vergiate:,012138,testata esatta
+1097,28,b,21,VA,Vergiate:,012138,testata esatta
+1098,28,b,23,VA,Vergiate:,012138,testata esatta
+1099,28,b,25,VA,Vergiate:,012138,testata esatta
+1100,28,b,28,VA,Viggiù:,012139,testata esatta
+1101,28,b,30,VA,Viggiù:,012139,testata esatta
+1102,28,b,33,VA,Vizzola Ticino:,012140,testata esatta
+1103,28,b,34,VA,Vizzola Ticino:,012140,testata esatta

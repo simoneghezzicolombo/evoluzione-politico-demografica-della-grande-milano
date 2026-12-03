@@ -1,0 +1,649 @@
+area,confronto,famiglia,da,a,delta_quota,delta_saldo,saldo_segno_fisso,scarto_di_classificazione
+Meratese,livello area,popolari,1994,1996,-6.368487151784787,9.141508060490631,0.0,9.141508060490631
+Meratese,livello area,popolari,1996,2001,10.302803500658731,10.302803500658731,0.0,10.302803500658731
+Meratese,livello area,popolari,1994,2001,3.9343163488739443,19.444311561149362,0.0,19.444311561149362
+Meratese,livello area,ccd_cdu,1994,1996,5.620956530510387,-5.620956530510387,-5.620956530510387,0.0
+Meratese,livello area,ccd_cdu,1996,2001,-3.218382899150944,3.218382899150944,3.218382899150944,0.0
+Meratese,livello area,ccd_cdu,1994,2001,2.402573631359443,-2.402573631359443,-2.402573631359443,0.0
+Meratese,livello area,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Meratese,livello area,democrazia_europea,1996,2001,1.3001468632299622,0.0,0.0,0.0
+Meratese,livello area,democrazia_europea,1994,2001,1.3001468632299622,0.0,0.0,0.0
+Meratese,livello area,patto_segni,1994,1996,-5.863885298439662,0.0,0.0,0.0
+Meratese,livello area,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Meratese,livello area,patto_segni,1994,2001,-5.863885298439662,0.0,0.0,0.0
+Meratese,livello area,lega,1994,1996,7.845192208142703,-7.845192208142703,-7.845192208142703,0.0
+Meratese,livello area,lega,1996,2001,-17.352672512093733,17.352672512093733,17.352672512093733,0.0
+Meratese,livello area,lega,1994,2001,-9.507480303951029,9.507480303951029,9.507480303951029,0.0
+Meratese,livello area,forza_italia,1994,1996,-3.335977358072862,3.335977358072862,3.335977358072862,0.0
+Meratese,livello area,forza_italia,1996,2001,10.995688862230303,-10.995688862230303,-10.995688862230303,0.0
+Meratese,livello area,forza_italia,1994,2001,7.659711504157442,-7.659711504157442,-7.659711504157442,0.0
+Meratese,livello area,pds_ds,1994,1996,1.7015072131294,1.7015072131294,1.7015072131294,0.0
+Meratese,livello area,pds_ds,1996,2001,-2.8722129942045362,-2.8722129942045362,-2.8722129942045362,0.0
+Meratese,livello area,pds_ds,1994,2001,-1.1707057810751362,-1.1707057810751362,-1.1707057810751362,0.0
+Meratese,livello area,prc_pdci,1994,1996,1.6065888466258718,1.6065888466258718,1.6065888466258718,0.0
+Meratese,livello area,prc_pdci,1996,2001,-0.10008201239187668,-0.10008201239187668,-0.10008201239187668,0.0
+Meratese,livello area,prc_pdci,1994,2001,1.506506834233995,1.506506834233995,1.506506834233995,0.0
+Meratese,livello area,destra_post_msi,1994,1996,2.791218995707641,-2.41174010442697,-2.791218995707641,0.3794788912806706
+Meratese,livello area,destra_post_msi,1996,2001,-0.44610129799815584,0.54559952015018,0.44610129799815584,0.09949822215202413
+Meratese,livello area,destra_post_msi,1994,2001,2.345117697709485,-1.8661405842767902,-2.345117697709485,0.4789771134326947
+Meratese,livello area,altre_sinistra,1994,1996,1.472271967563082,1.472271967563082,1.472271967563082,0.0
+Meratese,livello area,altre_sinistra,1996,2001,-4.792074039201079,-4.792074039201079,-4.792074039201079,0.0
+Meratese,livello area,altre_sinistra,1994,2001,-3.319802071637998,-3.319802071637998,-3.319802071637998,0.0
+Meratese,livello area,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Meratese,livello area,altre_destra,1996,2001,0.6351194065619967,-0.6351194065619967,-0.6351194065619967,0.0
+Meratese,livello area,altre_destra,1994,2001,0.6351194065619967,-0.6351194065619967,-0.6351194065619967,0.0
+Meratese,livello area,altre_neutrali,1994,1996,-5.4693859533817735,0.0,0.0,0.0
+Meratese,livello area,altre_neutrali,1996,2001,5.547767122359332,0.0,0.0,0.0
+Meratese,livello area,altre_neutrali,1994,2001,0.07838116897755824,0.0,0.0,0.0
+Nucleo meratese,livello area,popolari,1994,1996,-5.631505507537416,10.32958729863589,0.0,10.32958729863589
+Nucleo meratese,livello area,popolari,1996,2001,10.729849669732829,10.729849669732829,0.0,10.729849669732829
+Nucleo meratese,livello area,popolari,1994,2001,5.098344162195415,21.059436968368722,0.0,21.059436968368722
+Nucleo meratese,livello area,ccd_cdu,1994,1996,5.6074754721090425,-5.6074754721090425,-5.6074754721090425,0.0
+Nucleo meratese,livello area,ccd_cdu,1996,2001,-3.1209109615562793,3.1209109615562793,3.1209109615562793,0.0
+Nucleo meratese,livello area,ccd_cdu,1994,2001,2.4865645105527627,-2.4865645105527627,-2.4865645105527627,0.0
+Nucleo meratese,livello area,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Nucleo meratese,livello area,democrazia_europea,1996,2001,1.4034802047619486,0.0,0.0,0.0
+Nucleo meratese,livello area,democrazia_europea,1994,2001,1.4034802047619486,0.0,0.0,0.0
+Nucleo meratese,livello area,patto_segni,1994,1996,-6.2615561987736,0.0,0.0,0.0
+Nucleo meratese,livello area,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Nucleo meratese,livello area,patto_segni,1994,2001,-6.2615561987736,0.0,0.0,0.0
+Nucleo meratese,livello area,lega,1994,1996,7.148078299370929,-7.148078299370929,-7.148078299370929,0.0
+Nucleo meratese,livello area,lega,1996,2001,-16.482274674299152,16.482274674299152,16.482274674299152,0.0
+Nucleo meratese,livello area,lega,1994,2001,-9.334196374928224,9.334196374928224,9.334196374928224,0.0
+Nucleo meratese,livello area,forza_italia,1994,1996,-3.7741940801041265,3.7741940801041265,3.7741940801041265,0.0
+Nucleo meratese,livello area,forza_italia,1996,2001,10.522653401792159,-10.522653401792159,-10.522653401792159,0.0
+Nucleo meratese,livello area,forza_italia,1994,2001,6.748459321688032,-6.748459321688032,-6.748459321688032,0.0
+Nucleo meratese,livello area,pds_ds,1994,1996,2.499575822385485,2.499575822385485,2.499575822385485,0.0
+Nucleo meratese,livello area,pds_ds,1996,2001,-3.452637847178871,-3.452637847178871,-3.452637847178871,0.0
+Nucleo meratese,livello area,pds_ds,1994,2001,-0.953062024793385,-0.953062024793385,-0.953062024793385,0.0
+Nucleo meratese,livello area,prc_pdci,1994,1996,1.8451235319066963,1.8451235319066963,1.8451235319066963,0.0
+Nucleo meratese,livello area,prc_pdci,1996,2001,-0.21420683580457872,-0.21420683580457872,-0.21420683580457872,0.0
+Nucleo meratese,livello area,prc_pdci,1994,2001,1.6309166961021178,1.6309166961021178,1.6309166961021178,0.0
+Nucleo meratese,livello area,destra_post_msi,1994,1996,2.825357938109982,-2.4206441529741434,-2.825357938109982,0.4047137851358387
+Nucleo meratese,livello area,destra_post_msi,1996,2001,-0.46232335502858773,0.51723596703692,0.46232335502858773,0.054912612008332244
+Nucleo meratese,livello area,destra_post_msi,1994,2001,2.363034583081394,-1.9034081859372234,-2.363034583081394,0.459626397144171
+Nucleo meratese,livello area,altre_sinistra,1994,1996,1.3364289911813891,1.3364289911813891,1.3364289911813891,0.0
+Nucleo meratese,livello area,altre_sinistra,1996,2001,-5.062719397087876,-5.062719397087876,-5.062719397087876,0.0
+Nucleo meratese,livello area,altre_sinistra,1994,2001,-3.7262904059064863,-3.7262904059064863,-3.7262904059064863,0.0
+Nucleo meratese,livello area,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Nucleo meratese,livello area,altre_destra,1996,2001,0.5005890315528994,-0.5005890315528994,-0.5005890315528994,0.0
+Nucleo meratese,livello area,altre_destra,1994,2001,0.5005890315528994,-0.5005890315528994,-0.5005890315528994,0.0
+Nucleo meratese,livello area,altre_neutrali,1994,1996,-5.594784268648381,0.0,0.0,0.0
+Nucleo meratese,livello area,altre_neutrali,1996,2001,5.638500763115506,0.0,0.0,0.0
+Nucleo meratese,livello area,altre_neutrali,1994,2001,0.04371649446712527,0.0,0.0,0.0
+Olgiate Molgora,livello area,popolari,1994,1996,-6.582889029317128,10.025062656641603,0.0,10.025062656641603
+Olgiate Molgora,livello area,popolari,1996,2001,9.661024068551265,9.661024068551265,0.0,9.661024068551265
+Olgiate Molgora,livello area,popolari,1994,2001,3.0781350392341373,19.68608672519287,0.0,19.68608672519287
+Olgiate Molgora,livello area,ccd_cdu,1994,1996,5.112781954887218,-5.112781954887218,-5.112781954887218,0.0
+Olgiate Molgora,livello area,ccd_cdu,1996,2001,-2.5057056047941084,2.5057056047941084,2.5057056047941084,0.0
+Olgiate Molgora,livello area,ccd_cdu,1994,2001,2.60707635009311,-2.60707635009311,-2.60707635009311,0.0
+Olgiate Molgora,livello area,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Olgiate Molgora,livello area,democrazia_europea,1996,2001,1.0641127959563714,0.0,0.0,0.0
+Olgiate Molgora,livello area,democrazia_europea,1994,2001,1.0641127959563714,0.0,0.0,0.0
+Olgiate Molgora,livello area,patto_segni,1994,1996,-6.240563663814796,0.0,0.0,0.0
+Olgiate Molgora,livello area,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Olgiate Molgora,livello area,patto_segni,1994,2001,-6.240563663814796,0.0,0.0,0.0
+Olgiate Molgora,livello area,lega,1994,1996,8.729322046939192,-8.729322046939192,-8.729322046939192,0.0
+Olgiate Molgora,livello area,lega,1996,2001,-16.691029249100403,16.691029249100403,16.691029249100403,0.0
+Olgiate Molgora,livello area,lega,1994,2001,-7.961707202161213,7.961707202161213,7.961707202161213,0.0
+Olgiate Molgora,livello area,forza_italia,1994,1996,-3.6052385619307437,3.6052385619307437,3.6052385619307437,0.0
+Olgiate Molgora,livello area,forza_italia,1996,2001,10.328334803489163,-10.328334803489163,-10.328334803489163,0.0
+Olgiate Molgora,livello area,forza_italia,1994,2001,6.7230962415584195,-6.7230962415584195,-6.7230962415584195,0.0
+Olgiate Molgora,livello area,pds_ds,1994,1996,2.8456773539283535,2.8456773539283535,2.8456773539283535,0.0
+Olgiate Molgora,livello area,pds_ds,1996,2001,-4.107055347866873,-4.107055347866873,-4.107055347866873,0.0
+Olgiate Molgora,livello area,pds_ds,1994,2001,-1.2613779939385195,-1.2613779939385195,-1.2613779939385195,0.0
+Olgiate Molgora,livello area,prc_pdci,1994,1996,2.114079864987078,2.114079864987078,2.114079864987078,0.0
+Olgiate Molgora,livello area,prc_pdci,1996,2001,0.21926324190364177,0.21926324190364177,0.21926324190364177,0.0
+Olgiate Molgora,livello area,prc_pdci,1994,2001,2.3333431068907196,2.3333431068907196,2.3333431068907196,0.0
+Olgiate Molgora,livello area,destra_post_msi,1994,1996,2.6419092522448544,-2.2659694026207946,-2.6419092522448544,0.3759398496240598
+Olgiate Molgora,livello area,destra_post_msi,1996,2001,-0.7025944750143518,0.6192856442782944,0.7025944750143518,-0.08330883073605744
+Olgiate Molgora,livello area,destra_post_msi,1994,2001,1.9393147772305026,-1.6466837583425002,-1.9393147772305026,0.29263101888800236
+Olgiate Molgora,livello area,altre_sinistra,1994,1996,1.0562011470548534,1.0562011470548534,1.0562011470548534,0.0
+Olgiate Molgora,livello area,altre_sinistra,1996,2001,-4.6070483471247945,-4.6070483471247945,-4.6070483471247945,0.0
+Olgiate Molgora,livello area,altre_sinistra,1994,2001,-3.550847200069941,-3.550847200069941,-3.550847200069941,0.0
+Olgiate Molgora,livello area,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Olgiate Molgora,livello area,altre_destra,1996,2001,0.3990422984836392,-0.3990422984836392,-0.3990422984836392,0.0
+Olgiate Molgora,livello area,altre_destra,1994,2001,0.3990422984836392,-0.3990422984836392,-0.3990422984836392,0.0
+Olgiate Molgora,livello area,altre_neutrali,1994,1996,-6.071280364978879,0.0,0.0,0.0
+Olgiate Molgora,livello area,altre_neutrali,1996,2001,6.941655815516444,0.0,0.0,0.0
+Olgiate Molgora,livello area,altre_neutrali,1994,2001,0.8703754505375647,0.0,0.0,0.0
+Brianza centrale allargata,livello area,popolari,1994,1996,-5.37177341617471,6.339500990312352,0.0,6.339500990312352
+Brianza centrale allargata,livello area,popolari,1996,2001,9.39451856166502,9.39451856166502,0.0,9.39451856166502
+Brianza centrale allargata,livello area,popolari,1994,2001,4.02274514549031,15.734019551977372,0.0,15.734019551977372
+Brianza centrale allargata,livello area,ccd_cdu,1994,1996,5.2373428690351895,-5.2373428690351895,-5.2373428690351895,0.0
+Brianza centrale allargata,livello area,ccd_cdu,1996,2001,-2.887418873408546,2.887418873408546,2.887418873408546,0.0
+Brianza centrale allargata,livello area,ccd_cdu,1994,2001,2.3499239956266447,-2.3499239956266447,-2.3499239956266447,0.0
+Brianza centrale allargata,livello area,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Brianza centrale allargata,livello area,democrazia_europea,1996,2001,0.9475313746125809,0.0,0.0,0.0
+Brianza centrale allargata,livello area,democrazia_europea,1994,2001,0.9475313746125809,0.0,0.0,0.0
+Brianza centrale allargata,livello area,patto_segni,1994,1996,-4.628913458350106,0.0,0.0,0.0
+Brianza centrale allargata,livello area,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Brianza centrale allargata,livello area,patto_segni,1994,2001,-4.628913458350106,0.0,0.0,0.0
+Brianza centrale allargata,livello area,lega,1994,1996,4.048577236546302,-4.048577236546302,-4.048577236546302,0.0
+Brianza centrale allargata,livello area,lega,1996,2001,-14.954411038880297,14.954411038880297,14.954411038880297,0.0
+Brianza centrale allargata,livello area,lega,1994,2001,-10.905833802333992,10.905833802333992,10.905833802333992,0.0
+Brianza centrale allargata,livello area,forza_italia,1994,1996,-1.409645460144732,1.409645460144732,1.409645460144732,0.0
+Brianza centrale allargata,livello area,forza_italia,1996,2001,10.333081279254632,-10.333081279254632,-10.333081279254632,0.0
+Brianza centrale allargata,livello area,forza_italia,1994,2001,8.923435819109898,-8.923435819109898,-8.923435819109898,0.0
+Brianza centrale allargata,livello area,pds_ds,1994,1996,1.8150888239036715,1.8150888239036715,1.8150888239036715,0.0
+Brianza centrale allargata,livello area,pds_ds,1996,2001,-3.351020419499832,-3.351020419499832,-3.351020419499832,0.0
+Brianza centrale allargata,livello area,pds_ds,1994,2001,-1.53593159559616,-1.53593159559616,-1.53593159559616,0.0
+Brianza centrale allargata,livello area,prc_pdci,1994,1996,1.695603230543353,1.695603230543353,1.695603230543353,0.0
+Brianza centrale allargata,livello area,prc_pdci,1996,2001,-0.3752313630087849,-0.3752313630087849,-0.3752313630087849,0.0
+Brianza centrale allargata,livello area,prc_pdci,1994,2001,1.3203718675345684,1.3203718675345684,1.3203718675345684,0.0
+Brianza centrale allargata,livello area,destra_post_msi,1994,1996,3.1057430330080846,-2.593551024885289,-3.1057430330080846,0.5121920081227951
+Brianza centrale allargata,livello area,destra_post_msi,1996,2001,-0.1000045276157119,-0.31744299432632084,0.1000045276157119,-0.4174475219420328
+Brianza centrale allargata,livello area,destra_post_msi,1994,2001,3.005738505392373,-2.91099401921161,-3.005738505392373,0.0947444861807623
+Brianza centrale allargata,livello area,altre_sinistra,1994,1996,0.3449692203507937,0.3449692203507937,0.3449692203507937,0.0
+Brianza centrale allargata,livello area,altre_sinistra,1996,2001,-3.982416866772581,-3.982416866772581,-3.982416866772581,0.0
+Brianza centrale allargata,livello area,altre_sinistra,1994,2001,-3.637447646421787,-3.637447646421787,-3.637447646421787,0.0
+Brianza centrale allargata,livello area,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Brianza centrale allargata,livello area,altre_destra,1996,2001,0.08335138313412857,-0.08335138313412857,-0.08335138313412857,0.0
+Brianza centrale allargata,livello area,altre_destra,1994,2001,0.08335138313412857,-0.08335138313412857,-0.08335138313412857,0.0
+Brianza centrale allargata,livello area,altre_neutrali,1994,1996,-4.8369920787178495,0.0,0.0,0.0
+Brianza centrale allargata,livello area,altre_neutrali,1996,2001,4.892020490519391,0.0,0.0,0.0
+Brianza centrale allargata,livello area,altre_neutrali,1994,2001,0.0550284118015409,0.0,0.0,0.0
+Vimercatese,livello area,popolari,1994,1996,-5.996306882464158,8.616290265630933,0.0,8.616290265630933
+Vimercatese,livello area,popolari,1996,2001,10.279806506738021,10.279806506738021,0.0,10.279806506738021
+Vimercatese,livello area,popolari,1994,2001,4.283499624273863,18.896096772368956,0.0,18.896096772368956
+Vimercatese,livello area,ccd_cdu,1994,1996,5.367648284251015,-5.367648284251015,-5.367648284251015,0.0
+Vimercatese,livello area,ccd_cdu,1996,2001,-2.849784414483617,2.849784414483617,2.849784414483617,0.0
+Vimercatese,livello area,ccd_cdu,1994,2001,2.517863869767397,-2.517863869767397,-2.517863869767397,0.0
+Vimercatese,livello area,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Vimercatese,livello area,democrazia_europea,1996,2001,0.8484433127967717,0.0,0.0,0.0
+Vimercatese,livello area,democrazia_europea,1994,2001,0.8484433127967717,0.0,0.0,0.0
+Vimercatese,livello area,patto_segni,1994,1996,-4.0445900322330655,0.0,0.0,0.0
+Vimercatese,livello area,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Vimercatese,livello area,patto_segni,1994,2001,-4.0445900322330655,0.0,0.0,0.0
+Vimercatese,livello area,lega,1994,1996,2.906716334832701,-2.906716334832701,-2.906716334832701,0.0
+Vimercatese,livello area,lega,1996,2001,-11.690265545948902,11.690265545948902,11.690265545948902,0.0
+Vimercatese,livello area,lega,1994,2001,-8.783549211116204,8.783549211116204,8.783549211116204,0.0
+Vimercatese,livello area,forza_italia,1994,1996,-1.3111044003300825,1.3111044003300825,1.3111044003300825,0.0
+Vimercatese,livello area,forza_italia,1996,2001,7.103244220053788,-7.103244220053788,-7.103244220053788,0.0
+Vimercatese,livello area,forza_italia,1994,2001,5.7921398197237055,-5.7921398197237055,-5.7921398197237055,0.0
+Vimercatese,livello area,pds_ds,1994,1996,2.8048714281159226,2.8048714281159226,2.8048714281159226,0.0
+Vimercatese,livello area,pds_ds,1996,2001,-4.842208091003959,-4.842208091003959,-4.842208091003959,0.0
+Vimercatese,livello area,pds_ds,1994,2001,-2.037336662888037,-2.037336662888037,-2.037336662888037,0.0
+Vimercatese,livello area,prc_pdci,1994,1996,2.108854843320396,2.108854843320396,2.108854843320396,0.0
+Vimercatese,livello area,prc_pdci,1996,2001,-0.19857089747924755,-0.19857089747924755,-0.19857089747924755,0.0
+Vimercatese,livello area,prc_pdci,1994,2001,1.9102839458411482,1.9102839458411482,1.9102839458411482,0.0
+Vimercatese,livello area,destra_post_msi,1994,1996,3.392238657832986,-2.9272261901032315,-3.392238657832986,0.465012467729755
+Vimercatese,livello area,destra_post_msi,1996,2001,-0.09138934168102164,-0.3736231260487334,0.09138934168102164,-0.465012467729755
+Vimercatese,livello area,destra_post_msi,1994,2001,3.300849316151964,-3.300849316151964,-3.300849316151964,0.0
+Vimercatese,livello area,altre_sinistra,1994,1996,-0.8701500276861666,-0.8701500276861666,-0.8701500276861666,0.0
+Vimercatese,livello area,altre_sinistra,1996,2001,-3.9717046541436645,-3.9717046541436645,-3.9717046541436645,0.0
+Vimercatese,livello area,altre_sinistra,1994,2001,-4.8418546818298305,-4.8418546818298305,-4.8418546818298305,0.0
+Vimercatese,livello area,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Vimercatese,livello area,altre_destra,1996,2001,0.0,0.0,0.0,0.0
+Vimercatese,livello area,altre_destra,1994,2001,0.0,0.0,0.0,0.0
+Vimercatese,livello area,altre_neutrali,1994,1996,-4.358178205639547,0.0,0.0,0.0
+Vimercatese,livello area,altre_neutrali,1996,2001,5.412428905151836,0.0,0.0,0.0
+Vimercatese,livello area,altre_neutrali,1994,2001,1.0542506995122891,0.0,0.0,0.0
+Brianza centrale (9),livello area,popolari,1994,1996,-5.566648734483909,5.938797608313006,0.0,5.938797608313006
+Brianza centrale (9),livello area,popolari,1996,2001,8.737841624916026,8.737841624916026,0.0,8.737841624916026
+Brianza centrale (9),livello area,popolari,1994,2001,3.171192890432116,14.676639233229032,0.0,14.676639233229032
+Brianza centrale (9),livello area,ccd_cdu,1994,1996,5.715788762647574,-5.715788762647574,-5.715788762647574,0.0
+Brianza centrale (9),livello area,ccd_cdu,1996,2001,-3.1224163053102085,3.1224163053102085,3.1224163053102085,0.0
+Brianza centrale (9),livello area,ccd_cdu,1994,2001,2.593372457337366,-2.593372457337366,-2.593372457337366,0.0
+Brianza centrale (9),livello area,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Brianza centrale (9),livello area,democrazia_europea,1996,2001,0.9801402452663357,0.0,0.0,0.0
+Brianza centrale (9),livello area,democrazia_europea,1994,2001,0.9801402452663357,0.0,0.0,0.0
+Brianza centrale (9),livello area,patto_segni,1994,1996,-4.575347615653936,0.0,0.0,0.0
+Brianza centrale (9),livello area,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Brianza centrale (9),livello area,patto_segni,1994,2001,-4.575347615653936,0.0,0.0,0.0
+Brianza centrale (9),livello area,lega,1994,1996,3.4754704789999327,-3.4754704789999327,-3.4754704789999327,0.0
+Brianza centrale (9),livello area,lega,1996,2001,-14.297678729795296,14.297678729795296,14.297678729795296,0.0
+Brianza centrale (9),livello area,lega,1994,2001,-10.822208250795363,10.822208250795363,10.822208250795363,0.0
+Brianza centrale (9),livello area,forza_italia,1994,1996,-1.3034534856397397,1.3034534856397397,1.3034534856397397,0.0
+Brianza centrale (9),livello area,forza_italia,1996,2001,10.672707087616228,-10.672707087616228,-10.672707087616228,0.0
+Brianza centrale (9),livello area,forza_italia,1994,2001,9.369253601976489,-9.369253601976489,-9.369253601976489,0.0
+Brianza centrale (9),livello area,pds_ds,1994,1996,2.233405455552727,2.233405455552727,2.233405455552727,0.0
+Brianza centrale (9),livello area,pds_ds,1996,2001,-3.3211274799867017,-3.3211274799867017,-3.3211274799867017,0.0
+Brianza centrale (9),livello area,pds_ds,1994,2001,-1.087722024433974,-1.087722024433974,-1.087722024433974,0.0
+Brianza centrale (9),livello area,prc_pdci,1994,1996,1.5371106298309505,1.5371106298309505,1.5371106298309505,0.0
+Brianza centrale (9),livello area,prc_pdci,1996,2001,-0.27899135746798376,-0.27899135746798376,-0.27899135746798376,0.0
+Brianza centrale (9),livello area,prc_pdci,1994,2001,1.2581192723629668,1.2581192723629668,1.2581192723629668,0.0
+Brianza centrale (9),livello area,destra_post_msi,1994,1996,3.221389007594958,-2.683496707054041,-3.221389007594958,0.5378923005409172
+Brianza centrale (9),livello area,destra_post_msi,1996,2001,-0.2260957007818781,-0.31179659975903906,0.2260957007818781,-0.5378923005409172
+Brianza centrale (9),livello area,destra_post_msi,1994,2001,2.99529330681308,-2.99529330681308,-2.99529330681308,0.0
+Brianza centrale (9),livello area,altre_sinistra,1994,1996,0.16019851661562523,0.16019851661562523,0.16019851661562523,0.0
+Brianza centrale (9),livello area,altre_sinistra,1996,2001,-3.8510776564972056,-3.8510776564972056,-3.8510776564972056,0.0
+Brianza centrale (9),livello area,altre_sinistra,1994,2001,-3.69087913988158,-3.69087913988158,-3.69087913988158,0.0
+Brianza centrale (9),livello area,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Brianza centrale (9),livello area,altre_destra,1996,2001,0.0,0.0,0.0,0.0
+Brianza centrale (9),livello area,altre_destra,1994,2001,0.0,0.0,0.0,0.0
+Brianza centrale (9),livello area,altre_neutrali,1994,1996,-4.89791301546418,0.0,0.0,0.0
+Brianza centrale (9),livello area,altre_neutrali,1996,2001,4.706698272040682,0.0,0.0,0.0
+Brianza centrale (9),livello area,altre_neutrali,1994,2001,-0.1912147434234993,0.0,0.0,0.0
+"conservatore, arretramento non monotono",livello gruppo,popolari,1994,1996,-11.291263776061617,5.424189585952701,0.0,5.424189585952701
+"conservatore, arretramento non monotono",livello gruppo,popolari,1996,2001,5.535510044652417,5.535510044652417,0.0,5.535510044652417
+"conservatore, arretramento non monotono",livello gruppo,popolari,1994,2001,-5.755753731409201,10.95969963060512,0.0,10.95969963060512
+"conservatore, arretramento non monotono",livello gruppo,ccd_cdu,1994,1996,7.057483218758369,-7.057483218758369,-7.057483218758369,0.0
+"conservatore, arretramento non monotono",livello gruppo,ccd_cdu,1996,2001,-4.230043182107932,4.230043182107932,4.230043182107932,0.0
+"conservatore, arretramento non monotono",livello gruppo,ccd_cdu,1994,2001,2.8274400366504366,-2.8274400366504366,-2.8274400366504366,0.0
+"conservatore, arretramento non monotono",livello gruppo,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+"conservatore, arretramento non monotono",livello gruppo,democrazia_europea,1996,2001,1.8354863666424148,0.0,0.0,0.0
+"conservatore, arretramento non monotono",livello gruppo,democrazia_europea,1994,2001,1.8354863666424148,0.0,0.0,0.0
+"conservatore, arretramento non monotono",livello gruppo,patto_segni,1994,1996,-4.045301583424121,0.0,0.0,0.0
+"conservatore, arretramento non monotono",livello gruppo,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+"conservatore, arretramento non monotono",livello gruppo,patto_segni,1994,2001,-4.045301583424121,0.0,0.0,0.0
+"conservatore, arretramento non monotono",livello gruppo,lega,1994,1996,14.230621836486634,-14.230621836486634,-14.230621836486634,0.0
+"conservatore, arretramento non monotono",livello gruppo,lega,1996,2001,-20.435667882693938,20.435667882693938,20.435667882693938,0.0
+"conservatore, arretramento non monotono",livello gruppo,lega,1994,2001,-6.205046046207301,6.205046046207301,6.205046046207301,0.0
+"conservatore, arretramento non monotono",livello gruppo,forza_italia,1994,1996,-5.388312131421931,5.388312131421931,5.388312131421931,0.0
+"conservatore, arretramento non monotono",livello gruppo,forza_italia,1996,2001,14.285459697443688,-14.285459697443688,-14.285459697443688,0.0
+"conservatore, arretramento non monotono",livello gruppo,forza_italia,1994,2001,8.897147566021756,-8.897147566021756,-8.897147566021756,0.0
+"conservatore, arretramento non monotono",livello gruppo,pds_ds,1994,1996,0.3625854727278317,0.3625854727278317,0.3625854727278317,0.0
+"conservatore, arretramento non monotono",livello gruppo,pds_ds,1996,2001,-0.9933900232595853,-0.9933900232595853,-0.9933900232595853,0.0
+"conservatore, arretramento non monotono",livello gruppo,pds_ds,1994,2001,-0.6308045505317535,-0.6308045505317535,-0.6308045505317535,0.0
+"conservatore, arretramento non monotono",livello gruppo,prc_pdci,1994,1996,0.3588492692098871,0.3588492692098871,0.3588492692098871,0.0
+"conservatore, arretramento non monotono",livello gruppo,prc_pdci,1996,2001,0.49873196495948247,0.49873196495948247,0.49873196495948247,0.0
+"conservatore, arretramento non monotono",livello gruppo,prc_pdci,1994,2001,0.8575812341693695,0.8575812341693695,0.8575812341693695,0.0
+"conservatore, arretramento non monotono",livello gruppo,destra_post_msi,1994,1996,2.8411154080912193,-2.459676643520825,-2.8411154080912193,0.3814387645703944
+"conservatore, arretramento non monotono",livello gruppo,destra_post_msi,1996,2001,0.45949135594377216,-0.34165952236794545,-0.45949135594377216,0.11783183357582656
+"conservatore, arretramento non monotono",livello gruppo,destra_post_msi,1994,2001,3.3006067640349923,-2.801336165888771,-3.3006067640349923,0.499270598146221
+"conservatore, arretramento non monotono",livello gruppo,altre_sinistra,1994,1996,1.7895874522055346,1.7895874522055346,1.7895874522055346,0.0
+"conservatore, arretramento non monotono",livello gruppo,altre_sinistra,1996,2001,-3.846097900913811,-3.846097900913811,-3.846097900913811,0.0
+"conservatore, arretramento non monotono",livello gruppo,altre_sinistra,1994,2001,-2.0565104487082766,-2.0565104487082766,-2.0565104487082766,0.0
+"conservatore, arretramento non monotono",livello gruppo,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+"conservatore, arretramento non monotono",livello gruppo,altre_destra,1996,2001,0.3523803362015138,-0.3523803362015138,-0.3523803362015138,0.0
+"conservatore, arretramento non monotono",livello gruppo,altre_destra,1994,2001,0.3523803362015138,-0.3523803362015138,-0.3523803362015138,0.0
+"conservatore, arretramento non monotono",livello gruppo,altre_neutrali,1994,1996,-5.915365166571805,0.0,0.0,0.0
+"conservatore, arretramento non monotono",livello gruppo,altre_neutrali,1996,2001,6.538139223131981,0.0,0.0,0.0
+"conservatore, arretramento non monotono",livello gruppo,altre_neutrali,1994,2001,0.6227740565601732,0.0,0.0,0.0
+"conservatore, consolidamento a destra",livello gruppo,popolari,1994,1996,-11.098363266136818,7.667523163110064,0.0,7.667523163110064
+"conservatore, consolidamento a destra",livello gruppo,popolari,1996,2001,2.125907665782413,2.125907665782413,0.0,2.125907665782413
+"conservatore, consolidamento a destra",livello gruppo,popolari,1994,2001,-8.972455600354404,9.793430828892477,0.0,9.793430828892477
+"conservatore, consolidamento a destra",livello gruppo,ccd_cdu,1994,1996,7.90868801915606,-7.90868801915606,-7.90868801915606,0.0
+"conservatore, consolidamento a destra",livello gruppo,ccd_cdu,1996,2001,-4.238831514020805,4.238831514020805,4.238831514020805,0.0
+"conservatore, consolidamento a destra",livello gruppo,ccd_cdu,1994,2001,3.6698565051352547,-3.6698565051352547,-3.6698565051352547,0.0
+"conservatore, consolidamento a destra",livello gruppo,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+"conservatore, consolidamento a destra",livello gruppo,democrazia_europea,1996,2001,1.7322427155942155,0.0,0.0,0.0
+"conservatore, consolidamento a destra",livello gruppo,democrazia_europea,1994,2001,1.7322427155942155,0.0,0.0,0.0
+"conservatore, consolidamento a destra",livello gruppo,patto_segni,1994,1996,-3.264326507943848,0.0,0.0,0.0
+"conservatore, consolidamento a destra",livello gruppo,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+"conservatore, consolidamento a destra",livello gruppo,patto_segni,1994,2001,-3.264326507943848,0.0,0.0,0.0
+"conservatore, consolidamento a destra",livello gruppo,lega,1994,1996,10.790629249583434,-10.790629249583434,-10.790629249583434,0.0
+"conservatore, consolidamento a destra",livello gruppo,lega,1996,2001,-17.34822495915443,17.34822495915443,17.34822495915443,0.0
+"conservatore, consolidamento a destra",livello gruppo,lega,1994,2001,-6.5575957095709985,6.5575957095709985,6.5575957095709985,0.0
+"conservatore, consolidamento a destra",livello gruppo,forza_italia,1994,1996,-5.415883390900324,5.415883390900324,5.415883390900324,0.0
+"conservatore, consolidamento a destra",livello gruppo,forza_italia,1996,2001,15.734856822457544,-15.734856822457544,-15.734856822457544,0.0
+"conservatore, consolidamento a destra",livello gruppo,forza_italia,1994,2001,10.31897343155722,-10.31897343155722,-10.31897343155722,0.0
+"conservatore, consolidamento a destra",livello gruppo,pds_ds,1994,1996,0.7857098736536644,0.7857098736536644,0.7857098736536644,0.0
+"conservatore, consolidamento a destra",livello gruppo,pds_ds,1996,2001,-1.2276488376279004,-1.2276488376279004,-1.2276488376279004,0.0
+"conservatore, consolidamento a destra",livello gruppo,pds_ds,1994,2001,-0.4419389639742362,-0.4419389639742362,-0.4419389639742362,0.0
+"conservatore, consolidamento a destra",livello gruppo,prc_pdci,1994,1996,0.7037826536165521,0.7037826536165521,0.7037826536165521,0.0
+"conservatore, consolidamento a destra",livello gruppo,prc_pdci,1996,2001,0.3794290414731909,0.3794290414731909,0.3794290414731909,0.0
+"conservatore, consolidamento a destra",livello gruppo,prc_pdci,1994,2001,1.083211695089743,1.083211695089743,1.083211695089743,0.0
+"conservatore, consolidamento a destra",livello gruppo,destra_post_msi,1994,1996,3.1050510621048666,-2.7964096215974927,-3.1050510621048666,0.3086414405073741
+"conservatore, consolidamento a destra",livello gruppo,destra_post_msi,1996,2001,0.2079811478184707,-0.23277404967056733,-0.2079811478184707,-0.024792901852096615
+"conservatore, consolidamento a destra",livello gruppo,destra_post_msi,1994,2001,3.313032209923338,-3.0291836712680604,-3.313032209923338,0.2838485386552775
+"conservatore, consolidamento a destra",livello gruppo,altre_sinistra,1994,1996,2.6028963584201894,2.6028963584201894,2.6028963584201894,0.0
+"conservatore, consolidamento a destra",livello gruppo,altre_sinistra,1996,2001,-4.478184991484615,-4.478184991484615,-4.478184991484615,0.0
+"conservatore, consolidamento a destra",livello gruppo,altre_sinistra,1994,2001,-1.8752886330644252,-1.8752886330644252,-1.8752886330644252,0.0
+"conservatore, consolidamento a destra",livello gruppo,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+"conservatore, consolidamento a destra",livello gruppo,altre_destra,1996,2001,0.4105816115178326,-0.4105816115178326,-0.4105816115178326,0.0
+"conservatore, consolidamento a destra",livello gruppo,altre_destra,1994,2001,0.4105816115178326,-0.4105816115178326,-0.4105816115178326,0.0
+"conservatore, consolidamento a destra",livello gruppo,altre_neutrali,1994,1996,-6.118184051553778,0.0,0.0,0.0
+"conservatore, consolidamento a destra",livello gruppo,altre_neutrali,1996,2001,6.701891297644083,0.0,0.0,0.0
+"conservatore, consolidamento a destra",livello gruppo,altre_neutrali,1994,2001,0.5837072460903049,0.0,0.0,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,popolari,1994,1996,-9.96086591670074,10.418916232632647,0.0,10.418916232632647
+"conservatore, consolidamento a sinistra",livello gruppo,popolari,1996,2001,10.108670248478063,10.108670248478063,0.0,10.108670248478063
+"conservatore, consolidamento a sinistra",livello gruppo,popolari,1994,2001,0.14780433177732336,20.52758648111071,0.0,20.52758648111071
+"conservatore, consolidamento a sinistra",livello gruppo,ccd_cdu,1994,1996,5.547197928281793,-5.547197928281793,-5.547197928281793,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,ccd_cdu,1996,2001,-2.3492405275715886,2.3492405275715886,2.3492405275715886,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,ccd_cdu,1994,2001,3.1979574007102047,-3.1979574007102047,-3.1979574007102047,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,democrazia_europea,1996,2001,2.1724554013783637,0.0,0.0,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,democrazia_europea,1994,2001,2.1724554013783637,0.0,0.0,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,patto_segni,1994,1996,-5.470373872564218,0.0,0.0,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,patto_segni,1994,2001,-5.470373872564218,0.0,0.0,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,lega,1994,1996,9.042705312740303,-9.042705312740303,-9.042705312740303,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,lega,1996,2001,-18.341013535724457,18.341013535724457,18.341013535724457,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,lega,1994,2001,-9.298308222984152,9.298308222984152,9.298308222984152,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,forza_italia,1994,1996,-4.508165116801395,4.508165116801395,4.508165116801395,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,forza_italia,1996,2001,7.1361804353073275,-7.1361804353073275,-7.1361804353073275,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,forza_italia,1994,2001,2.6280153185059314,-2.6280153185059314,-2.6280153185059314,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,pds_ds,1994,1996,2.0711338155857835,2.0711338155857835,2.0711338155857835,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,pds_ds,1996,2001,-2.077924187315548,-2.077924187315548,-2.077924187315548,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,pds_ds,1994,2001,-0.006790371729764427,-0.006790371729764427,-0.006790371729764427,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,prc_pdci,1994,1996,1.6278295068767923,1.6278295068767923,1.6278295068767923,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,prc_pdci,1996,2001,1.2046397825905244,1.2046397825905244,1.2046397825905244,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,prc_pdci,1994,2001,2.832469289467317,2.832469289467317,2.832469289467317,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,destra_post_msi,1994,1996,2.3461720905186834,-1.9062206517171032,-2.3461720905186834,0.4399514388015805
+"conservatore, consolidamento a sinistra",livello gruppo,destra_post_msi,1996,2001,-0.05110242730610922,-0.011740907285676795,0.05110242730610922,-0.06284333459178597
+"conservatore, consolidamento a sinistra",livello gruppo,destra_post_msi,1994,2001,2.2950696632125744,-1.9179615590027796,-2.2950696632125744,0.37710810420979457
+"conservatore, consolidamento a sinistra",livello gruppo,altre_sinistra,1994,1996,3.8837070530787177,3.8837070530787177,3.8837070530787177,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,altre_sinistra,1996,2001,-6.637135598566035,-6.637135598566035,-6.637135598566035,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,altre_sinistra,1994,2001,-2.753428545487319,-2.753428545487319,-2.753428545487319,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,altre_destra,1996,2001,0.15692975323781014,-0.15692975323781014,-0.15692975323781014,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,altre_destra,1994,2001,0.15692975323781014,-0.15692975323781014,-0.15692975323781014,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,altre_neutrali,1994,1996,-4.579340801015718,0.0,0.0,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,altre_neutrali,1996,2001,8.677540655491645,0.0,0.0,0.0
+"conservatore, consolidamento a sinistra",livello gruppo,altre_neutrali,1994,2001,4.098199854475926,0.0,0.0,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,popolari,1994,1996,-10.263001234775778,8.053628343693957,0.0,8.053628343693957
+"conservatore, recupero a sinistra non monotono",livello gruppo,popolari,1996,2001,14.304587236134767,14.304587236134767,0.0,14.304587236134767
+"conservatore, recupero a sinistra non monotono",livello gruppo,popolari,1994,2001,4.041586001358989,22.358215579828723,0.0,22.358215579828723
+"conservatore, recupero a sinistra non monotono",livello gruppo,ccd_cdu,1994,1996,5.822036507065052,-5.822036507065052,-5.822036507065052,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,ccd_cdu,1996,2001,-3.1512701575312447,3.1512701575312447,3.1512701575312447,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,ccd_cdu,1994,2001,2.670766349533807,-2.670766349533807,-2.670766349533807,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,democrazia_europea,1996,2001,2.0593869798998172,0.0,0.0,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,democrazia_europea,1994,2001,2.0593869798998172,0.0,0.0,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,patto_segni,1994,1996,-6.177718257530439,0.0,0.0,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,patto_segni,1994,2001,-6.177718257530439,0.0,0.0,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,lega,1994,1996,14.374160803878446,-14.374160803878446,-14.374160803878446,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,lega,1996,2001,-24.198227276116334,24.198227276116334,24.198227276116334,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,lega,1994,2001,-9.82406647223789,9.82406647223789,9.82406647223789,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,forza_italia,1994,1996,-4.971379528141809,4.971379528141809,4.971379528141809,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,forza_italia,1996,2001,8.872559652514253,-8.872559652514253,-8.872559652514253,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,forza_italia,1994,2001,3.901180124372443,-3.901180124372443,-3.901180124372443,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,pds_ds,1994,1996,1.408960729881759,1.408960729881759,1.408960729881759,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,pds_ds,1996,2001,-2.3331625862984655,-2.3331625862984655,-2.3331625862984655,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,pds_ds,1994,2001,-0.9242018564167057,-0.9242018564167057,-0.9242018564167057,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,prc_pdci,1994,1996,0.4983423749519998,0.4983423749519998,0.4983423749519998,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,prc_pdci,1996,2001,1.1870366792228983,1.1870366792228983,1.1870366792228983,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,prc_pdci,1994,2001,1.6853790541748983,1.6853790541748983,1.6853790541748983,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,destra_post_msi,1994,1996,2.0360479481518885,-1.6788116209096884,-2.0360479481518885,0.35723632724220006
+"conservatore, recupero a sinistra non monotono",livello gruppo,destra_post_msi,1996,2001,-0.3128190356196747,0.4679402241778685,0.3128190356196747,0.15512118855819385
+"conservatore, recupero a sinistra non monotono",livello gruppo,destra_post_msi,1994,2001,1.7232289125322138,-1.2108713967318196,-1.7232289125322138,0.5123575158003938
+"conservatore, recupero a sinistra non monotono",livello gruppo,altre_sinistra,1994,1996,2.818768194569191,2.818768194569191,2.818768194569191,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,altre_sinistra,1996,2001,-5.2603728842715025,-5.2603728842715025,-5.2603728842715025,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,altre_sinistra,1994,2001,-2.4416046897023116,-2.4416046897023116,-2.4416046897023116,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,altre_destra,1996,2001,0.38861922674619676,-0.38861922674619676,-0.38861922674619676,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,altre_destra,1994,2001,0.38861922674619676,-0.38861922674619676,-0.38861922674619676,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,altre_neutrali,1994,1996,-5.546217538050309,0.0,0.0,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,altre_neutrali,1996,2001,8.44366216531929,0.0,0.0,0.0
+"conservatore, recupero a sinistra non monotono",livello gruppo,altre_neutrali,1994,2001,2.8974446272689818,0.0,0.0,0.0
+Meratese,Brianza centrale 31,popolari,1994,1996,0.4401754841729376,1.5277990833640354,0.0,1.5277990833640354
+Meratese,Brianza centrale 31,popolari,1996,2001,1.248234533305631,1.248234533305631,0.0,1.248234533305631
+Meratese,Brianza centrale 31,popolari,1994,2001,1.6884100174785681,2.7760336166696664,0.0,2.7760336166696664
+Meratese,Brianza centrale 31,ccd_cdu,1994,1996,-0.36631391305087885,0.36631391305087885,0.36631391305087885,0.0
+Meratese,Brianza centrale 31,ccd_cdu,1996,2001,-0.08240768829268741,0.08240768829268741,0.08240768829268741,0.0
+Meratese,Brianza centrale 31,ccd_cdu,1994,2001,-0.4487216013435662,0.4487216013435662,0.4487216013435662,0.0
+Meratese,Brianza centrale 31,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Meratese,Brianza centrale 31,democrazia_europea,1996,2001,0.09331344598596808,0.0,0.0,0.0
+Meratese,Brianza centrale 31,democrazia_europea,1994,2001,0.09331344598596808,0.0,0.0,0.0
+Meratese,Brianza centrale 31,patto_segni,1994,1996,-0.7519795020389121,0.0,0.0,0.0
+Meratese,Brianza centrale 31,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Meratese,Brianza centrale 31,patto_segni,1994,2001,-0.7519795020389121,0.0,0.0,0.0
+Meratese,Brianza centrale 31,lega,1994,1996,3.1558924393386785,-3.1558924393386785,-3.1558924393386785,0.0
+Meratese,Brianza centrale 31,lega,1996,2001,-1.733042521980409,1.733042521980409,1.733042521980409,0.0
+Meratese,Brianza centrale 31,lega,1994,2001,1.4228499173582694,-1.4228499173582694,-1.4228499173582694,0.0
+Meratese,Brianza centrale 31,forza_italia,1994,1996,-2.5990111728742233,2.5990111728742233,2.5990111728742233,0.0
+Meratese,Brianza centrale 31,forza_italia,1996,2001,0.1635249395209634,-0.1635249395209634,-0.1635249395209634,0.0
+Meratese,Brianza centrale 31,forza_italia,1994,2001,-2.43548623335326,2.43548623335326,2.43548623335326,0.0
+Meratese,Brianza centrale 31,pds_ds,1994,1996,0.25085285611471975,0.25085285611471975,0.25085285611471975,0.0
+Meratese,Brianza centrale 31,pds_ds,1996,2001,0.10388948253449971,0.10388948253449971,0.10388948253449971,0.0
+Meratese,Brianza centrale 31,pds_ds,1994,2001,0.35474233864921945,0.35474233864921945,0.35474233864921945,0.0
+Meratese,Brianza centrale 31,prc_pdci,1994,1996,-0.21899566745130733,-0.21899566745130733,-0.21899566745130733,0.0
+Meratese,Brianza centrale 31,prc_pdci,1996,2001,0.0821321327292599,0.0821321327292599,0.0821321327292599,0.0
+Meratese,Brianza centrale 31,prc_pdci,1994,2001,-0.1368635347220474,-0.1368635347220474,-0.1368635347220474,0.0
+Meratese,Brianza centrale 31,destra_post_msi,1994,1996,0.017724369025745125,-0.19334993241148232,-0.017724369025745125,-0.17562556338573715
+Meratese,Brianza centrale 31,destra_post_msi,1996,2001,-0.48483349018138394,0.999025754972482,0.48483349018138394,0.514192264791098
+Meratese,Brianza centrale 31,destra_post_msi,1994,2001,-0.46710912115563885,0.8056758225609997,0.46710912115563885,0.338566701405361
+Meratese,Brianza centrale 31,altre_sinistra,1994,1996,0.7423358861729522,0.7423358861729522,0.7423358861729522,0.0
+Meratese,Brianza centrale 31,altre_sinistra,1996,2001,-0.7308653336905874,-0.7308653336905874,-0.7308653336905874,0.0
+Meratese,Brianza centrale 31,altre_sinistra,1994,2001,0.011470552482364582,0.011470552482364582,0.011470552482364582,0.0
+Meratese,Brianza centrale 31,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Meratese,Brianza centrale 31,altre_destra,1996,2001,0.5335644541054531,-0.5335644541054531,-0.5335644541054531,0.0
+Meratese,Brianza centrale 31,altre_destra,1994,2001,0.5335644541054531,-0.5335644541054531,-0.5335644541054531,0.0
+Meratese,Brianza centrale 31,altre_neutrali,1994,1996,-0.6706807794097064,0.0,0.0,0.0
+Meratese,Brianza centrale 31,altre_neutrali,1996,2001,0.8064900459632894,0.0,0.0,0.0
+Meratese,Brianza centrale 31,altre_neutrali,1994,2001,0.13580926655358286,0.0,0.0,0.0
+Meratese,fuori dalle tre aree,popolari,1994,1996,-0.5586749203921254,1.9302317641266111,0.0,1.9302317641266111
+Meratese,fuori dalle tre aree,popolari,1996,2001,0.26956476065928964,0.26956476065928964,0.0,0.26956476065928964
+Meratese,fuori dalle tre aree,popolari,1994,2001,-0.28911015973283605,2.1997965247859,0.0,2.1997965247859
+Meratese,fuori dalle tre aree,ccd_cdu,1994,1996,0.3119716632225757,-0.3119716632225757,-0.3119716632225757,0.0
+Meratese,fuori dalle tre aree,ccd_cdu,1996,2001,-0.019574884834976453,0.019574884834976453,0.019574884834976453,0.0
+Meratese,fuori dalle tre aree,ccd_cdu,1994,2001,0.2923967783875993,-0.2923967783875993,-0.2923967783875993,0.0
+Meratese,fuori dalle tre aree,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Meratese,fuori dalle tre aree,democrazia_europea,1996,2001,-0.3232406890580133,0.0,0.0,0.0
+Meratese,fuori dalle tre aree,democrazia_europea,1994,2001,-0.3232406890580133,0.0,0.0,0.0
+Meratese,fuori dalle tre aree,patto_segni,1994,1996,-0.25213290999110044,0.0,0.0,0.0
+Meratese,fuori dalle tre aree,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Meratese,fuori dalle tre aree,patto_segni,1994,2001,-0.25213290999110044,0.0,0.0,0.0
+Meratese,fuori dalle tre aree,lega,1994,1996,0.3288265200945388,-0.3288265200945388,-0.3288265200945388,0.0
+Meratese,fuori dalle tre aree,lega,1996,2001,1.129093333826961,-1.129093333826961,-1.129093333826961,0.0
+Meratese,fuori dalle tre aree,lega,1994,2001,1.4579198539215,-1.4579198539215,-1.4579198539215,0.0
+Meratese,fuori dalle tre aree,forza_italia,1994,1996,0.22221875302991234,-0.22221875302991234,-0.22221875302991234,0.0
+Meratese,fuori dalle tre aree,forza_italia,1996,2001,-0.6310655247635185,0.6310655247635185,0.6310655247635185,0.0
+Meratese,fuori dalle tre aree,forza_italia,1994,2001,-0.4088467717336062,0.4088467717336062,0.4088467717336062,0.0
+Meratese,fuori dalle tre aree,pds_ds,1994,1996,0.47636326047792726,0.47636326047792726,0.47636326047792726,0.0
+Meratese,fuori dalle tre aree,pds_ds,1996,2001,0.3003117505641916,0.3003117505641916,0.3003117505641916,0.0
+Meratese,fuori dalle tre aree,pds_ds,1994,2001,0.7766750110421189,0.7766750110421189,0.7766750110421189,0.0
+Meratese,fuori dalle tre aree,prc_pdci,1994,1996,0.08180825118924209,0.08180825118924209,0.08180825118924209,0.0
+Meratese,fuori dalle tre aree,prc_pdci,1996,2001,-0.14698857279365898,-0.14698857279365898,-0.14698857279365898,0.0
+Meratese,fuori dalle tre aree,prc_pdci,1994,2001,-0.06518032160441684,-0.06518032160441684,-0.06518032160441684,0.0
+Meratese,fuori dalle tre aree,destra_post_msi,1994,1996,-0.06102168816061243,-0.08386188769269691,0.06102168816061243,-0.14488357585330933
+Meratese,fuori dalle tre aree,destra_post_msi,1996,2001,-0.05013333898748815,0.1590876507627552,0.05013333898748815,0.10895431177526704
+Meratese,fuori dalle tre aree,destra_post_msi,1994,2001,-0.11115502714810048,0.07522576307005827,0.11115502714810048,-0.03592926407804223
+Meratese,fuori dalle tre aree,altre_sinistra,1994,1996,-0.09256707466965974,-0.09256707466965974,-0.09256707466965974,0.0
+Meratese,fuori dalle tre aree,altre_sinistra,1996,2001,-0.3284066868997096,-0.3284066868997096,-0.3284066868997096,0.0
+Meratese,fuori dalle tre aree,altre_sinistra,1994,2001,-0.4209737615693694,-0.4209737615693694,-0.4209737615693694,0.0
+Meratese,fuori dalle tre aree,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Meratese,fuori dalle tre aree,altre_destra,1996,2001,0.23850714818490018,-0.23850714818490018,-0.23850714818490018,0.0
+Meratese,fuori dalle tre aree,altre_destra,1994,2001,0.23850714818490018,-0.23850714818490018,-0.23850714818490018,0.0
+Meratese,fuori dalle tre aree,altre_neutrali,1994,1996,-0.45679185480069945,0.0,0.0,0.0
+Meratese,fuori dalle tre aree,altre_neutrali,1996,2001,-0.43806729589797627,0.0,0.0,0.0
+Meratese,fuori dalle tre aree,altre_neutrali,1994,2001,-0.8948591506986757,0.0,0.0,0.0
+Nucleo meratese,Brianza centrale 31,popolari,1994,1996,1.8044164895768093,2.1455958124196566,0.0,2.1455958124196566
+Nucleo meratese,Brianza centrale 31,popolari,1996,2001,1.888918222796103,1.888918222796103,0.0,1.888918222796103
+Nucleo meratese,Brianza centrale 31,popolari,1994,2001,3.6933347123729128,4.03451403521576,0.0,4.03451403521576
+Nucleo meratese,Brianza centrale 31,ccd_cdu,1994,1996,-0.6753673425849547,0.6753673425849547,0.6753673425849547,0.0
+Nucleo meratese,Brianza centrale 31,ccd_cdu,1996,2001,0.10252728734885316,-0.10252728734885316,-0.10252728734885316,0.0
+Nucleo meratese,Brianza centrale 31,ccd_cdu,1994,2001,-0.5728400552361015,0.5728400552361015,0.5728400552361015,0.0
+Nucleo meratese,Brianza centrale 31,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Nucleo meratese,Brianza centrale 31,democrazia_europea,1996,2001,0.2366254631034991,0.0,0.0,0.0
+Nucleo meratese,Brianza centrale 31,democrazia_europea,1994,2001,0.2366254631034991,0.0,0.0,0.0
+Nucleo meratese,Brianza centrale 31,patto_segni,1994,1996,-1.4936119868446975,0.0,0.0,0.0
+Nucleo meratese,Brianza centrale 31,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Nucleo meratese,Brianza centrale 31,patto_segni,1994,2001,-1.4936119868446975,0.0,0.0,0.0
+Nucleo meratese,Brianza centrale 31,lega,1994,1996,2.0051362733388234,-2.0051362733388234,-2.0051362733388234,0.0
+Nucleo meratese,Brianza centrale 31,lega,1996,2001,-1.0979340532622333,1.0979340532622333,1.0979340532622333,0.0
+Nucleo meratese,Brianza centrale 31,lega,1994,2001,0.9072022200765897,-0.9072022200765897,-0.9072022200765897,0.0
+Nucleo meratese,Brianza centrale 31,forza_italia,1994,1996,-2.9108708679030917,2.9108708679030917,2.9108708679030917,0.0
+Nucleo meratese,Brianza centrale 31,forza_italia,1996,2001,-0.28472731730271367,0.28472731730271367,0.28472731730271367,0.0
+Nucleo meratese,Brianza centrale 31,forza_italia,1994,2001,-3.1955981852058053,3.1955981852058053,3.1955981852058053,0.0
+Nucleo meratese,Brianza centrale 31,pds_ds,1994,1996,0.8322074638731278,0.8322074638731278,0.8322074638731278,0.0
+Nucleo meratese,Brianza centrale 31,pds_ds,1996,2001,-0.7410913846717656,-0.7410913846717656,-0.7410913846717656,0.0
+Nucleo meratese,Brianza centrale 31,pds_ds,1994,2001,0.0911160792013623,0.0911160792013623,0.0911160792013623,0.0
+Nucleo meratese,Brianza centrale 31,prc_pdci,1994,1996,-0.04538595525019291,-0.04538595525019291,-0.04538595525019291,0.0
+Nucleo meratese,Brianza centrale 31,prc_pdci,1996,2001,-0.012557331591439154,-0.012557331591439154,-0.012557331591439154,0.0
+Nucleo meratese,Brianza centrale 31,prc_pdci,1994,2001,-0.05794328684163206,-0.05794328684163206,-0.05794328684163206,0.0
+Nucleo meratese,Brianza centrale 31,destra_post_msi,1994,1996,0.1808024931500587,-0.3538282361486462,-0.1808024931500587,-0.17302574299858747
+Nucleo meratese,Brianza centrale 31,destra_post_msi,1996,2001,-0.45892243208728506,1.0871220900969836,0.45892243208728506,0.6281996580096985
+Nucleo meratese,Brianza centrale 31,destra_post_msi,1994,2001,-0.27811993893722636,0.7332938539483373,0.27811993893722636,0.455173915011111
+Nucleo meratese,Brianza centrale 31,altre_sinistra,1994,1996,0.8454554307051179,0.8454554307051179,0.8454554307051179,0.0
+Nucleo meratese,Brianza centrale 31,altre_sinistra,1996,2001,-1.2232040067866385,-1.2232040067866385,-1.2232040067866385,0.0
+Nucleo meratese,Brianza centrale 31,altre_sinistra,1994,2001,-0.37774857608152074,-0.37774857608152074,-0.37774857608152074,0.0
+Nucleo meratese,Brianza centrale 31,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Nucleo meratese,Brianza centrale 31,altre_destra,1996,2001,0.4661440909267027,-0.4661440909267027,-0.4661440909267027,0.0
+Nucleo meratese,Brianza centrale 31,altre_destra,1994,2001,0.4661440909267027,-0.4661440909267027,-0.4661440909267027,0.0
+Nucleo meratese,Brianza centrale 31,altre_neutrali,1994,1996,-0.5427819980609935,0.0,0.0,0.0
+Nucleo meratese,Brianza centrale 31,altre_neutrali,1996,2001,1.1242214615269113,0.0,0.0,0.0
+Nucleo meratese,Brianza centrale 31,altre_neutrali,1994,2001,0.5814394634659178,0.0,0.0,0.0
+Nucleo meratese,fuori dalle tre aree,popolari,1994,1996,0.2724111830942784,2.9472198690130798,0.0,2.9472198690130798
+Nucleo meratese,fuori dalle tre aree,popolari,1996,2001,0.46974771125219084,0.46974771125219084,0.0,0.46974771125219084
+Nucleo meratese,fuori dalle tre aree,popolari,1994,2001,0.7421588943464692,3.4169675802652697,0.0,3.4169675802652697
+Nucleo meratese,fuori dalle tre aree,ccd_cdu,1994,1996,0.11336016875387239,-0.11336016875387239,-0.11336016875387239,0.0
+Nucleo meratese,fuori dalle tre aree,ccd_cdu,1996,2001,0.10430392601702512,-0.10430392601702512,-0.10430392601702512,0.0
+Nucleo meratese,fuori dalle tre aree,ccd_cdu,1994,2001,0.21766409477089751,-0.21766409477089751,-0.21766409477089751,0.0
+Nucleo meratese,fuori dalle tre aree,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Nucleo meratese,fuori dalle tre aree,democrazia_europea,1996,2001,-0.3749897530128547,0.0,0.0,0.0
+Nucleo meratese,fuori dalle tre aree,democrazia_europea,1994,2001,-0.3749897530128547,0.0,0.0,0.0
+Nucleo meratese,fuori dalle tre aree,patto_segni,1994,1996,-0.5658081155212619,0.0,0.0,0.0
+Nucleo meratese,fuori dalle tre aree,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Nucleo meratese,fuori dalle tre aree,patto_segni,1994,2001,-0.5658081155212619,0.0,0.0,0.0
+Nucleo meratese,fuori dalle tre aree,lega,1994,1996,0.40471575456779046,-0.40471575456779046,-0.40471575456779046,0.0
+Nucleo meratese,fuori dalle tre aree,lega,1996,2001,1.0212756868434272,-1.0212756868434272,-1.0212756868434272,0.0
+Nucleo meratese,fuori dalle tre aree,lega,1994,2001,1.4259914414112174,-1.4259914414112174,-1.4259914414112174,0.0
+Nucleo meratese,fuori dalle tre aree,forza_italia,1994,1996,-0.42466376869268535,0.42466376869268535,0.42466376869268535,0.0
+Nucleo meratese,fuori dalle tre aree,forza_italia,1996,2001,-0.4316640336357728,0.4316640336357728,0.4316640336357728,0.0
+Nucleo meratese,fuori dalle tre aree,forza_italia,1994,2001,-0.8563278023284578,0.8563278023284578,0.8563278023284578,0.0
+Nucleo meratese,fuori dalle tre aree,pds_ds,1994,1996,1.2253051866547882,1.2253051866547882,1.2253051866547882,0.0
+Nucleo meratese,fuori dalle tre aree,pds_ds,1996,2001,-0.11290576255925218,-0.11290576255925218,-0.11290576255925218,0.0
+Nucleo meratese,fuori dalle tre aree,pds_ds,1994,2001,1.112399424095536,1.112399424095536,1.112399424095536,0.0
+Nucleo meratese,fuori dalle tre aree,prc_pdci,1994,1996,0.16422056261861276,0.16422056261861276,0.16422056261861276,0.0
+Nucleo meratese,fuori dalle tre aree,prc_pdci,1996,2001,-0.13885169226541563,-0.13885169226541563,-0.13885169226541563,0.0
+Nucleo meratese,fuori dalle tre aree,prc_pdci,1994,2001,0.02536887035319712,0.02536887035319712,0.02536887035319712,0.0
+Nucleo meratese,fuori dalle tre aree,destra_post_msi,1994,1996,-0.0597282188353987,-0.13895141500083213,0.0597282188353987,-0.19867963383623083
+Nucleo meratese,fuori dalle tre aree,destra_post_msi,1996,2001,-0.08756234407632733,0.16795563867592797,0.08756234407632733,0.08039329459960064
+Nucleo meratese,fuori dalle tre aree,destra_post_msi,1994,2001,-0.147290562911726,0.029004223675095833,0.147290562911726,-0.11828633923663018
+Nucleo meratese,fuori dalle tre aree,altre_sinistra,1994,1996,-0.36394448252211425,-0.36394448252211425,-0.36394448252211425,0.0
+Nucleo meratese,fuori dalle tre aree,altre_sinistra,1996,2001,-0.35899591840596773,-0.35899591840596773,-0.35899591840596773,0.0
+Nucleo meratese,fuori dalle tre aree,altre_sinistra,1994,2001,-0.7229404009280819,-0.7229404009280819,-0.7229404009280819,0.0
+Nucleo meratese,fuori dalle tre aree,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Nucleo meratese,fuori dalle tre aree,altre_destra,1996,2001,0.06538678156890487,-0.06538678156890487,-0.06538678156890487,0.0
+Nucleo meratese,fuori dalle tre aree,altre_destra,1994,2001,0.06538678156890487,-0.06538678156890487,-0.06538678156890487,0.0
+Nucleo meratese,fuori dalle tre aree,altre_neutrali,1994,1996,-0.7658682701178823,0.0,0.0,0.0
+Nucleo meratese,fuori dalle tre aree,altre_neutrali,1996,2001,-0.15574460172595686,0.0,0.0,0.0
+Nucleo meratese,fuori dalle tre aree,altre_neutrali,1994,2001,-0.921612871843839,0.0,0.0,0.0
+Olgiate Molgora,Brianza centrale 31,popolari,1994,1996,0.47093658443222264,0.8544513666898406,0.0,0.8544513666898406
+Olgiate Molgora,Brianza centrale 31,popolari,1996,2001,0.8623795124075748,0.8623795124075748,0.0,0.8623795124075748
+Olgiate Molgora,Brianza centrale 31,popolari,1994,2001,1.333316096839797,1.7168308790974152,0.0,1.7168308790974152
+Olgiate Molgora,Brianza centrale 31,ccd_cdu,1994,1996,-1.0018846832099182,1.0018846832099182,1.0018846832099182,0.0
+Olgiate Molgora,Brianza centrale 31,ccd_cdu,1996,2001,0.28683025651658944,-0.28683025651658944,-0.28683025651658944,0.0
+Olgiate Molgora,Brianza centrale 31,ccd_cdu,1994,2001,-0.7150544266933289,0.7150544266933289,0.7150544266933289,0.0
+Olgiate Molgora,Brianza centrale 31,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Olgiate Molgora,Brianza centrale 31,democrazia_europea,1996,2001,-0.21290915694536666,0.0,0.0,0.0
+Olgiate Molgora,Brianza centrale 31,democrazia_europea,1994,2001,-0.21290915694536666,0.0,0.0,0.0
+Olgiate Molgora,Brianza centrale 31,patto_segni,1994,1996,-1.3075109107555491,0.0,0.0,0.0
+Olgiate Molgora,Brianza centrale 31,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Olgiate Molgora,Brianza centrale 31,patto_segni,1994,2001,-1.3075109107555491,0.0,0.0,0.0
+Olgiate Molgora,Brianza centrale 31,lega,1994,1996,4.5658955543451505,-4.5658955543451505,-4.5658955543451505,0.0
+Olgiate Molgora,Brianza centrale 31,lega,1996,2001,-1.8480485739543475,1.8480485739543475,1.8480485739543475,0.0
+Olgiate Molgora,Brianza centrale 31,lega,1994,2001,2.7178469803908016,-2.7178469803908016,-2.7178469803908016,0.0
+Olgiate Molgora,Brianza centrale 31,forza_italia,1994,1996,-3.9163058982649965,3.9163058982649965,3.9163058982649965,0.0
+Olgiate Molgora,Brianza centrale 31,forza_italia,1996,2001,0.618455888695222,-0.618455888695222,-0.618455888695222,0.0
+Olgiate Molgora,Brianza centrale 31,forza_italia,1994,2001,-3.2978500095697747,3.2978500095697747,3.2978500095697747,0.0
+Olgiate Molgora,Brianza centrale 31,pds_ds,1994,1996,1.1917331294321223,1.1917331294321223,1.1917331294321223,0.0
+Olgiate Molgora,Brianza centrale 31,pds_ds,1996,2001,-1.2466808936460299,-1.2466808936460299,-1.2466808936460299,0.0
+Olgiate Molgora,Brianza centrale 31,pds_ds,1994,2001,-0.05494776421390757,-0.05494776421390757,-0.05494776421390757,0.0
+Olgiate Molgora,Brianza centrale 31,prc_pdci,1994,1996,0.12397985817157069,0.12397985817157069,0.12397985817157069,0.0
+Olgiate Molgora,Brianza centrale 31,prc_pdci,1996,2001,0.45372928903874116,0.45372928903874116,0.45372928903874116,0.0
+Olgiate Molgora,Brianza centrale 31,prc_pdci,1994,2001,0.5777091472103117,0.5777091472103117,0.5777091472103117,0.0
+Olgiate Molgora,Brianza centrale 31,destra_post_msi,1994,1996,0.1870783698186818,-0.4269894324383846,-0.1870783698186818,-0.2399110626197028
+Olgiate Molgora,Brianza centrale 31,destra_post_msi,1996,2001,-1.0814920583617487,1.614034139869454,1.0814920583617487,0.5325420815077051
+Olgiate Molgora,Brianza centrale 31,destra_post_msi,1994,2001,-0.8944136885430669,1.1870447074310693,0.8944136885430669,0.29263101888800236
+Olgiate Molgora,Brianza centrale 31,altre_sinistra,1994,1996,0.8650906828602803,0.8650906828602803,0.8650906828602803,0.0
+Olgiate Molgora,Brianza centrale 31,altre_sinistra,1996,2001,-0.6375840708455676,-0.6375840708455676,-0.6375840708455676,0.0
+Olgiate Molgora,Brianza centrale 31,altre_sinistra,1994,2001,0.22750661201471284,0.22750661201471284,0.22750661201471284,0.0
+Olgiate Molgora,Brianza centrale 31,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Olgiate Molgora,Brianza centrale 31,altre_destra,1996,2001,0.3990422984836392,-0.3990422984836392,-0.3990422984836392,0.0
+Olgiate Molgora,Brianza centrale 31,altre_destra,1994,2001,0.3990422984836392,-0.3990422984836392,-0.3990422984836392,0.0
+Olgiate Molgora,Brianza centrale 31,altre_neutrali,1994,1996,-1.1790126868295503,0.0,0.0,0.0
+Olgiate Molgora,Brianza centrale 31,altre_neutrali,1996,2001,2.4062775086112795,0.0,0.0,0.0
+Olgiate Molgora,Brianza centrale 31,altre_neutrali,1994,2001,1.227264821781729,0.0,0.0,0.0
+Olgiate Molgora,fuori dalle tre aree,popolari,1994,1996,0.3209553029189882,4.089608901121959,0.0,4.089608901121959
+Olgiate Molgora,fuori dalle tre aree,popolari,1996,2001,-1.4981787369499688,-1.4981787369499688,0.0,-1.4981787369499688
+Olgiate Molgora,fuori dalle tre aree,popolari,1994,2001,-1.1772234340309802,2.591430164171991,0.0,2.591430164171991
+Olgiate Molgora,fuori dalle tre aree,ccd_cdu,1994,1996,-2.2750021920525425,2.2750021920525425,2.2750021920525425,0.0
+Olgiate Molgora,fuori dalle tre aree,ccd_cdu,1996,2001,2.6559007168770923,-2.6559007168770923,-2.6559007168770923,0.0
+Olgiate Molgora,fuori dalle tre aree,ccd_cdu,1994,2001,0.3808985248245496,-0.3808985248245496,-0.3808985248245496,0.0
+Olgiate Molgora,fuori dalle tre aree,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Olgiate Molgora,fuori dalle tre aree,democrazia_europea,1996,2001,-0.3216114078427515,0.0,0.0,0.0
+Olgiate Molgora,fuori dalle tre aree,democrazia_europea,1994,2001,-0.3216114078427515,0.0,0.0,0.0
+Olgiate Molgora,fuori dalle tre aree,patto_segni,1994,1996,-0.18953232640922715,0.0,0.0,0.0
+Olgiate Molgora,fuori dalle tre aree,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Olgiate Molgora,fuori dalle tre aree,patto_segni,1994,2001,-0.18953232640922715,0.0,0.0,0.0
+Olgiate Molgora,fuori dalle tre aree,lega,1994,1996,3.2257996570309198,-3.2257996570309198,-3.2257996570309198,0.0
+Olgiate Molgora,fuori dalle tre aree,lega,1996,2001,-0.3491628086222569,0.3491628086222569,0.3491628086222569,0.0
+Olgiate Molgora,fuori dalle tre aree,lega,1994,2001,2.876636848408661,-2.876636848408661,-2.876636848408661,0.0
+Olgiate Molgora,fuori dalle tre aree,forza_italia,1994,1996,-0.9944567220256886,0.9944567220256886,0.9944567220256886,0.0
+Olgiate Molgora,fuori dalle tre aree,forza_italia,1996,2001,-0.7555164486763861,0.7555164486763861,0.7555164486763861,0.0
+Olgiate Molgora,fuori dalle tre aree,forza_italia,1994,2001,-1.7499731707020747,1.7499731707020747,1.7499731707020747,0.0
+Olgiate Molgora,fuori dalle tre aree,pds_ds,1994,1996,1.683537516568006,1.683537516568006,1.683537516568006,0.0
+Olgiate Molgora,fuori dalle tre aree,pds_ds,1996,2001,-0.36989095870015876,-0.36989095870015876,-0.36989095870015876,0.0
+Olgiate Molgora,fuori dalle tre aree,pds_ds,1994,2001,1.3136465578678473,1.3136465578678473,1.3136465578678473,0.0
+Olgiate Molgora,fuori dalle tre aree,prc_pdci,1994,1996,0.6339260797130937,0.6339260797130937,0.6339260797130937,0.0
+Olgiate Molgora,fuori dalle tre aree,prc_pdci,1996,2001,0.4568710237564213,0.4568710237564213,0.4568710237564213,0.0
+Olgiate Molgora,fuori dalle tre aree,prc_pdci,1994,2001,1.090797103469515,1.090797103469515,1.090797103469515,0.0
+Olgiate Molgora,fuori dalle tre aree,destra_post_msi,1994,1996,-0.8982697502715232,0.4909911000070175,0.8982697502715232,-0.4072786502645057
+Olgiate Molgora,fuori dalle tre aree,destra_post_msi,1996,2001,-0.7802925353456445,0.6570476190860204,0.7802925353456445,-0.123244916259624
+Olgiate Molgora,fuori dalle tre aree,destra_post_msi,1994,2001,-1.6785622856171676,1.148038719093038,1.6785622856171676,-0.5305235665241297
+Olgiate Molgora,fuori dalle tre aree,altre_sinistra,1994,1996,-0.36784208997870493,-0.36784208997870493,-0.36784208997870493,0.0
+Olgiate Molgora,fuori dalle tre aree,altre_sinistra,1996,2001,-0.1861130856860479,-0.1861130856860479,-0.1861130856860479,0.0
+Olgiate Molgora,fuori dalle tre aree,altre_sinistra,1994,2001,-0.5539551756647528,-0.5539551756647528,-0.5539551756647528,0.0
+Olgiate Molgora,fuori dalle tre aree,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Olgiate Molgora,fuori dalle tre aree,altre_destra,1996,2001,-0.00951731757092783,0.00951731757092783,0.00951731757092783,0.0
+Olgiate Molgora,fuori dalle tre aree,altre_destra,1994,2001,-0.00951731757092783,0.00951731757092783,0.00951731757092783,0.0
+Olgiate Molgora,fuori dalle tre aree,altre_neutrali,1994,1996,-1.1391154754933188,0.0,0.0,0.0
+Olgiate Molgora,fuori dalle tre aree,altre_neutrali,1996,2001,1.157511558760627,0.0,0.0,0.0
+Olgiate Molgora,fuori dalle tre aree,altre_neutrali,1994,2001,0.018396083267308405,0.0,0.0,0.0
+Vimercatese,Brianza centrale 31,popolari,1994,1996,-0.15919149323327278,1.3221085834379673,0.0,1.3221085834379673
+Vimercatese,Brianza centrale 31,popolari,1996,2001,0.3806693859116765,0.3806693859116765,0.0,0.3806693859116765
+Vimercatese,Brianza centrale 31,popolari,1994,2001,0.22147789267840387,1.702777969349644,0.0,1.702777969349644
+Vimercatese,Brianza centrale 31,ccd_cdu,1994,1996,-0.06379388824152601,0.06379388824152601,0.06379388824152601,0.0
+Vimercatese,Brianza centrale 31,ccd_cdu,1996,2001,0.031845700204836014,-0.031845700204836014,-0.031845700204836014,0.0
+Vimercatese,Brianza centrale 31,ccd_cdu,1994,2001,-0.03194818803669,0.03194818803669,0.03194818803669,0.0
+Vimercatese,Brianza centrale 31,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Vimercatese,Brianza centrale 31,democrazia_europea,1996,2001,-0.1033284984143973,0.0,0.0,0.0
+Vimercatese,Brianza centrale 31,democrazia_europea,1994,2001,-0.1033284984143973,0.0,0.0,0.0
+Vimercatese,Brianza centrale 31,patto_segni,1994,1996,0.6492256932093077,0.0,0.0,0.0
+Vimercatese,Brianza centrale 31,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Vimercatese,Brianza centrale 31,patto_segni,1994,2001,0.6492256932093077,0.0,0.0,0.0
+Vimercatese,Brianza centrale 31,lega,1994,1996,-1.3251414890366806,1.3251414890366806,1.3251414890366806,0.0
+Vimercatese,Brianza centrale 31,lega,1996,2001,2.4147249190822713,-2.4147249190822713,-2.4147249190822713,0.0
+Vimercatese,Brianza centrale 31,lega,1994,2001,1.0895834300455909,-1.0895834300455909,-1.0895834300455909,0.0
+Vimercatese,Brianza centrale 31,forza_italia,1994,1996,-0.12853971976971407,0.12853971976971407,0.12853971976971407,0.0
+Vimercatese,Brianza centrale 31,forza_italia,1996,2001,-2.427507128305625,2.427507128305625,2.427507128305625,0.0
+Vimercatese,Brianza centrale 31,forza_italia,1994,2001,-2.5560468480753396,2.5560468480753396,2.5560468480753396,0.0
+Vimercatese,Brianza centrale 31,pds_ds,1994,1996,0.9106999730850595,0.9106999730850595,0.9106999730850595,0.0
+Vimercatese,Brianza centrale 31,pds_ds,1996,2001,-0.9552124191024839,-0.9552124191024839,-0.9552124191024839,0.0
+Vimercatese,Brianza centrale 31,pds_ds,1994,2001,-0.04451244601742424,-0.04451244601742424,-0.04451244601742424,0.0
+Vimercatese,Brianza centrale 31,prc_pdci,1994,1996,0.16039649032925574,0.16039649032925574,0.16039649032925574,0.0
+Vimercatese,Brianza centrale 31,prc_pdci,1996,2001,0.3705697353908491,0.3705697353908491,0.3705697353908491,0.0
+Vimercatese,Brianza centrale 31,prc_pdci,1994,2001,0.5309662257201049,0.5309662257201049,0.5309662257201049,0.0
+Vimercatese,Brianza centrale 31,destra_post_msi,1994,1996,0.8263969030055601,-0.8756766479204608,-0.8263969030055601,-0.04927974491490069
+Vimercatese,Brianza centrale 31,destra_post_msi,1996,2001,-0.42022837099447274,0.4421583372882476,0.42022837099447274,0.021929966293774843
+Vimercatese,Brianza centrale 31,destra_post_msi,1994,2001,0.4061685320110874,-0.4335183106322132,-0.4061685320110874,-0.027349778621125847
+Vimercatese,Brianza centrale 31,altre_sinistra,1994,1996,-1.267264658986723,-1.267264658986723,-1.267264658986723,0.0
+Vimercatese,Brianza centrale 31,altre_sinistra,1996,2001,0.2539185147556089,0.2539185147556089,0.2539185147556089,0.0
+Vimercatese,Brianza centrale 31,altre_sinistra,1994,2001,-1.0133461442311138,-1.0133461442311138,-1.0133461442311138,0.0
+Vimercatese,Brianza centrale 31,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Vimercatese,Brianza centrale 31,altre_destra,1996,2001,-0.02333965844402277,0.02333965844402277,0.02333965844402277,0.0
+Vimercatese,Brianza centrale 31,altre_destra,1994,2001,-0.02333965844402277,0.02333965844402277,0.02333965844402277,0.0
+Vimercatese,Brianza centrale 31,altre_neutrali,1994,1996,0.3972121896387371,0.0,0.0,0.0
+Vimercatese,Brianza centrale 31,altre_neutrali,1996,2001,0.4778878199157585,0.0,0.0,0.0
+Vimercatese,Brianza centrale 31,altre_neutrali,1994,2001,0.8751000095544955,0.0,0.0,0.0
+Vimercatese,fuori dalle tre aree,popolari,1994,1996,-0.7124569490079847,1.465183332324469,0.0,1.465183332324469
+Vimercatese,fuori dalle tre aree,popolari,1996,2001,0.7409847427661503,0.7409847427661503,0.0,0.7409847427661503
+Vimercatese,fuori dalle tre aree,popolari,1994,2001,0.028527793758165537,2.2061680750906194,0.0,2.2061680750906194
+Vimercatese,fuori dalle tre aree,ccd_cdu,1994,1996,0.3869195307370544,-0.3869195307370544,-0.3869195307370544,0.0
+Vimercatese,fuori dalle tre aree,ccd_cdu,1996,2001,-0.08151028700959886,0.08151028700959886,0.08151028700959886,0.0
+Vimercatese,fuori dalle tre aree,ccd_cdu,1994,2001,0.3054092437274555,-0.3054092437274555,-0.3054092437274555,0.0
+Vimercatese,fuori dalle tre aree,democrazia_europea,1994,1996,0.0,0.0,0.0,0.0
+Vimercatese,fuori dalle tre aree,democrazia_europea,1996,2001,-0.4724919179536987,0.0,0.0,0.0
+Vimercatese,fuori dalle tre aree,democrazia_europea,1994,2001,-0.4724919179536987,0.0,0.0,0.0
+Vimercatese,fuori dalle tre aree,patto_segni,1994,1996,0.7631453005918731,0.0,0.0,0.0
+Vimercatese,fuori dalle tre aree,patto_segni,1996,2001,0.0,0.0,0.0,0.0
+Vimercatese,fuori dalle tre aree,patto_segni,1994,2001,0.7631453005918731,0.0,0.0,0.0
+Vimercatese,fuori dalle tre aree,lega,1994,1996,-2.1814469838877675,2.1814469838877675,2.1814469838877675,0.0
+Vimercatese,fuori dalle tre aree,lega,1996,2001,3.5653589830526204,-3.5653589830526204,-3.5653589830526204,0.0
+Vimercatese,fuori dalle tre aree,lega,1994,2001,1.3839119991648532,-1.3839119991648532,-1.3839119991648532,0.0
+Vimercatese,fuori dalle tre aree,forza_italia,1994,1996,1.6250227643331827,-1.6250227643331827,-1.6250227643331827,0.0
+Vimercatese,fuori dalle tre aree,forza_italia,1996,2001,-2.4084241389320256,2.4084241389320256,2.4084241389320256,0.0
+Vimercatese,fuori dalle tre aree,forza_italia,1994,2001,-0.7834013745988427,0.7834013745988427,0.7834013745988427,0.0
+Vimercatese,fuori dalle tre aree,pds_ds,1994,1996,1.1643312039519944,1.1643312039519944,1.1643312039519944,0.0
+Vimercatese,fuori dalle tre aree,pds_ds,1996,2001,-1.015201546047895,-1.015201546047895,-1.015201546047895,0.0
+Vimercatese,fuori dalle tre aree,pds_ds,1994,2001,0.14912965790409966,0.14912965790409966,0.14912965790409966,0.0
+Vimercatese,fuori dalle tre aree,prc_pdci,1994,1996,0.2221699844080545,0.2221699844080545,0.2221699844080545,0.0
+Vimercatese,fuori dalle tre aree,prc_pdci,1996,2001,-0.11827215224475444,-0.11827215224475444,-0.11827215224475444,0.0
+Vimercatese,fuori dalle tre aree,prc_pdci,1994,2001,0.1038978321633,0.1038978321633,0.1038978321633,0.0
+Vimercatese,fuori dalle tre aree,destra_post_msi,1994,1996,0.18106108030935567,-0.17853547645066767,-0.18106108030935567,0.002525603858688046
+Vimercatese,fuori dalle tre aree,destra_post_msi,1996,2001,0.32545318473107504,-0.671023740078688,-0.32545318473107504,-0.345570555347613
+Vimercatese,fuori dalle tre aree,destra_post_msi,1994,2001,0.5065142650404307,-0.8495592165293557,-0.5065142650404307,-0.34304495148892494
+Vimercatese,fuori dalle tre aree,altre_sinistra,1994,1996,-1.7069424660225567,-1.7069424660225567,-1.7069424660225567,0.0
+Vimercatese,fuori dalle tre aree,altre_sinistra,1996,2001,0.43446368149086917,0.43446368149086917,0.43446368149086917,0.0
+Vimercatese,fuori dalle tre aree,altre_sinistra,1994,2001,-1.2724787845316874,-1.2724787845316874,-1.2724787845316874,0.0
+Vimercatese,fuori dalle tre aree,altre_destra,1994,1996,0.0,0.0,0.0,0.0
+Vimercatese,fuori dalle tre aree,altre_destra,1996,2001,-0.3474366781663616,0.3474366781663616,0.3474366781663616,0.0
+Vimercatese,fuori dalle tre aree,altre_destra,1994,2001,-0.3474366781663616,0.3474366781663616,0.3474366781663616,0.0
+Vimercatese,fuori dalle tre aree,altre_neutrali,1994,1996,0.25819653458679503,0.0,0.0,0.0
+Vimercatese,fuori dalle tre aree,altre_neutrali,1996,2001,-0.6229238716863799,0.0,0.0,0.0
+Vimercatese,fuori dalle tre aree,altre_neutrali,1994,2001,-0.36472733709958477,0.0,0.0,0.0
