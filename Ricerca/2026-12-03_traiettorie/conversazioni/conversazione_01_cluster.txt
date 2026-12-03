@@ -1,0 +1,669 @@
+Trascrizione della conversazione di ricerca del 3 dicembre 2026. Gli indirizzi email personali sono omessi nella versione pubblica; i risultati riportati sono esplorativi e non verificati indipendentemente in questa archiviazione.
+
+
+Loading older messages…
+
+AndreaBonanomi-GiuliaRivellini-PaoloBrambillaSc2-2023.pdf
+PDF
+
+1 selection
+esatto, abbiamo cercato di trovare delle condizioni socialdemografiche diverse, mentre in realtà sembra veramente - variabile dopo variabile - che sia tutto uguale...
+Esatto. E credo che questo sia il momento in cui la ricerca comincia ad assumere una propria identità teorica.
+
+Eravamo partiti cercando una spiegazione prevalentemente composizionale: il Meratese vota diversamente perché è abitato da una popolazione diversa, ha una struttura economica diversa, è maggiormente integrato nella metropoli oppure ha conosciuto processi differenti di urbanizzazione.
+
+Invece, man mano che introduciamo nuove variabili, emerge che territori relativamente simili sotto molti aspetti osservabili possono sviluppare traiettorie politiche sensibilmente differenti.
+
+Non significa che siano effettivamente identici, né che le caratteristiche sociodemografiche siano irrilevanti. Significa però che queste caratteristiche, da sole, non sembrano sufficienti a spiegare la divergenza.
+
+Ed è proprio questo il risultato che renderei centrale nella ricerca.
+
+Dalla composizione sociale al contesto sociale
+Comincerei a distinguere due paradigmi esplicativi.
+
+Modello composizionale
+
+Popolazioni differenti
+Comportamenti politici differenti
+Conta soprattutto chi abita il territorio.
+Modello contestuale
+
+Popolazioni comparabili
+Reti e dinamiche locali differenti
+Comportamenti politici differenti
+Conta anche il contesto in cui si vive.
+Ho trovato un riferimento teorico perfettamente pertinente: John Agnew, Mapping politics: how context counts in electoral geography (1996), pubblicato su Political Geography. L'autore sviluppa proprio il concetto di contesto territoriale per interpretare il comportamento elettorale italiano tra il 1947 e il 1994. 
+
+sciencedirect.com
+
+Un altro lavoro, Contexts, networks, and voting behavior: the social flow of political communication in Italy, approfondisce il rapporto tra ambiente territoriale, reti interpersonali e comportamento politico. 
+
+cambridge.org
+
+E se il 1994 fosse una biforcazione storica?
+
+● Vimercatese
+● Meratese
+● Brianza centrale
+Rappresentazione concettuale dell'ipotesi, non serie elettorali osservate.
+Nell'istituzionalismo storico si parla di critical junctures (giunture critiche): momenti nei quali l'indebolimento delle strutture consolidate amplia lo spazio delle alternative possibili, consentendo l'avvio di percorsi differenti che possono successivamente consolidarsi.
+
+Il riferimento metodologico è Capoccia e Kelemen (2007), The Study of Critical Junctures: Theory, Narrative, and Counterfactuals in Historical Institutionalism. 
+
+cambridge.org
+
+Potrebbe essere la cornice teorica che stavamo cercando.
+
+Cosa cambierei nella strategia di ricerca
+Continuerei a cercare i dati migratori e religiosi, perché dobbiamo ancora escludere spiegazioni composizionali importanti. Ma parallelamente inizierei a ricostruire gli eventi locali del periodo 1989–2001:
+
+Le reti personali e le correnti interne alla DC.
+
+Le federazioni territoriali dei partiti e i confini dei collegi elettorali.
+
+Le scissioni, le alleanze e la selezione delle candidature.
+
+Il ruolo delle parrocchie, delle associazioni e della stampa locale.
+
+I meccanismi di diffusione delle preferenze politiche tra comuni vicini.
+
+Particolarmente interessante sarebbe confrontare comuni confinanti, sociodemograficamente simili, ma appartenenti a differenti collegi elettorali o reti organizzative.
+
+Anche il paper di Bonanomi e colleghi che hai appena allegato ci conferma l'esistenza di dati raccolti presso le parrocchie, attraverso G.S.C., almeno dal 1995. Rimane da verificare la disponibilità per il periodo antecedente alla svolta. 
+AndreaBonanomi-GiuliaRivellini-PaoloBrambillaSc2-2023.pdf
+
+Il possibile contributo scientifico
+Comincerei persino a immaginare un titolo:
+
+Similar Places, Divergent Political Paths: Electoral Realignment in the Greater Milan Metropolitan Region, 1946–2024
+
+Territori simili, traiettorie politiche divergenti: il riallineamento elettorale nella regione metropolitana della Grande Milano.
+
+Naturalmente, prima di sostenere questa tesi, dobbiamo verificare che la comparabilità sia robusta e che non dipenda da variabili omesse, errori di misurazione o dalle scelte di matching. Non ho replicato le ultime elaborazioni locali di Codex.
+
+Ma non considererei la mancata individuazione di grandi differenze sociodemografiche un insuccesso della ricerca. Potrebbe esserne precisamente il contributo.
+
+La domanda non è più soltanto che cosa differenzi questi territori, ma attraverso quali processi territori simili arrivino a differenziarsi politicamente.
+
+
+Mapping_Politics_How_Context_Counts_in_Electoral_G.pdf
+PDF
+
+contexts-networks-and-voting-behavior-the-social-flow-of-political-communication-in-italy.pdf
+PDF
+
+the-study-of-critical-junctures-theory-narrative-and-counterfactuals-in-historical-institutionalism.pdf
+PDF
+Beh, una cosa interessante magari è vedere e fare al posto di basarci su queste categorie quindi tipo anche alla fine molto arbitrarie meratese, vimercatese, Brianza centrale, basarci sull'analisi dei cluster che è stata fatta prima dall'altro ChatGPT che spero sia comunque contenuta. Che faceva vedere le diverse traiettorie e quindi usare al posto di meratese provare a usare qualche territorio, il territorio del secondo cluster e quindi è avvenuto un recupero della sinistra eccetera eccetera. Proverei a fare queste due cose e a cambiare un po' magari il target di studio perché effettivamente anche nel meratese, anche se è predominantemente cluster 2, ci erano dei paesi che non appartenevano al cluster 2. Recupera anche questa parte e forse la direi anche a Codex. metti anche questi pdf su github btw aka quelli che ti allego. 
+
+si, come paper è un bel titolo!
+Recupero la classificazione originale dei comuni dal repository, verifico come si distribuiscono i cluster nelle tre aree e preparo un nuovo mandato per Codex. Controllo anche come archiviare correttamente i tre articoli su GitHub.
+
+Fetched repository details and analyzed political-demographic trajectories
+
+
+Searched OneDrive for Trajectories
+
+Sono d'accordo. Sposterei il centro della ricerca dal Meratese alla tipologia empirica delle traiettorie elettorali dell'intera Grande Milano. Meratese, Vimercatese e Brianza centrale rimarrebbero casi territoriali di approfondimento, non più categorie fondamentali del disegno di ricerca.
+
+1. Ho recuperato l'analisi originale dei cluster
+È effettivamente conservata su GitHub, nella cartella Ricerca/2026-12-03_traiettorie/analisi_traiettorie, insieme al codice Python, ai centroidi e alle assegnazioni dei singoli comuni.
+
+Le quattro traiettorie elettorali
+1.242 comuni classificati su 1.243
+C1 · Debolezza relativa persistente
+
+276
+
+22,2% dei comuni · variazione media -5,49 pp
+C2 · Recupero relativo
+
+287
+
+23,1% dei comuni · variazione media +4,68 pp
+C3 · Riallineamento relativo verso destra
+
+365
+
+29,4% dei comuni · variazione media -15,29 pp
+C4 · Vantaggio storico in erosione
+
+314
+
+25,3% dei comuni · variazione media -8,43 pp
+Traiettorie dei centroidi originali
+
+Cluster 1
+
+Cluster 2
+
+Cluster 3
+
+Cluster 4
+-40
+-20
+0
+20
+40
+1948
+1953
+1958
+1963
+1968
+1972
+1976
+1979
+1983
+1987
+1992
+1994
+1996
+2001
+2006
+2008
+2013
+2018
+2022
+1948: Cluster 1 -27.7, Cluster 2 -13.2, Cluster 3 3.5, Cluster 4 14.9
+1953: Cluster 1 -21.6, Cluster 2 -9.4, Cluster 3 5, Cluster 4 16.6
+1958: Cluster 1 -21.9, Cluster 2 -9.3, Cluster 3 4, Cluster 4 14.8
+1963: Cluster 1 -21.3, Cluster 2 -9.8, Cluster 3 2.6, Cluster 4 12.3
+1968: Cluster 1 -20.4, Cluster 2 -9.5, Cluster 3 2.2, Cluster 4 11.7
+1972: Cluster 1 -17.5, Cluster 2 -6.7, Cluster 3 3.1, Cluster 4 13
+1976: Cluster 1 -18.1, Cluster 2 -6.7, Cluster 3 1.1, Cluster 4 10.9
+1979: Cluster 1 -17.4, Cluster 2 -6.2, Cluster 3 1.2, Cluster 4 11.1
+1983: Cluster 1 -15.9, Cluster 2 -5, Cluster 3 1.6, Cluster 4 11.8
+1987: Cluster 1 -17.6, Cluster 2 -5.9, Cluster 3 -0.5, Cluster 4 9.6
+1992: Cluster 1 -16.4, Cluster 2 -5.3, Cluster 3 -2.7, Cluster 4 7.6
+1994: Cluster 1 -21.1, Cluster 2 -3.7, Cluster 3 -9.8, Cluster 4 12.1
+1996: Cluster 1 -29.3, Cluster 2 -5.6, Cluster 3 -11.8, Cluster 4 12.2
+2001: Cluster 1 -23.2, Cluster 2 -2.2, Cluster 3 -11.3, Cluster 4 9.1
+2006: Cluster 1 -26.7, Cluster 2 -2.8, Cluster 3 -11.4, Cluster 4 8.8
+2008: Cluster 1 -20.8, Cluster 2 -1.6, Cluster 3 -12.7, Cluster 4 3.9
+2013: Cluster 1 -24.5, Cluster 2 -2.8, Cluster 3 -11.9, Cluster 4 3.2
+2018: Cluster 1 -23.1, Cluster 2 -4.2, Cluster 3 -13.5, Cluster 4 -1.7
+2022: Cluster 1 -26.1, Cluster 2 -6.8, Cluster 3 -16.8, Cluster 4 -5.4
+Scarto del saldo sinistre-destre rispetto al riferimento territoriale dell'atlante. Centroidi stimati sulle 1.131 serie complete della Camera. Le variazioni riportate sopra si riferiscono invece a tutti i comuni assegnati, confrontando 1948–1987 e 1996–2022.
+Fonti originali: centroidi_camera.csv e comuni_traiettorie.csv.
+
+Il cluster 2 è particolarmente interessante perché è l'unico dei quattro a registrare un recupero relativo medio nel confronto tra le due epoche. Non significa necessariamente che questi comuni abbiano una maggioranza di sinistra.
+
+2. Quanto coincidono i cluster con le nostre aree?
+Ho incrociato le assegnazioni originali dei cluster con i codici ISTAT dei gruppi territoriali dell'atlante. Il risultato conferma esattamente il problema che hai sollevato.
+
+Meratese
+
+24 comuni
+1
+
+20
+
+3
+
+Cluster 2: 83,3%
+Nucleo meratese
+
+6 comuni
+6
+
+Cluster 2: 100,0%
+Vimercatese
+
+30 comuni
+1
+
+16
+
+13
+
+Cluster 2: 53,3%
+Brianza centrale
+
+31 comuni
+4
+
+14
+
+10
+
+3
+
+Cluster 2: 45,2%
+Cluster 1
+Cluster 2
+Cluster 3
+Cluster 4
+Nel Meratese, ben 20 comuni su 24 appartengono al cluster 2. Le eccezioni sono:
+
+Comune
+
+Cluster
+
+Variazione relativa di lungo periodo
+
+Sirtori
+
+1
+
+−7,21 pp
+
+Imbersago
+
+4
+
++7,04 pp
+
+Paderno d'Adda
+
+4
+
++2,83 pp
+
+Verderio
+
+4
+
++5,52 pp
+
+Ma il risultato più interessante è che anche 14 comuni della Brianza centrale appartengono al cluster 2, tra cui Carate Brianza, Seregno, Lissone, Besana in Brianza, Triuggio e Macherio.
+
+Vimercate stessa, invece, appartiene al cluster 4, pur registrando un recupero individuale di lungo periodo di circa 19 punti.
+
+Questo dimostra che la classificazione considera la forma e il livello dell'intera traiettoria, non soltanto la variazione tra Prima e Seconda Repubblica.
+
+3. Dove si trovano gli altri comuni del cluster 2?
+Distribuzione del cluster 2 nelle dieci province
+Bergamo
+
+73/243
+
+30,0%
+
+Lecco
+
+45/84
+
+53,6%
+
+Monza e Brianza
+
+29/55
+
+52,7%
+
+Como
+
+27/147
+
+18,4%
+
+Milano
+
+25/133
+
+18,8%
+
+Pavia
+
+25/185
+
+13,5%
+
+Cremona
+
+23/113
+
+20,4%
+
+Varese
+
+15/136
+
+11,0%
+
+Novara
+
+14/87
+
+16,1%
+
+Lodi
+
+11/60
+
+18,3%
+
+Nuova elaborazione sulle assegnazioni originali. Percentuali sul totale dei comuni di ciascuna provincia nel perimetro di studio.
+Non siamo di fronte a un fenomeno esclusivamente meratese. La Bergamasca contiene addirittura il maggior numero assoluto di comuni del cluster 2, mentre Lecco e Monza e Brianza presentano le incidenze più elevate.
+
+Tra gli altri comuni con un forte recupero relativo troviamo Bergamo, Levate, Mozzo, Ponte San Pietro, Ronco Briantino, Sulbiate, Civate e Ameno.
+
+Sarebbe molto interessante verificare se queste traiettorie siano riconducibili a meccanismi comuni oppure se esistano più percorsi sociali e politici verso lo stesso esito.
+
+4. Ho già rifatto un primo confronto sociodemografico per cluster
+Ho incrociato le assegnazioni dei comuni con il dataset censuario ed elettorale del 1991 disponibile nel repository.
+
+Indicatore
+
+C1
+
+C2
+
+C3
+
+C4
+
+Crescita demografica 1981–1991
+
+3,7%
+
+5,5%
+
+4,5%
+
+7,1%
+
+Diplomati e laureati
+
+13,3%
+
+19,1%
+
+17,4%
+
+18,9%
+
+Occupati nella manifattura
+
+37,9%
+
+42,0%
+
+40,5%
+
+37,2%
+
+Occupati nei servizi
+
+38,1%
+
+43,9%
+
+41,7%
+
+46,4%
+
+Autonomi e imprenditori
+
+33,8%
+
+28,1%
+
+27,7%
+
+25,6%
+
+Ceti medi
+
+14,9%
+
+24,7%
+
+22,6%
+
+27,1%
+
+Pendolarismo verso Milano
+
+4,9%
+
+11,0%
+
+9,3%
+
+20,7%
+
+DC 1992
+
+36,8%
+
+31,1%
+
+25,6%
+
+22,8%
+
+Lega 1992
+
+14,2%
+
+16,3%
+
+23,0%
+
+14,8%
+
+PPI 1994
+
+15,2%
+
+15,4%
+
+11,2%
+
+11,5%
+
+Sono medie comunali non ponderate, con le definizioni e i raccordi censuari già presenti nel repository.
+
+Il cluster 2 e il cluster 3 mostrano una struttura produttiva e sociale mediamente abbastanza simile, pur partendo da tradizioni elettorali differenti. Sarebbe quindi particolarmente utile confrontarli a parità di condizioni iniziali.
+
+Primo esperimento di matching C2–C3
+Ho eseguito anche una nuova analisi esplorativa, abbinando i comuni del cluster 2 a quelli del cluster 3 della stessa provincia, utilizzando 12 variabili antecedenti al 1994, tra cui storia elettorale, voto DC e Lega nel 1992, istruzione, struttura professionale, manifattura e pendolarismo.
+
+Con una soglia di distanza relativamente restrittiva ottengo 88 comuni del cluster 2 abbinati a 55 distinti comuni del cluster 3, con possibilità di riutilizzare i controlli.
+
+Divario tra comuni abbinati del cluster 2 e del cluster 3
+Saldo elettorale relativo, differenza in punti percentuali
+0 pp
+3 pp
+6 pp
+9 pp
+1992
+1994
+1996
+2001
+1992: Divario C2 − C3 0.6 pp
+1994: Divario C2 − C3 5.1 pp
+1996: Divario C2 − C3 6.7 pp
+2001: Divario C2 − C3 7.8 pp
+Divario nel 1992
++0,61 pp
+Divario nel 2001
++7,84 pp
+È un andamento simile a quello che Codex aveva riscontrato nel confronto meratese, ma questa volta emerge da comuni distribuiti in sette province.
+
+Attenzione: il matching è ancora imperfetto. Rimane uno squilibrio nella storia elettorale di lungo periodo, sono esclusi diversi comuni per la qualità del raccordo censuario e non ho stimato l'incertezza statistica. Inoltre, poiché i cluster sono costruiti utilizzando anche gli esiti successivi al 1994, questa divergenza non costituisce una validazione indipendente né una prova causale.
+
+5. Cambierei anche il metodo di classificazione
+Il clustering originale è utile, ma presenta due limiti importanti:
+
+La soluzione a quattro cluster è stata scelta per interpretabilità, non perché fosse statisticamente la migliore. La silhouette riportata era 0,260, contro 0,363 della soluzione a due cluster.
+
+Dei 287 comuni del cluster 2, soltanto 194 registrano effettivamente una variazione positiva di lungo periodo.
+
+Quindi non identificherei automaticamente il cluster 2 con tutti i comuni che hanno recuperato terreno a sinistra.
+
+Imposterei tre analisi parallele:
+
+Analisi
+
+Obiettivo
+
+Cluster originali 1948–2022
+
+Tipologia delle traiettorie storiche
+
+Clustering della sola fase 1992–2001
+
+Tipologia della risposta alla crisi partitica
+
+Variazione continua del saldo relativo
+
+Misura del riallineamento senza categorie arbitrarie
+
+Aggiungerei una classificazione costruita esclusivamente sui dati antecedenti alla crisi, per individuare famiglie di comuni con condizioni iniziali simili e osservare successivamente quanto divergano.
+
+Questo permetterebbe di distinguere meglio la somiglianza delle condizioni di partenza dalla somiglianza delle traiettorie realizzate.
+
+6. Il nuovo disegno della ricerca
+1.243 comuni
+Grande Milano, 1946–2024
+Condizioni iniziali
+
+Profili politici e sociali precedenti alla crisi
+Traiettorie osservate
+
+Cluster elettorali e variazioni di lungo periodo
+Confronto tra comuni simili con esiti divergenti
+
+Matching, analisi spaziale, modelli statistici
+Ricostruzione dei meccanismi locali
+
+Reti sociali, religiosità, migrazioni, élite, organizzazioni politiche
+Studi di caso territoriali
+
+Meratese e altri territori selezionati sulla base dei risultati empirici
+In questo modo il Meratese diventa il territorio dal quale è nata la domanda scientifica, ma non quello attorno al quale dobbiamo necessariamente costruire tutte le risposte.
+
+7. Manderei questo a Codex
+Revisione del disegno di ricerca: dalle aree geografiche alle traiettorie elettorali empiriche
+Adottiamo come titolo provvisorio del paper:
+
+Similar Places, Divergent Political Paths: Electoral Realignment in the Greater Milan Metropolitan Region, 1946–2024
+
+La ricerca deve progressivamente superare la centralità delle delimitazioni territoriali convenzionali di Meratese, Vimercatese e Brianza centrale. Queste aree rimangono utili per gli approfondimenti storici, ma non devono costituire le principali categorie analitiche.
+
+Recupera integralmente le elaborazioni precedenti conservate in:
+
+Ricerca/2026-12-03_traiettorie/analisi_traiettorie/
+
+In particolare:
+
+comuni_traiettorie.csv
+
+centroidi_camera.csv
+
+01_traiettorie.py
+
+02_geografia.py
+
+03_elite.py
+
+04_validazione.py
+
+05_profili_liste.py
+
+La classificazione originale comprende 1.242 comuni assegnati a quattro cluster: debolezza relativa persistente (276), recupero relativo (287), riallineamento relativo verso destra (365), vantaggio storico in erosione (314).
+
+Una nuova elaborazione conferma che il Meratese comprende 20 comuni del cluster 2, uno del cluster 1 e tre del cluster 4. Il Vimercatese comprende 16 comuni del cluster 2, 13 del cluster 4 e uno del cluster 1. La Brianza centrale comprende 14 comuni del cluster 2, 10 del cluster 3, quattro del cluster 1 e tre del cluster 4.
+
+1. Validazione della classificazione
+Riproduci il clustering originale e verifica la robustezza rispetto a numero di cluster, standardizzazione, ponderazione delle consultazioni, dati mancanti, algoritmo e periodo temporale.
+
+Confronta soluzioni basate sul livello delle traiettorie con soluzioni basate sulla loro forma e sulla variazione.
+
+Produci una classificazione specifica della risposta elettorale alla crisi degli anni Novanta, separandola dalla traiettoria complessiva 1948–2022.
+
+Costruisci inoltre una classificazione indipendente basata esclusivamente sulle condizioni precedenti alla crisi, per verificare quanto comuni inizialmente simili divergano negli anni successivi.
+
+2. Analisi territoriale
+Mappa tutti i cluster. Identifica concentrazioni spaziali, componenti territoriali contigue, enclavi ed eccezioni locali.
+
+Individua le aree caratterizzate da un'elevata concentrazione del cluster 2 senza utilizzare preventivamente i confini del Meratese.
+
+Analizza anche le differenze interne alle aree tradizionali. In particolare, approfondisci Sirtori, Imbersago, Paderno d'Adda e Verderio, che non appartengono al cluster 2, e i comuni della Brianza centrale che invece vi appartengono.
+
+Non assumere che la stessa appartenenza a un cluster implichi necessariamente lo stesso meccanismo storico.
+
+3. Confronti sociodemografici
+Ripeti tutte le precedenti analisi censuarie, produttive, referendarie, amministrative e di mobilità utilizzando i cluster come categorie descrittive.
+
+Confronta in particolare cluster 2 e cluster 3, verificando la presenza di condizioni iniziali comparabili.
+
+Effettua matching utilizzando esclusivamente covariate antecedenti alla fase di riallineamento. Verifica bilanciamento, supporto comune, riutilizzo dei controlli, dipendenza spaziale e sensibilità delle specifiche.
+
+Un primo esperimento indipendente, con 12 covariate e matching entro provincia, ha individuato 88 comuni C2 abbinati a 55 distinti comuni C3. Il divario medio del saldo relativo passa da +0,61 pp nel 1992 a +5,10 nel 1994, +6,67 nel 1996 e +7,84 nel 2001. Replicare e migliorare questo confronto: permane uno squilibrio nella storia elettorale precedente.
+
+La selezione dei cluster sulla base degli esiti successivi al 1994 rende questi confronti descrittivi. Non interpretarli come stime causali o validazioni indipendenti.
+
+4. Meccanismi esplicativi
+Verifica se la divergenza sia riconducibile a composizione sociale, trasformazioni demografiche, provenienze migratorie, religiosità, reti associative, organizzazione territoriale dei partiti, ricomposizione delle élite e diffusione spaziale.
+
+Confronta comuni confinanti appartenenti a cluster differenti, oltre a comuni geograficamente distanti ma caratterizzati da traiettorie simili.
+
+Distingui i meccanismi che precedono la svolta da quelli che possono aver contribuito al suo consolidamento.
+
+5. Quadro teorico
+Integra tre riferimenti fondamentali:
+
+Agnew (1996), Mapping politics: how context counts in electoral geography.
+
+Mancosu (2016), Contexts, networks, and voting behavior: the social flow of political communication in Italy.
+
+Capoccia e Kelemen (2007), The Study of Critical Junctures: Theory, Narrative, and Counterfactuals in Historical Institutionalism.
+
+Verifica empiricamente se la crisi partitica dei primi anni Novanta possa essere interpretata come una giuntura critica delle traiettorie politiche territoriali.
+
+Non assumere che l'insufficienza delle variabili composizionali costituisca automaticamente una prova dell'esistenza di effetti contestuali.
+
+6. Output
+Produci mappe, profili dei cluster, tabelle comparative, diagnostica del matching, confronti di traiettorie, codice riproducibile e un diario metodologico.
+
+Conserva i risultati in una nuova cartella di ricerca versionata, senza sovrascrivere le analisi precedenti.
+
+Non modificare l'atlante o il sito. Non effettuare commit o push prima della revisione.
+
+8. I PDF e GitHub
+I tre articoli che hai allegato costituiscono un buon nucleo teorico per il paper.
+
+Riferimento
+
+Funzione nella ricerca
+
+Agnew (1996)
+
+Contesto territoriale e geografia elettorale
+
+Mancosu (2016)
+
+Interazione tra reti sociali e contesto geografico
+
+Capoccia e Kelemen (2007)
+
+Giunture critiche, contingenza e divergenza storica
+
+Ho verificato che il repository GitHub è pubblico e che il suo diario metodologico prevede esplicitamente di non pubblicare i PDF editoriali. Non ho accertato licenze che consentano di ridistribuire tutte e tre le copie allegate.
+
+Terrei quindi i PDF nella biblioteca locale e aggiungerei a GitHub una scheda bibliografica con DOI, collegamenti alle fonti e note teoriche, in Ricerca/2026-12-03_traiettorie/letteratura/. Non ho effettuato commit, push o caricamenti.
+
+Il paper
+WORKING PAPER · TITOLO PROVVISORIO
+Similar Places, Divergent Political Paths
+Electoral Realignment in the Greater Milan Metropolitan Region, 1946–2024
+Why do municipalities with comparable historical, socioeconomic and demographic characteristics develop divergent electoral trajectories following the collapse of an established party system?
+
+Electoral geography
+Political sociology
+Critical junctures
+Spatial analysis
+Political realignment
+Con questo cambiamento il titolo diventa ancora più appropriato. Non sarebbe più prevalentemente uno studio sulla particolarità politica del Meratese, ma uno studio sulla differenziazione politica interna a una regione metropolitana, che utilizza il caso milanese per affrontare una questione sociologica più generale.
+
+salvami i pdf sul github, e anche questi ragionamenti che facciamo
+You've reached the maximum length for this conversation, but you can keep talking by starting a new chat.
+
+
+
+
+6%
+⋮⋮⋮⋮
