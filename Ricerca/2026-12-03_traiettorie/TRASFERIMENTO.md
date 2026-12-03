@@ -33,3 +33,16 @@ Sono stati trasferiti 21 file dell'archivio locale, con verifica dell'identità 
 - Manifesti SHA256 del pacchetto locale.
 
 Gli originali censuari, referendari e degli amministratori non sono compresi in questo snapshot; recuperarli dagli archivi pubblici e verificare gli hash. Nessun PDF editoriale o microdato riservato è stato caricato.
+
+## Integrazione successiva
+
+I sette script elencati sopra sono stati recuperati e verificati tramite hash Git blob:
+- `analisi_traiettorie/01_traiettorie.py`: `f8ad819a1bad2ef33ed2e7860c4dde74273f2a27`
+- `analisi_traiettorie/02_geografia.py`: `8fbb33d041e5db73175a5b592dc14ce117363d72`
+- `analisi_traiettorie/03_elite.py`: `33815c75efe9dc0613d4588d66716140fc97cf1c`
+- `analisi_traiettorie/04_validazione.py`: `2b2a558100eb1c5133ff002b297b76f29a0ca543`
+- `analisi_traiettorie/05_profili_liste.py`: `4d91d9bf7b454235548e4dd728071739f425037a`
+- `Riallineamento storico/integra_censimenti_1991_2011.py`: `e3383242de0cbd6f938b032344ce10489e625f70`
+- `Riallineamento storico/analisi_amministratori_1990_1997.py`: `4eeaf6b7600871c064cac2f96dd5fe365546b93e`
+
+Restano da trasferire le figure PNG, i manifesti SHA256 e lo snapshot HTML esatto. I file originali voluminosi non sono ancora nel repository. Non considerare il trasferimento una verifica dell'esecuzione end-to-end degli script; alcuni richiedono gli input locali e la struttura delle cartelle originali.
