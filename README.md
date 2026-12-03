@@ -10,3 +10,11 @@ Atlante elettorale e demografico di 1.243 comuni nelle dieci province della Gran
 L’atlante funziona offline da `index.html`. Per rigenerarlo dai dati e dai sorgenti inclusi, esegui `python build.py`.
 
 Fonti principali: Istat, Ministero dell’Interno e archivi Eligendo, Electio Italia, Dipartimento delle Finanze e Regione Lombardia. I dati originari mantengono le condizioni di riutilizzo dei rispettivi enti. Il perimetro segue le dieci province di MetroMosaic.
+
+## Documentazione e verifica
+
+- [METROmosaic · Primo rapporto, febbraio 2025](https://www.metromosaic.polimi.it/documents/primo_report_metromosaic-07_02_2025.pdf)
+- [METROmosaic · Secondo rapporto, ottobre 2025](https://www.metromosaic.polimi.it/documents/secondo_report_metromosaic-27_10_2025.pdf)
+- [SHA-256 degli archivi allegati](SHA256SUMS)
+
+I quattro ZIP si possono estrarre nella stessa cartella. I nomi e le posizioni dei file corrispondono al registro delle fonti.
