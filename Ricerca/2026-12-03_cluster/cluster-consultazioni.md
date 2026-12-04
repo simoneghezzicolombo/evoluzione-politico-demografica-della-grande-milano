@@ -18,3 +18,14 @@ L’aggiunta delle europee porta nel C4 Milano e Agrate. Con i referendum al 20%
 Attribuire il 20% ai tre referendum è una scelta descrittiva. Con un terzo del peso le etichette cambiano per un numero maggiore di comuni. Le tre consultazioni misurano anche mobilitazione e posizioni su quesiti specifici, perciò la variante più pesata dà una lettura più sensibile ai profili recenti.
 
 [Assegnazioni](assegnazioni-camera-europee-referendum.csv) · [Profili medi](profili-camera-europee-referendum.csv) · [Passaggi fra gruppi](transizioni-camera-europee-referendum.csv) · [Diagnostica](diagnostica-camera-europee-referendum.csv) · [Codice](cluster-consultazioni.py)
+
+## Come leggere il C2
+
+Il C2 raggruppa traiettorie di recupero **rispetto al saldo delle dieci province**. L’appartenenza descrive una somiglianza complessiva delle serie. Per sapere chi è davanti a ogni elezione serve anche il saldo assoluto.
+
+| Comune | Camera 2022, saldo assoluto | Camera 2022, scarto dalle dieci province | Europee 2024, saldo assoluto | Europee 2024, scarto dalle dieci province |
+| --- | ---: | ---: | ---: | ---: |
+| Merate | −12,7 pp | +8,8 pp | −16,6 pp | +4,7 pp |
+| Olgiate Molgora | −16,9 pp | +4,5 pp | −14,9 pp | +6,4 pp |
+
+Saldo assoluto uguale alla quota delle liste a sinistra meno quella delle liste a destra, secondo la codifica rivista e con tutti i voti validi di lista al denominatore. Scarto uguale al saldo locale meno il saldo aggregato delle dieci province. I segni rispondono a domande distinte. Per raccontare la traiettoria di un comune, leggere insieme il saldo locale, il riferimento e la loro evoluzione.
