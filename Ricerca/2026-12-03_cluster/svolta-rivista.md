@@ -22,3 +22,9 @@ Vimercate resta C4 sul lungo periodo. Nella specifica con tre variabili ricade n
 Conclusione operativa. Quattro gruppi come mappa storica, due come controllo grossolano. Per studiare la svolta usare le tre variazioni e il livello iniziale direttamente, mantenendo visibili le date del 1996 e del 2001. Per mappare i casi vicini confrontare punteggi e persistenza con gli stessi criteri e mostrare le assegnazioni sensibili.
 
 [Dati diagnostici](diagnostica-cluster-rivisti.csv) · [Profili dei gruppi](profili-svolta-rivisti.csv) · [Assegnazioni](assegnazioni-svolta-riviste.csv) · [Script](svolta-rivista.py)
+
+## Chi divide il modello storico a due gruppi
+
+Sulle 1.131 serie complete, il primo gruppo comprende 486 comuni e ha uno scarto medio di −13,5 punti nella Camera 1948–1987, −18,5 nel 1996–2022 e −21,2 nel 2022. Il secondo comprende 645 comuni, con +7,0, −1,7 e −9,1 nelle stesse finestre. Sono medie per comune e, nelle finestre, per elezione. Il modello separa soprattutto livelli storici e relativi di sostegno alla sinistra.
+
+Il primo gruppo comprende tutti i 231 C1, 145 C3 e 110 C2. Il secondo comprende tutti i 310 C4, 223 C2 e 112 C3. Milano, Monza, Vimercate e Ornago sono nel secondo gruppo. Merate, Olgiate Molgora, Seregno e Busto Arsizio sono nel primo. Il Vimercatese ha 28 comuni su 30 nel secondo. Il Meratese ha 9 comuni su 15 nel primo tra quelli con l’intera serie. Bergamo ha 198 comuni su 215 nel primo e la provincia di Milano 113 su 129 nel secondo. Le appartenenze si trovano nella colonna `storia_2` del CSV.

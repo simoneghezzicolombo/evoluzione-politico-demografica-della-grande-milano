@@ -50,7 +50,7 @@ profile = features.join(camera[[1992,1994,1996,2001,2006,2008,2013,2018,2022]])
 profile['media_2006_2022'] = camera.loc[:,2006:].mean(axis=1)
 membership = pd.DataFrame(index=camera.index)
 tables=[]
-for spec,k in [('storia',4),('svolta',2),('svolta',3),('svolta',4),('svolta_con_1996',4)]:
+for spec,k in [('storia',2),('storia',4),('svolta',2),('svolta',3),('svolta',4),('svolta_con_1996',4)]:
     groups = fits[spec,k]
     ordering = 'base_1983_1992' if spec == 'storia' else 'salto_1992_1994'
     order = profile.groupby(groups).mean().sort_values(ordering).index
