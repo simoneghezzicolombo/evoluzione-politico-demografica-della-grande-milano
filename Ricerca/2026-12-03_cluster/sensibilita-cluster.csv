@@ -1,0 +1,13 @@
+specifica,n,k,algoritmo,silhouette,n_con_label_originale,ari_con_originale
+livello_k2,1131,2,kmeans,0.3634,1131,0.2431
+livello_k3,1131,3,kmeans,0.2965,1131,0.6136
+livello_k4,1131,4,kmeans,0.2596,1131,1.0000
+livello_k5,1131,5,kmeans,0.2245,1131,0.5766
+livello_k6,1131,6,kmeans,0.2133,1131,0.4065
+livello_ward,1131,4,ward,0.1944,1131,0.3878
+date_standardizzate,1131,4,kmeans,0.2493,1131,0.8210
+forma,1131,4,kmeans,0.1807,1131,0.1699
+cinque_periodi_peso_uguale,1131,4,kmeans,0.2833,1131,0.4140
+1972–2022,1237,4,kmeans,0.2519,1237,0.6307
+crisi_soli_cambiamenti,1238,4,kmeans,0.2612,1238,0.1588
+solo_fino_al_1992,1132,4,kmeans,0.3350,1132,0.3931

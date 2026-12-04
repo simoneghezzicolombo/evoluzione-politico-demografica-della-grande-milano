@@ -1,0 +1,141 @@
+specifica,covariata,smd_prima,smd_dopo
+0.50 con riutilizzo,saldo_1948_1968,-2.0300,-0.6307
+0.50 con riutilizzo,saldo_1972_1987,-1.3591,-0.0834
+0.50 con riutilizzo,saldo_1992,-0.4870,0.1904
+0.50 con riutilizzo,dc_1992,0.8553,0.1064
+0.50 con riutilizzo,lega_storica_1992,-0.4844,-0.0750
+0.50 con riutilizzo,etico_media_pp,1.0415,0.0263
+0.50 con riutilizzo,diploma,0.3756,0.0631
+0.50 con riutilizzo,laurea,0.1969,0.0186
+0.50 con riutilizzo,autonomi,0.0585,-0.1075
+0.50 con riutilizzo,impiegati,0.2397,0.0894
+0.50 con riutilizzo,manif_residenti,0.1226,0.0698
+0.50 con riutilizzo,pendolari_milano_1991,0.1774,0.0185
+0.50 con riutilizzo,log_pop_1991,0.4282,0.0535
+0.50 con riutilizzo,crescita_81_91,0.0313,-0.0087
+0.50 senza riutilizzo,saldo_1948_1968,-2.0300,-0.6234
+0.50 senza riutilizzo,saldo_1972_1987,-1.3591,-0.0738
+0.50 senza riutilizzo,saldo_1992,-0.4870,0.1961
+0.50 senza riutilizzo,dc_1992,0.8553,0.1360
+0.50 senza riutilizzo,lega_storica_1992,-0.4844,-0.0708
+0.50 senza riutilizzo,etico_media_pp,1.0415,0.0781
+0.50 senza riutilizzo,diploma,0.3756,0.0270
+0.50 senza riutilizzo,laurea,0.1969,0.0488
+0.50 senza riutilizzo,autonomi,0.0585,-0.0677
+0.50 senza riutilizzo,impiegati,0.2397,0.1006
+0.50 senza riutilizzo,manif_residenti,0.1226,-0.0157
+0.50 senza riutilizzo,pendolari_milano_1991,0.1774,0.0709
+0.50 senza riutilizzo,log_pop_1991,0.4282,-0.0107
+0.50 senza riutilizzo,crescita_81_91,0.0313,0.0027
+0.75 con riutilizzo,saldo_1948_1968,-2.0300,-0.8895
+0.75 con riutilizzo,saldo_1972_1987,-1.3591,-0.3027
+0.75 con riutilizzo,saldo_1992,-0.4870,0.1137
+0.75 con riutilizzo,dc_1992,0.8553,0.1908
+0.75 con riutilizzo,lega_storica_1992,-0.4844,-0.1106
+0.75 con riutilizzo,etico_media_pp,1.0415,0.1307
+0.75 con riutilizzo,diploma,0.3756,0.1502
+0.75 con riutilizzo,laurea,0.1969,0.0662
+0.75 con riutilizzo,autonomi,0.0585,-0.1256
+0.75 con riutilizzo,impiegati,0.2397,0.1717
+0.75 con riutilizzo,manif_residenti,0.1226,0.0874
+0.75 con riutilizzo,pendolari_milano_1991,0.1774,0.0038
+0.75 con riutilizzo,log_pop_1991,0.4282,0.0119
+0.75 con riutilizzo,crescita_81_91,0.0313,0.0137
+0.75 senza riutilizzo,saldo_1948_1968,-2.0300,-0.7761
+0.75 senza riutilizzo,saldo_1972_1987,-1.3591,-0.3109
+0.75 senza riutilizzo,saldo_1992,-0.4870,0.1247
+0.75 senza riutilizzo,dc_1992,0.8553,0.2153
+0.75 senza riutilizzo,lega_storica_1992,-0.4844,-0.0629
+0.75 senza riutilizzo,etico_media_pp,1.0415,0.1970
+0.75 senza riutilizzo,diploma,0.3756,0.0679
+0.75 senza riutilizzo,laurea,0.1969,0.0424
+0.75 senza riutilizzo,autonomi,0.0585,-0.0870
+0.75 senza riutilizzo,impiegati,0.2397,0.1607
+0.75 senza riutilizzo,manif_residenti,0.1226,-0.0093
+0.75 senza riutilizzo,pendolari_milano_1991,0.1774,0.0463
+0.75 senza riutilizzo,log_pop_1991,0.4282,0.0280
+0.75 senza riutilizzo,crescita_81_91,0.0313,0.0090
+1.00 con riutilizzo,saldo_1948_1968,-2.0300,-0.9972
+1.00 con riutilizzo,saldo_1972_1987,-1.3591,-0.4040
+1.00 con riutilizzo,saldo_1992,-0.4870,0.0743
+1.00 con riutilizzo,dc_1992,0.8553,0.2212
+1.00 con riutilizzo,lega_storica_1992,-0.4844,-0.1199
+1.00 con riutilizzo,etico_media_pp,1.0415,0.1429
+1.00 con riutilizzo,diploma,0.3756,0.2179
+1.00 con riutilizzo,laurea,0.1969,0.1292
+1.00 con riutilizzo,autonomi,0.0585,-0.1390
+1.00 con riutilizzo,impiegati,0.2397,0.1990
+1.00 con riutilizzo,manif_residenti,0.1226,0.0088
+1.00 con riutilizzo,pendolari_milano_1991,0.1774,-0.0093
+1.00 con riutilizzo,log_pop_1991,0.4282,-0.0118
+1.00 con riutilizzo,crescita_81_91,0.0313,0.0168
+1.00 senza riutilizzo,saldo_1948_1968,-2.0300,-0.9699
+1.00 senza riutilizzo,saldo_1972_1987,-1.3591,-0.4091
+1.00 senza riutilizzo,saldo_1992,-0.4870,0.0599
+1.00 senza riutilizzo,dc_1992,0.8553,0.2682
+1.00 senza riutilizzo,lega_storica_1992,-0.4844,-0.1377
+1.00 senza riutilizzo,etico_media_pp,1.0415,0.2423
+1.00 senza riutilizzo,diploma,0.3756,0.1304
+1.00 senza riutilizzo,laurea,0.1969,0.0898
+1.00 senza riutilizzo,autonomi,0.0585,-0.1448
+1.00 senza riutilizzo,impiegati,0.2397,0.2226
+1.00 senza riutilizzo,manif_residenti,0.1226,-0.0314
+1.00 senza riutilizzo,pendolari_milano_1991,0.1774,0.0601
+1.00 senza riutilizzo,log_pop_1991,0.4282,0.1423
+1.00 senza riutilizzo,crescita_81_91,0.0313,0.0195
+0.50 con riutilizzo entro 15 km,saldo_1948_1968,-2.0300,-0.6488
+0.50 con riutilizzo entro 15 km,saldo_1972_1987,-1.3591,-0.0886
+0.50 con riutilizzo entro 15 km,saldo_1992,-0.4870,0.1880
+0.50 con riutilizzo entro 15 km,dc_1992,0.8553,0.0864
+0.50 con riutilizzo entro 15 km,lega_storica_1992,-0.4844,-0.0716
+0.50 con riutilizzo entro 15 km,etico_media_pp,1.0415,0.0451
+0.50 con riutilizzo entro 15 km,diploma,0.3756,0.0974
+0.50 con riutilizzo entro 15 km,laurea,0.1969,0.0156
+0.50 con riutilizzo entro 15 km,autonomi,0.0585,-0.0756
+0.50 con riutilizzo entro 15 km,impiegati,0.2397,0.0942
+0.50 con riutilizzo entro 15 km,manif_residenti,0.1226,0.0473
+0.50 con riutilizzo entro 15 km,pendolari_milano_1991,0.1774,0.0411
+0.50 con riutilizzo entro 15 km,log_pop_1991,0.4282,0.0461
+0.50 con riutilizzo entro 15 km,crescita_81_91,0.0313,-0.0253
+0.50 senza riutilizzo entro 15 km,saldo_1948_1968,-2.0300,-0.6053
+0.50 senza riutilizzo entro 15 km,saldo_1972_1987,-1.3591,-0.0144
+0.50 senza riutilizzo entro 15 km,saldo_1992,-0.4870,0.1522
+0.50 senza riutilizzo entro 15 km,dc_1992,0.8553,0.1590
+0.50 senza riutilizzo entro 15 km,lega_storica_1992,-0.4844,-0.0604
+0.50 senza riutilizzo entro 15 km,etico_media_pp,1.0415,0.0558
+0.50 senza riutilizzo entro 15 km,diploma,0.3756,0.0952
+0.50 senza riutilizzo entro 15 km,laurea,0.1969,0.0432
+0.50 senza riutilizzo entro 15 km,autonomi,0.0585,-0.0459
+0.50 senza riutilizzo entro 15 km,impiegati,0.2397,0.0588
+0.50 senza riutilizzo entro 15 km,manif_residenti,0.1226,-0.0249
+0.50 senza riutilizzo entro 15 km,pendolari_milano_1991,0.1774,0.0692
+0.50 senza riutilizzo entro 15 km,log_pop_1991,0.4282,0.0111
+0.50 senza riutilizzo entro 15 km,crescita_81_91,0.0313,-0.0130
+0.50 con riutilizzo entro 30 km,saldo_1948_1968,-2.0300,-0.6187
+0.50 con riutilizzo entro 30 km,saldo_1972_1987,-1.3591,-0.0608
+0.50 con riutilizzo entro 30 km,saldo_1992,-0.4870,0.2207
+0.50 con riutilizzo entro 30 km,dc_1992,0.8553,0.1082
+0.50 con riutilizzo entro 30 km,lega_storica_1992,-0.4844,-0.0825
+0.50 con riutilizzo entro 30 km,etico_media_pp,1.0415,0.0443
+0.50 con riutilizzo entro 30 km,diploma,0.3756,0.0767
+0.50 con riutilizzo entro 30 km,laurea,0.1969,-0.0101
+0.50 con riutilizzo entro 30 km,autonomi,0.0585,-0.1094
+0.50 con riutilizzo entro 30 km,impiegati,0.2397,0.0920
+0.50 con riutilizzo entro 30 km,manif_residenti,0.1226,0.0723
+0.50 con riutilizzo entro 30 km,pendolari_milano_1991,0.1774,0.0387
+0.50 con riutilizzo entro 30 km,log_pop_1991,0.4282,0.0517
+0.50 con riutilizzo entro 30 km,crescita_81_91,0.0313,-0.0062
+0.50 senza riutilizzo entro 30 km,saldo_1948_1968,-2.0300,-0.5892
+0.50 senza riutilizzo entro 30 km,saldo_1972_1987,-1.3591,-0.0379
+0.50 senza riutilizzo entro 30 km,saldo_1992,-0.4870,0.2065
+0.50 senza riutilizzo entro 30 km,dc_1992,0.8553,0.1408
+0.50 senza riutilizzo entro 30 km,lega_storica_1992,-0.4844,-0.0812
+0.50 senza riutilizzo entro 30 km,etico_media_pp,1.0415,0.0758
+0.50 senza riutilizzo entro 30 km,diploma,0.3756,0.0769
+0.50 senza riutilizzo entro 30 km,laurea,0.1969,0.0306
+0.50 senza riutilizzo entro 30 km,autonomi,0.0585,-0.0655
+0.50 senza riutilizzo entro 30 km,impiegati,0.2397,0.0937
+0.50 senza riutilizzo entro 30 km,manif_residenti,0.1226,-0.0026
+0.50 senza riutilizzo entro 30 km,pendolari_milano_1991,0.1774,0.0895
+0.50 senza riutilizzo entro 30 km,log_pop_1991,0.4282,-0.0222
+0.50 senza riutilizzo entro 30 km,crescita_81_91,0.0313,-0.0029
