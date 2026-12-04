@@ -12,6 +12,7 @@ Spazio di lavoro condiviso per le analisi esplorative della geografia elettorale
 - [Audit generale del 4 dicembre 2026](2026-12-04_audit/README.md)
 - [Come si apre il divario tra Meratese e Brianza centrale](2026-12-04_anatomia-riallineamento/README.md)
 - [Confronti tra CHES, saldi elettorali e referendum](2026-12-04_ches-confronti/README.md)
+- [Scarti dalle dieci province in unità confrontabili](2026-12-04_scarti-relativi/README.md)
 
 ## Risultati e ipotesi già esaminate
 
