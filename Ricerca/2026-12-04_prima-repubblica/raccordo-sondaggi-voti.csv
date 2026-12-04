@@ -1,0 +1,38 @@
+elezione,lista,scala,posizione,intervistati,id_ray,metodo
+camera_1968,Pci,sinistra–destra Barnes,12.400000,1958,,Diretto
+camera_1968,Psiup,sinistra–destra Barnes,16.800000,1650,,Diretto
+camera_1968,Psu,sinistra–destra Barnes,32.700000,1875,,Diretto
+camera_1968,Pri,sinistra–destra Barnes,51.100000,1688,,Diretto
+camera_1968,Dc,sinistra–destra Barnes,55.300000,1990,,Diretto
+camera_1968,Pli,sinistra–destra Barnes,72.100000,1739,,Diretto
+camera_1968,Pdium,sinistra–destra Barnes,74.800000,1600,,Diretto
+camera_1968,Msi,sinistra–destra Barnes,78.000000,1744,,Diretto
+europee_1984,DC,integrazione europea Ray,6.380000,,801,Diretto
+europee_1984,PCI,integrazione europea Ray,5.800000,,802,Diretto
+europee_1984,PSI,integrazione europea Ray,6.380000,,804,Diretto
+europee_1984,MSI-DN,integrazione europea Ray,1.630000,,805,Diretto
+europee_1984,PLI-PRI,integrazione europea Ray,6.565000,,810+806,Media semplice delle due componenti
+europee_1984,PSDI,integrazione europea Ray,6.130000,,807,Diretto
+europee_1984,P.RAD,integrazione europea Ray,6.330000,,813,Diretto
+europee_1984,DEM.PROL,integrazione europea Ray,2.670000,,816,Diretto
+camera_1992,Dc,integrazione europea Ray,6.380000,,801,Diretto
+camera_1992,Pds,integrazione europea Ray,6.250000,,802,Diretto
+camera_1992,Rifondazione Comunista,integrazione europea Ray,2.430000,,803,Diretto
+camera_1992,Psi,integrazione europea Ray,6.380000,,804,Diretto
+camera_1992,Msi-Dn,integrazione europea Ray,1.880000,,805,Diretto
+camera_1992,Pri,integrazione europea Ray,6.500000,,806,Diretto
+camera_1992,Psdi,integrazione europea Ray,6.140000,,807,Diretto
+camera_1992,Federazione dei Verdi,integrazione europea Ray,5.000000,,808,Diretto
+camera_1992,Pli,integrazione europea Ray,6.630000,,810,Diretto
+camera_1992,Lega Lombarda,integrazione europea Ray,5.880000,,811,Diretto
+camera_1992,La Rete-Mov.Dem.,integrazione europea Ray,4.710000,,812,Diretto
+camera_1992,Lista Pannella,integrazione europea Ray,6.330000,,813,Diretto
+camera_1996,Pop-Svp-Pri-Ud-Prodi,integrazione europea Ray,6.380000,,801,PPI come proxy della lista comune
+camera_1996,Pds,integrazione europea Ray,6.500000,,802,Diretto
+camera_1996,Rifondazione Comunista,integrazione europea Ray,2.140000,,803,Diretto
+camera_1996,Alleanza Nazionale,integrazione europea Ray,2.250000,,805,Diretto
+camera_1996,Federazione dei Verdi,integrazione europea Ray,5.140000,,808,Diretto
+camera_1996,Lega Nord,integrazione europea Ray,6.000000,,811,Diretto
+camera_1996,Pannella-Sgarbi,integrazione europea Ray,5.830000,,813,Lista Pannella come proxy della lista comune
+camera_1996,Ccd-Cdu,integrazione europea Ray,6.000000,,814,CCD come proxy della lista comune
+camera_1996,Forza Italia,integrazione europea Ray,4.000000,,815,Diretto

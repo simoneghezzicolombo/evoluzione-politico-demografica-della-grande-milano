@@ -5,6 +5,7 @@ Spazio di lavoro condiviso per le analisi esplorative della geografia elettorale
 - [Diario di ricerca e snapshot dei risultati del 3 dicembre 2026](2026-12-03_traiettorie/README.md)
 - [Analisi delle traiettorie](2026-12-03_traiettorie/analisi_traiettorie/README.md)
 - [Riallineamento storico, censimenti e amministratori](2026-12-03_traiettorie/Riallineamento%20storico/README.md)
+- [La Brianza prima del 1994, voto dal 1946 e verifiche con i sondaggi](2026-12-04_prima-repubblica/README.md)
 - [Registro di trasferimento](2026-12-03_traiettorie/TRASFERIMENTO.md)
 - [Aggiornamento bibliografico: Agnew, Shin e Bettoni](2026-12-03_traiettorie/letteratura/Agnew_Shin_Bettoni_2002.md)
 
@@ -17,6 +18,7 @@ Spazio di lavoro condiviso per le analisi esplorative della geografia elettorale
 | Dove va il voto delle aree eticamente conservatrici? | Associazione più robusta con il PPI del 1994. Segnale anche per CCD–CDU. La crescita relativa del Meratese è sensibile al territorio di confronto e alla codifica delle liste popolari. | [Cattolicesimo e riallineamento](2026-12-03_cattolicesimo/README.md) |
 | Le reti cattoliche o le migrazioni spiegano la divergenza? | Il decreto del 1986 documenta la presenza delle parrocchie ambrosiane. Le serie comunali su pratica religiosa, partecipazione associativa e provenienze migratorie prima del 1994 restano da acquisire. | [Fonti e ipotesi](2026-12-03_meccanismi/fonti-e-ipotesi.md) · [Migrazioni interne](2026-12-03_migrazioni_interne/README.md) |
 | Quanto del recupero relativo appartiene alla Brianza orientale? | Il C2 ricorre in più province. La divergenza C2–C3 si apre soprattutto nel 1994. Il recupero del C2 al 2001 comprende percorsi diversi. Il matching lascia squilibri. | [Cluster, profili e svolta 1992–2001](2026-12-03_cluster/) |
+| Il voto meratese era già distinto nella Prima Repubblica? | La DC ha un vantaggio di 18,2 pp nel 1946. Nel 1968 la media delle collocazioni assegnate ai partiti dagli intervistati e ponderate per i voti locali è più a destra di 4,35 punti su scala 0–99. Il 1968 è una singola osservazione. | [La Brianza prima del 1994](2026-12-04_prima-repubblica/README.md) |
 
 A ogni nuova analisi, aggiornare questo indice con il risultato, il limite principale e il link al dossier. Conservare su GitHub codice, fonti, figure e tabelle aggregabili in sicurezza, così il lavoro è consultabile anche da altre sessioni.
 
