@@ -9,6 +9,8 @@ Spazio di lavoro condiviso per le analisi esplorative della geografia elettorale
 - [Registro di trasferimento](2026-12-03_traiettorie/TRASFERIMENTO.md)
 - [Aggiornamento bibliografico: Agnew, Shin e Bettoni](2026-12-03_traiettorie/letteratura/Agnew_Shin_Bettoni_2002.md)
 
+- [Audit generale del 4 dicembre 2026](2026-12-04_audit/README.md)
+
 ## Risultati e ipotesi già esaminate
 
 | Domanda | Riscontro e limite | Dossier |
