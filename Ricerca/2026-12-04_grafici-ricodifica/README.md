@@ -56,3 +56,11 @@ I voti dei comuni sono sommati prima di calcolare le quote. Il saldo è la quota
 Dalla Camera 1994 la destra è avanti in tutte le politiche osservate. Il margine assoluto è 30,10 punti nel 1994, 20,31 nel 2001, 5,43 nel 2013 e 21,44 nel 2022. Nel 1996 il saldo conta la Lega nella famiglia di destra anche se si presenta come polo autonomo. Le europee 2014 sono l’unica tornata con saldo positivo dal 1994 (+8,04 pp). Rispetto all’Italia, l’area resta sistematicamente più a destra dal 1994. Lo scarto si riduce da −21,97 a −4,70 fra Camera 1994 e Camera 2022 e da −18,49 a −6,55 fra europee 1994 ed europee 2024.
 
 [Serie integrale per tornata, inclusa la Costituente](serie-dieci-province.csv) · [Codice](traiettoria-dieci-province.py)
+
+### Il passaggio dal 1992 al 1994
+
+![Quote delle principali liste prima e dopo il 1994](il-passaggio-1992-1994.png)
+
+PDS e Rifondazione passano dal 17,25% al 18,16%. Il PSI scende dal 13,07% all’1,30%. Forza Italia debutta al 27,13%, mentre la Lega passa dal 18,65% al 21,35%. Nel saldo storico la Lega è separata nel 1992 ed entra a destra nel 1994. Il salto del saldo somma quindi la trasformazione della scheda e il cambio di collocazione. Le affinità di colore fra le barre servono a leggere le famiglie e le offerte di centro nelle due elezioni.
+
+[Quote delle liste](liste-ponte-1992-1994.csv) · [Codice della figura](passaggio-1992-1994.py)
