@@ -42,7 +42,6 @@ keep_separate = {
     ('camera_2013', 'Rifondazione Missina Italiana'),
 }
 override = {
-    ('camera_1996', 'Lega Nord'): (0, 'Polo autonomo alle politiche del 1996'),
     ('camera_1996', 'Mov.Soc.Tricolore'): (-1, 'Destra radicale, lista distinta dal Polo'),
     ('europee_1999', 'MOV.SOC.TRICOLORE'): (-1, 'Destra radicale'),
     ('europee_2024', 'ALTERNATIVA POPOLARE'): (-1, 'Centrodestra popolare europeo'),
@@ -62,20 +61,22 @@ changes = taxonomy[taxonomy.prima.ne(taxonomy.dopo)]
 changes.to_csv(HERE / 'ricodifiche-applicate.csv')
 
 # The sensitivities change one decision at a time relative to the main proposal.
-taxonomy['lega1996_destra'] = taxonomy.dopo
-taxonomy.at[('camera_1996', 'Lega Nord'), 'lega1996_destra'] = -1
+taxonomy['lega1996_autonoma'] = taxonomy.dopo
+taxonomy.at[('camera_1996', 'Lega Nord'), 'lega1996_autonoma'] = 0
 taxonomy['lega1992_destra'] = taxonomy.dopo
 taxonomy.at[('camera_1992', 'Lega Lombarda'), 'lega1992_destra'] = -1
 taxonomy['popolari_separati'] = taxonomy.dopo
 for key in [('camera_1996', 'Pop-Svp-Pri-Ud-Prodi'), ('camera_2001', 'La Margherita')]:
     taxonomy.at[key, 'popolari_separati'] = 0
 
-scenarios = ['prima', 'dopo', 'lega1996_destra', 'lega1992_destra', 'popolari_separati']
+scenarios = ['prima', 'dopo', 'lega1996_autonoma', 'lega1992_destra', 'popolari_separati']
 votes = pd.read_csv(INPUT / 'voti-di-lista-1946-2024.csv', sep=';', dtype={'Codice Istat': str})
 votes = votes.join(taxonomy[scenarios], on=['elezione', 'lista'], validate='many_to_one')
 assert votes[scenarios].notna().all().all()
 votes[scenarios] = votes[scenarios].multiply(votes.voti, axis=0)
-local = votes.groupby(['elezione', 'Codice Istat'])[['voti', *scenarios]].sum()
+is_league = votes.elezione.isin(['camera_1994', 'camera_1996', 'camera_2001']) & votes.lista.str.casefold().eq('lega nord')
+votes['voti_lega'] = votes.voti.where(is_league, 0)
+local = votes.groupby(['elezione', 'Codice Istat'])[['voti', 'voti_lega', *scenarios]].sum()
 reference = local.groupby(level='elezione').sum()
 reference[scenarios] = 100 * reference[scenarios].div(reference.voti, axis=0)
 for key, orientation in atlas['orientation'].items():
@@ -97,6 +98,8 @@ for name, members in groups.items():
         record = {'gruppo': name, 'elezione': key, 'anno': dates[key]['year'],
                   'famiglia': dates[key]['family'], 'comuni_con_dato': observed[key],
                   'denominatore': row.voti}
+        if key in ['camera_1994', 'camera_1996', 'camera_2001']:
+            record['quota_lega'] = 100 * row.voti_lega / row.voti
         for scenario in scenarios:
             record[scenario] = row[scenario] - reference.at[key, scenario]
         rows.append(record)
@@ -175,7 +178,7 @@ fig.legend(handles=territory_key, loc='upper left', bbox_to_anchor=(.063, .861),
            ncol=3, frameon=False, handlelength=2.1, columnspacing=2, fontsize=11)
 ticks = [1946, 1963, 1979, 1992, 1996, 2001, 2014, 2024]
 for ax, scenario, title in zip(panels, ('prima', 'dopo'),
-                               ('Prima  ·  Codifica dell’atlante', 'Dopo  ·  Ricodifica proposta')):
+                               ('Prima  ·  Codifica dell’atlante', 'Dopo  ·  Lega a destra nel 1994, 1996 e 2001')):
     axes_style(ax, interval=10)
     ax.set(ylim=(-29, 13), xlim=(1944, 2028), xticks=ticks)
     ax.set_title(title, fontsize=14, fontweight='bold', loc='left', pad=12)
@@ -196,38 +199,47 @@ fig.text(.097, .051, 'Aree aggregate per voti validi. Fascia ombreggiata: 1992�
 fig.savefig(HERE / '01-prima-dopo-1946-2026.png', dpi=200)
 plt.close(fig)
 
+
 window = series.loc[series.elezione.isin(key_dates[:4])]
-fig, panels = plt.subplots(1, 3, figsize=(14.4, 6.4), sharey=True)
-fig.subplots_adjust(left=.07, right=.974, top=.68, bottom=.227, wspace=.16)
-fig.text(.055, .909, 'Che cosa cambia fra 1992 e 2001?', fontfamily='DejaVu Serif', fontsize=31)
-fig.text(.058, .845, 'Camera dei deputati  ·  Scarto dal saldo delle dieci province, in punti percentuali',
-         fontsize=12, color=MUTED)
-fig.legend(handles=[
-    Line2D([], [], color=MUTED, ls=(0, (3, 2)), marker='o', mfc=PANEL, lw=1.6, label='Prima'),
-    Line2D([], [], color=MUTED, marker='o', lw=2.3, label='Dopo'),
-    Line2D([], [], color=MUTED, marker='D', ls='none', mfc=PANEL, label='Dopo, con le liste popolari separate'),
-], loc='upper left', bbox_to_anchor=(.051, .818), ncol=3, frameon=False, columnspacing=1.8)
-bounds = window[['prima', 'dopo', 'popolari_separati']].to_numpy()
-bottom, top = np.floor(bounds.min()/5)*5 - 1, np.ceil(bounds.max()/5)*5 + 2.2
-for (name, paint), ax in zip(colors.items(), panels):
+fig, (gap_ax, league_ax) = plt.subplots(1, 2, figsize=(13.6, 6.6), gridspec_kw={'width_ratios': [1, 1]})
+fig.subplots_adjust(left=.071, right=.963, top=.69, bottom=.197, wspace=.23)
+fig.text(.056, .921, 'Il 1996 visto dai voti di lista', fontfamily='DejaVu Serif', fontsize=32)
+fig.text(.058, .855, 'Camera dei deputati  ·  La Lega si presenta da sola nel 1996 e torna in coalizione nel 2001.',
+         fontsize=11.6, color=MUTED)
+fig.legend(handles=[*territory_key,
+                    Line2D([], [], color='#58606b', lw=1.6, ls=(0, (3, 2)), label='Dieci province')],
+           loc='upper left', bbox_to_anchor=(.05, .825), ncol=4, frameon=False, handlelength=2.2,
+           columnspacing=1.9, fontsize=10.4)
+
+axes_style(gap_ax, interval=5)
+axes_style(league_ax, interval=10)
+gap_ax.set(xlim=(1991.2, 2002.0), ylim=(-12, 4), xticks=[1992, 1994, 1996, 2001])
+league_ax.set(xlim=(1993, 2002.05), ylim=(0, 40), xticks=[1994, 1996, 2001])
+gap_ax.set_title('Lo scarto sinistra–destra (pp)', loc='left', pad=12, fontsize=14, weight='bold')
+league_ax.set_title('La quota di voto della Lega (%)', loc='left', pad=12, fontsize=14, weight='bold')
+for ax in (gap_ax, league_ax):
+    ax.axvspan(1995.74, 1996.26, color='#e8dfcd', alpha=.67, zorder=0)
+for name, paint in colors.items():
     data = window[window.gruppo.eq(name)]
-    axes_style(ax, interval=5)
-    ax.set(xlim=(1991.1, 2002.0), ylim=(bottom, top), xticks=[1992, 1994, 1996, 2001])
-    ax.set_title(name, loc='left', color=paint, pad=12, fontsize=13.8, weight='bold')
-    ax.axvspan(1995.65, 1996.35, color='#e8dfcd', alpha=.60, zorder=0)
-    ax.plot(data.anno, data.prima, color=paint, ls=(0, (3, 2)), marker='o',
-            mfc=PANEL, lw=1.6, alpha=.68, zorder=3)
-    ax.plot(data.anno, data.dopo, color=paint, marker='o', lw=2.45, zorder=5)
-    popular = data[data.anno.isin([1996, 2001])]
-    ax.scatter(popular.anno, popular.popolari_separati, marker='D', facecolors=PANEL,
-               edgecolors=paint, linewidth=1.5, s=40, zorder=6)
-    row96 = data[data.anno.eq(1996)].iloc[0]
-    ax.annotate(fmt(row96.differenza_dopo_meno_prima) + ' pp',
-                (1996, row96.dopo), xytext=(0, 9), textcoords='offset points',
-                va='bottom', ha='center', color=paint, fontsize=11, weight='bold')
-fig.text(.07, .128, '1996  ·  La Lega corre da sola. Nel saldo proposto il suo voto ha una voce autonoma.',
-         color=INK, fontsize=11.2, weight='bold')
-fig.text(.07, .078, 'I rombi misurano il peso delle due liste congiunte: Popolari per Prodi nel 1996 e Margherita nel 2001.',
-         color=MUTED, fontsize=10)
+    gap_ax.plot(data.anno, data.dopo, color=paint, lw=2.3, marker='o', ms=6, zorder=4)
+    gap_ax.scatter(data.anno, data.prima, facecolors='none', edgecolors=paint,
+                   linewidths=1, s=90, zorder=5)
+    valid = data.dropna(subset=['quota_lega'])
+    league_ax.plot(valid.anno, valid.quota_lega, color=paint, lw=2.3, marker='o', ms=6, zorder=4)
+    if name.startswith('Meratese'):
+        peak = valid[valid.anno.eq(1996)].iloc[0]
+        league_ax.annotate(f'{peak.quota_lega:.1f}% nel Meratese'.replace('.', ','),
+                           (peak.anno, peak.quota_lega), xytext=(15, 21), textcoords='offset points',
+                           color=paint, fontsize=10, weight='bold',
+                           arrowprops={'arrowstyle': '-', 'color': paint, 'lw': .9})
+league_ref = reference.loc[key_dates[1:4]]
+league_pct = 100 * league_ref.voti_lega / league_ref.voti
+league_ax.plot([1994, 1996, 2001], league_pct, color='#58606b', lw=1.5, ls=(0, (3, 2)), zorder=3)
+print('Quota Lega (dieci province):', league_pct.round(2).to_dict())
+print(window.pivot(index='gruppo', columns='anno', values='quota_lega').round(2).to_string())
+fig.text(.071, .108, 'Cerchio esterno: codifica precedente. Punto pieno: codifica rivista. I valori quasi coincidono.',
+         fontsize=10, color=MUTED)
+fig.text(.071, .062, 'Nel saldo, Lega a destra in tutte e tre le elezioni. Popolari per Prodi e Margherita nel centrosinistra.',
+         fontsize=9.6, color=MUTED)
 fig.savefig(HERE / '02-dettaglio-1992-2001.png', dpi=200)
 plt.close(fig)

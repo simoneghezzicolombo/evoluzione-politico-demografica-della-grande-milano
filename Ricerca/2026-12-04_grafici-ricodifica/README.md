@@ -1,25 +1,26 @@
 # Quando si apre lo scarto? Confronto tra classificazioni
 
-Le figure riproducono il confronto fra Olgiate Molgora, Meratese (24 comuni) e Brianza centrale (31 comuni). A ogni data si sottrae al saldo sinistre meno destre locale il saldo delle dieci province. Un numero positivo indica un saldo locale più favorevole alla sinistra del riferimento. Le aree sono aggregate per voti validi di lista, come nell’atlante. I proxy referendari mantengono i propri denominatori.
+Le figure riproducono il confronto fra Olgiate Molgora, Meratese (24 comuni) e Brianza centrale (31 comuni). A ogni data si sottrae al saldo sinistre meno destre locale il saldo delle dieci province. Un numero positivo indica un saldo locale più favorevole alla sinistra del riferimento. Le aree sono aggregate per voti validi, con i denominatori originali per i proxy referendari.
 
 ![Serie prima e dopo, 1946–2026](01-prima-dopo-1946-2026.png)
 
-![Dettaglio della Camera, 1992–2001](02-dettaglio-1992-2001.png)
+![Dettaglio della Camera, 1992–2001, e quota Lega](02-dettaglio-1992-2001.png)
 
-| Territorio | Camera 1996, prima | Camera 1996, dopo | Camera 2001, dopo | Camera 2001, Margherita separata | Europee 2024, dopo meno prima |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Olgiate Molgora | −1,30 | +6,83 | +1,47 | −3,13 | −0,35 |
-| Meratese · 24 | −2,99 | +4,48 | +1,09 | −3,65 | −0,30 |
-| Brianza centrale · 31 | −9,37 | −4,82 | −8,60 | −8,89 | −0,25 |
+| Territorio | Scarto Camera 1994 | Scarto Camera 1996 | Scarto Camera 2001 | Lega 1994 | Lega 1996 | Lega 2001 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Olgiate Molgora | −2,23 | −1,20 | +1,47 | 23,13% | 31,85% | 15,16% |
+| Meratese · 24 | −2,37 | −2,89 | +1,09 | 23,67% | 31,20% | 14,22% |
+| Brianza centrale · 31 | −6,94 | −9,42 | −8,60 | 24,91% | 28,43% | 14,18% |
+| Dieci province | 0 | 0 | 0 | 21,35% | 23,82% | 11,21% |
 
-Valori in punti percentuali. Nel 1992 e nel 1994 le due codifiche principali coincidono. Nel 1996 trattare la Lega come polo autonomo cambia la posizione di Olgiate e del Meratese rispetto al riferimento. Nel 2001 il saldo positivo nell’area meratese dipende dall’inclusione della Margherita. La prova tiene fuori tutta la lista congiunta e quantifica quanto pesa, senza imputare voti alle singole componenti. Alle europee 2024 il saldo aggregato delle dieci province cresce di circa 1,55 punti. Lo scarto locale si riduce leggermente nelle tre aree perché il riferimento aumenta più del saldo locale.
+Gli scarti della tabella usano la ricodifica rivista e sono espressi in punti percentuali. Nel 1996 la Lega si presenta da sola. Per confrontare i tre voti di lista, il saldo mantiene il suo segno a destra nel 1994, 1996 e 2001. I Popolari per Prodi del 1996 e la Margherita del 2001 contribuiscono al centrosinistra. Con questo criterio il maggiore allontanamento tra Meratese e Brianza centrale si distribuisce sulle tre tornate. Il loro divario passa da 4,57 punti nel 1994 a 6,53 nel 1996 e a 9,69 nel 2001. Nel 1996 l’offerta è tripolare, mentre il confronto per famiglie registra direttamente l’aumento del voto leghista. [Camera, elezioni 1996](https://documenti.camera.it/leg18/dossier/Pdf/AC0337.pdf#page=155)
 
 ## Definizione del confronto
 
-- **Prima** replica i saldi pubblicati nell’atlante. Lo script controlla i saldi comunali e il riferimento aggregato di tutte le 30 elezioni contro i dati incorporati nel sito.
-- **Dopo** traduce in uno scenario la proposta di discussione. Applica 42 delle 48 righe della [bozza v2](../PROPOSTA_RICODIFICA_SALDO_STORICO_V2.md), più quattro ritocchi. Lascia separate la lista di +Europa alle europee 2019 e quelle di M5S e Stati Uniti d’Europa nel 2024. Rimanda le tre attribuzioni minori Destra Nazionale (2006), Progetto Nazionale e Rifondazione Missina Italiana (2013) alla verifica delle liste. Aggiunge Fiamma Tricolore nel 1996 e nel 1999, Alternativa Popolare nel 2024 e la Lega del 1996 come polo autonomo. Le liste popolari del 1996 e del 2001 continuano a contribuire al centrosinistra elettorale.
-- Le colonne di sensibilità tengono, in prove distinte, la Lega del 1996 a destra, la Lega Lombarda del 1992 a destra oppure le due liste a componente popolare del 1996 e del 2001 fuori dal saldo. Ogni prova ricalcola il riferimento delle dieci province.
+- **Prima** replica i risultati dell’atlante, verificati dallo script contro i dati incorporati nel sito per tutte le 30 elezioni.
+- **Dopo** applica 42 delle 48 righe della [bozza v2](../PROPOSTA_RICODIFICA_SALDO_STORICO_V2.md) e tre ritocchi. Lascia separate la lista di +Europa alle europee 2019 e quelle di M5S e Stati Uniti d’Europa nel 2024. Rimanda le attribuzioni di Destra Nazionale (2006), Progetto Nazionale e Rifondazione Missina Italiana (2013) alla verifica delle liste. Aggiunge Fiamma Tricolore nel 1996 e nel 1999 e Alternativa Popolare nel 2024.
+- Le colonne di sensibilità tengono, in prove distinte, il voto della Lega del 1996 fuori dal saldo, la Lega Lombarda del 1992 a destra oppure le due liste a componente popolare del 1996 e del 2001 fuori dal saldo. Ogni prova ricalcola il riferimento delle dieci province. L’ipotesi con la Lega autonoma sposta il Meratese da −2,89 a +4,48 punti nel 1996 rispetto al grafico principale. È una misura sensibile al cambio di perimetro del saldo tra un’elezione e l’altra.
 
-[Scarti per consultazione](serie-confronto.csv) · [Liste ricodificate](ricodifiche-applicate.csv) · [Codice](analisi.py) · [Verifica precedente](../VERIFICA_RICODIFICA_SALDO_STORICO_V2.md)
+[Scarti e quote per consultazione](serie-confronto.csv) · [Liste ricodificate](ricodifiche-applicate.csv) · [Codice](analisi.py) · [Verifica precedente](../VERIFICA_RICODIFICA_SALDO_STORICO_V2.md)
 
 Riproduzione con Python, pandas, NumPy e matplotlib. Da questa cartella eseguire `python analisi.py`.
