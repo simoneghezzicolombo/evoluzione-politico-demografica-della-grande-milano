@@ -69,12 +69,31 @@ taxonomy['popolari_separati'] = taxonomy.dopo
 for key in [('camera_1996', 'Pop-Svp-Pri-Ud-Prodi'), ('camera_2001', 'La Margherita')]:
     taxonomy.at[key, 'popolari_separati'] = 0
 
-scenarios = ['prima', 'dopo', 'lega1996_autonoma', 'lega1992_destra', 'popolari_separati']
+# Follow the Lombard branch and the federated list, keeping rival list names
+# and the earlier autonomous Liga Veneta outside this historical series.
+early_league = [
+    ('camera_1987', 'Lega Lombarda'),
+    ('europee_1989', 'LEGA LOMBARDA-A.NORD'),
+    ('camera_1992', 'Lega Lombarda'),
+]
+federated_labels = {
+    'lega nord', 'lega', 'lega per salvini premier', 'lega salvini premier',
+    'lega nord-die freiheitlichen-basta euro',
+}
+league_keys = taxonomy.index[taxonomy.index.get_level_values('lista').str.casefold().isin(federated_labels)]
+league_keys = league_keys.union(pd.MultiIndex.from_tuples(early_league, names=taxonomy.index.names))
+assert league_keys.difference(taxonomy.index).empty
+assert (taxonomy.loc[league_keys, 'dopo'].loc[lambda r: r.index.difference(early_league)] == -1).all()
+taxonomy['lega_continua'] = taxonomy.dopo
+taxonomy.loc[early_league, 'lega_continua'] = -1
+taxonomy.loc[league_keys, ['prima', 'dopo', 'lega_continua']].to_csv(HERE / 'liste-lega.csv')
+scenarios = ['prima', 'dopo', 'lega1996_autonoma', 'lega1992_destra', 'popolari_separati', 'lega_continua']
 votes = pd.read_csv(INPUT / 'voti-di-lista-1946-2024.csv', sep=';', dtype={'Codice Istat': str})
 votes = votes.join(taxonomy[scenarios], on=['elezione', 'lista'], validate='many_to_one')
 assert votes[scenarios].notna().all().all()
 votes[scenarios] = votes[scenarios].multiply(votes.voti, axis=0)
-is_league = votes.elezione.isin(['camera_1994', 'camera_1996', 'camera_2001']) & votes.lista.str.casefold().eq('lega nord')
+is_league = pd.MultiIndex.from_frame(votes[['elezione', 'lista']]).isin(league_keys)
+dates_with_league = set(votes.loc[is_league, 'elezione'])
 votes['voti_lega'] = votes.voti.where(is_league, 0)
 local = votes.groupby(['elezione', 'Codice Istat'])[['voti', 'voti_lega', *scenarios]].sum()
 reference = local.groupby(level='elezione').sum()
@@ -98,8 +117,9 @@ for name, members in groups.items():
         record = {'gruppo': name, 'elezione': key, 'anno': dates[key]['year'],
                   'famiglia': dates[key]['family'], 'comuni_con_dato': observed[key],
                   'denominatore': row.voti}
-        if key in ['camera_1994', 'camera_1996', 'camera_2001']:
+        if key in dates_with_league:
             record['quota_lega'] = 100 * row.voti_lega / row.voti
+            record['quota_lega_dieci_province'] = 100 * reference.at[key, 'voti_lega'] / reference.at[key, 'voti']
         for scenario in scenarios:
             record[scenario] = row[scenario] - reference.at[key, scenario]
         rows.append(record)
@@ -132,6 +152,7 @@ for key, item in atlas['referenda'].items():
 
 series = pd.DataFrame(rows).sort_values(['anno', 'elezione', 'gruppo'])
 series['differenza_dopo_meno_prima'] = series.dopo - series.prima
+series['effetto_lega_continua'] = series.lega_continua - series.dopo
 series.to_csv(HERE / 'serie-confronto.csv', index=False, float_format='%.6f')
 print(f'{len(changes)} ricodifiche applicate. Serie originali verificate rispetto all’atlante.')
 key_dates = ['camera_1992', 'camera_1994', 'camera_1996', 'camera_2001', 'europee_2024']
@@ -224,7 +245,7 @@ for name, paint in colors.items():
     gap_ax.plot(data.anno, data.dopo, color=paint, lw=2.3, marker='o', ms=6, zorder=4)
     gap_ax.scatter(data.anno, data.prima, facecolors='none', edgecolors=paint,
                    linewidths=1, s=90, zorder=5)
-    valid = data.dropna(subset=['quota_lega'])
+    valid = data[data.anno.ge(1994)].dropna(subset=['quota_lega'])
     league_ax.plot(valid.anno, valid.quota_lega, color=paint, lw=2.3, marker='o', ms=6, zorder=4)
     if name.startswith('Meratese'):
         peak = valid[valid.anno.eq(1996)].iloc[0]
@@ -243,3 +264,66 @@ fig.text(.071, .062, 'Nel saldo, Lega a destra in tutte e tre le elezioni. Popol
          fontsize=9.6, color=MUTED)
 fig.savefig(HERE / '02-dettaglio-1992-2001.png', dpi=200)
 plt.close(fig)
+
+# Plot both election families on their own calendar. The constituent election
+# provides an isolated point alongside the parliamentary series.
+for chart_family, title, filename in [
+    ('camera', 'Politiche dal 1946 al 2022', '03-simulazione-tutte-le-politiche.png'),
+    ('europee', 'Europee dal 1979 al 2024', '04-simulazione-tutte-le-europee.png'),
+]:
+    families = [chart_family, 'assemblea_costituente'] if chart_family == 'camera' else [chart_family]
+    observed = series[series.famiglia.isin(families)]
+    election_years = sorted(observed.anno.unique())
+    fig, (score_ax, vote_ax) = plt.subplots(2, 1, figsize=(12.8, 8.6), sharex=True)
+    fig.subplots_adjust(left=.085, right=.954, top=.755, bottom=.143, hspace=.30)
+    fig.text(.064, .931, title, fontfamily='DejaVu Serif', fontsize=34)
+    fig.text(.066, .882, 'Come cambia lo scarto se il voto leghista entra a destra fin dalle prime liste lombarde',
+             color=MUTED, fontsize=11.8)
+    fig.legend(handles=territory_key, loc='upper left', bbox_to_anchor=(.058, .855),
+               ncol=3, frameon=False, handlelength=2.1, columnspacing=2, fontsize=11)
+    axes_style(score_ax, interval=10)
+    axes_style(vote_ax, interval=10)
+    score_ax.set(ylim=(-30, 12), xlim=(min(election_years)-2, max(election_years)+2))
+    vote_ax.set(ylim=(0, 50), xticks=election_years)
+    vote_ax.tick_params(axis='x', labelrotation=55 if chart_family == 'camera' else 0, labelsize=10)
+    score_ax.set_title('Scarto dal saldo sinistra–destra delle dieci province (pp)',
+                       fontsize=13.2, fontweight='bold', loc='left', pad=11)
+    vote_ax.set_title('Quota di voto delle liste della Lega (%)',
+                      fontsize=13.2, fontweight='bold', loc='left', pad=11)
+    for name, paint in colors.items():
+        area = observed[observed.gruppo.eq(name)]
+        trend = area[area.famiglia.eq(chart_family)]
+        score_ax.plot(trend.anno, trend.dopo, color=paint, lw=2.3, marker='o', ms=4.5, zorder=4)
+        deviates = trend.effetto_lega_continua.abs().gt(1e-8)
+        # Plot the alternative only across the interval where it differs,
+        # with boundary observations to show where it joins the main series.
+        changed = trend.loc[deviates, 'anno']
+        if not changed.empty:
+            years = trend.anno.to_list()
+            start = max(0, years.index(changed.min()) - 1)
+            end = min(len(years), years.index(changed.max()) + 2)
+            altered = trend.iloc[start:end]
+            score_ax.plot(altered.anno, altered.lega_continua, color=paint,
+                          lw=1.6, ls=(0, (3, 2)), zorder=5)
+            score_ax.scatter(trend.loc[deviates, 'anno'], trend.loc[deviates, 'lega_continua'],
+                             edgecolors=paint, facecolors=PANEL, linewidths=1.2, s=35, zorder=6)
+        constituent = area[area.famiglia.eq('assemblea_costituente')]
+        if not constituent.empty:
+            score_ax.scatter(constituent.anno, constituent.dopo, color=paint, marker='s', s=36, zorder=5)
+        share = trend.dropna(subset=['quota_lega'])
+        vote_ax.plot(share.anno, share.quota_lega, color=paint, lw=2.15, marker='o', ms=4.5, zorder=4)
+    baseline = observed[observed.gruppo.eq(next(iter(groups)))].dropna(subset=['quota_lega_dieci_province'])
+    vote_ax.plot(baseline.anno, baseline.quota_lega_dieci_province, color='#58606b',
+                 lw=1.6, ls=(0, (3, 2)), marker='o', ms=3, zorder=3)
+    score_ax.legend(handles=[
+        Line2D([], [], color=INK, lw=1.9, label='Saldo rivisto'),
+        Line2D([], [], color=INK, lw=1.5, ls=(0, (3, 2)), marker='o', mfc=PANEL,
+               label='Variante con le prime liste a destra'),
+    ], loc='upper left', fontsize=9.4, frameon=False, ncol=2)
+    vote_ax.legend(handles=[Line2D([], [], color='#58606b', lw=1.6, ls=(0, (3, 2)), label='Dieci province')],
+                   loc='upper left', fontsize=9.4, frameon=False)
+    footer = ('Il quadrato indica la Costituente. ' if chart_family == 'camera' else '') + \
+        'La quota della Lega parte dalla prima lista osservata del filone lombardo o federale.'
+    fig.text(.086, .05, footer, color=MUTED, fontsize=9.4)
+    fig.savefig(HERE / filename, dpi=185)
+    plt.close(fig)

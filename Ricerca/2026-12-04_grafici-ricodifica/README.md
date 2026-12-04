@@ -24,3 +24,23 @@ Gli scarti della tabella usano la ricodifica rivista e sono espressi in punti pe
 [Scarti e quote per consultazione](serie-confronto.csv) · [Liste ricodificate](ricodifiche-applicate.csv) · [Codice](analisi.py) · [Verifica precedente](../VERIFICA_RICODIFICA_SALDO_STORICO_V2.md)
 
 Riproduzione con Python, pandas, NumPy e matplotlib. Da questa cartella eseguire `python analisi.py`.
+
+## Simulazione per tutte le consultazioni
+
+Le due figure estese coprono tutte le 30 elezioni di lista del corpus. La Costituente del 1946 è indicata da un quadrato nel grafico delle politiche. La linea continua mostra il saldo rivisto. Il tratteggio mostra il controfattuale contabile che include a destra anche le tre liste iniziali del filone lombardo–federale, nell'ordine Camera 1987, europee 1989 e Camera 1992. È una prova di sensibilità del saldo alla classificazione delle formazioni autonomiste, distinta dalla ricostruzione delle loro alleanze effettive. Nelle altre tornate le due curve coincidono.
+
+![Simulazione per tutte le politiche](03-simulazione-tutte-le-politiche.png)
+
+![Simulazione per tutte le europee](04-simulazione-tutte-le-europee.png)
+
+| Consultazione | Olgiate Molgora | Meratese · 24 | Brianza centrale · 31 |
+| --- | ---: | ---: | ---: |
+| Camera 1987 | −3,04 | −1,27 | −1,63 |
+| Europee 1989 | −3,46 | −2,08 | −2,30 |
+| Camera 1992 | −11,75 | −9,16 | −9,89 |
+
+Effetto della variante sullo scarto, in punti percentuali. Nel 1992 i tre territori si spostano tutti verso destra rispetto al nuovo riferimento. Il divario Meratese meno Brianza centrale vale −2,81 punti nel saldo rivisto e −2,09 adottando la variante. Nel 1994 è +4,57 in entrambi i casi.
+
+La quota Lega segue solo la Lega Lombarda, Lega Lombarda–Alleanza Nord e le corrispondenti liste federali o della Lega per Salvini Premier. Nei cartelli con più componenti viene contato il voto alla lista intera, compresa la lista congiunta delle europee 2014. La serie lascia fuori le formazioni concorrenti e la Liga Veneta ancora in lista separata. Il pannello parte dalla prima presenza del filone lombardo–federale nel corpus, senza disegnare zeri precedenti. Il riferimento delle dieci province è ponderato per voti validi. [Senato, composizione storica dei gruppi 1987–1992](https://www.senato.it/legislature/10/composizione/gruppi-parlamentari/riepilogo-della-composizione/composizione?did=00000009&leg=10&tipo=storica) · [Lega, archivio sulla lista del 1989](https://www.leganord.org/phocadownload/ilmovimento/storia_ln/02_lega_nord_storia88_95.pdf#page=5)
+
+[Elenco delle liste seguite](liste-lega.csv) · [Serie completa, quote e scenari](serie-confronto.csv)
