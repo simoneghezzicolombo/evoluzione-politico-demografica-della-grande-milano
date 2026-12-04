@@ -46,3 +46,13 @@ La quota Lega segue solo la Lega Lombarda, Lega Lombarda–Alleanza Nord e le co
 [Elenco delle liste seguite](liste-lega.csv) · [Serie completa, quote e scenari](serie-confronto.csv)
 
 [Verifica del riferimento Italia](voti-ricodificati-italia.csv) con i totali delle liste ricodificate. Il riferimento nazionale usa la stessa fonte di ciascuna consultazione già adottata dall’atlante.
+
+## Traiettoria assoluta delle dieci province
+
+![Quote e saldo delle dieci province](traiettoria-dieci-province.png)
+
+I voti dei comuni sono sommati prima di calcolare le quote. Il saldo è la quota sinistra meno la quota destra sui voti validi di tutte le liste. Prima del 1994 il saldo confronta famiglie storiche. Nel 1992 la DC vale il 23,04% e la Lega Lombarda il 18,65%, entrambe fuori dal saldo. Il tratto si interrompe al 1994 per rendere evidente il cambio di sistema partitico.
+
+Dalla Camera 1994 la destra è avanti in tutte le politiche osservate. Il margine assoluto è 30,10 punti nel 1994, 20,31 nel 2001, 5,43 nel 2013 e 21,44 nel 2022. Nel 1996 il saldo conta la Lega nella famiglia di destra anche se si presenta come polo autonomo. Le europee 2014 sono l’unica tornata con saldo positivo dal 1994 (+8,04 pp). Rispetto all’Italia, l’area resta sistematicamente più a destra dal 1994. Lo scarto si riduce da −21,97 a −4,70 fra Camera 1994 e Camera 2022 e da −18,49 a −6,55 fra europee 1994 ed europee 2024.
+
+[Serie integrale per tornata, inclusa la Costituente](serie-dieci-province.csv) · [Codice](traiettoria-dieci-province.py)
