@@ -20,6 +20,14 @@ def summarize(codes):
             'n26':y.no.count(),'no_elettori26':100*y.no.sum()/y.elettori.sum()}
 g = pd.DataFrame({name:summarize(codes) for name,codes in memb.items()}).T
 g.to_csv(out / 'territori.csv', float_format='%.4f')
-ori=pd.Series({towns.at[int(i),'Codice Istat']:v for i,v in d['orientation']['europee_2024']['towns'].items()})
+# Reproduce the original 2024 comparison after the atlas adopts a revised saldo.
+source = Path('Basi di lavoro/Mosaico10PV')
+classification = pd.read_csv(source/'classificazione-saldo-storico.csv', sep=';')
+classification.columns = ['elezione','lista','segno']
+vote = pd.read_csv(source/'voti-di-lista-1946-2024.csv', sep=';', dtype={'Codice Istat':str})
+vote = vote[vote.elezione.eq('europee_2024')].merge(classification, validate='many_to_one')
+vote['netto'] = vote.voti * vote.segno
+totals = vote.groupby('Codice Istat')[['voti','netto']].sum()
+ori = 100 * totals.netto / totals.voti
 c=pd.concat({'aff25':100*a.votanti/a.elettori,'aff26':100*b.votanti/b.elettori,'no26':100*b.no/(b.si+b.no),'saldo24':ori},axis=1).dropna()
 c.corr(method='spearman').to_csv(out / 'correlazioni.csv', float_format='%.4f')

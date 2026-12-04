@@ -98,13 +98,14 @@ votes['voti_lega'] = votes.voti.where(is_league, 0)
 local = votes.groupby(['elezione', 'Codice Istat'])[['voti', 'voti_lega', *scenarios]].sum()
 reference = local.groupby(level='elezione').sum()
 reference[scenarios] = 100 * reference[scenarios].div(reference.voti, axis=0)
+published_scenario = 'dopo' if atlas.get('classificazioneSaldo') == 'rivista-2026-12-04' else 'prima'
 for key, orientation in atlas['orientation'].items():
-    assert abs(reference.at[key, 'prima'] - orientation['province']) < 1e-5, key
+    assert abs(reference.at[key, published_scenario] - orientation['province']) < 1e-5, key
     actual = local.loc[key]
     expected = pd.Series({towns.at[int(idx), 'Codice Istat']: val
                           for idx, val in orientation['towns'].items()})
     assert actual.index.difference(expected.index).empty, key
-    assert np.allclose(100 * actual.prima / actual.voti, expected.reindex(actual.index),
+    assert np.allclose(100 * actual[published_scenario] / actual.voti, expected.reindex(actual.index),
                        atol=0.00001, rtol=0), key
 
 rows = []
@@ -154,7 +155,7 @@ series = pd.DataFrame(rows).sort_values(['anno', 'elezione', 'gruppo'])
 series['differenza_dopo_meno_prima'] = series.dopo - series.prima
 series['effetto_lega_continua'] = series.lega_continua - series.dopo
 series.to_csv(HERE / 'serie-confronto.csv', index=False, float_format='%.6f')
-print(f'{len(changes)} ricodifiche applicate. Serie originali verificate rispetto all’atlante.')
+print(f'{len(changes)} ricodifiche applicate. Serie verificate rispetto alla codifica attiva nell’atlante.')
 key_dates = ['camera_1992', 'camera_1994', 'camera_1996', 'camera_2001', 'europee_2024']
 print(series.loc[series.elezione.isin(key_dates),
                  ['gruppo', 'elezione', *scenarios, 'differenza_dopo_meno_prima']].round(2).to_string(index=False))

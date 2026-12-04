@@ -18,3 +18,5 @@ Fonti principali: Istat, Ministero dell’Interno e archivi Eligendo, Electio It
 - [SHA-256 degli archivi allegati](SHA256SUMS)
 
 I quattro ZIP si possono estrarre nella stessa cartella. I nomi e le posizioni dei file corrispondono al registro delle fonti.
+
+Il saldo storico dell’atlante usa la classificazione rivista del 4 dicembre 2026. Il [dossier di confronto](Ricerca/2026-12-04_grafici-ricodifica/) documenta la codifica precedente e i risultati della revisione.

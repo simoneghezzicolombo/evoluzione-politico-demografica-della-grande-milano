@@ -17,7 +17,7 @@ Gli scarti della tabella usano la ricodifica rivista e sono espressi in punti pe
 
 ## Definizione del confronto
 
-- **Prima** replica i risultati dell’atlante, verificati dallo script contro i dati incorporati nel sito per tutte le 30 elezioni.
+- **Prima** riproduce la codifica originaria dell’atlante. Dal 4 dicembre 2026 l’atlante mostra la codifica rivista, corrispondente a **Dopo**. Lo script verifica tutti i saldi comunali e il riferimento delle dieci province contro la versione attiva.
 - **Dopo** applica 42 delle 48 righe della [bozza v2](../PROPOSTA_RICODIFICA_SALDO_STORICO_V2.md) e tre ritocchi. Lascia separate la lista di +Europa alle europee 2019 e quelle di M5S e Stati Uniti d’Europa nel 2024. Rimanda le attribuzioni di Destra Nazionale (2006), Progetto Nazionale e Rifondazione Missina Italiana (2013) alla verifica delle liste. Aggiunge Fiamma Tricolore nel 1996 e nel 1999 e Alternativa Popolare nel 2024.
 - Le colonne di sensibilità tengono, in prove distinte, il voto della Lega del 1996 fuori dal saldo, la Lega Lombarda del 1992 a destra oppure le due liste a componente popolare del 1996 e del 2001 fuori dal saldo. Ogni prova ricalcola il riferimento delle dieci province. L’ipotesi con la Lega autonoma sposta il Meratese da −2,89 a +4,48 punti nel 1996 rispetto al grafico principale. È una misura sensibile al cambio di perimetro del saldo tra un’elezione e l’altra.
 
@@ -44,3 +44,5 @@ Effetto della variante sullo scarto, in punti percentuali. Nel 1992 i tre territ
 La quota Lega segue solo la Lega Lombarda, Lega Lombarda–Alleanza Nord e le corrispondenti liste federali o della Lega per Salvini Premier. Nei cartelli con più componenti viene contato il voto alla lista intera, compresa la lista congiunta delle europee 2014. La serie lascia fuori le formazioni concorrenti e la Liga Veneta ancora in lista separata. Il pannello parte dalla prima presenza del filone lombardo–federale nel corpus, senza disegnare zeri precedenti. Il riferimento delle dieci province è ponderato per voti validi. [Senato, composizione storica dei gruppi 1987–1992](https://www.senato.it/legislature/10/composizione/gruppi-parlamentari/riepilogo-della-composizione/composizione?did=00000009&leg=10&tipo=storica) · [Lega, archivio sulla lista del 1989](https://www.leganord.org/phocadownload/ilmovimento/storia_ln/02_lega_nord_storia88_95.pdf#page=5)
 
 [Elenco delle liste seguite](liste-lega.csv) · [Serie completa, quote e scenari](serie-confronto.csv)
+
+[Verifica del riferimento Italia](voti-ricodificati-italia.csv) con i totali delle liste ricodificate. Il riferimento nazionale usa la stessa fonte di ciascuna consultazione già adottata dall’atlante.
