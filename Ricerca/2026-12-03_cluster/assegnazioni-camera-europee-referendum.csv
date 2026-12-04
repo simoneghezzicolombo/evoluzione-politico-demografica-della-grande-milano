@@ -1,0 +1,1244 @@
+istat,Comune,Provincia,serie_complete,camera,camera_europee,tutte_20,tutte_33
+003001,Agrate Conturbia,Novara,True,3.0,3.0,4.0,4.0
+003002,Ameno,Novara,True,2.0,4.0,4.0,4.0
+003006,Armeno,Novara,True,2.0,3.0,2.0,2.0
+003008,Arona,Novara,True,2.0,4.0,4.0,4.0
+003012,Barengo,Novara,True,2.0,2.0,2.0,2.0
+003016,Bellinzago Novarese,Novara,True,2.0,2.0,2.0,2.0
+003018,Biandrate,Novara,True,3.0,3.0,3.0,3.0
+003019,Boca,Novara,True,3.0,3.0,3.0,3.0
+003021,Bogogno,Novara,True,3.0,2.0,2.0,2.0
+003022,Bolzano Novarese,Novara,True,4.0,4.0,4.0,4.0
+003023,Borgolavezzaro,Novara,True,4.0,4.0,3.0,3.0
+003024,Borgomanero,Novara,True,2.0,2.0,2.0,2.0
+003025,Borgo Ticino,Novara,True,4.0,4.0,3.0,3.0
+003026,Briga Novarese,Novara,True,3.0,3.0,3.0,3.0
+003027,Briona,Novara,True,4.0,3.0,3.0,3.0
+003030,Caltignaga,Novara,True,4.0,4.0,4.0,4.0
+003032,Cameri,Novara,True,4.0,4.0,4.0,4.0
+003036,Carpignano Sesia,Novara,True,2.0,3.0,3.0,3.0
+003037,Casalbeltrame,Novara,True,3.0,3.0,3.0,3.0
+003039,Casaleggio Novara,Novara,True,3.0,3.0,3.0,3.0
+003040,Casalino,Novara,True,4.0,4.0,4.0,4.0
+003041,Casalvolone,Novara,True,3.0,3.0,3.0,3.0
+003042,Castellazzo Novarese,Novara,True,3.0,1.0,1.0,1.0
+003043,Castelletto sopra Ticino,Novara,True,4.0,4.0,4.0,4.0
+003044,Cavaglietto,Novara,True,3.0,3.0,2.0,2.0
+003045,Cavaglio d'Agogna,Novara,True,3.0,3.0,3.0,3.0
+003047,Cavallirio,Novara,True,4.0,4.0,3.0,3.0
+003049,Cerano,Novara,True,3.0,3.0,3.0,2.0
+003051,Colazza,Novara,False,3.0,3.0,3.0,3.0
+003052,Comignago,Novara,True,4.0,4.0,4.0,4.0
+003055,Cressa,Novara,True,4.0,4.0,4.0,4.0
+003058,Cureggio,Novara,True,4.0,4.0,4.0,4.0
+003060,Divignano,Novara,True,4.0,4.0,3.0,3.0
+003062,Dormelletto,Novara,True,3.0,3.0,3.0,3.0
+003065,Fara Novarese,Novara,True,3.0,3.0,2.0,2.0
+003066,Fontaneto d'Agogna,Novara,True,4.0,4.0,4.0,4.0
+003068,Galliate,Novara,True,4.0,4.0,4.0,4.0
+003069,Garbagna Novarese,Novara,True,3.0,3.0,3.0,3.0
+003070,Gargallo,Novara,True,4.0,3.0,3.0,3.0
+003073,Ghemme,Novara,True,3.0,3.0,3.0,3.0
+003076,Gozzano,Novara,True,3.0,3.0,2.0,2.0
+003077,Granozzo con Monticello,Novara,True,4.0,4.0,4.0,4.0
+003079,Grignasco,Novara,True,4.0,4.0,4.0,4.0
+003082,Invorio,Novara,True,4.0,4.0,4.0,4.0
+003083,Landiona,Novara,True,3.0,3.0,1.0,1.0
+003084,Lesa,Novara,True,2.0,2.0,2.0,2.0
+003088,Maggiora,Novara,True,3.0,3.0,2.0,2.0
+003090,Mandello Vitta,Novara,False,1.0,1.0,1.0,1.0
+003091,Marano Ticino,Novara,True,2.0,2.0,2.0,2.0
+003093,Massino Visconti,Novara,True,3.0,3.0,3.0,3.0
+003095,Meina,Novara,True,2.0,2.0,2.0,2.0
+003097,Mezzomerico,Novara,True,2.0,2.0,2.0,2.0
+003098,Miasino,Novara,True,2.0,2.0,2.0,2.0
+003100,Momo,Novara,True,3.0,3.0,3.0,2.0
+003103,Nebbiuno,Novara,True,3.0,3.0,3.0,3.0
+003104,Nibbiola,Novara,True,4.0,4.0,4.0,3.0
+003106,Novara,Novara,True,4.0,4.0,4.0,4.0
+003108,Oleggio,Novara,True,3.0,3.0,3.0,2.0
+003109,Oleggio Castello,Novara,True,4.0,4.0,4.0,4.0
+003112,Orta San Giulio,Novara,True,2.0,2.0,2.0,2.0
+003114,Paruzzaro,Novara,True,3.0,3.0,3.0,3.0
+003115,Pella,Novara,True,4.0,4.0,3.0,3.0
+003116,Pettenasco,Novara,True,3.0,4.0,4.0,4.0
+003119,Pisano,Novara,True,4.0,4.0,4.0,4.0
+003120,Pogno,Novara,True,3.0,3.0,3.0,3.0
+003121,Pombia,Novara,True,3.0,3.0,3.0,3.0
+003122,Prato Sesia,Novara,True,4.0,4.0,4.0,4.0
+003129,Recetto,Novara,True,2.0,2.0,2.0,2.0
+003130,Romagnano Sesia,Novara,True,4.0,4.0,4.0,4.0
+003131,Romentino,Novara,True,3.0,3.0,3.0,2.0
+003133,San Maurizio d'Opaglio,Novara,True,4.0,4.0,3.0,3.0
+003134,San Nazzaro Sesia,Novara,True,4.0,4.0,4.0,4.0
+003135,San Pietro Mosezzo,Novara,True,3.0,3.0,3.0,3.0
+003138,Sillavengo,Novara,True,1.0,1.0,1.0,1.0
+003139,Sizzano,Novara,True,3.0,3.0,3.0,2.0
+003140,Soriso,Novara,True,4.0,4.0,4.0,4.0
+003141,Sozzago,Novara,True,3.0,3.0,3.0,3.0
+003143,Suno,Novara,True,4.0,4.0,4.0,4.0
+003144,Terdobbiate,Novara,True,4.0,4.0,4.0,4.0
+003146,Tornaco,Novara,True,4.0,4.0,4.0,4.0
+003149,Trecate,Novara,True,3.0,4.0,3.0,3.0
+003153,Vaprio d'Agogna,Novara,True,3.0,2.0,2.0,2.0
+003154,Varallo Pombia,Novara,True,4.0,4.0,4.0,4.0
+003158,Vespolate,Novara,True,4.0,4.0,4.0,4.0
+003159,Vicolungo,Novara,True,3.0,3.0,3.0,3.0
+003164,Vinzaglio,Novara,True,3.0,3.0,3.0,3.0
+003166,Gattico-Veruno,Novara,True,3.0,3.0,3.0,3.0
+012001,Agra,Varese,True,1.0,1.0,1.0,2.0
+012002,Albizzate,Varese,True,3.0,3.0,3.0,3.0
+012003,Angera,Varese,True,3.0,2.0,2.0,2.0
+012004,Arcisate,Varese,True,3.0,3.0,3.0,3.0
+012005,Arsago Seprio,Varese,True,3.0,3.0,3.0,3.0
+012006,Azzate,Varese,True,3.0,3.0,3.0,2.0
+012007,Azzio,Varese,False,1.0,1.0,1.0,1.0
+012008,Barasso,Varese,False,3.0,3.0,2.0,2.0
+012010,Bedero Valcuvia,Varese,True,1.0,1.0,1.0,1.0
+012011,Besano,Varese,False,3.0,3.0,3.0,3.0
+012012,Besnate,Varese,True,3.0,3.0,3.0,3.0
+012013,Besozzo,Varese,True,3.0,3.0,3.0,2.0
+012014,Biandronno,Varese,True,4.0,4.0,4.0,4.0
+012015,Bisuschio,Varese,True,3.0,3.0,3.0,3.0
+012016,Bodio Lomnago,Varese,True,2.0,2.0,2.0,2.0
+012017,Brebbia,Varese,True,3.0,3.0,3.0,3.0
+012019,Brenta,Varese,False,3.0,3.0,3.0,3.0
+012020,Brezzo di Bedero,Varese,False,2.0,2.0,2.0,2.0
+012021,Brinzio,Varese,True,1.0,2.0,2.0,2.0
+012022,Brissago-Valtravaglia,Varese,True,3.0,3.0,3.0,3.0
+012023,Brunello,Varese,False,3.0,3.0,3.0,3.0
+012024,Brusimpiano,Varese,True,3.0,3.0,3.0,3.0
+012025,Buguggiate,Varese,False,3.0,3.0,3.0,2.0
+012026,Busto Arsizio,Varese,True,2.0,2.0,2.0,2.0
+012027,Cadegliano-Viconago,Varese,True,3.0,3.0,3.0,1.0
+012029,Cairate,Varese,True,3.0,3.0,3.0,3.0
+012030,Cantello,Varese,True,2.0,2.0,2.0,2.0
+012031,Caravate,Varese,True,3.0,3.0,3.0,3.0
+012032,Cardano al Campo,Varese,True,3.0,3.0,3.0,3.0
+012033,Carnago,Varese,True,3.0,3.0,3.0,3.0
+012034,Caronno Pertusella,Varese,True,4.0,4.0,4.0,4.0
+012035,Caronno Varesino,Varese,True,3.0,3.0,3.0,3.0
+012036,Casale Litta,Varese,True,4.0,4.0,3.0,3.0
+012037,Casalzuigno,Varese,True,3.0,3.0,3.0,3.0
+012038,Casciago,Varese,True,3.0,2.0,2.0,2.0
+012039,Casorate Sempione,Varese,True,3.0,3.0,2.0,2.0
+012040,Cassano Magnago,Varese,True,3.0,3.0,3.0,3.0
+012041,Cassano Valcuvia,Varese,True,3.0,3.0,3.0,3.0
+012042,Castellanza,Varese,True,2.0,2.0,2.0,2.0
+012043,Castello Cabiaglio,Varese,True,2.0,2.0,2.0,4.0
+012044,Castelseprio,Varese,True,3.0,3.0,3.0,3.0
+012045,Castelveccana,Varese,True,2.0,2.0,2.0,2.0
+012046,Castiglione Olona,Varese,True,3.0,3.0,3.0,3.0
+012047,Castronno,Varese,True,3.0,3.0,3.0,3.0
+012048,Cavaria con Premezzo,Varese,True,3.0,3.0,3.0,3.0
+012049,Cazzago Brabbia,Varese,True,2.0,2.0,2.0,2.0
+012050,Cislago,Varese,True,2.0,2.0,2.0,2.0
+012051,Cittiglio,Varese,True,3.0,3.0,3.0,3.0
+012052,Clivio,Varese,False,3.0,3.0,1.0,1.0
+012053,Cocquio-Trevisago,Varese,True,3.0,3.0,3.0,3.0
+012054,Comabbio,Varese,True,3.0,3.0,3.0,3.0
+012055,Comerio,Varese,True,2.0,2.0,2.0,2.0
+012056,Cremenaga,Varese,True,3.0,3.0,3.0,3.0
+012057,Crosio della Valle,Varese,True,3.0,4.0,3.0,3.0
+012058,Cuasso al Monte,Varese,True,3.0,3.0,3.0,3.0
+012059,Cugliate-Fabiasco,Varese,True,3.0,3.0,3.0,3.0
+012060,Cunardo,Varese,True,1.0,1.0,1.0,1.0
+012061,Curiglia con Monteviasco,Varese,True,1.0,1.0,2.0,2.0
+012062,Cuveglio,Varese,False,1.0,1.0,1.0,1.0
+012063,Cuvio,Varese,True,3.0,3.0,1.0,1.0
+012064,Daverio,Varese,True,3.0,3.0,3.0,2.0
+012065,Dumenza,Varese,True,1.0,1.0,1.0,1.0
+012066,Duno,Varese,False,1.0,1.0,1.0,1.0
+012067,Fagnano Olona,Varese,True,3.0,3.0,3.0,3.0
+012068,Ferno,Varese,True,3.0,3.0,3.0,3.0
+012069,Ferrera di Varese,Varese,True,3.0,3.0,3.0,3.0
+012070,Gallarate,Varese,True,2.0,2.0,2.0,2.0
+012071,Galliate Lombardo,Varese,True,3.0,3.0,3.0,2.0
+012072,Gavirate,Varese,True,3.0,2.0,2.0,2.0
+012073,Gazzada Schianno,Varese,True,3.0,3.0,2.0,2.0
+012074,Gemonio,Varese,True,3.0,2.0,2.0,2.0
+012075,Gerenzano,Varese,False,2.0,2.0,2.0,2.0
+012076,Germignaga,Varese,True,3.0,3.0,3.0,3.0
+012077,Golasecca,Varese,True,3.0,3.0,3.0,3.0
+012078,Gorla Maggiore,Varese,True,3.0,3.0,3.0,3.0
+012079,Gorla Minore,Varese,True,2.0,2.0,2.0,2.0
+012080,Gornate Olona,Varese,True,3.0,3.0,3.0,3.0
+012081,Grantola,Varese,False,3.0,3.0,3.0,3.0
+012082,Inarzo,Varese,False,3.0,3.0,3.0,3.0
+012083,Induno Olona,Varese,False,3.0,3.0,3.0,2.0
+012084,Ispra,Varese,True,3.0,3.0,3.0,3.0
+012085,Jerago con Orago,Varese,True,3.0,3.0,2.0,2.0
+012086,Lavena Ponte Tresa,Varese,True,3.0,3.0,3.0,3.0
+012087,Laveno-Mombello,Varese,True,3.0,2.0,2.0,2.0
+012088,Leggiuno,Varese,True,2.0,2.0,2.0,2.0
+012089,Lonate Ceppino,Varese,True,3.0,3.0,3.0,3.0
+012090,Lonate Pozzolo,Varese,True,3.0,3.0,3.0,3.0
+012091,Lozza,Varese,True,3.0,3.0,2.0,2.0
+012092,Luino,Varese,True,2.0,2.0,2.0,2.0
+012093,Luvinate,Varese,False,2.0,2.0,2.0,2.0
+012096,Malnate,Varese,True,4.0,4.0,4.0,4.0
+012097,Marchirolo,Varese,False,3.0,3.0,3.0,3.0
+012098,Marnate,Varese,True,3.0,3.0,3.0,2.0
+012099,Marzio,Varese,True,1.0,1.0,2.0,2.0
+012100,Masciago Primo,Varese,True,3.0,3.0,3.0,3.0
+012101,Mercallo,Varese,True,4.0,4.0,4.0,4.0
+012102,Mesenzana,Varese,False,3.0,3.0,3.0,3.0
+012103,Montegrino Valtravaglia,Varese,True,3.0,3.0,1.0,1.0
+012104,Monvalle,Varese,True,3.0,3.0,3.0,3.0
+012105,Morazzone,Varese,True,3.0,3.0,3.0,3.0
+012106,Mornago,Varese,True,3.0,3.0,3.0,3.0
+012107,Oggiona con Santo Stefano,Varese,True,3.0,3.0,3.0,3.0
+012108,Olgiate Olona,Varese,True,3.0,3.0,2.0,2.0
+012109,Origgio,Varese,True,2.0,2.0,2.0,2.0
+012110,Orino,Varese,False,2.0,2.0,2.0,2.0
+012113,Porto Ceresio,Varese,True,3.0,3.0,3.0,3.0
+012114,Porto Valtravaglia,Varese,True,3.0,3.0,3.0,3.0
+012115,Rancio Valcuvia,Varese,True,1.0,1.0,1.0,1.0
+012116,Ranco,Varese,False,3.0,2.0,2.0,2.0
+012117,Saltrio,Varese,False,3.0,3.0,3.0,3.0
+012118,Samarate,Varese,True,3.0,3.0,3.0,3.0
+012119,Saronno,Varese,True,2.0,2.0,2.0,4.0
+012120,Sesto Calende,Varese,True,4.0,4.0,4.0,4.0
+012121,Solbiate Arno,Varese,True,2.0,3.0,3.0,2.0
+012122,Solbiate Olona,Varese,True,3.0,3.0,3.0,3.0
+012123,Somma Lombardo,Varese,True,3.0,2.0,3.0,3.0
+012124,Sumirago,Varese,True,3.0,3.0,3.0,3.0
+012125,Taino,Varese,True,4.0,4.0,4.0,4.0
+012126,Ternate,Varese,True,4.0,3.0,3.0,3.0
+012127,Tradate,Varese,True,2.0,2.0,2.0,2.0
+012128,Travedona-Monate,Varese,True,2.0,2.0,2.0,2.0
+012129,Tronzano Lago Maggiore,Varese,True,2.0,2.0,2.0,2.0
+012130,Uboldo,Varese,False,3.0,3.0,3.0,3.0
+012131,Valganna,Varese,True,1.0,1.0,1.0,1.0
+012132,Varano Borghi,Varese,True,4.0,4.0,4.0,4.0
+012133,Varese,Varese,True,2.0,2.0,2.0,2.0
+012134,Vedano Olona,Varese,True,2.0,2.0,2.0,2.0
+012136,Venegono Inferiore,Varese,False,2.0,2.0,2.0,2.0
+012137,Venegono Superiore,Varese,False,3.0,3.0,3.0,3.0
+012138,Vergiate,Varese,True,4.0,4.0,4.0,4.0
+012139,Viggiù,Varese,True,3.0,3.0,3.0,3.0
+012140,Vizzola Ticino,Varese,True,3.0,3.0,3.0,3.0
+012141,Sangiano,Varese,False,3.0,3.0,3.0,3.0
+012142,Maccagno con Pino e Veddasca,Varese,True,2.0,2.0,2.0,2.0
+012143,Cadrezzate con Osmate,Varese,True,3.0,3.0,3.0,3.0
+012144,Bardello con Malgesso e Bregano,Varese,True,3.0,3.0,3.0,3.0
+013003,Albavilla,Como,True,3.0,3.0,3.0,3.0
+013004,Albese con Cassano,Como,True,2.0,2.0,2.0,2.0
+013005,Albiolo,Como,True,3.0,3.0,3.0,3.0
+013006,Alserio,Como,True,1.0,1.0,1.0,1.0
+013007,Alzate Brianza,Como,True,3.0,3.0,3.0,3.0
+013009,Anzano del Parco,Como,True,3.0,3.0,3.0,3.0
+013010,Appiano Gentile,Como,True,2.0,2.0,2.0,2.0
+013011,Argegno,Como,True,3.0,3.0,3.0,3.0
+013012,Arosio,Como,False,2.0,2.0,2.0,2.0
+013013,Asso,Como,True,2.0,2.0,2.0,2.0
+013015,Barni,Como,False,1.0,1.0,1.0,1.0
+013021,Bene Lario,Como,False,1.0,1.0,1.0,1.0
+013022,Beregazzo con Figliaro,Como,False,1.0,1.0,1.0,1.0
+013023,Binago,Como,True,3.0,3.0,3.0,3.0
+013024,Bizzarone,Como,True,1.0,1.0,1.0,1.0
+013025,Blessagno,Como,True,1.0,1.0,1.0,1.0
+013026,Blevio,Como,True,2.0,2.0,2.0,2.0
+013028,Bregnano,Como,True,3.0,3.0,3.0,3.0
+013029,Brenna,Como,True,1.0,1.0,1.0,1.0
+013030,Brienno,Como,False,3.0,3.0,2.0,2.0
+013032,Brunate,Como,True,2.0,2.0,2.0,2.0
+013034,Bulgarograsso,Como,False,3.0,3.0,3.0,3.0
+013035,Cabiate,Como,True,1.0,1.0,1.0,1.0
+013036,Cadorago,Como,True,3.0,3.0,3.0,2.0
+013037,Caglio,Como,True,1.0,1.0,1.0,2.0
+013040,Campione d'Italia,Como,True,1.0,1.0,1.0,1.0
+013041,Cantù,Como,True,3.0,2.0,2.0,2.0
+013042,Canzo,Como,True,2.0,2.0,2.0,2.0
+013043,Capiago Intimiano,Como,True,2.0,2.0,2.0,2.0
+013044,Carate Urio,Como,True,2.0,2.0,2.0,2.0
+013045,Carbonate,Como,False,3.0,3.0,2.0,2.0
+013046,Carimate,Como,True,2.0,2.0,2.0,2.0
+013047,Carlazzo,Como,True,1.0,1.0,1.0,1.0
+013048,Carugo,Como,False,1.0,1.0,1.0,1.0
+013052,Caslino d'Erba,Como,True,3.0,3.0,3.0,3.0
+013053,Casnate con Bernate,Como,True,3.0,2.0,2.0,2.0
+013055,Cassina Rizzardi,Como,True,3.0,3.0,3.0,3.0
+013058,Castelmarte,Como,True,3.0,3.0,3.0,3.0
+013059,Castelnuovo Bozzente,Como,False,1.0,1.0,1.0,1.0
+013062,Cavargna,Como,True,1.0,1.0,1.0,1.0
+013063,Cerano d'Intelvi,Como,True,1.0,1.0,1.0,1.0
+013064,Cermenate,Como,True,3.0,3.0,3.0,3.0
+013065,Cernobbio,Como,True,2.0,2.0,2.0,2.0
+013068,Cirimido,Como,True,1.0,1.0,2.0,2.0
+013071,Claino con Osteno,Como,True,3.0,3.0,3.0,3.0
+013074,Colonno,Como,False,3.0,3.0,3.0,3.0
+013075,Como,Como,True,2.0,2.0,2.0,2.0
+013077,Corrido,Como,True,1.0,1.0,1.0,1.0
+013083,Cremia,Como,True,3.0,1.0,1.0,1.0
+013084,Cucciago,Como,True,2.0,2.0,2.0,2.0
+013085,Cusino,Como,True,1.0,1.0,1.0,1.0
+013087,Dizzasco,Como,True,1.0,1.0,1.0,1.0
+013089,Domaso,Como,True,1.0,1.0,1.0,1.0
+013090,Dongo,Como,True,3.0,1.0,1.0,1.0
+013092,Dosso del Liro,Como,False,1.0,1.0,1.0,1.0
+013095,Erba,Como,True,2.0,2.0,2.0,2.0
+013097,Eupilio,Como,True,3.0,3.0,2.0,2.0
+013098,Faggeto Lario,Como,True,1.0,1.0,1.0,1.0
+013099,Faloppio,Como,True,3.0,1.0,1.0,1.0
+013100,Fenegrò,Como,True,1.0,1.0,1.0,1.0
+013101,Figino Serenza,Como,True,2.0,2.0,2.0,2.0
+013102,Fino Mornasco,Como,True,3.0,3.0,3.0,3.0
+013106,Garzeno,Como,True,1.0,1.0,1.0,1.0
+013107,Gera Lario,Como,True,1.0,1.0,1.0,1.0
+013110,Grandate,Como,True,3.0,3.0,2.0,2.0
+013111,Grandola ed Uniti,Como,True,1.0,1.0,1.0,1.0
+013113,Griante,Como,True,1.0,1.0,1.0,1.0
+013114,Guanzate,Como,True,2.0,2.0,2.0,2.0
+013118,Inverigo,Como,True,2.0,2.0,2.0,2.0
+013119,Laglio,Como,True,2.0,2.0,2.0,2.0
+013120,Laino,Como,True,3.0,3.0,1.0,1.0
+013121,Lambrugo,Como,True,2.0,2.0,2.0,2.0
+013123,Lasnigo,Como,True,1.0,1.0,1.0,1.0
+013126,Lezzeno,Como,True,3.0,1.0,1.0,1.0
+013128,Limido Comasco,Como,True,2.0,2.0,2.0,2.0
+013129,Lipomo,Como,True,3.0,2.0,2.0,2.0
+013130,Livo,Como,False,1.0,,,
+013131,Locate Varesino,Como,False,2.0,2.0,2.0,2.0
+013133,Lomazzo,Como,True,2.0,2.0,2.0,2.0
+013134,Longone al Segrino,Como,True,3.0,3.0,3.0,2.0
+013135,Luisago,Como,True,3.0,2.0,2.0,2.0
+013136,Lurago d'Erba,Como,True,2.0,2.0,2.0,2.0
+013137,Lurago Marinone,Como,True,2.0,1.0,2.0,2.0
+013138,Lurate Caccivio,Como,True,3.0,3.0,3.0,3.0
+013139,Magreglio,Como,False,1.0,1.0,1.0,1.0
+013143,Mariano Comense,Como,True,3.0,3.0,3.0,2.0
+013144,Maslianico,Como,True,3.0,3.0,3.0,3.0
+013145,Menaggio,Como,True,1.0,1.0,1.0,1.0
+013147,Merone,Como,True,3.0,3.0,3.0,3.0
+013152,Moltrasio,Como,True,2.0,2.0,4.0,4.0
+013153,Monguzzo,Como,True,3.0,3.0,3.0,3.0
+013154,Montano Lucino,Como,True,3.0,3.0,3.0,3.0
+013155,Montemezzo,Como,True,1.0,1.0,1.0,1.0
+013157,Montorfano,Como,True,3.0,3.0,3.0,3.0
+013159,Mozzate,Como,False,2.0,2.0,2.0,2.0
+013160,Musso,Como,True,3.0,3.0,1.0,1.0
+013161,Nesso,Como,True,3.0,3.0,3.0,3.0
+013163,Novedrate,Como,False,2.0,2.0,3.0,3.0
+013165,Olgiate Comasco,Como,True,2.0,2.0,2.0,2.0
+013169,Oltrona di San Mamette,Como,True,1.0,2.0,2.0,2.0
+013170,Orsenigo,Como,True,1.0,2.0,2.0,2.0
+013178,Peglio,Como,False,1.0,,,
+013183,Pianello del Lario,Como,True,1.0,1.0,1.0,1.0
+013184,Pigra,Como,True,3.0,3.0,3.0,3.0
+013185,Plesio,Como,True,1.0,1.0,1.0,1.0
+013186,Pognana Lario,Como,True,3.0,4.0,3.0,3.0
+013187,Ponna,Como,True,3.0,3.0,1.0,1.0
+013188,Ponte Lambro,Como,True,2.0,2.0,2.0,2.0
+013189,Porlezza,Como,True,3.0,1.0,1.0,1.0
+013192,Proserpio,Como,True,2.0,2.0,2.0,2.0
+013193,Pusiano,Como,True,2.0,2.0,2.0,2.0
+013195,Rezzago,Como,True,2.0,2.0,2.0,2.0
+013197,Rodero,Como,True,1.0,2.0,2.0,2.0
+013201,Rovellasca,Como,True,2.0,2.0,2.0,2.0
+013202,Rovello Porro,Como,True,1.0,2.0,2.0,2.0
+013203,Sala Comacina,Como,False,1.0,1.0,1.0,1.0
+013204,San Bartolomeo Val Cavargna,Como,False,3.0,1.0,1.0,1.0
+013206,San Fermo della Battaglia,Como,True,3.0,3.0,2.0,2.0
+013207,San Nazzaro Val Cavargna,Como,False,1.0,1.0,1.0,1.0
+013211,Schignano,Como,True,3.0,3.0,3.0,3.0
+013212,Senna Comasco,Como,True,4.0,4.0,3.0,3.0
+013216,Sorico,Como,True,1.0,1.0,1.0,1.0
+013217,Sormano,Como,True,1.0,1.0,1.0,1.0
+013218,Stazzona,Como,False,1.0,1.0,1.0,1.0
+013222,Tavernerio,Como,True,3.0,2.0,2.0,2.0
+013223,Torno,Como,True,1.0,2.0,2.0,2.0
+013226,Trezzone,Como,True,1.0,1.0,1.0,1.0
+013227,Turate,Como,True,2.0,2.0,2.0,2.0
+013229,Valbrona,Como,True,1.0,1.0,1.0,1.0
+013232,Valmorea,Como,True,3.0,3.0,3.0,2.0
+013233,Val Rezzo,Como,True,1.0,1.0,1.0,1.0
+013234,Valsolda,Como,True,3.0,3.0,3.0,3.0
+013236,Veleso,Como,False,3.0,3.0,1.0,1.0
+013238,Veniano,Como,False,1.0,1.0,1.0,1.0
+013239,Vercana,Como,False,1.0,1.0,1.0,1.0
+013242,Vertemate con Minoprio,Como,True,2.0,2.0,2.0,2.0
+013245,Villa Guardia,Como,True,3.0,2.0,2.0,2.0
+013246,Zelbio,Como,False,1.0,1.0,1.0,2.0
+013248,San Siro,Como,True,3.0,3.0,1.0,1.0
+013249,Gravedona ed Uniti,Como,True,1.0,1.0,1.0,1.0
+013250,Bellagio,Como,True,1.0,1.0,1.0,1.0
+013251,Colverde,Como,True,2.0,2.0,2.0,2.0
+013252,Tremezzina,Como,True,1.0,1.0,1.0,1.0
+013253,Alta Valle Intelvi,Como,True,3.0,3.0,1.0,1.0
+013254,Centro Valle Intelvi,Como,True,1.0,1.0,1.0,1.0
+013255,Solbiate con Cagno,Como,True,3.0,3.0,3.0,3.0
+013256,Uggiate con Ronago,Como,True,2.0,2.0,2.0,2.0
+015002,Abbiategrasso,Milano,True,4.0,4.0,4.0,4.0
+015005,Albairate,Milano,True,2.0,2.0,2.0,2.0
+015007,Arconate,Milano,True,3.0,3.0,3.0,3.0
+015009,Arese,Milano,True,4.0,4.0,4.0,4.0
+015010,Arluno,Milano,True,4.0,4.0,4.0,4.0
+015011,Assago,Milano,True,4.0,4.0,4.0,4.0
+015012,Bareggio,Milano,True,4.0,4.0,4.0,4.0
+015014,Basiano,Milano,True,4.0,4.0,4.0,4.0
+015015,Basiglio,Milano,True,3.0,3.0,2.0,2.0
+015016,Bellinzago Lombardo,Milano,True,2.0,4.0,4.0,4.0
+015019,Bernate Ticino,Milano,True,2.0,3.0,2.0,2.0
+015022,Besate,Milano,True,3.0,3.0,3.0,3.0
+015024,Binasco,Milano,True,4.0,4.0,4.0,4.0
+015026,Boffalora sopra Ticino,Milano,True,3.0,3.0,2.0,2.0
+015027,Bollate,Milano,True,4.0,4.0,4.0,4.0
+015032,Bresso,Milano,True,4.0,4.0,4.0,4.0
+015035,Bubbiano,Milano,True,3.0,3.0,3.0,3.0
+015036,Buccinasco,Milano,True,4.0,4.0,4.0,4.0
+015038,Buscate,Milano,True,2.0,2.0,2.0,2.0
+015040,Bussero,Milano,True,4.0,4.0,4.0,4.0
+015041,Busto Garolfo,Milano,True,2.0,2.0,2.0,2.0
+015042,Calvignasco,Milano,True,3.0,3.0,3.0,3.0
+015044,Cambiago,Milano,True,4.0,4.0,4.0,4.0
+015046,Canegrate,Milano,True,4.0,4.0,4.0,4.0
+015050,Carpiano,Milano,True,4.0,4.0,4.0,4.0
+015051,Carugate,Milano,True,2.0,4.0,4.0,4.0
+015055,Casarile,Milano,True,4.0,4.0,4.0,4.0
+015058,Casorezzo,Milano,True,3.0,3.0,3.0,2.0
+015059,Cassano d'Adda,Milano,True,4.0,4.0,4.0,4.0
+015060,Cassina de' Pecchi,Milano,True,4.0,4.0,4.0,4.0
+015061,Cassinetta di Lugagnano,Milano,True,2.0,4.0,4.0,4.0
+015062,Castano Primo,Milano,True,3.0,3.0,3.0,3.0
+015070,Cernusco sul Naviglio,Milano,True,4.0,4.0,4.0,4.0
+015071,Cerro al Lambro,Milano,True,4.0,4.0,4.0,4.0
+015072,Cerro Maggiore,Milano,True,2.0,2.0,2.0,2.0
+015074,Cesano Boscone,Milano,True,4.0,4.0,4.0,4.0
+015076,Cesate,Milano,True,4.0,4.0,4.0,4.0
+015077,Cinisello Balsamo,Milano,True,4.0,4.0,4.0,4.0
+015078,Cisliano,Milano,True,3.0,2.0,2.0,2.0
+015081,Cologno Monzese,Milano,True,4.0,4.0,4.0,4.0
+015082,Colturano,Milano,True,4.0,4.0,4.0,4.0
+015085,Corbetta,Milano,True,4.0,4.0,4.0,4.0
+015086,Cormano,Milano,True,4.0,4.0,4.0,4.0
+015087,Cornaredo,Milano,True,4.0,4.0,4.0,4.0
+015093,Corsico,Milano,True,4.0,4.0,4.0,4.0
+015096,Cuggiono,Milano,True,2.0,2.0,2.0,2.0
+015097,Cusago,Milano,True,3.0,3.0,2.0,2.0
+015098,Cusano Milanino,Milano,True,4.0,4.0,4.0,4.0
+015099,Dairago,Milano,False,2.0,4.0,4.0,2.0
+015101,Dresano,Milano,True,4.0,4.0,4.0,4.0
+015103,Gaggiano,Milano,True,4.0,4.0,4.0,4.0
+015105,Garbagnate Milanese,Milano,True,4.0,4.0,4.0,4.0
+015106,Gessate,Milano,True,2.0,4.0,4.0,4.0
+015108,Gorgonzola,Milano,True,4.0,4.0,4.0,4.0
+015110,Grezzago,Milano,True,2.0,2.0,2.0,2.0
+015112,Gudo Visconti,Milano,True,4.0,4.0,4.0,4.0
+015113,Inveruno,Milano,True,2.0,2.0,2.0,2.0
+015114,Inzago,Milano,True,2.0,4.0,4.0,4.0
+015115,Lacchiarella,Milano,True,4.0,4.0,4.0,4.0
+015116,Lainate,Milano,True,4.0,4.0,4.0,4.0
+015118,Legnano,Milano,True,2.0,2.0,2.0,2.0
+015122,Liscate,Milano,True,4.0,4.0,3.0,4.0
+015125,Locate di Triulzi,Milano,True,4.0,4.0,4.0,4.0
+015130,Magenta,Milano,True,3.0,4.0,4.0,4.0
+015131,Magnago,Milano,True,3.0,3.0,3.0,3.0
+015134,Marcallo con Casone,Milano,True,2.0,2.0,2.0,2.0
+015136,Masate,Milano,True,4.0,4.0,4.0,4.0
+015139,Mediglia,Milano,True,4.0,4.0,4.0,4.0
+015140,Melegnano,Milano,True,4.0,4.0,4.0,4.0
+015142,Melzo,Milano,True,4.0,4.0,4.0,4.0
+015144,Mesero,Milano,True,2.0,2.0,2.0,2.0
+015146,Milano,Milano,True,2.0,4.0,4.0,4.0
+015150,Morimondo,Milano,True,3.0,3.0,3.0,3.0
+015151,Motta Visconti,Milano,True,3.0,3.0,3.0,3.0
+015154,Nerviano,Milano,True,2.0,4.0,4.0,4.0
+015155,Nosate,Milano,True,3.0,3.0,3.0,4.0
+015157,Novate Milanese,Milano,True,4.0,4.0,4.0,4.0
+015158,Noviglio,Milano,True,4.0,4.0,4.0,4.0
+015159,Opera,Milano,True,4.0,4.0,4.0,4.0
+015164,Ossona,Milano,True,2.0,2.0,2.0,2.0
+015165,Ozzero,Milano,True,4.0,4.0,4.0,4.0
+015166,Paderno Dugnano,Milano,True,4.0,4.0,4.0,4.0
+015167,Pantigliate,Milano,True,4.0,4.0,4.0,4.0
+015168,Parabiago,Milano,True,2.0,2.0,2.0,2.0
+015169,Paullo,Milano,True,4.0,4.0,4.0,4.0
+015170,Pero,Milano,True,4.0,4.0,4.0,4.0
+015171,Peschiera Borromeo,Milano,True,4.0,4.0,4.0,4.0
+015172,Pessano con Bornago,Milano,True,2.0,4.0,4.0,4.0
+015173,Pieve Emanuele,Milano,True,4.0,4.0,4.0,4.0
+015175,Pioltello,Milano,True,4.0,4.0,4.0,4.0
+015176,Pogliano Milanese,Milano,True,2.0,4.0,4.0,4.0
+015177,Pozzo d'Adda,Milano,True,4.0,4.0,4.0,4.0
+015178,Pozzuolo Martesana,Milano,True,4.0,4.0,4.0,4.0
+015179,Pregnana Milanese,Milano,True,4.0,4.0,4.0,4.0
+015181,Rescaldina,Milano,True,4.0,4.0,4.0,4.0
+015182,Rho,Milano,True,4.0,4.0,4.0,4.0
+015183,Robecchetto con Induno,Milano,True,3.0,3.0,3.0,3.0
+015184,Robecco sul Naviglio,Milano,True,2.0,2.0,2.0,2.0
+015185,Rodano,Milano,True,4.0,4.0,4.0,4.0
+015188,Rosate,Milano,True,2.0,4.0,4.0,4.0
+015189,Rozzano,Milano,True,4.0,4.0,4.0,4.0
+015191,San Colombano al Lambro,Milano,True,2.0,3.0,3.0,3.0
+015192,San Donato Milanese,Milano,True,4.0,4.0,4.0,4.0
+015194,San Giorgio su Legnano,Milano,True,2.0,2.0,2.0,2.0
+015195,San Giuliano Milanese,Milano,True,4.0,4.0,4.0,4.0
+015200,Santo Stefano Ticino,Milano,True,4.0,4.0,4.0,4.0
+015201,San Vittore Olona,Milano,True,2.0,2.0,2.0,2.0
+015202,San Zenone al Lambro,Milano,True,4.0,4.0,4.0,4.0
+015204,Sedriano,Milano,True,4.0,4.0,4.0,4.0
+015205,Segrate,Milano,True,4.0,4.0,4.0,4.0
+015206,Senago,Milano,True,4.0,4.0,4.0,4.0
+015209,Sesto San Giovanni,Milano,True,4.0,4.0,4.0,4.0
+015210,Settala,Milano,True,4.0,4.0,4.0,4.0
+015211,Settimo Milanese,Milano,True,4.0,4.0,4.0,4.0
+015213,Solaro,Milano,True,4.0,4.0,4.0,4.0
+015219,Trezzano Rosa,Milano,True,2.0,2.0,2.0,2.0
+015220,Trezzano sul Naviglio,Milano,True,4.0,4.0,4.0,4.0
+015221,Trezzo sull'Adda,Milano,True,4.0,4.0,4.0,4.0
+015222,Tribiano,Milano,True,4.0,4.0,4.0,4.0
+015224,Truccazzano,Milano,True,4.0,4.0,4.0,4.0
+015226,Turbigo,Milano,True,3.0,3.0,3.0,3.0
+015229,Vanzago,Milano,True,4.0,4.0,4.0,4.0
+015230,Vaprio d'Adda,Milano,True,4.0,4.0,4.0,4.0
+015236,Vernate,Milano,True,4.0,4.0,4.0,4.0
+015237,Vignate,Milano,True,4.0,4.0,4.0,4.0
+015242,Vimodrone,Milano,True,4.0,4.0,4.0,4.0
+015243,Vittuone,Milano,True,4.0,4.0,4.0,4.0
+015244,Vizzolo Predabissi,Milano,True,4.0,4.0,4.0,4.0
+015247,Zibido San Giacomo,Milano,True,4.0,4.0,4.0,4.0
+015248,Villa Cortese,Milano,False,2.0,2.0,2.0,2.0
+015249,Vanzaghello,Milano,False,3.0,3.0,3.0,3.0
+015250,Baranzate,Milano,False,,,,
+015251,Vermezzo con Zelo,Milano,True,3.0,3.0,3.0,3.0
+016001,Adrara San Martino,Bergamo,True,1.0,1.0,1.0,1.0
+016002,Adrara San Rocco,Bergamo,True,1.0,1.0,1.0,1.0
+016003,Albano Sant'Alessandro,Bergamo,True,1.0,1.0,2.0,2.0
+016004,Albino,Bergamo,True,2.0,2.0,2.0,2.0
+016005,Almè,Bergamo,False,1.0,2.0,2.0,2.0
+016006,Almenno San Bartolomeo,Bergamo,True,1.0,1.0,1.0,2.0
+016007,Almenno San Salvatore,Bergamo,True,1.0,1.0,2.0,2.0
+016008,Alzano Lombardo,Bergamo,True,2.0,2.0,2.0,2.0
+016009,Ambivere,Bergamo,True,2.0,2.0,2.0,2.0
+016010,Antegnate,Bergamo,True,3.0,3.0,3.0,3.0
+016011,Arcene,Bergamo,True,2.0,2.0,2.0,2.0
+016012,Ardesio,Bergamo,True,1.0,1.0,1.0,1.0
+016013,Arzago d'Adda,Bergamo,True,3.0,3.0,3.0,3.0
+016014,Averara,Bergamo,True,2.0,2.0,2.0,2.0
+016015,Aviatico,Bergamo,True,1.0,1.0,1.0,1.0
+016016,Azzano San Paolo,Bergamo,True,1.0,2.0,2.0,2.0
+016017,Azzone,Bergamo,True,1.0,1.0,1.0,1.0
+016018,Bagnatica,Bergamo,False,1.0,2.0,2.0,2.0
+016019,Barbata,Bergamo,True,1.0,1.0,1.0,1.0
+016020,Bariano,Bergamo,True,2.0,2.0,2.0,2.0
+016021,Barzana,Bergamo,True,1.0,1.0,1.0,1.0
+016022,Bedulita,Bergamo,True,1.0,1.0,1.0,1.0
+016023,Berbenno,Bergamo,True,1.0,1.0,1.0,1.0
+016024,Bergamo,Bergamo,True,2.0,2.0,2.0,2.0
+016025,Berzo San Fermo,Bergamo,True,1.0,1.0,1.0,1.0
+016026,Bianzano,Bergamo,False,1.0,1.0,1.0,1.0
+016027,Blello,Bergamo,True,1.0,1.0,1.0,1.0
+016028,Bolgare,Bergamo,True,1.0,1.0,1.0,1.0
+016029,Boltiere,Bergamo,True,2.0,2.0,3.0,3.0
+016030,Bonate Sopra,Bergamo,True,1.0,2.0,2.0,2.0
+016031,Bonate Sotto,Bergamo,True,2.0,2.0,2.0,2.0
+016032,Borgo di Terzo,Bergamo,True,1.0,1.0,1.0,2.0
+016033,Bossico,Bergamo,True,1.0,1.0,1.0,1.0
+016034,Bottanuco,Bergamo,True,2.0,2.0,2.0,2.0
+016035,Bracca,Bergamo,False,1.0,1.0,1.0,1.0
+016036,Branzi,Bergamo,True,1.0,1.0,1.0,1.0
+016037,Brembate,Bergamo,True,2.0,2.0,2.0,2.0
+016038,Brembate di Sopra,Bergamo,False,1.0,2.0,2.0,2.0
+016040,Brignano Gera d'Adda,Bergamo,True,2.0,2.0,2.0,2.0
+016041,Brumano,Bergamo,True,1.0,1.0,1.0,1.0
+016042,Brusaporto,Bergamo,False,1.0,1.0,1.0,1.0
+016043,Calcinate,Bergamo,True,1.0,1.0,1.0,1.0
+016044,Calcio,Bergamo,True,2.0,2.0,1.0,1.0
+016046,Calusco d'Adda,Bergamo,True,3.0,3.0,2.0,2.0
+016047,Calvenzano,Bergamo,True,3.0,3.0,3.0,3.0
+016048,Camerata Cornello,Bergamo,True,1.0,1.0,1.0,1.0
+016049,Canonica d'Adda,Bergamo,True,2.0,2.0,2.0,2.0
+016050,Capizzone,Bergamo,True,1.0,1.0,1.0,1.0
+016051,Capriate San Gervasio,Bergamo,True,2.0,2.0,2.0,2.0
+016052,Caprino Bergamasco,Bergamo,True,1.0,1.0,1.0,1.0
+016053,Caravaggio,Bergamo,True,3.0,3.0,2.0,2.0
+016055,Carobbio degli Angeli,Bergamo,True,1.0,1.0,1.0,1.0
+016056,Carona,Bergamo,True,2.0,2.0,2.0,2.0
+016057,Carvico,Bergamo,True,3.0,3.0,3.0,3.0
+016058,Casazza,Bergamo,True,1.0,1.0,1.0,1.0
+016059,Casirate d'Adda,Bergamo,True,2.0,2.0,2.0,2.0
+016060,Casnigo,Bergamo,True,1.0,2.0,2.0,1.0
+016061,Cassiglio,Bergamo,True,1.0,1.0,1.0,1.0
+016062,Castelli Calepio,Bergamo,True,1.0,1.0,1.0,1.0
+016063,Castel Rozzone,Bergamo,True,1.0,1.0,1.0,2.0
+016064,Castione della Presolana,Bergamo,True,1.0,1.0,1.0,1.0
+016065,Castro,Bergamo,True,4.0,4.0,4.0,4.0
+016066,Cavernago,Bergamo,True,1.0,1.0,1.0,1.0
+016067,Cazzano Sant'Andrea,Bergamo,False,1.0,1.0,1.0,1.0
+016068,Cenate Sopra,Bergamo,True,1.0,1.0,1.0,1.0
+016069,Cenate Sotto,Bergamo,True,1.0,1.0,1.0,1.0
+016070,Cene,Bergamo,True,1.0,1.0,1.0,1.0
+016071,Cerete,Bergamo,True,1.0,1.0,1.0,1.0
+016072,Chignolo d'Isola,Bergamo,False,1.0,1.0,1.0,1.0
+016073,Chiuduno,Bergamo,True,1.0,2.0,2.0,2.0
+016074,Cisano Bergamasco,Bergamo,True,1.0,1.0,2.0,2.0
+016075,Ciserano,Bergamo,True,2.0,3.0,3.0,3.0
+016076,Cividate al Piano,Bergamo,True,3.0,3.0,3.0,3.0
+016077,Clusone,Bergamo,True,1.0,1.0,1.0,2.0
+016078,Colere,Bergamo,True,1.0,1.0,1.0,1.0
+016079,Cologno al Serio,Bergamo,True,1.0,1.0,1.0,1.0
+016080,Colzate,Bergamo,True,1.0,1.0,1.0,1.0
+016081,Comun Nuovo,Bergamo,True,1.0,1.0,1.0,2.0
+016082,Corna Imagna,Bergamo,True,1.0,1.0,1.0,1.0
+016083,Cortenuova,Bergamo,False,2.0,3.0,3.0,3.0
+016084,Costa di Mezzate,Bergamo,True,1.0,2.0,2.0,2.0
+016085,Costa Valle Imagna,Bergamo,True,1.0,1.0,1.0,1.0
+016086,Costa Volpino,Bergamo,True,3.0,2.0,2.0,2.0
+016087,Covo,Bergamo,True,1.0,1.0,1.0,1.0
+016088,Credaro,Bergamo,True,1.0,1.0,1.0,1.0
+016089,Curno,Bergamo,True,2.0,2.0,2.0,2.0
+016090,Cusio,Bergamo,True,1.0,1.0,1.0,1.0
+016091,Dalmine,Bergamo,True,2.0,2.0,2.0,2.0
+016092,Dossena,Bergamo,True,1.0,1.0,1.0,1.0
+016093,Endine Gaiano,Bergamo,True,1.0,1.0,1.0,1.0
+016094,Entratico,Bergamo,True,2.0,2.0,2.0,2.0
+016096,Fara Gera d'Adda,Bergamo,True,2.0,2.0,2.0,2.0
+016097,Fara Olivana con Sola,Bergamo,True,1.0,1.0,1.0,1.0
+016098,Filago,Bergamo,True,1.0,1.0,2.0,2.0
+016099,Fino del Monte,Bergamo,True,1.0,1.0,1.0,1.0
+016100,Fiorano al Serio,Bergamo,True,1.0,1.0,1.0,2.0
+016101,Fontanella,Bergamo,True,1.0,1.0,1.0,1.0
+016102,Fonteno,Bergamo,False,1.0,1.0,1.0,1.0
+016103,Foppolo,Bergamo,True,1.0,1.0,1.0,1.0
+016104,Foresto Sparso,Bergamo,True,1.0,1.0,1.0,1.0
+016105,Fornovo San Giovanni,Bergamo,True,3.0,3.0,3.0,3.0
+016106,Fuipiano Valle Imagna,Bergamo,True,1.0,1.0,1.0,1.0
+016107,Gandellino,Bergamo,False,1.0,2.0,2.0,2.0
+016108,Gandino,Bergamo,True,1.0,1.0,1.0,1.0
+016109,Gandosso,Bergamo,True,3.0,3.0,3.0,3.0
+016110,Gaverina Terme,Bergamo,True,1.0,1.0,1.0,1.0
+016111,Gazzaniga,Bergamo,True,1.0,1.0,1.0,1.0
+016113,Ghisalba,Bergamo,True,1.0,1.0,1.0,1.0
+016114,Gorlago,Bergamo,True,1.0,1.0,1.0,1.0
+016115,Gorle,Bergamo,True,2.0,2.0,2.0,2.0
+016116,Gorno,Bergamo,True,1.0,1.0,1.0,1.0
+016117,Grassobbio,Bergamo,True,1.0,1.0,1.0,1.0
+016118,Gromo,Bergamo,True,1.0,2.0,2.0,2.0
+016119,Grone,Bergamo,True,1.0,1.0,1.0,1.0
+016120,Grumello del Monte,Bergamo,True,2.0,2.0,2.0,2.0
+016121,Isola di Fondra,Bergamo,True,2.0,2.0,2.0,1.0
+016122,Isso,Bergamo,True,1.0,1.0,1.0,1.0
+016123,Lallio,Bergamo,True,2.0,2.0,2.0,2.0
+016124,Leffe,Bergamo,True,1.0,1.0,1.0,1.0
+016125,Lenna,Bergamo,False,2.0,2.0,2.0,2.0
+016126,Levate,Bergamo,True,2.0,2.0,2.0,2.0
+016127,Locatello,Bergamo,True,1.0,1.0,1.0,1.0
+016128,Lovere,Bergamo,True,4.0,4.0,4.0,4.0
+016129,Lurano,Bergamo,True,2.0,2.0,2.0,2.0
+016130,Luzzana,Bergamo,True,2.0,2.0,2.0,2.0
+016131,Madone,Bergamo,False,2.0,2.0,2.0,2.0
+016132,Mapello,Bergamo,True,2.0,2.0,2.0,2.0
+016133,Martinengo,Bergamo,True,1.0,1.0,1.0,1.0
+016134,Mezzoldo,Bergamo,True,1.0,1.0,2.0,2.0
+016135,Misano di Gera d'Adda,Bergamo,True,1.0,1.0,1.0,1.0
+016136,Moio de' Calvi,Bergamo,False,3.0,3.0,2.0,2.0
+016137,Monasterolo del Castello,Bergamo,True,1.0,1.0,1.0,1.0
+016139,Montello,Bergamo,False,1.0,1.0,2.0,2.0
+016140,Morengo,Bergamo,True,2.0,3.0,3.0,2.0
+016141,Mornico al Serio,Bergamo,True,1.0,1.0,1.0,1.0
+016142,Mozzanica,Bergamo,True,3.0,3.0,3.0,3.0
+016143,Mozzo,Bergamo,True,2.0,2.0,2.0,2.0
+016144,Nembro,Bergamo,True,2.0,2.0,2.0,2.0
+016145,Olmo al Brembo,Bergamo,True,1.0,1.0,1.0,1.0
+016146,Oltre il Colle,Bergamo,True,1.0,1.0,1.0,1.0
+016147,Oltressenda Alta,Bergamo,False,2.0,2.0,2.0,4.0
+016148,Oneta,Bergamo,True,1.0,1.0,1.0,1.0
+016149,Onore,Bergamo,False,1.0,1.0,1.0,1.0
+016150,Orio al Serio,Bergamo,True,2.0,2.0,2.0,2.0
+016151,Ornica,Bergamo,True,1.0,1.0,1.0,1.0
+016152,Osio Sopra,Bergamo,True,2.0,2.0,2.0,2.0
+016153,Osio Sotto,Bergamo,True,2.0,2.0,2.0,2.0
+016154,Pagazzano,Bergamo,True,1.0,1.0,1.0,1.0
+016155,Paladina,Bergamo,True,2.0,2.0,2.0,2.0
+016156,Palazzago,Bergamo,True,1.0,1.0,1.0,1.0
+016157,Palosco,Bergamo,True,1.0,1.0,1.0,1.0
+016158,Parre,Bergamo,True,1.0,1.0,1.0,1.0
+016159,Parzanica,Bergamo,True,1.0,1.0,1.0,1.0
+016160,Pedrengo,Bergamo,True,2.0,2.0,2.0,2.0
+016161,Peia,Bergamo,True,1.0,1.0,1.0,1.0
+016162,Pianico,Bergamo,True,1.0,1.0,1.0,1.0
+016163,Piario,Bergamo,False,2.0,2.0,2.0,2.0
+016164,Piazza Brembana,Bergamo,False,2.0,2.0,2.0,2.0
+016165,Piazzatorre,Bergamo,True,1.0,1.0,1.0,1.0
+016166,Piazzolo,Bergamo,True,1.0,1.0,1.0,1.0
+016167,Pognano,Bergamo,True,1.0,1.0,1.0,1.0
+016168,Ponte Nossa,Bergamo,True,2.0,2.0,2.0,2.0
+016169,Ponteranica,Bergamo,True,2.0,2.0,2.0,2.0
+016170,Ponte San Pietro,Bergamo,True,2.0,2.0,2.0,2.0
+016171,Pontida,Bergamo,True,1.0,1.0,1.0,1.0
+016172,Pontirolo Nuovo,Bergamo,True,2.0,2.0,2.0,2.0
+016173,Pradalunga,Bergamo,True,2.0,2.0,2.0,2.0
+016174,Predore,Bergamo,True,1.0,1.0,1.0,2.0
+016175,Premolo,Bergamo,True,1.0,1.0,1.0,1.0
+016176,Presezzo,Bergamo,True,2.0,2.0,2.0,2.0
+016177,Pumenengo,Bergamo,True,1.0,1.0,1.0,1.0
+016178,Ranica,Bergamo,True,2.0,2.0,2.0,2.0
+016179,Ranzanico,Bergamo,True,1.0,1.0,1.0,1.0
+016180,Riva di Solto,Bergamo,True,2.0,2.0,2.0,2.0
+016182,Rogno,Bergamo,True,2.0,2.0,2.0,3.0
+016183,Romano di Lombardia,Bergamo,True,2.0,2.0,2.0,2.0
+016184,Roncobello,Bergamo,True,2.0,2.0,2.0,2.0
+016185,Roncola,Bergamo,True,1.0,1.0,1.0,1.0
+016186,Rota d'Imagna,Bergamo,True,1.0,1.0,1.0,1.0
+016187,Rovetta,Bergamo,True,1.0,1.0,1.0,1.0
+016188,San Giovanni Bianco,Bergamo,True,1.0,1.0,1.0,1.0
+016189,San Paolo d'Argon,Bergamo,True,1.0,1.0,1.0,1.0
+016190,San Pellegrino Terme,Bergamo,True,2.0,2.0,2.0,2.0
+016191,Santa Brigida,Bergamo,True,1.0,1.0,1.0,1.0
+016193,Sarnico,Bergamo,True,1.0,1.0,1.0,1.0
+016194,Scanzorosciate,Bergamo,True,2.0,2.0,2.0,2.0
+016195,Schilpario,Bergamo,True,1.0,1.0,1.0,1.0
+016196,Sedrina,Bergamo,True,1.0,1.0,1.0,1.0
+016197,Selvino,Bergamo,True,1.0,1.0,1.0,1.0
+016198,Seriate,Bergamo,True,2.0,2.0,2.0,2.0
+016199,Serina,Bergamo,True,1.0,1.0,1.0,1.0
+016200,Solto Collina,Bergamo,True,1.0,1.0,1.0,1.0
+016201,Songavazzo,Bergamo,True,1.0,1.0,1.0,1.0
+016202,Sorisole,Bergamo,True,1.0,2.0,2.0,2.0
+016203,Sotto il Monte Giovanni XXIII,Bergamo,True,2.0,2.0,2.0,2.0
+016204,Sovere,Bergamo,True,2.0,2.0,2.0,2.0
+016205,Spinone al Lago,Bergamo,True,1.0,1.0,1.0,1.0
+016206,Spirano,Bergamo,True,1.0,1.0,1.0,1.0
+016207,Stezzano,Bergamo,True,2.0,2.0,2.0,2.0
+016208,Strozza,Bergamo,True,1.0,1.0,1.0,1.0
+016209,Suisio,Bergamo,True,1.0,1.0,1.0,2.0
+016210,Taleggio,Bergamo,True,1.0,1.0,1.0,1.0
+016211,Tavernola Bergamasca,Bergamo,True,2.0,2.0,2.0,2.0
+016212,Telgate,Bergamo,True,1.0,1.0,1.0,1.0
+016213,Terno d'Isola,Bergamo,True,2.0,2.0,2.0,2.0
+016214,Torre Boldone,Bergamo,True,2.0,2.0,2.0,2.0
+016215,Torre de' Busi,Bergamo,True,1.0,1.0,1.0,1.0
+016216,Torre de' Roveri,Bergamo,True,2.0,2.0,2.0,2.0
+016217,Torre Pallavicina,Bergamo,True,1.0,1.0,1.0,1.0
+016218,Trescore Balneario,Bergamo,True,2.0,2.0,2.0,2.0
+016219,Treviglio,Bergamo,True,2.0,2.0,2.0,2.0
+016220,Treviolo,Bergamo,True,2.0,2.0,2.0,2.0
+016221,Ubiale Clanezzo,Bergamo,True,1.0,1.0,1.0,1.0
+016222,Urgnano,Bergamo,True,1.0,1.0,1.0,1.0
+016223,Valbondione,Bergamo,True,2.0,2.0,2.0,2.0
+016224,Valbrembo,Bergamo,True,1.0,1.0,2.0,2.0
+016225,Valgoglio,Bergamo,False,1.0,1.0,1.0,1.0
+016226,Valleve,Bergamo,True,1.0,1.0,1.0,1.0
+016227,Valnegra,Bergamo,False,2.0,2.0,2.0,2.0
+016229,Valtorta,Bergamo,True,1.0,1.0,1.0,1.0
+016230,Vedeseta,Bergamo,True,1.0,1.0,1.0,1.0
+016232,Verdellino,Bergamo,True,2.0,2.0,2.0,2.0
+016233,Verdello,Bergamo,True,2.0,2.0,2.0,2.0
+016234,Vertova,Bergamo,True,1.0,1.0,1.0,1.0
+016235,Viadanica,Bergamo,True,1.0,1.0,1.0,1.0
+016236,Vigano San Martino,Bergamo,True,1.0,1.0,1.0,1.0
+016237,Vigolo,Bergamo,False,1.0,1.0,1.0,1.0
+016238,Villa d'Adda,Bergamo,True,2.0,2.0,2.0,2.0
+016239,Villa d'Almè,Bergamo,True,1.0,2.0,2.0,2.0
+016240,Villa di Serio,Bergamo,True,2.0,2.0,2.0,2.0
+016241,Villa d'Ogna,Bergamo,True,1.0,2.0,2.0,2.0
+016242,Villongo,Bergamo,True,1.0,1.0,1.0,1.0
+016243,Vilminore di Scalve,Bergamo,True,1.0,1.0,1.0,1.0
+016244,Zandobbio,Bergamo,False,1.0,1.0,1.0,1.0
+016245,Zanica,Bergamo,True,2.0,2.0,2.0,2.0
+016246,Zogno,Bergamo,True,1.0,1.0,2.0,2.0
+016247,Costa Serina,Bergamo,False,1.0,1.0,1.0,1.0
+016248,Algua,Bergamo,False,1.0,1.0,1.0,1.0
+016249,Cornalba,Bergamo,False,1.0,1.0,1.0,1.0
+016250,Medolago,Bergamo,False,2.0,2.0,2.0,2.0
+016251,Solza,Bergamo,False,2.0,2.0,2.0,2.0
+016252,Sant'Omobono Terme,Bergamo,True,1.0,1.0,1.0,1.0
+016253,Val Brembilla,Bergamo,True,1.0,1.0,1.0,1.0
+018001,Alagna,Pavia,True,3.0,3.0,3.0,3.0
+018003,Albonese,Pavia,True,3.0,3.0,3.0,3.0
+018004,Albuzzano,Pavia,True,4.0,4.0,3.0,3.0
+018005,Arena Po,Pavia,True,3.0,3.0,3.0,3.0
+018006,Badia Pavese,Pavia,True,3.0,3.0,3.0,2.0
+018007,Bagnaria,Pavia,True,2.0,2.0,2.0,2.0
+018008,Barbianello,Pavia,True,2.0,2.0,2.0,2.0
+018009,Bascapè,Pavia,True,3.0,3.0,3.0,3.0
+018011,Bastida Pancarana,Pavia,True,4.0,4.0,4.0,4.0
+018012,Battuda,Pavia,True,3.0,3.0,3.0,3.0
+018013,Belgioioso,Pavia,True,4.0,4.0,3.0,3.0
+018014,Bereguardo,Pavia,True,3.0,3.0,3.0,3.0
+018015,Borgarello,Pavia,False,4.0,4.0,4.0,4.0
+018016,Borgo Priolo,Pavia,True,2.0,3.0,3.0,3.0
+018017,Borgoratto Mormorolo,Pavia,True,2.0,2.0,2.0,2.0
+018018,Borgo San Siro,Pavia,True,4.0,4.0,3.0,3.0
+018019,Bornasco,Pavia,True,4.0,4.0,3.0,3.0
+018020,Bosnasco,Pavia,True,4.0,3.0,3.0,3.0
+018021,Brallo di Pregola,Pavia,True,2.0,3.0,3.0,3.0
+018022,Breme,Pavia,True,3.0,3.0,3.0,3.0
+018023,Bressana Bottarone,Pavia,True,4.0,4.0,4.0,4.0
+018024,Broni,Pavia,True,4.0,4.0,4.0,3.0
+018025,Calvignano,Pavia,True,4.0,4.0,4.0,4.0
+018026,Campospinoso Albaredo,Pavia,False,2.0,2.0,2.0,2.0
+018027,Candia Lomellina,Pavia,True,4.0,4.0,4.0,3.0
+018029,Canneto Pavese,Pavia,True,4.0,4.0,4.0,4.0
+018030,Carbonara al Ticino,Pavia,True,4.0,4.0,4.0,4.0
+018031,Casanova Lonati,Pavia,True,4.0,4.0,4.0,3.0
+018032,Casatisma,Pavia,True,3.0,3.0,3.0,3.0
+018033,Casei Gerola,Pavia,True,4.0,4.0,4.0,4.0
+018034,Casorate Primo,Pavia,True,4.0,4.0,3.0,3.0
+018035,Cassolnovo,Pavia,True,3.0,3.0,3.0,3.0
+018036,Castana,Pavia,True,3.0,3.0,3.0,3.0
+018037,Casteggio,Pavia,True,3.0,3.0,3.0,3.0
+018038,Castelletto di Branduzzo,Pavia,True,4.0,4.0,4.0,4.0
+018039,Castello d'Agogna,Pavia,True,3.0,3.0,3.0,3.0
+018040,Castelnovetto,Pavia,True,4.0,4.0,3.0,3.0
+018041,Cava Manara,Pavia,True,4.0,4.0,4.0,4.0
+018042,Cecima,Pavia,False,1.0,1.0,1.0,1.0
+018043,Ceranova,Pavia,True,3.0,3.0,3.0,3.0
+018044,Ceretto Lomellina,Pavia,True,4.0,3.0,3.0,3.0
+018045,Cergnago,Pavia,True,3.0,3.0,3.0,3.0
+018046,Certosa di Pavia,Pavia,True,4.0,4.0,4.0,4.0
+018047,Cervesina,Pavia,True,3.0,3.0,3.0,3.0
+018048,Chignolo Po,Pavia,True,3.0,3.0,3.0,3.0
+018049,Cigognola,Pavia,True,4.0,4.0,3.0,3.0
+018050,Cilavegna,Pavia,True,4.0,4.0,4.0,4.0
+018051,Codevilla,Pavia,True,3.0,3.0,3.0,3.0
+018052,Confienza,Pavia,True,3.0,3.0,3.0,3.0
+018053,Copiano,Pavia,True,3.0,3.0,3.0,3.0
+018054,Corana,Pavia,True,3.0,3.0,3.0,3.0
+018057,Corvino San Quirico,Pavia,True,2.0,3.0,3.0,3.0
+018058,Costa de' Nobili,Pavia,True,2.0,2.0,2.0,3.0
+018059,Cozzo,Pavia,True,3.0,3.0,3.0,3.0
+018060,Cura Carpignano,Pavia,True,3.0,3.0,3.0,3.0
+018061,Dorno,Pavia,True,3.0,3.0,3.0,3.0
+018062,Ferrera Erbognone,Pavia,True,4.0,4.0,4.0,4.0
+018063,Filighera,Pavia,True,3.0,3.0,3.0,3.0
+018064,Fortunago,Pavia,True,2.0,2.0,2.0,2.0
+018065,Frascarolo,Pavia,True,3.0,3.0,3.0,3.0
+018066,Galliavola,Pavia,True,3.0,3.0,3.0,3.0
+018067,Gambarana,Pavia,True,3.0,3.0,3.0,3.0
+018068,Gambolò,Pavia,True,3.0,3.0,3.0,3.0
+018069,Garlasco,Pavia,True,3.0,3.0,3.0,3.0
+018071,Gerenzago,Pavia,True,3.0,3.0,3.0,3.0
+018072,Giussago,Pavia,True,4.0,4.0,4.0,4.0
+018073,Godiasco Salice Terme,Pavia,True,2.0,2.0,2.0,2.0
+018074,Golferenzo,Pavia,True,1.0,1.0,1.0,1.0
+018075,Gravellona Lomellina,Pavia,True,4.0,3.0,3.0,3.0
+018076,Gropello Cairoli,Pavia,True,3.0,3.0,3.0,3.0
+018077,Inverno e Monteleone,Pavia,True,2.0,3.0,1.0,1.0
+018078,Landriano,Pavia,True,4.0,4.0,4.0,4.0
+018079,Langosco,Pavia,True,4.0,4.0,4.0,4.0
+018080,Lardirago,Pavia,True,4.0,4.0,4.0,4.0
+018081,Linarolo,Pavia,True,4.0,4.0,4.0,4.0
+018082,Lirio,Pavia,False,3.0,1.0,,
+018083,Lomello,Pavia,True,4.0,3.0,3.0,3.0
+018084,Lungavilla,Pavia,True,2.0,4.0,3.0,3.0
+018085,Magherno,Pavia,True,3.0,3.0,3.0,3.0
+018086,Marcignago,Pavia,True,4.0,4.0,4.0,3.0
+018087,Marzano,Pavia,True,3.0,3.0,3.0,3.0
+018088,Mede,Pavia,True,4.0,4.0,4.0,3.0
+018089,Menconico,Pavia,True,2.0,2.0,3.0,3.0
+018090,Mezzana Bigli,Pavia,True,4.0,4.0,4.0,4.0
+018091,Mezzana Rabattone,Pavia,True,4.0,3.0,3.0,3.0
+018092,Mezzanino,Pavia,False,4.0,4.0,3.0,3.0
+018093,Miradolo Terme,Pavia,True,1.0,1.0,1.0,1.0
+018094,Montalto Pavese,Pavia,True,2.0,4.0,3.0,2.0
+018095,Montebello della Battaglia,Pavia,True,4.0,4.0,4.0,3.0
+018096,Montecalvo Versiggia,Pavia,True,2.0,2.0,2.0,2.0
+018097,Montescano,Pavia,False,3.0,3.0,3.0,3.0
+018098,Montesegale,Pavia,True,2.0,2.0,2.0,2.0
+018099,Monticelli Pavese,Pavia,True,3.0,3.0,3.0,3.0
+018100,Montù Beccaria,Pavia,True,3.0,1.0,1.0,1.0
+018101,Mornico Losana,Pavia,True,2.0,2.0,2.0,2.0
+018102,Mortara,Pavia,True,3.0,3.0,3.0,3.0
+018103,Nicorvo,Pavia,True,3.0,3.0,3.0,3.0
+018104,Olevano di Lomellina,Pavia,True,4.0,4.0,4.0,4.0
+018105,Oliva Gessi,Pavia,True,3.0,2.0,3.0,3.0
+018106,Ottobiano,Pavia,True,3.0,3.0,3.0,3.0
+018107,Palestro,Pavia,True,3.0,3.0,3.0,3.0
+018108,Pancarana,Pavia,True,3.0,3.0,1.0,1.0
+018109,Parona,Pavia,True,3.0,3.0,3.0,3.0
+018110,Pavia,Pavia,True,4.0,4.0,4.0,4.0
+018111,Pietra de' Giorgi,Pavia,True,4.0,4.0,3.0,3.0
+018112,Pieve Albignola,Pavia,True,4.0,4.0,4.0,4.0
+018113,Pieve del Cairo,Pavia,True,4.0,4.0,3.0,3.0
+018114,Pieve Porto Morone,Pavia,True,3.0,3.0,3.0,3.0
+018115,Pinarolo Po,Pavia,True,4.0,4.0,4.0,4.0
+018116,Pizzale,Pavia,True,4.0,4.0,3.0,3.0
+018117,Ponte Nizza,Pavia,True,2.0,2.0,2.0,2.0
+018118,Portalbera,Pavia,True,4.0,4.0,4.0,4.0
+018119,Rea,Pavia,False,4.0,4.0,4.0,4.0
+018120,Redavalle,Pavia,True,4.0,4.0,3.0,3.0
+018121,Retorbido,Pavia,True,2.0,3.0,3.0,3.0
+018122,Rivanazzano Terme,Pavia,True,3.0,3.0,3.0,3.0
+018123,Robbio,Pavia,True,3.0,3.0,3.0,3.0
+018124,Robecco Pavese,Pavia,True,3.0,3.0,3.0,3.0
+018125,Rocca de' Giorgi,Pavia,True,3.0,3.0,3.0,3.0
+018126,Rocca Susella,Pavia,True,1.0,1.0,1.0,1.0
+018127,Rognano,Pavia,True,3.0,3.0,3.0,3.0
+018128,Romagnese,Pavia,True,2.0,4.0,4.0,4.0
+018129,Roncaro,Pavia,True,2.0,2.0,2.0,2.0
+018130,Rosasco,Pavia,True,3.0,3.0,3.0,3.0
+018131,Rovescala,Pavia,True,2.0,2.0,3.0,3.0
+018133,San Cipriano Po,Pavia,True,4.0,3.0,3.0,3.0
+018134,San Damiano al Colle,Pavia,True,4.0,4.0,3.0,3.0
+018135,San Genesio ed Uniti,Pavia,True,4.0,4.0,4.0,4.0
+018136,San Giorgio di Lomellina,Pavia,True,3.0,3.0,3.0,3.0
+018137,San Martino Siccomario,Pavia,True,4.0,4.0,4.0,4.0
+018138,Sannazzaro de' Burgondi,Pavia,True,4.0,4.0,4.0,4.0
+018139,Santa Cristina e Bissone,Pavia,True,4.0,4.0,4.0,3.0
+018140,Santa Giuletta,Pavia,True,4.0,4.0,4.0,4.0
+018141,Sant'Alessio con Vialone,Pavia,True,3.0,3.0,3.0,3.0
+018142,Santa Margherita di Staffora,Pavia,True,2.0,2.0,2.0,2.0
+018143,Santa Maria della Versa,Pavia,True,3.0,3.0,3.0,3.0
+018144,Sant'Angelo Lomellina,Pavia,True,3.0,3.0,3.0,3.0
+018145,San Zenone al Po,Pavia,True,3.0,4.0,3.0,3.0
+018146,Sartirana Lomellina,Pavia,True,4.0,4.0,4.0,4.0
+018147,Scaldasole,Pavia,True,4.0,3.0,3.0,3.0
+018148,Semiana,Pavia,True,4.0,4.0,4.0,4.0
+018149,Silvano Pietra,Pavia,True,3.0,3.0,3.0,3.0
+018150,Siziano,Pavia,True,4.0,4.0,4.0,4.0
+018151,Sommo,Pavia,True,4.0,4.0,4.0,4.0
+018152,Spessa,Pavia,True,3.0,3.0,3.0,3.0
+018153,Stradella,Pavia,True,4.0,4.0,4.0,4.0
+018154,Suardi,Pavia,True,3.0,3.0,3.0,3.0
+018155,Torrazza Coste,Pavia,True,2.0,2.0,3.0,3.0
+018156,Torre Beretti e Castellaro,Pavia,True,4.0,4.0,3.0,3.0
+018157,Torre d'Arese,Pavia,False,4.0,3.0,3.0,3.0
+018158,Torre de' Negri,Pavia,True,4.0,4.0,4.0,3.0
+018159,Torre d'Isola,Pavia,True,4.0,4.0,4.0,4.0
+018160,Torrevecchia Pia,Pavia,True,4.0,4.0,3.0,3.0
+018161,Torricella Verzate,Pavia,True,4.0,4.0,4.0,3.0
+018162,Travacò Siccomario,Pavia,True,4.0,4.0,4.0,4.0
+018163,Trivolzio,Pavia,True,3.0,3.0,3.0,3.0
+018164,Tromello,Pavia,True,3.0,3.0,3.0,3.0
+018165,Trovo,Pavia,True,1.0,1.0,1.0,1.0
+018166,Val di Nizza,Pavia,True,2.0,3.0,3.0,3.0
+018167,Valeggio,Pavia,True,3.0,3.0,3.0,1.0
+018168,Valle Lomellina,Pavia,True,4.0,3.0,3.0,3.0
+018169,Valle Salimbene,Pavia,True,4.0,4.0,4.0,4.0
+018171,Varzi,Pavia,True,2.0,2.0,2.0,2.0
+018172,Velezzo Lomellina,Pavia,True,3.0,3.0,1.0,1.0
+018173,Vellezzo Bellini,Pavia,True,4.0,4.0,4.0,3.0
+018174,Verretto,Pavia,True,3.0,3.0,3.0,3.0
+018175,Verrua Po,Pavia,True,3.0,3.0,3.0,3.0
+018176,Vidigulfo,Pavia,True,4.0,3.0,3.0,3.0
+018177,Vigevano,Pavia,True,3.0,3.0,3.0,3.0
+018178,Villa Biscossi,Pavia,True,3.0,3.0,4.0,4.0
+018179,Villanova d'Ardenghi,Pavia,True,4.0,4.0,4.0,4.0
+018180,Villanterio,Pavia,True,3.0,3.0,3.0,3.0
+018181,Vistarino,Pavia,True,3.0,3.0,3.0,3.0
+018182,Voghera,Pavia,True,4.0,4.0,4.0,4.0
+018183,Volpara,Pavia,True,1.0,1.0,1.0,1.0
+018184,Zavattarello,Pavia,False,3.0,3.0,3.0,3.0
+018185,Zeccone,Pavia,True,4.0,3.0,3.0,3.0
+018186,Zeme,Pavia,True,4.0,4.0,3.0,3.0
+018187,Zenevredo,Pavia,True,3.0,3.0,3.0,3.0
+018188,Zerbo,Pavia,True,2.0,4.0,4.0,3.0
+018189,Zerbolò,Pavia,True,4.0,4.0,4.0,4.0
+018190,Zinasco,Pavia,True,4.0,3.0,3.0,3.0
+018191,Cornale e Bastida,Pavia,True,4.0,4.0,4.0,4.0
+018192,Corteolona e Genzone,Pavia,True,4.0,4.0,3.0,3.0
+018193,Colli Verdi,Pavia,True,3.0,3.0,3.0,3.0
+019001,Acquanegra Cremonese,Cremona,True,4.0,4.0,3.0,3.0
+019002,Agnadello,Cremona,True,3.0,3.0,3.0,3.0
+019003,Annicco,Cremona,True,4.0,3.0,3.0,3.0
+019004,Azzanello,Cremona,True,4.0,4.0,3.0,3.0
+019005,Bagnolo Cremasco,Cremona,True,3.0,3.0,3.0,3.0
+019006,Bonemerse,Cremona,True,4.0,4.0,4.0,4.0
+019007,Bordolano,Cremona,True,1.0,1.0,1.0,1.0
+019009,Calvatone,Cremona,True,3.0,3.0,3.0,3.0
+019010,Camisano,Cremona,True,1.0,1.0,1.0,1.0
+019011,Campagnola Cremasca,Cremona,False,1.0,1.0,1.0,2.0
+019012,Capergnanica,Cremona,True,1.0,2.0,2.0,2.0
+019013,Cappella Cantone,Cremona,True,3.0,3.0,3.0,3.0
+019014,Cappella de' Picenardi,Cremona,True,4.0,4.0,3.0,3.0
+019015,Capralba,Cremona,True,2.0,2.0,3.0,3.0
+019016,Casalbuttano ed Uniti,Cremona,True,4.0,4.0,4.0,4.0
+019017,Casale Cremasco-Vidolasco,Cremona,True,2.0,1.0,1.0,1.0
+019018,Casaletto Ceredano,Cremona,True,1.0,1.0,1.0,1.0
+019019,Casaletto di Sopra,Cremona,True,1.0,1.0,1.0,1.0
+019020,Casaletto Vaprio,Cremona,True,2.0,2.0,2.0,2.0
+019021,Casalmaggiore,Cremona,True,2.0,2.0,2.0,2.0
+019022,Casalmorano,Cremona,True,2.0,3.0,3.0,3.0
+019023,Casteldidone,Cremona,True,2.0,2.0,2.0,2.0
+019024,Castel Gabbiano,Cremona,True,1.0,1.0,2.0,2.0
+019025,Castelleone,Cremona,True,2.0,2.0,3.0,3.0
+019026,Castelverde,Cremona,True,3.0,4.0,3.0,3.0
+019027,Castelvisconti,Cremona,True,3.0,3.0,3.0,3.0
+019028,Cella Dati,Cremona,True,4.0,3.0,3.0,3.0
+019029,Chieve,Cremona,True,1.0,1.0,1.0,1.0
+019030,Cicognolo,Cremona,True,4.0,4.0,4.0,4.0
+019031,Cingia de' Botti,Cremona,True,4.0,4.0,4.0,4.0
+019032,Corte de' Cortesi con Cignone,Cremona,True,3.0,3.0,1.0,1.0
+019033,Corte de' Frati,Cremona,True,4.0,4.0,4.0,4.0
+019034,Credera Rubbiano,Cremona,True,1.0,2.0,2.0,2.0
+019035,Crema,Cremona,True,2.0,4.0,4.0,4.0
+019036,Cremona,Cremona,True,4.0,4.0,4.0,4.0
+019037,Cremosano,Cremona,True,3.0,3.0,3.0,3.0
+019038,Crotta d'Adda,Cremona,True,4.0,4.0,4.0,3.0
+019039,Cumignano sul Naviglio,Cremona,True,3.0,3.0,3.0,3.0
+019040,Derovere,Cremona,True,3.0,3.0,3.0,3.0
+019041,Dovera,Cremona,True,1.0,1.0,1.0,1.0
+019043,Fiesco,Cremona,True,2.0,2.0,1.0,1.0
+019044,Formigara,Cremona,True,3.0,3.0,3.0,3.0
+019045,Gabbioneta-Binanuova,Cremona,True,2.0,2.0,3.0,3.0
+019046,Gadesco-Pieve Delmona,Cremona,True,4.0,4.0,4.0,4.0
+019047,Genivolta,Cremona,True,3.0,3.0,3.0,3.0
+019048,Gerre de' Caprioli,Cremona,True,4.0,4.0,4.0,4.0
+019049,Gombito,Cremona,True,2.0,2.0,2.0,2.0
+019050,Grontardo,Cremona,True,4.0,4.0,4.0,4.0
+019051,Grumello Cremonese ed Uniti,Cremona,True,3.0,3.0,3.0,3.0
+019052,Gussola,Cremona,True,4.0,4.0,4.0,4.0
+019053,Isola Dovarese,Cremona,True,4.0,4.0,4.0,4.0
+019054,Izano,Cremona,True,2.0,2.0,2.0,2.0
+019055,Madignano,Cremona,True,2.0,4.0,4.0,4.0
+019056,Malagnino,Cremona,True,4.0,4.0,4.0,4.0
+019057,Martignana di Po,Cremona,True,4.0,4.0,3.0,3.0
+019058,Monte Cremasco,Cremona,True,1.0,1.0,1.0,1.0
+019059,Montodine,Cremona,True,2.0,2.0,2.0,2.0
+019060,Moscazzano,Cremona,True,2.0,2.0,2.0,2.0
+019061,Motta Baluffi,Cremona,True,4.0,4.0,4.0,3.0
+019062,Offanengo,Cremona,True,2.0,2.0,2.0,2.0
+019063,Olmeneta,Cremona,True,4.0,4.0,4.0,4.0
+019064,Ostiano,Cremona,True,3.0,3.0,3.0,3.0
+019065,Paderno Ponchielli,Cremona,True,4.0,3.0,3.0,3.0
+019066,Palazzo Pignano,Cremona,True,2.0,3.0,3.0,3.0
+019067,Pandino,Cremona,True,2.0,2.0,2.0,2.0
+019068,Persico Dosimo,Cremona,True,4.0,4.0,4.0,4.0
+019069,Pescarolo ed Uniti,Cremona,True,3.0,3.0,3.0,3.0
+019070,Pessina Cremonese,Cremona,True,4.0,4.0,4.0,4.0
+019072,Pianengo,Cremona,False,4.0,4.0,4.0,4.0
+019073,Pieranica,Cremona,True,1.0,1.0,1.0,1.0
+019074,Pieve d'Olmi,Cremona,True,4.0,4.0,4.0,4.0
+019075,Pieve San Giacomo,Cremona,True,4.0,4.0,4.0,4.0
+019076,Pizzighettone,Cremona,True,3.0,3.0,3.0,3.0
+019077,Pozzaglio ed Uniti,Cremona,True,2.0,2.0,2.0,2.0
+019078,Quintano,Cremona,True,1.0,3.0,3.0,3.0
+019079,Ricengo,Cremona,True,1.0,1.0,1.0,1.0
+019080,Ripalta Arpina,Cremona,True,1.0,1.0,1.0,1.0
+019081,Ripalta Cremasca,Cremona,True,2.0,2.0,2.0,2.0
+019082,Ripalta Guerina,Cremona,False,1.0,1.0,1.0,1.0
+019083,Rivarolo del Re ed Uniti,Cremona,True,2.0,2.0,2.0,2.0
+019084,Rivolta d'Adda,Cremona,True,3.0,4.0,3.0,3.0
+019085,Robecco d'Oglio,Cremona,True,3.0,3.0,3.0,3.0
+019086,Romanengo,Cremona,True,4.0,4.0,3.0,3.0
+019087,Salvirola,Cremona,True,1.0,1.0,1.0,1.0
+019088,San Bassano,Cremona,True,2.0,2.0,2.0,2.0
+019089,San Daniele Po,Cremona,True,4.0,4.0,4.0,4.0
+019090,San Giovanni in Croce,Cremona,True,4.0,4.0,4.0,3.0
+019091,San Martino del Lago,Cremona,True,3.0,4.0,3.0,3.0
+019092,Scandolara Ravara,Cremona,True,4.0,4.0,3.0,3.0
+019093,Scandolara Ripa d'Oglio,Cremona,True,3.0,3.0,3.0,3.0
+019094,Sergnano,Cremona,True,2.0,2.0,2.0,2.0
+019095,Sesto ed Uniti,Cremona,True,4.0,4.0,4.0,4.0
+019096,Solarolo Rainerio,Cremona,True,4.0,4.0,4.0,4.0
+019097,Soncino,Cremona,True,2.0,2.0,2.0,2.0
+019098,Soresina,Cremona,True,4.0,4.0,4.0,3.0
+019099,Sospiro,Cremona,True,4.0,4.0,3.0,3.0
+019100,Spinadesco,Cremona,True,4.0,3.0,3.0,3.0
+019101,Spineda,Cremona,True,4.0,4.0,4.0,4.0
+019102,Spino d'Adda,Cremona,True,4.0,4.0,4.0,4.0
+019103,Stagno Lombardo,Cremona,True,4.0,4.0,4.0,4.0
+019104,Ticengo,Cremona,True,3.0,3.0,3.0,3.0
+019105,Torlino Vimercati,Cremona,True,3.0,3.0,3.0,3.0
+019106,Tornata,Cremona,True,2.0,2.0,2.0,2.0
+019107,Torre de' Picenardi,Cremona,True,4.0,4.0,4.0,4.0
+019108,Torricella del Pizzo,Cremona,True,4.0,4.0,4.0,4.0
+019109,Trescore Cremasco,Cremona,True,1.0,1.0,1.0,1.0
+019110,Trigolo,Cremona,True,4.0,4.0,4.0,3.0
+019111,Vaiano Cremasco,Cremona,True,2.0,4.0,4.0,4.0
+019112,Vailate,Cremona,True,3.0,3.0,3.0,3.0
+019113,Vescovato,Cremona,True,4.0,4.0,4.0,3.0
+019114,Volongo,Cremona,True,1.0,1.0,1.0,1.0
+019115,Voltido,Cremona,True,3.0,3.0,3.0,3.0
+019116,Piadena Drizzona,Cremona,True,4.0,4.0,4.0,4.0
+097001,Abbadia Lariana,Lecco,True,2.0,2.0,2.0,2.0
+097002,Airuno,Lecco,True,2.0,2.0,2.0,2.0
+097003,Annone di Brianza,Lecco,True,2.0,2.0,2.0,2.0
+097004,Ballabio,Lecco,True,2.0,2.0,2.0,2.0
+097005,Barzago,Lecco,True,2.0,2.0,2.0,2.0
+097006,Barzanò,Lecco,True,2.0,2.0,2.0,2.0
+097007,Barzio,Lecco,True,1.0,1.0,1.0,1.0
+097008,Bellano,Lecco,True,2.0,2.0,2.0,2.0
+097009,Bosisio Parini,Lecco,True,2.0,2.0,2.0,2.0
+097010,Brivio,Lecco,True,2.0,2.0,2.0,2.0
+097011,Bulciago,Lecco,True,2.0,2.0,2.0,2.0
+097012,Calco,Lecco,False,2.0,2.0,2.0,2.0
+097013,Calolziocorte,Lecco,True,2.0,2.0,2.0,2.0
+097014,Carenno,Lecco,True,2.0,2.0,2.0,2.0
+097015,Casargo,Lecco,True,1.0,1.0,1.0,1.0
+097016,Casatenovo,Lecco,True,2.0,2.0,2.0,2.0
+097017,Cassago Brianza,Lecco,True,2.0,2.0,2.0,2.0
+097018,Cassina Valsassina,Lecco,False,1.0,1.0,1.0,1.0
+097019,Castello di Brianza,Lecco,True,1.0,1.0,2.0,2.0
+097020,Cernusco Lombardone,Lecco,False,2.0,2.0,4.0,4.0
+097021,Cesana Brianza,Lecco,False,1.0,2.0,1.0,1.0
+097022,Civate,Lecco,True,2.0,2.0,2.0,2.0
+097023,Colico,Lecco,True,3.0,3.0,3.0,3.0
+097024,Colle Brianza,Lecco,True,1.0,1.0,1.0,1.0
+097025,Cortenova,Lecco,True,1.0,1.0,1.0,1.0
+097026,Costa Masnaga,Lecco,True,2.0,2.0,2.0,2.0
+097027,Crandola Valsassina,Lecco,False,3.0,3.0,3.0,3.0
+097028,Cremella,Lecco,False,2.0,2.0,2.0,2.0
+097029,Cremeno,Lecco,True,1.0,1.0,1.0,1.0
+097030,Dervio,Lecco,True,3.0,3.0,2.0,2.0
+097031,Dolzago,Lecco,True,2.0,2.0,2.0,2.0
+097032,Dorio,Lecco,False,3.0,3.0,3.0,3.0
+097033,Ello,Lecco,True,1.0,1.0,2.0,2.0
+097034,Erve,Lecco,True,3.0,3.0,3.0,3.0
+097035,Esino Lario,Lecco,True,1.0,1.0,1.0,1.0
+097036,Galbiate,Lecco,True,2.0,2.0,2.0,2.0
+097037,Garbagnate Monastero,Lecco,True,1.0,2.0,2.0,2.0
+097038,Garlate,Lecco,True,2.0,2.0,2.0,4.0
+097039,Imbersago,Lecco,False,4.0,4.0,4.0,4.0
+097040,Introbio,Lecco,True,1.0,1.0,1.0,1.0
+097042,Lecco,Lecco,True,2.0,2.0,2.0,4.0
+097043,Lierna,Lecco,True,1.0,1.0,1.0,1.0
+097044,Lomagna,Lecco,True,2.0,4.0,4.0,4.0
+097045,Malgrate,Lecco,False,2.0,2.0,2.0,2.0
+097046,Mandello del Lario,Lecco,True,2.0,2.0,2.0,2.0
+097047,Margno,Lecco,True,1.0,1.0,1.0,1.0
+097048,Merate,Lecco,True,2.0,2.0,2.0,2.0
+097049,Missaglia,Lecco,True,2.0,2.0,2.0,2.0
+097050,Moggio,Lecco,False,1.0,1.0,1.0,1.0
+097051,Molteno,Lecco,True,1.0,1.0,2.0,2.0
+097052,Monte Marenzo,Lecco,True,4.0,4.0,4.0,4.0
+097053,Montevecchia,Lecco,False,2.0,2.0,2.0,2.0
+097054,Monticello Brianza,Lecco,False,2.0,2.0,2.0,2.0
+097055,Morterone,Lecco,True,1.0,1.0,1.0,1.0
+097056,Nibionno,Lecco,True,2.0,2.0,2.0,2.0
+097057,Oggiono,Lecco,True,2.0,2.0,2.0,2.0
+097058,Olgiate Molgora,Lecco,True,2.0,2.0,2.0,2.0
+097059,Olginate,Lecco,True,2.0,4.0,4.0,4.0
+097060,Oliveto Lario,Lecco,True,1.0,1.0,1.0,1.0
+097061,Osnago,Lecco,True,2.0,4.0,4.0,4.0
+097062,Paderno d'Adda,Lecco,True,4.0,4.0,4.0,4.0
+097063,Pagnona,Lecco,True,1.0,1.0,1.0,1.0
+097064,Parlasco,Lecco,True,1.0,1.0,1.0,1.0
+097065,Pasturo,Lecco,True,1.0,1.0,1.0,1.0
+097067,Perledo,Lecco,False,2.0,2.0,2.0,2.0
+097068,Pescate,Lecco,False,3.0,2.0,2.0,2.0
+097069,Premana,Lecco,True,1.0,1.0,1.0,1.0
+097070,Primaluna,Lecco,True,1.0,1.0,1.0,1.0
+097071,Robbiate,Lecco,True,2.0,4.0,4.0,4.0
+097072,Rogeno,Lecco,True,3.0,3.0,3.0,3.0
+097074,Santa Maria Hoè,Lecco,False,2.0,2.0,2.0,2.0
+097075,Sirone,Lecco,True,3.0,3.0,3.0,3.0
+097076,Sirtori,Lecco,False,1.0,1.0,1.0,2.0
+097077,Sueglio,Lecco,True,1.0,2.0,2.0,2.0
+097078,Suello,Lecco,False,2.0,2.0,2.0,2.0
+097079,Taceno,Lecco,True,1.0,1.0,1.0,1.0
+097082,Valgreghentino,Lecco,True,2.0,2.0,2.0,2.0
+097083,Valmadrera,Lecco,True,2.0,2.0,4.0,4.0
+097084,Varenna,Lecco,True,2.0,2.0,2.0,2.0
+097086,Vercurago,Lecco,True,2.0,2.0,2.0,4.0
+097090,Viganò,Lecco,False,2.0,2.0,2.0,2.0
+097091,Verderio,Lecco,True,4.0,4.0,4.0,4.0
+097092,La Valletta Brianza,Lecco,False,2.0,2.0,2.0,2.0
+097093,Valvarrone,Lecco,True,2.0,3.0,3.0,3.0
+098001,Abbadia Cerreto,Lodi,True,1.0,1.0,2.0,2.0
+098002,Bertonico,Lodi,True,4.0,4.0,4.0,4.0
+098003,Boffalora d'Adda,Lodi,True,2.0,4.0,4.0,2.0
+098004,Borghetto Lodigiano,Lodi,True,3.0,3.0,3.0,3.0
+098005,Borgo San Giovanni,Lodi,True,3.0,3.0,3.0,3.0
+098006,Brembio,Lodi,True,4.0,4.0,4.0,4.0
+098008,Casaletto Lodigiano,Lodi,True,3.0,4.0,3.0,3.0
+098009,Casalmaiocco,Lodi,True,4.0,4.0,4.0,4.0
+098010,Casalpusterlengo,Lodi,True,4.0,4.0,4.0,4.0
+098011,Caselle Landi,Lodi,True,3.0,3.0,3.0,3.0
+098012,Caselle Lurani,Lodi,True,3.0,3.0,3.0,3.0
+098013,Castelnuovo Bocca d'Adda,Lodi,True,3.0,3.0,3.0,3.0
+098014,Castiglione d'Adda,Lodi,True,2.0,4.0,4.0,2.0
+098015,Castiraga Vidardo,Lodi,True,3.0,3.0,3.0,2.0
+098017,Cavenago d'Adda,Lodi,True,3.0,3.0,3.0,3.0
+098018,Cervignano d'Adda,Lodi,True,4.0,4.0,4.0,4.0
+098019,Codogno,Lodi,True,4.0,4.0,4.0,4.0
+098020,Comazzo,Lodi,True,4.0,4.0,3.0,3.0
+098021,Cornegliano Laudense,Lodi,True,3.0,3.0,3.0,2.0
+098022,Corno Giovine,Lodi,True,2.0,2.0,2.0,2.0
+098023,Cornovecchio,Lodi,True,1.0,1.0,1.0,1.0
+098024,Corte Palasio,Lodi,True,3.0,3.0,3.0,3.0
+098025,Crespiatica,Lodi,True,3.0,3.0,3.0,3.0
+098026,Fombio,Lodi,True,3.0,3.0,3.0,3.0
+098027,Galgagnano,Lodi,True,4.0,4.0,3.0,3.0
+098028,Graffignana,Lodi,True,2.0,2.0,2.0,2.0
+098029,Guardamiglio,Lodi,True,2.0,2.0,2.0,2.0
+098030,Livraga,Lodi,True,3.0,3.0,3.0,3.0
+098031,Lodi,Lodi,True,2.0,4.0,4.0,4.0
+098032,Lodi Vecchio,Lodi,True,4.0,4.0,4.0,4.0
+098033,Maccastorna,Lodi,True,3.0,1.0,1.0,1.0
+098034,Mairago,Lodi,True,2.0,4.0,4.0,4.0
+098035,Maleo,Lodi,True,2.0,3.0,3.0,3.0
+098036,Marudo,Lodi,True,3.0,3.0,3.0,3.0
+098037,Massalengo,Lodi,True,3.0,3.0,3.0,3.0
+098038,Meleti,Lodi,True,1.0,1.0,1.0,1.0
+098039,Merlino,Lodi,True,4.0,4.0,3.0,3.0
+098040,Montanaso Lombardo,Lodi,True,4.0,4.0,4.0,4.0
+098041,Mulazzano,Lodi,True,4.0,4.0,4.0,4.0
+098042,Orio Litta,Lodi,True,2.0,2.0,2.0,2.0
+098043,Ospedaletto Lodigiano,Lodi,True,4.0,4.0,4.0,4.0
+098044,Ossago Lodigiano,Lodi,True,4.0,4.0,4.0,4.0
+098045,Pieve Fissiraga,Lodi,True,3.0,3.0,3.0,3.0
+098046,Salerano sul Lambro,Lodi,True,4.0,4.0,4.0,4.0
+098047,San Fiorano,Lodi,True,2.0,2.0,2.0,2.0
+098048,San Martino in Strada,Lodi,True,4.0,4.0,4.0,4.0
+098049,San Rocco al Porto,Lodi,True,4.0,4.0,4.0,4.0
+098050,Sant'Angelo Lodigiano,Lodi,True,1.0,1.0,1.0,1.0
+098051,Santo Stefano Lodigiano,Lodi,True,2.0,3.0,3.0,3.0
+098052,Secugnago,Lodi,True,4.0,4.0,4.0,4.0
+098053,Senna Lodigiana,Lodi,True,4.0,4.0,4.0,4.0
+098054,Somaglia,Lodi,True,3.0,3.0,3.0,3.0
+098055,Sordio,Lodi,True,4.0,4.0,4.0,4.0
+098056,Tavazzano con Villavesco,Lodi,True,4.0,4.0,4.0,4.0
+098057,Terranova dei Passerini,Lodi,True,4.0,4.0,3.0,3.0
+098058,Turano Lodigiano,Lodi,True,4.0,4.0,4.0,4.0
+098059,Valera Fratta,Lodi,True,3.0,4.0,3.0,3.0
+098060,Villanova del Sillaro,Lodi,True,3.0,3.0,3.0,3.0
+098061,Zelo Buon Persico,Lodi,True,4.0,4.0,4.0,4.0
+098062,Castelgerundo,Lodi,True,4.0,4.0,4.0,4.0
+108001,Agrate Brianza,Monza e Brianza,True,2.0,4.0,4.0,4.0
+108002,Aicurzio,Monza e Brianza,True,2.0,4.0,4.0,4.0
+108003,Albiate,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108004,Arcore,Monza e Brianza,True,2.0,4.0,4.0,4.0
+108005,Barlassina,Monza e Brianza,True,2.0,3.0,2.0,2.0
+108006,Bellusco,Monza e Brianza,True,2.0,4.0,4.0,4.0
+108007,Bernareggio,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108008,Besana in Brianza,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108009,Biassono,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108010,Bovisio-Masciago,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108011,Briosco,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108012,Brugherio,Monza e Brianza,True,2.0,4.0,4.0,4.0
+108013,Burago di Molgora,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108014,Camparada,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108015,Carate Brianza,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108016,Carnate,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108017,Cavenago di Brianza,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108018,Ceriano Laghetto,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108019,Cesano Maderno,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108020,Cogliate,Monza e Brianza,True,3.0,3.0,3.0,3.0
+108021,Concorezzo,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108022,Correzzana,Monza e Brianza,True,1.0,1.0,2.0,2.0
+108023,Desio,Monza e Brianza,True,3.0,4.0,4.0,4.0
+108024,Giussano,Monza e Brianza,True,1.0,1.0,1.0,1.0
+108025,Lazzate,Monza e Brianza,True,3.0,3.0,3.0,3.0
+108026,Lesmo,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108027,Limbiate,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108028,Lissone,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108029,Macherio,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108030,Meda,Monza e Brianza,True,3.0,3.0,2.0,2.0
+108031,Mezzago,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108032,Misinto,Monza e Brianza,True,3.0,3.0,3.0,3.0
+108033,Monza,Monza e Brianza,True,2.0,2.0,4.0,4.0
+108034,Muggiò,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108035,Nova Milanese,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108036,Ornago,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108037,Renate,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108038,Ronco Briantino,Monza e Brianza,True,2.0,2.0,2.0,4.0
+108039,Seregno,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108040,Seveso,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108041,Sovico,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108042,Sulbiate,Monza e Brianza,False,2.0,2.0,2.0,2.0
+108043,Triuggio,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108044,Usmate Velate,Monza e Brianza,True,2.0,4.0,4.0,4.0
+108045,Varedo,Monza e Brianza,True,2.0,4.0,4.0,4.0
+108046,Vedano al Lambro,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108047,Veduggio con Colzano,Monza e Brianza,False,2.0,4.0,4.0,4.0
+108048,Verano Brianza,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108049,Villasanta,Monza e Brianza,True,2.0,2.0,2.0,4.0
+108050,Vimercate,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108051,Busnago,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108052,Caponago,Monza e Brianza,True,2.0,2.0,2.0,2.0
+108053,Cornate d'Adda,Monza e Brianza,True,4.0,4.0,4.0,4.0
+108054,Lentate sul Seveso,Monza e Brianza,True,3.0,3.0,3.0,3.0
+108055,Roncello,Monza e Brianza,True,4.0,4.0,4.0,4.0
