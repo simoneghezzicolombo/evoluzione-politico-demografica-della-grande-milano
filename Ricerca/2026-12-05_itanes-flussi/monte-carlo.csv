@@ -1,0 +1,28 @@
+scenario,repliche,delta_reale_pp,delta_stimato_medio_pp,bias_pp,rmse_pp,copertura_pct,rilevamento_due_code_pct,rilevamento_direzione_positiva_pct
+Probabilità indipendente dalla quota DC,3000,0.000000,0.043061,0.043061,5.336706,95.266667,4.733333,2.366667
+Probabilità indipendente dalla quota DC,3000,2.500000,2.522470,0.022470,5.411446,95.666667,6.733333,5.900000
+Probabilità indipendente dalla quota DC,3000,5.000000,4.813967,-0.186033,5.493430,95.133333,13.366667,13.033333
+Probabilità indipendente dalla quota DC,3000,7.500000,7.727539,0.227539,5.584849,94.933333,26.966667,26.933333
+Probabilità indipendente dalla quota DC,3000,10.000000,10.027997,0.027997,5.641857,94.333333,40.033333,40.000000
+Probabilità indipendente dalla quota DC,3000,12.500000,12.441226,-0.058774,5.420635,95.400000,57.100000,57.100000
+Probabilità indipendente dalla quota DC,3000,15.000000,15.013813,0.013813,5.558752,95.666667,72.000000,72.000000
+Probabilità indipendente dalla quota DC,3000,17.500000,17.537670,0.037670,5.560215,94.966667,84.933333,84.933333
+Probabilità indipendente dalla quota DC,3000,20.000000,20.022962,0.022962,5.470861,95.233333,92.833333,92.833333
+PPI tra gli altri in crescita con la quota DC nel Meratese,3000,0.000000,12.024406,12.024406,13.165502,45.066667,54.933333,54.933333
+PPI tra gli altri in crescita con la quota DC nel Meratese,3000,2.500000,14.603967,12.103967,13.268702,45.100000,71.266667,71.266667
+PPI tra gli altri in crescita con la quota DC nel Meratese,3000,5.000000,17.284083,12.284083,13.463093,45.400000,84.933333,84.933333
+PPI tra gli altri in crescita con la quota DC nel Meratese,3000,7.500000,19.617156,12.117156,13.335884,45.300000,91.766667,91.766667
+PPI tra gli altri in crescita con la quota DC nel Meratese,3000,10.000000,22.024085,12.024085,13.199428,45.766667,96.533333,96.533333
+PPI tra gli altri in crescita con la quota DC nel Meratese,3000,12.500000,24.484130,11.984130,13.175142,46.933333,98.766667,98.766667
+PPI tra gli altri in crescita con la quota DC nel Meratese,3000,15.000000,27.200518,12.200518,13.363424,45.300000,99.533333,99.533333
+PPI tra gli altri in crescita con la quota DC nel Meratese,3000,17.500000,29.431686,11.931686,13.180275,47.700000,99.800000,99.800000
+PPI tra gli altri in crescita con la quota DC nel Meratese,3000,20.000000,32.139563,12.139563,13.384382,45.666667,100.000000,100.000000
+PPI tra gli altri in calo con la quota DC nel Meratese,3000,0.000000,-12.099833,-12.099833,13.224819,44.433333,55.566667,0.000000
+PPI tra gli altri in calo con la quota DC nel Meratese,3000,2.500000,-9.735852,-12.235852,13.430577,43.866667,39.633333,0.000000
+PPI tra gli altri in calo con la quota DC nel Meratese,3000,5.000000,-7.144525,-12.144525,13.366739,44.666667,24.233333,0.033333
+PPI tra gli altri in calo con la quota DC nel Meratese,3000,7.500000,-4.503246,-12.003246,13.156320,45.066667,10.900000,0.466667
+PPI tra gli altri in calo con la quota DC nel Meratese,3000,10.000000,-2.198577,-12.198577,13.397067,44.766667,6.333333,0.833333
+PPI tra gli altri in calo con la quota DC nel Meratese,3000,12.500000,0.389771,-12.110229,13.308581,46.233333,5.033333,2.666667
+PPI tra gli altri in calo con la quota DC nel Meratese,3000,15.000000,2.872845,-12.127155,13.372914,45.233333,8.233333,7.633333
+PPI tra gli altri in calo con la quota DC nel Meratese,3000,17.500000,5.294973,-12.205027,13.432238,44.433333,14.833333,14.600000
+PPI tra gli altri in calo con la quota DC nel Meratese,3000,20.000000,7.863712,-12.136288,13.376511,45.433333,26.566667,26.500000

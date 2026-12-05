@@ -26,7 +26,7 @@ Far partire gli stessi comuni simulati dalle quote di voto e dai profili sociali
 | --- | --- | --- |
 | Riallineamento dell’offerta | Cambiano liste e alleanze disponibili, mantenendo stabili le preferenze dei gruppi iniziali. | Il modello riesce a riprodurre sia la tenuta del PPI sia le quote di FI e Lega nel 1994? Spiega anche la distribuzione osservata dell’affluenza? |
 | Reti e candidature locali | A parità di offerta nazionale, candidature e alleanze già documentate modificano la mobilitazione o la scelta di scheda. | A parità di candidati di collegio, il modello riproduce i comuni in cui il vantaggio si concentra sull’uninominale e quelli in cui compare già sulle liste? |
-| Ricambio dell’elettorato | Variano il peso delle coorti, gli ingressi e le uscite. Le preferenze di ciascun gruppo restano stabili. | Il cambiamento richiesto dal modello è compatibile con i volumi demografici osservabili? Compare nei tempi previsti in comuni con dinamiche demografiche analoghe? |
+| Ricambio dell’elettorato | In due simulazioni distinte variano il peso delle coorti o le entrate e uscite per mobilità residenziale. Le preferenze di ciascun gruppo restano stabili. | Il cambiamento richiesto dal modello è compatibile con i volumi demografici osservabili? Compare nei tempi previsti in comuni con dinamiche demografiche analoghe? |
 
 Cominciare con un modello semplice di gruppi di elettori. Consentire combinazioni di meccanismi dopo aver confrontato i tre scenari elementari. Un parametro sulla conversione ideologica richiede misure individuali uguali o comparabili tra le rilevazioni. Le posizioni CHES, Ray o Barnes descrivono l’offerta o le sue percezioni e vanno interpretate sul proprio piano di misura.
 
@@ -34,11 +34,15 @@ Impostare lo scenario iniziale sui dati fino al 1992, usando i flussi dichiarati
 
 Prima di usare l’inferenza ecologica per leggere i comuni reali, provarla su comuni simulati in cui conosciamo i flussi. Generare anche uno scenario in cui la tenuta del PPI è identica tra zone ma la provenienza del voto a FI cambia. Dare al modello solo i totali per lista e misurare quante volte trova un divario del PPI dove la simulazione non ne contiene. Ripetere con flussi e tassi di astensione diversi per zona.
 
+Nel passaggio a un modello gerarchico, provare pesi diversi per l’informazione nazionale ITANES. Verificare anche la dipendenza fra comuni vicini, simulando scenari in cui il comportamento varia per gruppi di comuni contigui e tenendo interi blocchi territoriali fuori dalla stima.
+
 ## Una prova separata sulle regole comunali
 
 La riforma del 1993 introduce regole diverse sopra e sotto i 15.000 abitanti. Una verifica attorno alla soglia può misurare se il cambio di regole alteri il numero di candidature e gli accordi già al primo turno, a condizione di ricostruire la popolazione legale applicata, la copertura dei dati e l’equilibrio delle caratteristiche precedenti alla riforma. Servono verifiche su diverse finestre di popolazione e su eventuali altre norme che cambiano alla stessa soglia. Se i comuni utili sono pochi, si estende il campione prima di stimare. L’effetto riguarderebbe i comuni vicini alla soglia e il pacchetto di regole che vi cambia. [Legge 81/1993](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=093G0149&atto.dataPubblicazioneGazzetta=1993-03-27) · [Bordignon, Nannicini e Tabellini](https://doi.org/10.1257/aer.20131024)
 
 ## Primo ciclo e criteri per proseguire
+
+Il primo ciclo ha prodotto [la matrice ITANES 1992–1994, i limiti comunali del flusso DC → PPI e il primo esperimento Monte Carlo](../2026-12-05_itanes-flussi/README.md).
 
 - Chiudere prima la matrice ITANES, la verifica dei limiti comunali e la tabella delle previsioni da confrontare. Avviare in parallelo l’inventario delle fonti per le quattro cronologie.
 - Usare i cluster già disponibili per cercare analoghi e casi opposti. La scelta dei comuni di confronto per la verifica quantitativa si basa sui dati precedenti al 1994. I casi d’archivio possono essere scelti anche per la divergenza successiva, utile al confronto storico.
