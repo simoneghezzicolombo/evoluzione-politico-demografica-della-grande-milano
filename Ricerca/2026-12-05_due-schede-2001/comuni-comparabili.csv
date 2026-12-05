@@ -1,0 +1,91 @@
+specifica,riferimento,istat_riferimento,confronto,provincia,istat_confronto,n_donatori_popolazione,rango,distanza_rms,scarto_standardizzato_massimo,camera_saldo_pp,comunali_classe_primo,esito_blocco_osservato,inversione_sx,inversione_dx
+Struttura sociale 1991,BARZANO',097006,ANGERA,VARESE,012003,57,1,0.264215,0.421434,-9.957515,orientamento indeterminato,False,False,False
+Struttura sociale 1991,BARZANO',097006,GARLATE,LECCO,097038,57,2,0.364931,0.499411,-5.243902,centrodestra o lista della CdL,True,False,False
+Struttura sociale 1991,BARZANO',097006,COMERIO,VARESE,012055,57,3,0.437074,0.660220,-21.326398,centrodestra o lista della CdL,True,False,False
+Struttura sociale 1991,BARZANO',097006,SUNO,NOVARA,003143,57,4,0.497331,0.784697,4.281010,centrodestra o lista della CdL,True,False,True
+Struttura sociale 1991,BARZANO',097006,LEGGIUNO,VARESE,012088,57,5,0.510289,0.948225,-17.438105,orientamento indeterminato,False,False,False
+Struttura sociale 1991,BRIVIO,097010,BUSCATE,MILANO,015038,55,1,0.273136,0.455087,-14.077164,orientamento indeterminato,False,False,False
+Struttura sociale 1991,BRIVIO,097010,CITTIGLIO,VARESE,012051,55,2,0.276047,0.535420,-15.201613,centrodestra o lista della CdL,True,False,False
+Struttura sociale 1991,BRIVIO,097010,COCQUIO-TREVISAGO,VARESE,012053,55,3,0.288496,0.435673,-22.798434,centrodestra o lista della CdL,True,False,False
+Struttura sociale 1991,BRIVIO,097010,BREBBIA,VARESE,012017,55,4,0.292657,0.629562,-27.326151,orientamento indeterminato,False,False,False
+Struttura sociale 1991,BRIVIO,097010,VERDELLINO,BERGAMO,016232,55,5,0.295555,0.409934,-14.703833,orientamento indeterminato,False,False,False
+Struttura sociale 1991,CERNUSCO LOMBARDONE,097020,CASEI GEROLA,PAVIA,018033,56,1,0.618235,1.153798,-6.033978,orientamento indeterminato,False,False,False
+Struttura sociale 1991,CERNUSCO LOMBARDONE,097020,POZZO D'ADDA,MILANO,015177,56,2,0.632576,1.348135,-11.884058,orientamento indeterminato,False,False,False
+Struttura sociale 1991,CERNUSCO LOMBARDONE,097020,CARBONATE,COMO,013045,56,3,0.640393,1.055214,-30.444698,centrodestra o lista della CdL,True,False,False
+Struttura sociale 1991,CERNUSCO LOMBARDONE,097020,LEGGIUNO,VARESE,012088,56,4,0.654494,1.274609,-17.438105,orientamento indeterminato,False,False,False
+Struttura sociale 1991,CERNUSCO LOMBARDONE,097020,ARCONATE,MILANO,015007,56,5,0.665648,1.057155,-30.263158,orientamento indeterminato,False,False,False
+Struttura sociale 1991,MONTEVECCHIA,097053,PIANENGO,CREMONA,019072,68,1,0.342050,0.631542,-5.373687,centrosinistra o lista dell’Ulivo,True,True,False
+Struttura sociale 1991,MONTEVECCHIA,097053,BORGO TICINO,NOVARA,003025,68,2,0.351326,0.681787,-11.143331,altra lista politica esplicita,False,False,False
+Struttura sociale 1991,MONTEVECCHIA,097053,CARBONATE,COMO,013045,68,3,0.366191,0.763464,-30.444698,centrodestra o lista della CdL,True,False,False
+Struttura sociale 1991,MONTEVECCHIA,097053,MEZZANA BIGLI,PAVIA,018090,68,4,0.400565,0.592946,-4.562738,orientamento indeterminato,False,False,False
+Struttura sociale 1991,MONTEVECCHIA,097053,CASEI GEROLA,PAVIA,018033,68,5,0.406181,0.664879,-6.033978,orientamento indeterminato,False,False,False
+Struttura sociale 1991,OLGIATE MOLGORA,097058,CISLAGO,VARESE,012050,54,1,0.306836,0.522539,-19.872127,orientamento indeterminato,False,False,False
+Struttura sociale 1991,OLGIATE MOLGORA,097058,ANGERA,VARESE,012003,54,2,0.425444,0.685870,-9.957515,orientamento indeterminato,False,False,False
+Struttura sociale 1991,OLGIATE MOLGORA,097058,TURBIGO,MILANO,015226,54,3,0.513213,0.802602,-22.843546,centrodestra o lista della CdL,True,False,False
+Struttura sociale 1991,OLGIATE MOLGORA,097058,ARCONATE,MILANO,015007,54,4,0.537711,0.832999,-30.263158,orientamento indeterminato,False,False,False
+Struttura sociale 1991,OLGIATE MOLGORA,097058,PONTE SAN PIETRO,BERGAMO,016170,54,5,0.563574,1.124941,0.088509,centrodestra o lista della CdL,True,False,True
+Struttura sociale 1991,SANTA MARIA HOE',097074,NIBIONNO,LECCO,097056,69,1,0.460201,0.797110,-20.533587,centrodestra o lista della CdL,True,False,False
+Struttura sociale 1991,SANTA MARIA HOE',097074,DAVERIO,VARESE,012064,69,2,0.512744,0.947825,-23.222749,orientamento indeterminato,False,False,False
+Struttura sociale 1991,SANTA MARIA HOE',097074,CAVAGLIO D'AGOGNA,NOVARA,003045,69,3,0.530419,1.034801,-21.436985,orientamento indeterminato,False,False,False
+Struttura sociale 1991,SANTA MARIA HOE',097074,CESANA BRIANZA,LECCO,097021,69,4,0.572992,1.035514,-7.190413,orientamento indeterminato,False,False,False
+Struttura sociale 1991,SANTA MARIA HOE',097074,INVORIO,NOVARA,003082,69,5,0.600676,1.118270,-7.411957,centrodestra o lista della CdL,True,False,False
+Struttura sociale 1991,SIRTORI,097076,SUNO,NOVARA,003143,65,1,0.356150,0.681441,4.281010,centrodestra o lista della CdL,True,False,True
+Struttura sociale 1991,SIRTORI,097076,CAVAGLIO D'AGOGNA,NOVARA,003045,65,2,0.420172,0.541004,-21.436985,orientamento indeterminato,False,False,False
+Struttura sociale 1991,SIRTORI,097076,POMBIA,NOVARA,003121,65,3,0.424551,0.500808,-26.098191,orientamento indeterminato,False,False,False
+Struttura sociale 1991,SIRTORI,097076,EUPILIO,COMO,013097,65,4,0.426399,0.912054,-23.191871,orientamento indeterminato,False,False,False
+Struttura sociale 1991,SIRTORI,097076,IZANO,CREMONA,019054,65,5,0.477205,0.764845,-25.399645,orientamento indeterminato,False,False,False
+Struttura sociale 1991,VIGANO',097090,MAGGIORA,NOVARA,003088,70,1,0.264228,0.445927,-19.943556,altra lista politica esplicita,False,False,False
+Struttura sociale 1991,VIGANO',097090,DAVERIO,VARESE,012064,70,2,0.264788,0.412123,-23.222749,orientamento indeterminato,False,False,False
+Struttura sociale 1991,VIGANO',097090,CESANA BRIANZA,LECCO,097021,70,3,0.277979,0.459060,-7.190413,orientamento indeterminato,False,False,False
+Struttura sociale 1991,VIGANO',097090,BREBBIA,VARESE,012017,70,4,0.365342,0.529733,-27.326151,orientamento indeterminato,False,False,False
+Struttura sociale 1991,VIGANO',097090,BRENTA,VARESE,012019,70,5,0.378777,0.532050,-10.683349,orientamento indeterminato,False,False,False
+Struttura sociale 1991,VIMERCATE,108050,MAGENTA,MILANO,015130,7,1,0.552672,0.912723,-14.365838,centrodestra o lista della CdL,False,False,False
+Struttura sociale 1991,VIMERCATE,108050,CASSANO D'ADDA,MILANO,015059,7,2,0.600653,0.812242,-11.154890,centrosinistra o lista dell’Ulivo,False,False,False
+Struttura sociale 1991,VIMERCATE,108050,TREVIGLIO,BERGAMO,016219,7,3,0.715881,1.292902,-9.029502,centrodestra o lista della CdL,False,False,False
+Struttura sociale 1991,VIMERCATE,108050,LECCO,LECCO,097042,7,4,0.911190,1.302484,-6.365302,centrodestra o lista della CdL,True,False,False
+Struttura sociale 1991,VIMERCATE,108050,LIMBIATE,MILANO,108027,7,5,0.957656,1.950653,-6.207487,centrodestra o lista della CdL,False,False,False
+Struttura e storia elettorale,BARZANO',097006,GARLATE,LECCO,097038,57,1,0.396811,0.687983,-5.243902,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,BARZANO',097006,CARBONATE,COMO,013045,57,2,0.523157,0.886507,-30.444698,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,BARZANO',097006,COMERIO,VARESE,012055,57,3,0.528286,0.991442,-21.326398,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,BARZANO',097006,ARCONATE,MILANO,015007,57,4,0.533520,0.921545,-30.263158,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,BARZANO',097006,ANGERA,VARESE,012003,57,5,0.541469,1.274434,-9.957515,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,BRIVIO,097010,BUSCATE,MILANO,015038,55,1,0.466187,0.879446,-14.077164,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,BRIVIO,097010,NIBIONNO,LECCO,097056,55,2,0.490058,0.768889,-20.533587,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,BRIVIO,097010,CESANA BRIANZA,LECCO,097021,55,3,0.495108,0.825214,-7.190413,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,BRIVIO,097010,CARBONATE,COMO,013045,55,4,0.573069,1.272830,-30.444698,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,BRIVIO,097010,ARCONATE,MILANO,015007,55,5,0.581091,1.108601,-30.263158,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,CERNUSCO LOMBARDONE,097020,CARBONATE,COMO,013045,56,1,0.552157,1.055214,-30.444698,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,CERNUSCO LOMBARDONE,097020,ARCONATE,MILANO,015007,56,2,0.557919,1.057155,-30.263158,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,CERNUSCO LOMBARDONE,097020,BUSCATE,MILANO,015038,56,3,0.601435,1.116642,-14.077164,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,CERNUSCO LOMBARDONE,097020,VILLA CORTESE,MILANO,015248,56,4,0.624458,1.266881,-11.240944,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,CERNUSCO LOMBARDONE,097020,COMERIO,VARESE,012055,56,5,0.647380,1.204569,-21.326398,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,MONTEVECCHIA,097053,NIBIONNO,LECCO,097056,68,1,0.566699,1.120395,-20.533587,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,MONTEVECCHIA,097053,CARBONATE,COMO,013045,68,2,0.593401,1.276883,-30.444698,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,MONTEVECCHIA,097053,EUPILIO,COMO,013097,68,3,0.623420,0.982098,-23.191871,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,MONTEVECCHIA,097053,CESANA BRIANZA,LECCO,097021,68,4,0.627307,1.064059,-7.190413,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,MONTEVECCHIA,097053,PUSIANO,COMO,013193,68,5,0.635377,1.272920,-13.367609,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,OLGIATE MOLGORA,097058,CISLAGO,VARESE,012050,54,1,0.408804,0.999540,-19.872127,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,OLGIATE MOLGORA,097058,OLGIATE COMASCO,COMO,013165,54,2,0.514454,1.005721,-26.210276,centrosinistra o lista dell’Ulivo,True,True,False
+Struttura e storia elettorale,OLGIATE MOLGORA,097058,ARCONATE,MILANO,015007,54,3,0.579953,0.954708,-30.263158,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,OLGIATE MOLGORA,097058,BUSCATE,MILANO,015038,54,4,0.601295,0.943874,-14.077164,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,OLGIATE MOLGORA,097058,VILLA CORTESE,MILANO,015248,54,5,0.608568,1.042726,-11.240944,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,SANTA MARIA HOE',097074,NIBIONNO,LECCO,097056,69,1,0.381335,0.797110,-20.533587,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,SANTA MARIA HOE',097074,CESANA BRIANZA,LECCO,097021,69,2,0.447376,1.035514,-7.190413,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,SANTA MARIA HOE',097074,NOVEDRATE,COMO,013163,69,3,0.821976,1.564895,-19.862652,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,SANTA MARIA HOE',097074,PUSIANO,COMO,013193,69,4,0.822141,1.380150,-13.367609,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,SANTA MARIA HOE',097074,EUPILIO,COMO,013097,69,5,0.954108,1.987726,-23.191871,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,SIRTORI,097076,SAN PAOLO D'ARGON,BERGAMO,016189,65,1,0.486815,0.779877,-34.533898,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,SIRTORI,097076,CHIUDUNO,BERGAMO,016073,65,2,0.487710,0.886577,-28.299120,altra lista politica esplicita,False,False,False
+Struttura e storia elettorale,SIRTORI,097076,IZANO,CREMONA,019054,65,3,0.514643,1.035195,-25.399645,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,SIRTORI,097076,PALAZZAGO,BERGAMO,016156,65,4,0.663091,1.143110,-20.080501,altra lista politica esplicita,False,False,False
+Struttura e storia elettorale,SIRTORI,097076,VILMINORE DI SCALVE,BERGAMO,016243,65,5,0.745061,1.518658,-21.327968,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,VIGANO',097090,PUSIANO,COMO,013193,70,1,0.434278,0.747184,-13.367609,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,VIGANO',097090,NIBIONNO,LECCO,097056,70,2,0.470164,0.683189,-20.533587,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,VIGANO',097090,CASSINETTA DI LUGAGNANO,MILANO,015061,70,3,0.477214,0.776871,-16.347992,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,VIGANO',097090,CESANA BRIANZA,LECCO,097021,70,4,0.500054,1.026261,-7.190413,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,VIGANO',097090,NOVEDRATE,COMO,013163,70,5,0.529481,0.868441,-19.862652,orientamento indeterminato,False,False,False
+Struttura e storia elettorale,VIMERCATE,108050,CASSANO D'ADDA,MILANO,015059,7,1,0.456574,0.812242,-11.154890,centrosinistra o lista dell’Ulivo,False,False,False
+Struttura e storia elettorale,VIMERCATE,108050,MAGENTA,MILANO,015130,7,2,0.498422,0.912723,-14.365838,centrodestra o lista della CdL,False,False,False
+Struttura e storia elettorale,VIMERCATE,108050,TREVIGLIO,BERGAMO,016219,7,3,0.816629,1.624870,-9.029502,centrodestra o lista della CdL,False,False,False
+Struttura e storia elettorale,VIMERCATE,108050,LECCO,LECCO,097042,7,4,0.925051,1.624870,-6.365302,centrodestra o lista della CdL,True,False,False
+Struttura e storia elettorale,VIMERCATE,108050,LIMBIATE,MILANO,108027,7,5,0.934982,1.950653,-6.207487,centrodestra o lista della CdL,False,False,False
