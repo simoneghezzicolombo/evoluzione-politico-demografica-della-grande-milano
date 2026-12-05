@@ -20,6 +20,7 @@ Spazio di lavoro condiviso per le analisi esplorative della geografia elettorale
 - [Voto di lista e voto di collegio durante il Mattarellum, 1994–2001](2026-12-05_mattarellum/README.md)
 - [Tre schede alle politiche, Camera e Senato nel 1994–2001](2026-12-05_camera-senato/README.md)
 - [Dalla DC al PD, genealogia delle liste e flussi dichiarati del 1994](2026-12-05_grafici-voto-popolare/README.md)
+- [Scaletta del riallineamento dopo la DC e prove sperimentali](2026-12-05_scaletta-riallineamento/README.md)
 
 ## Risultati e ipotesi già esaminate
 
