@@ -45,3 +45,19 @@ python Ricerca/2026-12-05_camera-senato/grafico.py
 - [I tre voti per comune](camera-senato-comuni.csv) · [Territori](camera-senato-territori.csv) · [Scarti territoriali](scarti-territoriali.csv)
 - [Confronti a parità di collegi della Camera e del Senato](stessi-candidati-camera-e-senato.csv)
 - [Raccordo comunale](raccordo-comunale.csv) · [Riscontro dei totali del Senato](verifica-totali-senato.csv) · [Sensibilità sui registri](sensibilita-registri.csv)
+
+## Il voto popolare prima della lista PD
+
+Il PPI entra nella Margherita alle politiche del 2001. La Margherita si costituisce come partito nel 2002. Nel 2006 condivide con i DS la lista dell’Ulivo alla Camera, mentre in Lombardia e Piemonte i due simboli sono ancora separati al Senato. Nel 2007 le due organizzazioni confluiscono nel PD, che presenta la propria lista alle politiche del 2008. [Archivio storico dell’Istituto Luigi Sturzo](https://archivi.sturzo.it/sturzo-web/inventari/item/IT-STURZO-HIST079-000001/movimento-democratici-l-ulivo.html) · [Risultati ufficiali del Senato nel 2006](https://www.senato.it/legislature/15/composizione/le-elezioni-il-senato-2006) · [Camera dei deputati, nascita del PD](https://storia.camera.it/cronologia/leg-repubblica-XV/2007/14-ottobre)
+
+| Senato 2006 | Margherita | Democratici di Sinistra | UDC | Voti validi | Comuni osservati |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Meratese | 12,84% | 11,48% | 6,45% | 71.664 | 24 |
+| Brianza centrale allargata | 9,48% | 10,01% | 6,09% | 297.934 | 30 |
+| Dieci province | 9,78% | 12,45% | 5,55% | 5.005.589 | 1.240 |
+| Olgiate Molgora | 11,90% | 11,10% | 7,62% | 3.596 | 1 |
+| Vimercate | 12,33% | 21,65% | 6,24% | 16.695 | 1 |
+
+Nel Meratese la Margherita supera le medie delle dieci province e della Brianza centrale, mentre a Vimercate i DS hanno un peso assai maggiore. Nel 2008 il PD è al **29,19%** nel Meratese, contro il **24,12%** in Brianza centrale e il **28,18%** nelle dieci province. Il risultato del PD è una quota di una nuova lista comune. Le quote aggregate non identificano la scelta successiva degli elettori della Margherita. L’UDC documenta la presenza di un’altra organizzazione di ascendenza democristiana. [Gruppi parlamentari del Senato, CCD–CDU e UDC](https://www.senato.it/legislature/14/composizione/gruppi-parlamentari/riepilogo-della-composizione/composizione?did=00000026&tipo=storica)
+
+Estrazione dal file `senato_italia-20060409.txt` nell’archivio Eligendo `senato-20060409.zip`, SHA-256 `f56ca3ac325265d82b809386fe104c00c0cf7e5eb0c07cbb45d79d1b738e3fd7`. Si applica `geographic` della base Amministratori locali ai campi `COMUNE` e `PROVINCIA` in Lombardia e Piemonte. Si somma `VOTI_LISTA` per ciascun territorio e si dividono i voti delle liste `DL.LA MARGHERITA`, `DEMOCRATICI SINISTRA` e `UNIONE DI CENTRO` per il totale dei voti di tutte le liste. Costa Serina, Torre de’ Busi e Triuggio restano fuori dal raccordo. Le quote della Camera 2008 provengono dalla base comunale Mosaico10PV. Le due consultazioni usano elettorati e denominatori distinti. [Risultati comunali Senato 2006](https://dait.interno.gov.it/documenti/opendata/senato/senato-20060409.zip)
