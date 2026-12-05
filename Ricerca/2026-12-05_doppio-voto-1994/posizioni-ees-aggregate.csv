@@ -1,0 +1,113 @@
+asse,partito,variante,variabile,n_campione,n_risposte,posizione_originale,posizione
+sinistra,Forza Italia,Italia ponderata,v118_ita,1065,944,7.52927541,3.47072459
+sinistra,PDS,Italia ponderata,v119_ita,1065,935,2.42046373,8.57953627
+sinistra,PPI,Italia ponderata,v120_ita,1065,907,4.99803854,6.00196146
+sinistra,Alleanza Nazionale,Italia ponderata,v121_ita,1065,919,8.65179047,2.34820953
+sinistra,Rifondazione,Italia ponderata,v122_ita,1065,928,1.76347786,9.23652214
+sinistra,Lega Nord,Italia ponderata,v123_ita,1065,870,6.56143831,4.43856169
+sinistra,Verdi,Italia ponderata,v124_ita,1065,835,3.99053181,7.00946819
+sinistra,Forza Italia,Italia non ponderata,v118_ita,1065,944,7.50000000,3.50000000
+sinistra,PDS,Italia non ponderata,v119_ita,1065,935,2.41069519,8.58930481
+sinistra,PPI,Italia non ponderata,v120_ita,1065,907,5.00992282,5.99007718
+sinistra,Alleanza Nazionale,Italia non ponderata,v121_ita,1065,919,8.68443961,2.31556039
+sinistra,Rifondazione,Italia non ponderata,v122_ita,1065,928,1.75754310,9.24245690
+sinistra,Lega Nord,Italia non ponderata,v123_ita,1065,870,6.55747126,4.44252874
+sinistra,Verdi,Italia non ponderata,v124_ita,1065,835,3.99401198,7.00598802
+sinistra,Forza Italia,Italia risposte complete,v118_ita,777,777,7.52833665,3.47166335
+sinistra,PDS,Italia risposte complete,v119_ita,777,777,2.46447867,8.53552133
+sinistra,PPI,Italia risposte complete,v120_ita,777,777,5.01345940,5.98654060
+sinistra,Alleanza Nazionale,Italia risposte complete,v121_ita,777,777,8.67139459,2.32860541
+sinistra,Rifondazione,Italia risposte complete,v122_ita,777,777,1.74348242,9.25651758
+sinistra,Lega Nord,Italia risposte complete,v123_ita,777,777,6.47703354,4.52296646
+sinistra,Verdi,Italia risposte complete,v124_ita,777,777,3.99896795,7.00103205
+sinistra,Forza Italia,Italia senza Lombardia e Milano,v118_ita,912,799,7.50635864,3.49364136
+sinistra,PDS,Italia senza Lombardia e Milano,v119_ita,912,793,2.40021505,8.59978495
+sinistra,PPI,Italia senza Lombardia e Milano,v120_ita,912,770,5.01336087,5.98663913
+sinistra,Alleanza Nazionale,Italia senza Lombardia e Milano,v121_ita,912,778,8.64508611,2.35491389
+sinistra,Rifondazione,Italia senza Lombardia e Milano,v122_ita,912,788,1.78852347,9.21147653
+sinistra,Lega Nord,Italia senza Lombardia e Milano,v123_ita,912,736,6.51694957,4.48305043
+sinistra,Verdi,Italia senza Lombardia e Milano,v124_ita,912,709,4.01269537,6.98730463
+ECU,Forza Italia,Italia ponderata,v42_ita,1065,708,6.54030137,6.54030137
+ECU,PDS,Italia ponderata,v43_ita,1065,644,5.23784685,5.23784685
+ECU,PPI,Italia ponderata,v44_ita,1065,641,5.38188872,5.38188872
+ECU,Alleanza Nazionale,Italia ponderata,v45_ita,1065,653,5.13407834,5.13407834
+ECU,Rifondazione,Italia ponderata,v46_ita,1065,629,4.40954063,4.40954063
+ECU,Lega Nord,Italia ponderata,v47_ita,1065,629,4.49676742,4.49676742
+ECU,Verdi,Italia ponderata,v48_ita,1065,596,5.61127175,5.61127175
+ECU,Forza Italia,Italia non ponderata,v42_ita,1065,708,6.55367232,6.55367232
+ECU,PDS,Italia non ponderata,v43_ita,1065,644,5.22049689,5.22049689
+ECU,PPI,Italia non ponderata,v44_ita,1065,641,5.36349454,5.36349454
+ECU,Alleanza Nazionale,Italia non ponderata,v45_ita,1065,653,5.14395100,5.14395100
+ECU,Rifondazione,Italia non ponderata,v46_ita,1065,629,4.41176471,4.41176471
+ECU,Lega Nord,Italia non ponderata,v47_ita,1065,629,4.57710652,4.57710652
+ECU,Verdi,Italia non ponderata,v48_ita,1065,596,5.60234899,5.60234899
+ECU,Forza Italia,Italia risposte complete,v42_ita,525,525,6.47759212,6.47759212
+ECU,PDS,Italia risposte complete,v43_ita,525,525,5.19238542,5.19238542
+ECU,PPI,Italia risposte complete,v44_ita,525,525,5.23144894,5.23144894
+ECU,Alleanza Nazionale,Italia risposte complete,v45_ita,525,525,5.13250670,5.13250670
+ECU,Rifondazione,Italia risposte complete,v46_ita,525,525,4.40917097,4.40917097
+ECU,Lega Nord,Italia risposte complete,v47_ita,525,525,4.44475451,4.44475451
+ECU,Verdi,Italia risposte complete,v48_ita,525,525,5.50957331,5.50957331
+ECU,Forza Italia,Italia senza Lombardia e Milano,v42_ita,912,601,6.53294574,6.53294574
+ECU,PDS,Italia senza Lombardia e Milano,v43_ita,912,545,5.26040321,5.26040321
+ECU,PPI,Italia senza Lombardia e Milano,v44_ita,912,542,5.30251794,5.30251794
+ECU,Alleanza Nazionale,Italia senza Lombardia e Milano,v45_ita,912,555,5.12751699,5.12751699
+ECU,Rifondazione,Italia senza Lombardia e Milano,v46_ita,912,531,4.48201528,4.48201528
+ECU,Lega Nord,Italia senza Lombardia e Milano,v47_ita,912,529,4.44926334,4.44926334
+ECU,Verdi,Italia senza Lombardia e Milano,v48_ita,912,503,5.62725201,5.62725201
+programma occupazione,Forza Italia,Italia ponderata,v54_ita,1065,709,5.61483354,5.38516646
+programma occupazione,PDS,Italia ponderata,v55_ita,1065,650,4.47496029,6.52503971
+programma occupazione,PPI,Italia ponderata,v56_ita,1065,628,4.96841145,6.03158855
+programma occupazione,Alleanza Nazionale,Italia ponderata,v57_ita,1065,630,5.10347363,5.89652637
+programma occupazione,Rifondazione,Italia ponderata,v58_ita,1065,631,4.07214056,6.92785944
+programma occupazione,Lega Nord,Italia ponderata,v59_ita,1065,618,4.77412991,6.22587009
+programma occupazione,Verdi,Italia ponderata,v60_ita,1065,595,4.88497814,6.11502186
+programma occupazione,Forza Italia,Italia non ponderata,v54_ita,1065,709,5.63328632,5.36671368
+programma occupazione,PDS,Italia non ponderata,v55_ita,1065,650,4.42769231,6.57230769
+programma occupazione,PPI,Italia non ponderata,v56_ita,1065,628,4.89968153,6.10031847
+programma occupazione,Alleanza Nazionale,Italia non ponderata,v57_ita,1065,630,5.04920635,5.95079365
+programma occupazione,Rifondazione,Italia non ponderata,v58_ita,1065,631,4.11568938,6.88431062
+programma occupazione,Lega Nord,Italia non ponderata,v59_ita,1065,618,4.71682848,6.28317152
+programma occupazione,Verdi,Italia non ponderata,v60_ita,1065,595,4.83025210,6.16974790
+programma occupazione,Forza Italia,Italia risposte complete,v54_ita,531,531,5.86483944,5.13516056
+programma occupazione,PDS,Italia risposte complete,v55_ita,531,531,4.42509353,6.57490647
+programma occupazione,PPI,Italia risposte complete,v56_ita,531,531,4.96669532,6.03330468
+programma occupazione,Alleanza Nazionale,Italia risposte complete,v57_ita,531,531,5.20891410,5.79108590
+programma occupazione,Rifondazione,Italia risposte complete,v58_ita,531,531,4.10733320,6.89266680
+programma occupazione,Lega Nord,Italia risposte complete,v59_ita,531,531,4.85668501,6.14331499
+programma occupazione,Verdi,Italia risposte complete,v60_ita,531,531,4.90416259,6.09583741
+programma occupazione,Forza Italia,Italia senza Lombardia e Milano,v54_ita,912,600,5.67055599,5.32944401
+programma occupazione,PDS,Italia senza Lombardia e Milano,v55_ita,912,553,4.57274795,6.42725205
+programma occupazione,PPI,Italia senza Lombardia e Milano,v56_ita,912,530,4.98749074,6.01250926
+programma occupazione,Alleanza Nazionale,Italia senza Lombardia e Milano,v57_ita,912,532,5.15937612,5.84062388
+programma occupazione,Rifondazione,Italia senza Lombardia e Milano,v58_ita,912,534,4.22386259,6.77613741
+programma occupazione,Lega Nord,Italia senza Lombardia e Milano,v59_ita,912,518,4.74492106,6.25507894
+programma occupazione,Verdi,Italia senza Lombardia e Milano,v60_ita,912,505,4.90280341,6.09719659
+apertura frontiere,Forza Italia,Italia ponderata,v66_ita,1065,686,5.32616114,5.67383886
+apertura frontiere,PDS,Italia ponderata,v67_ita,1065,643,4.14612146,6.85387854
+apertura frontiere,PPI,Italia ponderata,v68_ita,1065,625,4.42568472,6.57431528
+apertura frontiere,Alleanza Nazionale,Italia ponderata,v69_ita,1065,649,5.83674507,5.16325493
+apertura frontiere,Rifondazione,Italia ponderata,v70_ita,1065,629,4.13308434,6.86691566
+apertura frontiere,Lega Nord,Italia ponderata,v71_ita,1065,635,5.38510095,5.61489905
+apertura frontiere,Verdi,Italia ponderata,v72_ita,1065,583,4.33550905,6.66449095
+apertura frontiere,Forza Italia,Italia non ponderata,v66_ita,1065,686,5.27259475,5.72740525
+apertura frontiere,PDS,Italia non ponderata,v67_ita,1065,643,4.13063764,6.86936236
+apertura frontiere,PPI,Italia non ponderata,v68_ita,1065,625,4.43520000,6.56480000
+apertura frontiere,Alleanza Nazionale,Italia non ponderata,v69_ita,1065,649,5.80277350,5.19722650
+apertura frontiere,Rifondazione,Italia non ponderata,v70_ita,1065,629,4.13036566,6.86963434
+apertura frontiere,Lega Nord,Italia non ponderata,v71_ita,1065,635,5.44094488,5.55905512
+apertura frontiere,Verdi,Italia non ponderata,v72_ita,1065,583,4.32933105,6.67066895
+apertura frontiere,Forza Italia,Italia risposte complete,v66_ita,535,535,5.33295516,5.66704484
+apertura frontiere,PDS,Italia risposte complete,v67_ita,535,535,4.09571944,6.90428056
+apertura frontiere,PPI,Italia risposte complete,v68_ita,535,535,4.34723470,6.65276530
+apertura frontiere,Alleanza Nazionale,Italia risposte complete,v69_ita,535,535,5.67630992,5.32369008
+apertura frontiere,Rifondazione,Italia risposte complete,v70_ita,535,535,4.02054148,6.97945852
+apertura frontiere,Lega Nord,Italia risposte complete,v71_ita,535,535,5.16983970,5.83016030
+apertura frontiere,Verdi,Italia risposte complete,v72_ita,535,535,4.36070103,6.63929897
+apertura frontiere,Forza Italia,Italia senza Lombardia e Milano,v66_ita,912,583,5.35931538,5.64068462
+apertura frontiere,PDS,Italia senza Lombardia e Milano,v67_ita,912,549,4.18465267,6.81534733
+apertura frontiere,PPI,Italia senza Lombardia e Milano,v68_ita,912,530,4.54191433,6.45808567
+apertura frontiere,Alleanza Nazionale,Italia senza Lombardia e Milano,v69_ita,912,550,5.94166727,5.05833273
+apertura frontiere,Rifondazione,Italia senza Lombardia e Milano,v70_ita,912,535,4.17853685,6.82146315
+apertura frontiere,Lega Nord,Italia senza Lombardia e Milano,v71_ita,912,538,5.42860307,5.57139693
+apertura frontiere,Verdi,Italia senza Lombardia e Milano,v72_ita,912,496,4.36410582,6.63589418

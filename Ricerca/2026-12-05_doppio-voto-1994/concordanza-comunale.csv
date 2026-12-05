@@ -1,0 +1,9 @@
+campione,primo_indicatore,prima_elezione,secondo_indicatore,seconda_elezione,n_comuni,rho
+Tutti,saldo_atlante_pp,camera_1994,scarto_sinistra,camera_1994,1241,0.96401990
+Tutti,saldo_atlante_pp,europee_1994,scarto_sinistra,europee_1994,1241,0.95541830
+Tutti,saldo_atlante_pp,camera_1994,saldo_atlante_pp,europee_1994,1241,0.96940902
+Tutti,scarto_sinistra,camera_1994,scarto_sinistra,europee_1994,1241,0.96528966
+Entrambe copertura almeno 90%,saldo_atlante_pp,camera_1994,scarto_sinistra,camera_1994,254,0.98265977
+Entrambe copertura almeno 90%,saldo_atlante_pp,europee_1994,scarto_sinistra,europee_1994,254,0.98675038
+Entrambe copertura almeno 90%,saldo_atlante_pp,camera_1994,saldo_atlante_pp,europee_1994,254,0.97784473
+Entrambe copertura almeno 90%,scarto_sinistra,camera_1994,scarto_sinistra,europee_1994,254,0.97805601
