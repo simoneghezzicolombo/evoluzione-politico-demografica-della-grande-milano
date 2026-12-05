@@ -18,6 +18,7 @@ Spazio di lavoro condiviso per le analisi esplorative della geografia elettorale
 - [Pratica religiosa e voto individuale dichiarato, EES 1989 e 1994](2026-12-05_pratica-religiosa/README.md)
 - [Camera e sindaco nello stesso giorno, 13 maggio 2001](2026-12-05_due-schede-2001/README.md)
 - [Voto di lista e voto di collegio durante il Mattarellum, 1994–2001](2026-12-05_mattarellum/README.md)
+- [Tre schede alle politiche, Camera e Senato nel 1994–2001](2026-12-05_camera-senato/README.md)
 
 ## Risultati e ipotesi già esaminate
 
@@ -33,6 +34,7 @@ Spazio di lavoro condiviso per le analisi esplorative della geografia elettorale
 | Che cosa distingue il voto dei praticanti dopo la DC? | Nel 1994 la pratica settimanale è associata a +13,5 pp per il PPI alla Camera e +10,8 alle Europee rispetto alla pratica saltuaria, tenendo conto del profilo sociale e politico. Il legame compare anche nel Nord. I dati EES sono individuali e privi di identificazione comunale. | [Pratica religiosa e voto dopo la DC](2026-12-05_pratica-religiosa/README.md) |
 | Il voto comunale coincide con quello per la Camera nella stessa giornata? | Il 13 maggio 2001 Olgiate Molgora e Montevecchia eleggono sindaci di centrosinistra mentre la Casa delle Libertà prevale alla Camera. A Vimercate il centrosinistra è avanti in entrambe le urne. Esiti discordanti ricorrono anche fuori dal Meratese e molte civiche restano di orientamento incerto. | [Due schede, due esiti](2026-12-05_due-schede-2001/README.md) |
 | Le schede uninominali confermano il riallineamento del 1994–2001? | Nel 2001 il divario Meratese–Brianza centrale è +15,5 pp sui candidati e +10,0 sulle liste. Usando gli altri comuni dello stesso collegio, la differenza tra le due schede si riduce e cambia segno nell’aggregato meratese, mentre resta ampia a Olgiate Molgora. | [Il riallineamento sulle due schede della Camera](2026-12-05_mattarellum/README.md) |
+| Il vantaggio di Olgiate Molgora si ripete al Senato? | Nel 2001, con gli stessi 23 comuni di confronto e gli stessi candidati in entrambi i rami, lo scarto di Olgiate è −0,5 pp sulle liste, +7,1 all’uninominale della Camera e +5,9 al Senato. Candidature, età minima e offerta differivano fra i due rami. | [Camera e Senato nella svolta del Meratese](2026-12-05_camera-senato/README.md) |
 
 A ogni nuova analisi, aggiornare questo indice con il risultato, il limite principale e il link al dossier. Conservare su GitHub codice, fonti, figure e tabelle aggregabili in sicurezza, così il lavoro è consultabile anche da altre sessioni.
 
