@@ -13,6 +13,7 @@ Spazio di lavoro condiviso per le analisi esplorative della geografia elettorale
 - [Come si apre il divario tra Meratese e Brianza centrale](2026-12-04_anatomia-riallineamento/README.md)
 - [Confronti tra CHES, saldi elettorali e referendum](2026-12-04_ches-confronti/README.md)
 - [Scarti dalle dieci province in unità confrontabili](2026-12-04_scarti-relativi/README.md)
+- [Ricostruzione completa delle tornate 1946–2026 e quattro assi CHES](2026-12-05_ricostruzione-completa/README.md)
 
 ## Risultati e ipotesi già esaminate
 

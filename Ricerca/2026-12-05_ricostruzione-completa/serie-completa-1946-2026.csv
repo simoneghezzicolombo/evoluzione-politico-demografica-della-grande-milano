@@ -1,0 +1,1037 @@
+consultazione,indicatore,territorio,valore,riferimento_10p,scarto_nativo,unita_nativa,deviazione_standard_comuni,scarto_standardizzato,comuni_riferimento,comuni_territorio,fonte,copertura_voti_10p_pct
+assemblea_costituente_1946,Saldo atlante,Brianza centrale allargata,43.59406080,48.02209272,-4.42803193,pp,15.43087400,-0.28695924,1091,29,Ricostruzione già verificata,
+assemblea_costituente_1946,Saldo atlante,Busto Arsizio,47.97336720,48.02209272,-0.04872553,pp,15.43087400,-0.00315766,1091,1,Ricostruzione già verificata,
+assemblea_costituente_1946,Saldo atlante,Dieci province,48.02209272,48.02209272,0.00000000,pp,15.43087400,0.00000000,1091,1091,Ricostruzione già verificata,
+assemblea_costituente_1946,Saldo atlante,Merate,36.16033755,48.02209272,-11.86175517,pp,15.43087400,-0.76870274,1091,1,Ricostruzione già verificata,
+assemblea_costituente_1946,Saldo atlante,Meratese,38.68772866,48.02209272,-9.33436407,pp,15.43087400,-0.60491480,1091,13,Ricostruzione già verificata,
+assemblea_costituente_1946,Saldo atlante,Milano,49.89692625,48.02209272,1.87483352,pp,15.43087400,0.12149886,1091,1,Ricostruzione già verificata,
+assemblea_costituente_1946,Saldo atlante,Monza,42.91574991,48.02209272,-5.10634282,pp,15.43087400,-0.33091728,1091,1,Ricostruzione già verificata,
+assemblea_costituente_1946,Saldo atlante,Olgiate Molgora,27.48890298,48.02209272,-20.53318974,pp,15.43087400,-1.33065630,1091,1,Ricostruzione già verificata,
+assemblea_costituente_1946,Saldo atlante,Seregno,42.44227565,48.02209272,-5.57981708,pp,15.43087400,-0.36160084,1091,1,Ricostruzione già verificata,
+assemblea_costituente_1946,Saldo atlante,Vimercate,44.39467791,48.02209272,-3.62741482,pp,15.43087400,-0.23507514,1091,1,Ricostruzione già verificata,
+assemblea_costituente_1946,Saldo atlante,Vimercatese,42.08157224,48.02209272,-5.94052048,pp,15.43087400,-0.38497628,1091,30,Ricostruzione già verificata,
+camera_1948,Saldo atlante,Brianza centrale allargata,34.07723745,41.18673547,-7.10949801,pp,18.45583931,-0.38521673,1134,29,Ricostruzione già verificata,
+camera_1948,Saldo atlante,Busto Arsizio,39.28491045,41.18673547,-1.90182501,pp,18.45583931,-0.10304733,1134,1,Ricostruzione già verificata,
+camera_1948,Saldo atlante,Dieci province,41.18673547,41.18673547,0.00000000,pp,18.45583931,0.00000000,1134,1134,Ricostruzione già verificata,
+camera_1948,Saldo atlante,Merate,22.45190340,41.18673547,-18.73483207,pp,18.45583931,-1.01511677,1134,1,Ricostruzione già verificata,
+camera_1948,Saldo atlante,Meratese,26.04358502,41.18673547,-15.14315045,pp,18.45583931,-0.82050728,1134,15,Ricostruzione già verificata,
+camera_1948,Saldo atlante,Milano,46.07675571,41.18673547,4.89002024,pp,18.45583931,0.26495789,1134,1,Ricostruzione già verificata,
+camera_1948,Saldo atlante,Monza,37.35487451,41.18673547,-3.83186096,pp,18.45583931,-0.20762323,1134,1,Ricostruzione già verificata,
+camera_1948,Saldo atlante,Olgiate Molgora,15.68992248,41.18673547,-25.49681299,pp,18.45583931,-1.38150385,1134,1,Ricostruzione già verificata,
+camera_1948,Saldo atlante,Seregno,33.08498082,41.18673547,-8.10175465,pp,18.45583931,-0.43898056,1134,1,Ricostruzione già verificata,
+camera_1948,Saldo atlante,Vimercate,41.69893816,41.18673547,0.51220270,pp,18.45583931,0.02775288,1134,1,Ricostruzione già verificata,
+camera_1948,Saldo atlante,Vimercatese,35.88338292,41.18673547,-5.30335255,pp,18.45583931,-0.28735364,1134,30,Ricostruzione già verificata,
+camera_1953,Saldo atlante,Brianza centrale allargata,31.16175446,35.80553146,-4.64377700,pp,16.84438758,-0.27568690,1175,31,Ricostruzione già verificata,
+camera_1953,Saldo atlante,Busto Arsizio,32.14072571,35.80553146,-3.66480575,pp,16.84438758,-0.21756836,1175,1,Ricostruzione già verificata,
+camera_1953,Saldo atlante,Dieci province,35.80553146,35.80553146,0.00000000,pp,16.84438758,0.00000000,1175,1175,Ricostruzione già verificata,
+camera_1953,Saldo atlante,Merate,25.77475435,35.80553146,-10.03077712,pp,16.84438758,-0.59549669,1175,1,Ricostruzione già verificata,
+camera_1953,Saldo atlante,Meratese,26.05804111,35.80553146,-9.74749035,pp,16.84438758,-0.57867882,1175,17,Ricostruzione già verificata,
+camera_1953,Saldo atlante,Milano,35.40797714,35.80553146,-0.39755433,pp,16.84438758,-0.02360159,1175,1,Ricostruzione già verificata,
+camera_1953,Saldo atlante,Monza,31.05601897,35.80553146,-4.74951249,pp,16.84438758,-0.28196409,1175,1,Ricostruzione già verificata,
+camera_1953,Saldo atlante,Olgiate Molgora,19.38864629,35.80553146,-16.41688517,pp,16.84438758,-0.97462048,1175,1,Ricostruzione già verificata,
+camera_1953,Saldo atlante,Seregno,25.55570434,35.80553146,-10.24982712,pp,16.84438758,-0.60850103,1175,1,Ricostruzione già verificata,
+camera_1953,Saldo atlante,Vimercate,37.59407478,35.80553146,1.78854332,pp,16.84438758,0.10618037,1175,1,Ricostruzione già verificata,
+camera_1953,Saldo atlante,Vimercatese,34.32905954,35.80553146,-1.47647192,pp,16.84438758,-0.08765364,1175,30,Ricostruzione già verificata,
+camera_1958,Saldo atlante,Brianza centrale allargata,33.61316803,36.83924695,-3.22607891,pp,15.67449664,-0.20581707,1222,31,Ricostruzione già verificata,
+camera_1958,Saldo atlante,Busto Arsizio,33.26239458,36.83924695,-3.57685237,pp,15.67449664,-0.22819568,1222,1,Ricostruzione già verificata,
+camera_1958,Saldo atlante,Dieci province,36.83924695,36.83924695,0.00000000,pp,15.67449664,0.00000000,1222,1222,Ricostruzione già verificata,
+camera_1958,Saldo atlante,Merate,25.59418233,36.83924695,-11.24506461,pp,15.67449664,-0.71741153,1222,1,Ricostruzione già verificata,
+camera_1958,Saldo atlante,Meratese,25.41504895,36.83924695,-11.42419800,pp,15.67449664,-0.72883986,1222,23,Ricostruzione già verificata,
+camera_1958,Saldo atlante,Milano,36.59629309,36.83924695,-0.24295385,pp,15.67449664,-0.01549995,1222,1,Ricostruzione già verificata,
+camera_1958,Saldo atlante,Monza,34.32064214,36.83924695,-2.51860481,pp,15.67449664,-0.16068170,1222,1,Ricostruzione già verificata,
+camera_1958,Saldo atlante,Olgiate Molgora,20.49586777,36.83924695,-16.34337918,pp,15.67449664,-1.04267330,1222,1,Ricostruzione già verificata,
+camera_1958,Saldo atlante,Seregno,28.48907767,36.83924695,-8.35016928,pp,15.67449664,-0.53272328,1222,1,Ricostruzione già verificata,
+camera_1958,Saldo atlante,Vimercate,36.88678205,36.83924695,0.04753511,pp,15.67449664,0.00303264,1222,1,Ricostruzione già verificata,
+camera_1958,Saldo atlante,Vimercatese,35.75504419,36.83924695,-1.08420275,pp,15.67449664,-0.06916986,1222,30,Ricostruzione già verificata,
+camera_1963,Saldo atlante,Brianza centrale allargata,37.52378385,40.51462239,-2.99083854,pp,14.59563682,-0.20491319,1233,31,Ricostruzione già verificata,
+camera_1963,Saldo atlante,Busto Arsizio,35.23920653,40.51462239,-5.27541585,pp,14.59563682,-0.36143787,1233,1,Ricostruzione già verificata,
+camera_1963,Saldo atlante,Dieci province,40.51462239,40.51462239,0.00000000,pp,14.59563682,0.00000000,1233,1233,Ricostruzione già verificata,
+camera_1963,Saldo atlante,Merate,26.85977617,40.51462239,-13.65484622,pp,14.59563682,-0.93554302,1233,1,Ricostruzione già verificata,
+camera_1963,Saldo atlante,Meratese,27.59658580,40.51462239,-12.91803658,pp,14.59563682,-0.88506153,1233,23,Ricostruzione già verificata,
+camera_1963,Saldo atlante,Milano,41.00973939,40.51462239,0.49511700,pp,14.59563682,0.03392226,1233,1,Ricostruzione già verificata,
+camera_1963,Saldo atlante,Monza,37.03741812,40.51462239,-3.47720427,pp,14.59563682,-0.23823587,1233,1,Ricostruzione già verificata,
+camera_1963,Saldo atlante,Olgiate Molgora,25.15337423,40.51462239,-15.36124815,pp,14.59563682,-1.05245481,1233,1,Ricostruzione già verificata,
+camera_1963,Saldo atlante,Seregno,31.45563037,40.51462239,-9.05899201,pp,14.59563682,-0.62066439,1233,1,Ricostruzione già verificata,
+camera_1963,Saldo atlante,Vimercate,37.89082654,40.51462239,-2.62379585,pp,14.59563682,-0.17976577,1233,1,Ricostruzione già verificata,
+camera_1963,Saldo atlante,Vimercatese,37.65590882,40.51462239,-2.85871357,pp,14.59563682,-0.19586083,1233,30,Ricostruzione già verificata,
+camera_1968,Barnes sinistra–destra,Brianza centrale allargata,42.83379196,41.71176237,1.12202959,0–99,5.70667255,-0.19661713,1237,31,Ricostruzione già verificata,99.54421600
+camera_1968,Barnes sinistra–destra,Busto Arsizio,43.62527208,41.71176237,1.91350971,0–99,5.70667255,-0.33531094,1237,1,Ricostruzione già verificata,99.54421600
+camera_1968,Barnes sinistra–destra,Dieci province,41.71176237,41.71176237,0.00000000,0–99,5.70667255,-0.00000000,1237,1237,Ricostruzione già verificata,99.54421600
+camera_1968,Barnes sinistra–destra,Merate,46.77606087,41.71176237,5.06429850,0–99,5.70667255,-0.88743457,1237,1,Ricostruzione già verificata,99.54421600
+camera_1968,Barnes sinistra–destra,Meratese,46.05811752,41.71176237,4.34635515,0–99,5.70667255,-0.76162687,1237,24,Ricostruzione già verificata,99.54421600
+camera_1968,Barnes sinistra–destra,Milano,42.91195488,41.71176237,1.20019251,0–99,5.70667255,-0.21031389,1237,1,Ricostruzione già verificata,99.54421600
+camera_1968,Barnes sinistra–destra,Monza,43.93310824,41.71176237,2.22134587,0–99,5.70667255,-0.38925413,1237,1,Ricostruzione già verificata,99.54421600
+camera_1968,Barnes sinistra–destra,Olgiate Molgora,46.80177425,41.71176237,5.09001188,0–99,5.70667255,-0.89194041,1237,1,Ricostruzione già verificata,99.54421600
+camera_1968,Barnes sinistra–destra,Seregno,44.70552722,41.71176237,2.99376484,0–99,5.70667255,-0.52460778,1237,1,Ricostruzione già verificata,99.54421600
+camera_1968,Barnes sinistra–destra,Vimercate,41.49120287,41.71176237,-0.22055950,0–99,5.70667255,0.03864940,1237,1,Ricostruzione già verificata,99.54421600
+camera_1968,Barnes sinistra–destra,Vimercatese,42.00309274,41.71176237,0.29133037,0–99,5.70667255,-0.05105083,1237,30,Ricostruzione già verificata,99.54421600
+camera_1968,Saldo atlante,Brianza centrale allargata,37.11936007,41.09955609,-3.98019603,pp,14.00333086,-0.28423209,1237,31,Ricostruzione già verificata,
+camera_1968,Saldo atlante,Busto Arsizio,36.50100739,41.09955609,-4.59854870,pp,14.00333086,-0.32838963,1237,1,Ricostruzione già verificata,
+camera_1968,Saldo atlante,Dieci province,41.09955609,41.09955609,0.00000000,pp,14.00333086,0.00000000,1237,1237,Ricostruzione già verificata,
+camera_1968,Saldo atlante,Merate,29.23301680,41.09955609,-11.86653929,pp,14.00333086,-0.84740834,1237,1,Ricostruzione già verificata,
+camera_1968,Saldo atlante,Meratese,29.52902799,41.09955609,-11.57052810,pp,14.00333086,-0.82626971,1237,24,Ricostruzione già verificata,
+camera_1968,Saldo atlante,Milano,41.30533213,41.09955609,0.20577603,pp,14.00333086,0.01469479,1237,1,Ricostruzione già verificata,
+camera_1968,Saldo atlante,Monza,37.25769921,41.09955609,-3.84185688,pp,14.00333086,-0.27435308,1237,1,Ricostruzione già verificata,
+camera_1968,Saldo atlante,Olgiate Molgora,30.33496425,41.09955609,-10.76459185,pp,14.00333086,-0.76871653,1237,1,Ricostruzione già verificata,
+camera_1968,Saldo atlante,Seregno,31.60563103,41.09955609,-9.49392506,pp,14.00333086,-0.67797620,1237,1,Ricostruzione già verificata,
+camera_1968,Saldo atlante,Vimercate,39.83383956,41.09955609,-1.26571654,pp,14.00333086,-0.09038682,1237,1,Ricostruzione già verificata,
+camera_1968,Saldo atlante,Vimercatese,38.67508343,41.09955609,-2.42447267,pp,14.00333086,-0.17313543,1237,30,Ricostruzione già verificata,
+camera_1972,Saldo atlante,Brianza centrale allargata,38.85248169,39.08324802,-0.23076632,pp,13.18429334,-0.01750312,1242,31,Ricostruzione già verificata,
+camera_1972,Saldo atlante,Busto Arsizio,31.58965531,39.08324802,-7.49359271,pp,13.18429334,-0.56837272,1242,1,Ricostruzione già verificata,
+camera_1972,Saldo atlante,Dieci province,39.08324802,39.08324802,0.00000000,pp,13.18429334,0.00000000,1242,1242,Ricostruzione già verificata,
+camera_1972,Saldo atlante,Merate,28.57520486,39.08324802,-10.50804315,pp,13.18429334,-0.79701224,1242,1,Ricostruzione già verificata,
+camera_1972,Saldo atlante,Meratese,29.95831921,39.08324802,-9.12492881,pp,13.18429334,-0.69210602,1242,24,Ricostruzione già verificata,
+camera_1972,Saldo atlante,Milano,34.89505569,39.08324802,-4.18819232,pp,13.18429334,-0.31766529,1242,1,Ricostruzione già verificata,
+camera_1972,Saldo atlante,Monza,35.52537042,39.08324802,-3.55787759,pp,13.18429334,-0.26985728,1242,1,Ricostruzione già verificata,
+camera_1972,Saldo atlante,Olgiate Molgora,25.88320115,39.08324802,-13.20004686,pp,13.18429334,-1.00119487,1242,1,Ricostruzione già verificata,
+camera_1972,Saldo atlante,Seregno,32.78072907,39.08324802,-6.30251895,pp,13.18429334,-0.47803237,1242,1,Ricostruzione già verificata,
+camera_1972,Saldo atlante,Vimercate,41.75165938,39.08324802,2.66841137,pp,13.18429334,0.20239320,1242,1,Ricostruzione già verificata,
+camera_1972,Saldo atlante,Vimercatese,41.33220990,39.08324802,2.24896188,pp,13.18429334,0.17057887,1242,30,Ricostruzione già verificata,
+camera_1976,Saldo atlante,Brianza centrale allargata,44.76671159,45.56250246,-0.79579087,pp,12.41931857,-0.06407685,1242,31,Ricostruzione già verificata,
+camera_1976,Saldo atlante,Busto Arsizio,38.92806517,45.56250246,-6.63443729,pp,12.41931857,-0.53420300,1242,1,Ricostruzione già verificata,
+camera_1976,Saldo atlante,Dieci province,45.56250246,45.56250246,0.00000000,pp,12.41931857,0.00000000,1242,1242,Ricostruzione già verificata,
+camera_1976,Saldo atlante,Merate,33.51847654,45.56250246,-12.04402592,pp,12.41931857,-0.96978154,1242,1,Ricostruzione già verificata,
+camera_1976,Saldo atlante,Meratese,36.67882572,45.56250246,-8.88367674,pp,12.41931857,-0.71531113,1242,24,Ricostruzione già verificata,
+camera_1976,Saldo atlante,Milano,43.66217050,45.56250246,-1.90033196,pp,12.41931857,-0.15301419,1242,1,Ricostruzione già verificata,
+camera_1976,Saldo atlante,Monza,40.90333993,45.56250246,-4.65916254,pp,12.41931857,-0.37515444,1242,1,Ricostruzione già verificata,
+camera_1976,Saldo atlante,Olgiate Molgora,32.53050739,45.56250246,-13.03199507,pp,12.41931857,-1.04933254,1242,1,Ricostruzione già verificata,
+camera_1976,Saldo atlante,Seregno,38.75311110,45.56250246,-6.80939136,pp,12.41931857,-0.54829026,1242,1,Ricostruzione già verificata,
+camera_1976,Saldo atlante,Vimercate,46.40906892,45.56250246,0.84656645,pp,12.41931857,0.06816529,1242,1,Ricostruzione già verificata,
+camera_1976,Saldo atlante,Vimercatese,47.66565215,45.56250246,2.10314969,pp,12.41931857,0.16934501,1242,30,Ricostruzione già verificata,
+camera_1979,Saldo atlante,Brianza centrale allargata,42.12493648,43.04888155,-0.92394507,pp,12.08797121,-0.07643508,1242,31,Ricostruzione già verificata,
+camera_1979,Saldo atlante,Busto Arsizio,36.96846241,43.04888155,-6.08041914,pp,12.08797121,-0.50301403,1242,1,Ricostruzione già verificata,
+camera_1979,Saldo atlante,Dieci province,43.04888155,43.04888155,0.00000000,pp,12.08797121,0.00000000,1242,1242,Ricostruzione già verificata,
+camera_1979,Saldo atlante,Merate,31.58185841,43.04888155,-11.46702314,pp,12.08797121,-0.94863091,1242,1,Ricostruzione già verificata,
+camera_1979,Saldo atlante,Meratese,35.06555504,43.04888155,-7.98332650,pp,12.08797121,-0.66043560,1242,24,Ricostruzione già verificata,
+camera_1979,Saldo atlante,Milano,40.78096059,43.04888155,-2.26792096,pp,12.08797121,-0.18761800,1242,1,Ricostruzione già verificata,
+camera_1979,Saldo atlante,Monza,39.23182115,43.04888155,-3.81706039,pp,12.08797121,-0.31577345,1242,1,Ricostruzione già verificata,
+camera_1979,Saldo atlante,Olgiate Molgora,31.16011505,43.04888155,-11.88876649,pp,12.08797121,-0.98352042,1242,1,Ricostruzione già verificata,
+camera_1979,Saldo atlante,Seregno,35.70538836,43.04888155,-7.34349319,pp,12.08797121,-0.60750419,1242,1,Ricostruzione già verificata,
+camera_1979,Saldo atlante,Vimercate,43.57362579,43.04888155,0.52474424,pp,12.08797121,0.04341045,1242,1,Ricostruzione già verificata,
+camera_1979,Saldo atlante,Vimercatese,45.19043625,43.04888155,2.14155471,pp,12.08797121,0.17716411,1242,30,Ricostruzione già verificata,
+camera_1983,Saldo atlante,Brianza centrale allargata,40.03081767,41.18269924,-1.15188157,pp,12.00577603,-0.09594395,1242,31,Ricostruzione già verificata,
+camera_1983,Saldo atlante,Busto Arsizio,34.53763122,41.18269924,-6.64506802,pp,12.00577603,-0.55348925,1242,1,Ricostruzione già verificata,
+camera_1983,Saldo atlante,Dieci province,41.18269924,41.18269924,0.00000000,pp,12.00577603,0.00000000,1242,1242,Ricostruzione già verificata,
+camera_1983,Saldo atlante,Merate,29.58092795,41.18269924,-11.60177130,pp,12.00577603,-0.96634914,1242,1,Ricostruzione già verificata,
+camera_1983,Saldo atlante,Meratese,34.26049438,41.18269924,-6.92220486,pp,12.00577603,-0.57657288,1242,24,Ricostruzione già verificata,
+camera_1983,Saldo atlante,Milano,37.41338283,41.18269924,-3.76931641,pp,12.00577603,-0.31395858,1242,1,Ricostruzione già verificata,
+camera_1983,Saldo atlante,Monza,36.23083773,41.18269924,-4.95186152,pp,12.00577603,-0.41245660,1242,1,Ricostruzione già verificata,
+camera_1983,Saldo atlante,Olgiate Molgora,29.00543652,41.18269924,-12.17726272,pp,12.00577603,-1.01428368,1242,1,Ricostruzione già verificata,
+camera_1983,Saldo atlante,Seregno,33.47779412,41.18269924,-7.70490512,pp,12.00577603,-0.64176652,1242,1,Ricostruzione già verificata,
+camera_1983,Saldo atlante,Vimercate,41.54854155,41.18269924,0.36584231,pp,12.00577603,0.03047219,1242,1,Ricostruzione già verificata,
+camera_1983,Saldo atlante,Vimercatese,44.26091467,41.18269924,3.07821543,pp,12.00577603,0.25639454,1242,30,Ricostruzione già verificata,
+camera_1987,Saldo atlante,Brianza centrale allargata,42.28389017,43.94098411,-1.65709394,pp,11.80954821,-0.14031815,1242,31,Ricostruzione già verificata,
+camera_1987,Saldo atlante,Busto Arsizio,35.68906484,43.94098411,-8.25191927,pp,11.80954821,-0.69874978,1242,1,Ricostruzione già verificata,
+camera_1987,Saldo atlante,Dieci province,43.94098411,43.94098411,0.00000000,pp,11.80954821,0.00000000,1242,1242,Ricostruzione già verificata,
+camera_1987,Saldo atlante,Merate,33.40967935,43.94098411,-10.53130476,pp,11.80954821,-0.89176187,1242,1,Ricostruzione già verificata,
+camera_1987,Saldo atlante,Meratese,37.07109048,43.94098411,-6.86989363,pp,11.80954821,-0.58172366,1242,24,Ricostruzione già verificata,
+camera_1987,Saldo atlante,Milano,44.39380136,43.94098411,0.45281725,pp,11.80954821,0.03834332,1242,1,Ricostruzione già verificata,
+camera_1987,Saldo atlante,Monza,41.19104752,43.94098411,-2.74993659,pp,11.80954821,-0.23285705,1242,1,Ricostruzione già verificata,
+camera_1987,Saldo atlante,Olgiate Molgora,35.40408398,43.94098411,-8.53690013,pp,11.80954821,-0.72288118,1242,1,Ricostruzione già verificata,
+camera_1987,Saldo atlante,Seregno,36.93306954,43.94098411,-7.00791457,pp,11.80954821,-0.59341089,1242,1,Ricostruzione già verificata,
+camera_1987,Saldo atlante,Vimercate,44.59521095,43.94098411,0.65422684,pp,11.80954821,0.05539813,1242,1,Ricostruzione già verificata,
+camera_1987,Saldo atlante,Vimercatese,46.17347113,43.94098411,2.23248702,pp,11.80954821,0.18904085,1242,30,Ricostruzione già verificata,
+camera_1992,Ray integrazione europea,Brianza centrale allargata,5.84773285,5.78216694,0.06556591,1–7,0.16358578,0.40080445,1242,31,Ricostruzione già verificata,90.69562000
+camera_1992,Ray integrazione europea,Busto Arsizio,5.77366843,5.78216694,-0.00849851,1–7,0.16358578,-0.05195141,1242,1,Ricostruzione già verificata,90.69562000
+camera_1992,Ray integrazione europea,Dieci province,5.78216694,5.78216694,0.00000000,1–7,0.16358578,0.00000000,1242,1242,Ricostruzione già verificata,90.69562000
+camera_1992,Ray integrazione europea,Merate,5.92463924,5.78216694,0.14247230,1–7,0.16358578,0.87093324,1242,1,Ricostruzione già verificata,90.69562000
+camera_1992,Ray integrazione europea,Meratese,5.92367359,5.78216694,0.14150665,1–7,0.16358578,0.86503023,1242,24,Ricostruzione già verificata,90.69562000
+camera_1992,Ray integrazione europea,Milano,5.72163843,5.78216694,-0.06052851,1–7,0.16358578,-0.37001081,1242,1,Ricostruzione già verificata,90.69562000
+camera_1992,Ray integrazione europea,Monza,5.85543014,5.78216694,0.07326320,1–7,0.16358578,0.44785797,1242,1,Ricostruzione già verificata,90.69562000
+camera_1992,Ray integrazione europea,Olgiate Molgora,5.92270916,5.78216694,0.14054222,1–7,0.16358578,0.85913471,1242,1,Ricostruzione già verificata,90.69562000
+camera_1992,Ray integrazione europea,Seregno,5.85919483,5.78216694,0.07702789,1–7,0.16358578,0.47087155,1242,1,Ricostruzione già verificata,90.69562000
+camera_1992,Ray integrazione europea,Vimercate,5.84755834,5.78216694,0.06539140,1–7,0.16358578,0.39973767,1242,1,Ricostruzione già verificata,90.69562000
+camera_1992,Ray integrazione europea,Vimercatese,5.85607456,5.78216694,0.07390762,1–7,0.16358578,0.45179733,1242,30,Ricostruzione già verificata,90.69562000
+camera_1992,Saldo atlante,Brianza centrale allargata,30.83372762,33.44862771,-2.61490009,pp,10.14431697,-0.25776995,1242,31,Ricostruzione già verificata,
+camera_1992,Saldo atlante,Busto Arsizio,25.41431670,33.44862771,-8.03431101,pp,10.14431697,-0.79200118,1242,1,Ricostruzione già verificata,
+camera_1992,Saldo atlante,Dieci province,33.44862771,33.44862771,0.00000000,pp,10.14431697,0.00000000,1242,1242,Ricostruzione già verificata,
+camera_1992,Saldo atlante,Merate,26.40369916,33.44862771,-7.04492855,pp,10.14431697,-0.69447047,1242,1,Ricostruzione già verificata,
+camera_1992,Saldo atlante,Meratese,28.02462902,33.44862771,-5.42399869,pp,10.14431697,-0.53468348,1242,24,Ricostruzione già verificata,
+camera_1992,Saldo atlante,Milano,35.40884916,33.44862771,1.96022145,pp,10.14431697,0.19323346,1242,1,Ricostruzione già verificata,
+camera_1992,Saldo atlante,Monza,32.18242608,33.44862771,-1.26620163,pp,10.14431697,-0.12481882,1242,1,Ricostruzione già verificata,
+camera_1992,Saldo atlante,Olgiate Molgora,25.59044900,33.44862771,-7.85817871,pp,10.14431697,-0.77463852,1242,1,Ricostruzione già verificata,
+camera_1992,Saldo atlante,Seregno,27.78981203,33.44862771,-5.65881568,pp,10.14431697,-0.55783112,1242,1,Ricostruzione già verificata,
+camera_1992,Saldo atlante,Vimercate,35.77660519,33.44862771,2.32797748,pp,10.14431697,0.22948588,1242,1,Ricostruzione già verificata,
+camera_1992,Saldo atlante,Vimercatese,35.49025815,33.44862771,2.04163044,pp,10.14431697,0.20125854,1242,30,Ricostruzione già verificata,
+camera_1994,Saldo atlante,Brianza centrale allargata,-37.03948543,-30.10135212,-6.93813331,pp,14.54574567,-0.47698712,1242,31,Ricostruzione già verificata,
+camera_1994,Saldo atlante,Busto Arsizio,-48.24096302,-30.10135212,-18.13961090,pp,14.54574567,-1.24707329,1242,1,Ricostruzione già verificata,
+camera_1994,Saldo atlante,Dieci province,-30.10135212,-30.10135212,0.00000000,pp,14.54574567,0.00000000,1242,1242,Ricostruzione già verificata,
+camera_1994,Saldo atlante,Merate,-31.51859793,-30.10135212,-1.41724581,pp,14.54574567,-0.09743370,1242,1,Ricostruzione già verificata,
+camera_1994,Saldo atlante,Meratese,-32.47491957,-30.10135212,-2.37356745,pp,14.54574567,-0.16317950,1242,24,Ricostruzione già verificata,
+camera_1994,Saldo atlante,Milano,-23.78415749,-30.10135212,6.31719463,pp,14.54574567,0.43429844,1242,1,Ricostruzione già verificata,
+camera_1994,Saldo atlante,Monza,-28.93193318,-30.10135212,1.16941894,pp,14.54574567,0.08039594,1242,1,Ricostruzione già verificata,
+camera_1994,Saldo atlante,Olgiate Molgora,-32.33517866,-30.10135212,-2.23382654,pp,14.54574567,-0.15357250,1242,1,Ricostruzione già verificata,
+camera_1994,Saldo atlante,Seregno,-44.59242564,-30.10135212,-14.49107352,pp,14.54574567,-0.99624136,1242,1,Ricostruzione già verificata,
+camera_1994,Saldo atlante,Vimercate,-15.97882510,-30.10135212,14.12252702,pp,14.54574567,0.97090430,1242,1,Ricostruzione già verificata,
+camera_1994,Saldo atlante,Vimercatese,-21.72890625,-30.10135212,8.37244587,pp,14.54574567,0.57559413,1242,30,Ricostruzione già verificata,
+camera_1996,CNEP sinistra–destra ordinale,Brianza centrale allargata,0.02818029,0.09478876,-0.06660848,−2–+2,0.17129284,-0.38885733,1238,31,CNEP 1996,97.15006163
+camera_1996,CNEP sinistra–destra ordinale,Busto Arsizio,-0.07768297,0.09478876,-0.17247173,−2–+2,0.17129284,-1.00688230,1238,1,CNEP 1996,97.15006163
+camera_1996,CNEP sinistra–destra ordinale,Dieci province,0.09478876,0.09478876,0.00000000,−2–+2,0.17129284,0.00000000,1238,1238,CNEP 1996,97.15006163
+camera_1996,CNEP sinistra–destra ordinale,Merate,0.09849306,0.09478876,0.00370429,−2–+2,0.17129284,0.02162549,1238,1,CNEP 1996,97.15006163
+camera_1996,CNEP sinistra–destra ordinale,Meratese,0.11911435,0.09478876,0.02432559,−2–+2,0.17129284,0.14201169,1238,24,CNEP 1996,97.15006163
+camera_1996,CNEP sinistra–destra ordinale,Milano,0.08549353,0.09478876,-0.00929523,−2–+2,0.17129284,-0.05426517,1238,1,CNEP 1996,97.15006163
+camera_1996,CNEP sinistra–destra ordinale,Monza,0.06480565,0.09478876,-0.02998311,−2–+2,0.17129284,-0.17504006,1238,1,CNEP 1996,97.15006163
+camera_1996,CNEP sinistra–destra ordinale,Olgiate Molgora,0.15561812,0.09478876,0.06082936,−2–+2,0.17129284,0.35511909,1238,1,CNEP 1996,97.15006163
+camera_1996,CNEP sinistra–destra ordinale,Seregno,-0.09379361,0.09478876,-0.18858237,−2–+2,0.17129284,-1.10093553,1238,1,CNEP 1996,97.15006163
+camera_1996,CNEP sinistra–destra ordinale,Vimercate,0.32202005,0.09478876,0.22723128,−2–+2,0.17129284,1.32656615,1238,1,CNEP 1996,97.15006163
+camera_1996,CNEP sinistra–destra ordinale,Vimercatese,0.21371548,0.09478876,0.11892671,−2–+2,0.17129284,0.69428886,1238,30,CNEP 1996,97.15006163
+camera_1996,Ray integrazione europea,Brianza centrale allargata,5.00641529,4.90312793,0.10328736,1–7,0.25955425,0.39794130,1238,31,Ricostruzione già verificata,95.40029500
+camera_1996,Ray integrazione europea,Busto Arsizio,4.92280393,4.90312793,0.01967600,1–7,0.25955425,0.07580689,1238,1,Ricostruzione già verificata,95.40029500
+camera_1996,Ray integrazione europea,Dieci province,4.90312793,4.90312793,0.00000000,1–7,0.25955425,0.00000000,1238,1238,Ricostruzione già verificata,95.40029500
+camera_1996,Ray integrazione europea,Merate,5.12902608,4.90312793,0.22589815,1–7,0.25955425,0.87033112,1238,1,Ricostruzione già verificata,95.40029500
+camera_1996,Ray integrazione europea,Meratese,5.15574403,4.90312793,0.25261609,1–7,0.25955425,0.97326894,1238,24,Ricostruzione già verificata,95.40029500
+camera_1996,Ray integrazione europea,Milano,4.65338190,4.90312793,-0.24974603,1–7,0.25955425,-0.96221127,1238,1,Ricostruzione già verificata,95.40029500
+camera_1996,Ray integrazione europea,Monza,4.80878666,4.90312793,-0.09434127,1–7,0.25955425,-0.36347419,1238,1,Ricostruzione già verificata,95.40029500
+camera_1996,Ray integrazione europea,Olgiate Molgora,5.16795140,4.90312793,0.26482347,1–7,0.25955425,1.02030100,1238,1,Ricostruzione già verificata,95.40029500
+camera_1996,Ray integrazione europea,Seregno,4.90234741,4.90312793,-0.00078052,1–7,0.25955425,-0.00300716,1238,1,Ricostruzione già verificata,95.40029500
+camera_1996,Ray integrazione europea,Vimercate,5.09795412,4.90312793,0.19482618,1–7,0.25955425,0.75061834,1238,1,Ricostruzione già verificata,95.40029500
+camera_1996,Ray integrazione europea,Vimercatese,5.02331396,4.90312793,0.12018603,1–7,0.25955425,0.46304780,1238,30,Ricostruzione già verificata,95.40029500
+camera_1996,Saldo atlante,Brianza centrale allargata,-37.39476968,-27.97137788,-9.42339180,pp,17.61734825,-0.53489275,1238,31,Ricostruzione già verificata,
+camera_1996,Saldo atlante,Busto Arsizio,-45.41512105,-27.97137788,-17.44374317,pp,17.61734825,-0.99014579,1238,1,Ricostruzione già verificata,
+camera_1996,Saldo atlante,Dieci province,-27.97137788,-27.97137788,0.00000000,pp,17.61734825,0.00000000,1238,1238,Ricostruzione già verificata,
+camera_1996,Saldo atlante,Merate,-26.98201199,-27.97137788,0.98936589,pp,17.61734825,0.05615862,1238,1,Ricostruzione già verificata,
+camera_1996,Saldo atlante,Meratese,-30.86608373,-27.97137788,-2.89470585,pp,17.61734825,-0.16430996,1238,24,Ricostruzione già verificata,
+camera_1996,Saldo atlante,Milano,-19.59605129,-27.97137788,8.37532659,pp,17.61734825,0.47540223,1238,1,Ricostruzione già verificata,
+camera_1996,Saldo atlante,Monza,-23.94165899,-27.97137788,4.02971889,pp,17.61734825,0.22873584,1238,1,Ricostruzione già verificata,
+camera_1996,Saldo atlante,Olgiate Molgora,-29.17293233,-27.97137788,-1.20155445,pp,17.61734825,-0.06820291,1238,1,Ricostruzione già verificata,
+camera_1996,Saldo atlante,Seregno,-43.72864465,-27.97137788,-15.75726677,pp,17.61734825,-0.89441762,1238,1,Ricostruzione già verificata,
+camera_1996,Saldo atlante,Vimercate,-10.32896129,-27.97137788,17.64241659,pp,17.61734825,1.00142294,1238,1,Ricostruzione già verificata,
+camera_1996,Saldo atlante,Vimercatese,-18.38682692,-27.97137788,9.58455096,pp,17.61734825,0.54404050,1238,30,Ricostruzione già verificata,
+camera_2001,CHES economia,Brianza centrale allargata,6.08137250,5.84515177,0.23622073,0–10,0.34158871,-0.69153553,1240,31,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES economia,Busto Arsizio,6.18919286,5.84515177,0.34404109,0–10,0.34158871,-1.00717932,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES economia,Dieci province,5.84515177,5.84515177,0.00000000,0–10,0.34158871,-0.00000000,1240,1240,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES economia,Merate,5.87255103,5.84515177,0.02739926,0–10,0.34158871,-0.08021125,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES economia,Meratese,5.94710456,5.84515177,0.10195279,0–10,0.34158871,-0.29846651,1240,24,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES economia,Milano,5.72386984,5.84515177,-0.12128193,0–10,0.34158871,0.35505252,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES economia,Monza,5.83984767,5.84515177,-0.00530410,0–10,0.34158871,0.01552773,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES economia,Olgiate Molgora,5.89999101,5.84515177,0.05483924,0–10,0.34158871,-0.16054173,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES economia,Seregno,6.25665338,5.84515177,0.41150161,0–10,0.34158871,-1.20466981,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES economia,Vimercate,5.48200283,5.84515177,-0.36314894,0–10,0.34158871,1.06311750,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES economia,Vimercatese,5.69445898,5.84515177,-0.15069279,0–10,0.34158871,0.44115272,1240,30,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES generale,Brianza centrale allargata,5.94204176,5.75343359,0.18860818,0–10,0.34931743,-0.53993348,1240,31,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES generale,Busto Arsizio,6.07587059,5.75343359,0.32243700,0–10,0.34931743,-0.92304870,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES generale,Dieci province,5.75343359,5.75343359,0.00000000,0–10,0.34931743,-0.00000000,1240,1240,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES generale,Merate,5.75868049,5.75343359,0.00524690,0–10,0.34931743,-0.01502044,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES generale,Meratese,5.82227709,5.75343359,0.06884350,0–10,0.34931743,-0.19708006,1240,24,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES generale,Milano,5.61216876,5.75343359,-0.14126483,0–10,0.34931743,0.40440245,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES generale,Monza,5.71144805,5.75343359,-0.04198554,0–10,0.34931743,0.12019308,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES generale,Olgiate Molgora,5.80461656,5.75343359,0.05118297,0–10,0.34931743,-0.14652281,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES generale,Seregno,6.09690645,5.75343359,0.34347286,0–10,0.34931743,-0.98326860,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES generale,Vimercate,5.34363567,5.75343359,-0.40979792,0–10,0.34931743,1.17313905,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES generale,Vimercatese,5.58010139,5.75343359,-0.17333220,0–10,0.34931743,0.49620255,1240,30,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES integrazione europea,Brianza centrale allargata,4.73494036,4.83682480,-0.10188444,1–7,0.26697056,-0.38163175,1240,31,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES integrazione europea,Busto Arsizio,4.62777409,4.83682480,-0.20905071,1–7,0.26697056,-0.78304781,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES integrazione europea,Dieci province,4.83682480,4.83682480,0.00000000,1–7,0.26697056,0.00000000,1240,1240,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES integrazione europea,Merate,4.90111404,4.83682480,0.06428923,1–7,0.26697056,0.24081019,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES integrazione europea,Meratese,4.80246712,4.83682480,-0.03435769,1–7,0.26697056,-0.12869467,1240,24,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES integrazione europea,Milano,5.03070073,4.83682480,0.19387593,1–7,0.26697056,0.72620715,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES integrazione europea,Monza,4.97789200,4.83682480,0.14106720,1–7,0.26697056,0.52839983,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES integrazione europea,Olgiate Molgora,4.75827137,4.83682480,-0.07855343,1–7,0.26697056,-0.29424006,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES integrazione europea,Seregno,4.69657889,4.83682480,-0.14024591,1–7,0.26697056,-0.52532351,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES integrazione europea,Vimercate,5.15367153,4.83682480,0.31684673,1–7,0.26697056,1.18682273,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES integrazione europea,Vimercatese,4.97604776,4.83682480,0.13922295,1–7,0.26697056,0.52149178,1240,30,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES valori,Brianza centrale allargata,5.92369673,5.71840767,0.20528906,0–10,0.43041431,-0.47695685,1240,31,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES valori,Busto Arsizio,6.04219525,5.71840767,0.32378759,0–10,0.43041431,-0.75226956,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES valori,Dieci province,5.71840767,5.71840767,0.00000000,0–10,0.43041431,-0.00000000,1240,1240,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES valori,Merate,5.77659881,5.71840767,0.05819115,0–10,0.43041431,-0.13519798,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES valori,Meratese,5.83498361,5.71840767,0.11657594,0–10,0.43041431,-0.27084587,1240,24,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES valori,Milano,5.51057679,5.71840767,-0.20783088,0–10,0.43041431,0.48286238,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES valori,Monza,5.64075649,5.71840767,-0.07765117,0–10,0.43041431,0.18041030,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES valori,Olgiate Molgora,5.87879131,5.71840767,0.16038364,0–10,0.43041431,-0.37262618,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES valori,Seregno,6.06704454,5.71840767,0.34863687,0–10,0.43041431,-0.81000297,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES valori,Vimercate,5.27320983,5.71840767,-0.44519784,0–10,0.43041431,1.03434720,1240,1,"CHES, ondata di un altro anno",98.67315777
+camera_2001,CHES valori,Vimercatese,5.57243367,5.71840767,-0.14597400,0–10,0.43041431,0.33914765,1240,30,"CHES, ondata di un altro anno",98.67315777
+camera_2001,Saldo atlante,Brianza centrale allargata,-28.90964615,-20.30617096,-8.60347519,pp,14.74088771,-0.58364702,1240,31,Ricostruzione già verificata,
+camera_2001,Saldo atlante,Busto Arsizio,-35.49117414,-20.30617096,-15.18500318,pp,14.74088771,-1.03012814,1240,1,Ricostruzione già verificata,
+camera_2001,Saldo atlante,Dieci province,-20.30617096,-20.30617096,0.00000000,pp,14.74088771,0.00000000,1240,1240,Ricostruzione già verificata,
+camera_2001,Saldo atlante,Merate,-14.94286551,-20.30617096,5.36330545,pp,14.74088771,0.36383870,1240,1,Ricostruzione già verificata,
+camera_2001,Saldo atlante,Meratese,-19.21705279,-20.30617096,1.08911818,pp,14.74088771,0.07388416,1240,24,Ricostruzione già verificata,
+camera_2001,Saldo atlante,Milano,-14.60542959,-20.30617096,5.70074137,pp,14.74088771,0.38672986,1240,1,Ricostruzione già verificata,
+camera_2001,Saldo atlante,Monza,-17.68883075,-20.30617096,2.61734021,pp,14.74088771,0.17755649,1240,1,Ricostruzione già verificata,
+camera_2001,Saldo atlante,Olgiate Molgora,-18.83479649,-20.30617096,1.47137447,pp,14.74088771,0.09981587,1240,1,Ricostruzione già verificata,
+camera_2001,Saldo atlante,Seregno,-37.65024364,-20.30617096,-17.34407268,pp,14.74088771,-1.17659621,1240,1,Ricostruzione già verificata,
+camera_2001,Saldo atlante,Vimercate,1.47373035,-20.30617096,21.77990131,pp,14.74088771,1.47751626,1240,1,Ricostruzione già verificata,
+camera_2001,Saldo atlante,Vimercatese,-9.86753605,-20.30617096,10.43863491,pp,14.74088771,0.70814154,1240,30,Ricostruzione già verificata,
+camera_2006,CHES economia,Brianza centrale allargata,5.67904200,5.41276300,0.26627900,0–10,0.40050851,-0.66485229,1241,31,Ricostruzione già verificata,97.95242900
+camera_2006,CHES economia,Dieci province,5.41276300,5.41276300,0.00000000,0–10,0.40050851,-0.00000000,1241,1241,Ricostruzione già verificata,97.95242900
+camera_2006,CHES economia,Merate,5.40507200,5.41276300,-0.00769100,0–10,0.40050851,0.01920309,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES economia,Meratese,5.47400300,5.41276300,0.06124000,0–10,0.40050851,-0.15290562,1241,24,Ricostruzione già verificata,97.95242900
+camera_2006,CHES economia,Milano,5.18031200,5.41276300,-0.23245100,0–10,0.40050851,0.58038967,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES economia,Olgiate Molgora,5.39395000,5.41276300,-0.01881300,0–10,0.40050851,0.04697278,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES economia,Vimercate,5.06086400,5.41276300,-0.35189900,0–10,0.40050851,0.87863052,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES economia,Vimercatese,5.22983500,5.41276300,-0.18292800,0–10,0.40050851,0.45673936,1241,30,Ricostruzione già verificata,97.95242900
+camera_2006,CHES generale,Brianza centrale allargata,5.83330000,5.57090500,0.26239500,0–10,0.41379224,-0.63412257,1241,31,Ricostruzione già verificata,97.95242900
+camera_2006,CHES generale,Dieci province,5.57090500,5.57090500,0.00000000,0–10,0.41379224,-0.00000000,1241,1241,Ricostruzione già verificata,97.95242900
+camera_2006,CHES generale,Merate,5.55602400,5.57090500,-0.01488100,0–10,0.41379224,0.03596249,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES generale,Meratese,5.58738500,5.57090500,0.01648000,0–10,0.41379224,-0.03982675,1241,24,Ricostruzione già verificata,97.95242900
+camera_2006,CHES generale,Milano,5.30670100,5.57090500,-0.26420400,0–10,0.41379224,0.63849433,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES generale,Olgiate Molgora,5.53299000,5.57090500,-0.03791500,0–10,0.41379224,0.09162811,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES generale,Vimercate,5.14314200,5.57090500,-0.42776300,0–10,0.41379224,1.03376273,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES generale,Vimercatese,5.34970800,5.57090500,-0.22119700,0–10,0.41379224,0.53456053,1241,30,Ricostruzione già verificata,97.95242900
+camera_2006,"CHES generale, soli raccordi diretti",Brianza centrale allargata,6.69687600,6.49372200,0.20315400,0–10,0.32948575,-0.61657903,1241,31,Ricostruzione già verificata,
+camera_2006,"CHES generale, soli raccordi diretti",Dieci province,6.49372200,6.49372200,0.00000000,0–10,0.32948575,-0.00000000,1241,1241,Ricostruzione già verificata,
+camera_2006,"CHES generale, soli raccordi diretti",Merate,6.65378700,6.49372200,0.16006500,0–10,0.32948575,-0.48580250,1241,1,Ricostruzione già verificata,
+camera_2006,"CHES generale, soli raccordi diretti",Meratese,6.59899500,6.49372200,0.10527300,0–10,0.32948575,-0.31950699,1241,24,Ricostruzione già verificata,
+camera_2006,"CHES generale, soli raccordi diretti",Milano,6.25048200,6.49372200,-0.24324000,0–10,0.32948575,0.73824135,1241,1,Ricostruzione già verificata,
+camera_2006,"CHES generale, soli raccordi diretti",Olgiate Molgora,6.49969100,6.49372200,0.00596900,0–10,0.32948575,-0.01811611,1241,1,Ricostruzione già verificata,
+camera_2006,"CHES generale, soli raccordi diretti",Vimercate,6.30936300,6.49372200,-0.18435900,0–10,0.32948575,0.55953559,1241,1,Ricostruzione già verificata,
+camera_2006,"CHES generale, soli raccordi diretti",Vimercatese,6.36471400,6.49372200,-0.12900800,0–10,0.32948575,0.39154349,1241,30,Ricostruzione già verificata,
+camera_2006,CHES integrazione europea,Brianza centrale allargata,4.69039800,4.84306000,-0.15266200,1–7,0.30000215,-0.50886969,1241,31,Ricostruzione già verificata,97.95242900
+camera_2006,CHES integrazione europea,Dieci province,4.84306000,4.84306000,0.00000000,1–7,0.30000215,0.00000000,1241,1241,Ricostruzione già verificata,97.95242900
+camera_2006,CHES integrazione europea,Merate,5.00063700,4.84306000,0.15757700,1–7,0.30000215,0.52525290,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES integrazione europea,Meratese,4.86637100,4.84306000,0.02331100,1–7,0.30000215,0.07770278,1241,24,Ricostruzione già verificata,97.95242900
+camera_2006,CHES integrazione europea,Milano,5.08671800,4.84306000,0.24365800,1–7,0.30000215,0.81218752,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES integrazione europea,Olgiate Molgora,4.85581500,4.84306000,0.01275500,1–7,0.30000215,0.04251636,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES integrazione europea,Vimercate,5.19978000,4.84306000,0.35672000,1–7,0.30000215,1.18905815,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES integrazione europea,Vimercatese,5.00539200,4.84306000,0.16233200,1–7,0.30000215,0.54110279,1241,30,Ricostruzione già verificata,97.95242900
+camera_2006,CHES valori,Brianza centrale allargata,6.07601100,5.81771000,0.25830100,0–10,0.39970265,-0.64623290,1241,31,Ricostruzione già verificata,97.95242900
+camera_2006,CHES valori,Dieci province,5.81771000,5.81771000,0.00000000,0–10,0.39970265,-0.00000000,1241,1241,Ricostruzione già verificata,97.95242900
+camera_2006,CHES valori,Merate,5.86761500,5.81771000,0.04990500,0–10,0.39970265,-0.12485532,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES valori,Meratese,5.85700800,5.81771000,0.03929800,0–10,0.39970265,-0.09831809,1241,24,Ricostruzione già verificata,97.95242900
+camera_2006,CHES valori,Milano,5.50749800,5.81771000,-0.31021200,0–10,0.39970265,0.77610695,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES valori,Olgiate Molgora,5.83338800,5.81771000,0.01567800,0–10,0.39970265,-0.03922416,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES valori,Vimercate,5.44041100,5.81771000,-0.37729900,0–10,0.39970265,0.94394922,1241,1,Ricostruzione già verificata,97.95242900
+camera_2006,CHES valori,Vimercatese,5.61549200,5.81771000,-0.20221800,0–10,0.39970265,0.50592109,1241,30,Ricostruzione già verificata,97.95242900
+camera_2006,Saldo atlante,Brianza centrale allargata,-26.17022309,-15.33924658,-10.83097652,pp,15.40726904,-0.70297835,1241,31,Ricostruzione già verificata,
+camera_2006,Saldo atlante,Busto Arsizio,-29.10290530,-15.33924658,-13.76365872,pp,15.40726904,-0.89332241,1241,1,Ricostruzione già verificata,
+camera_2006,Saldo atlante,Dieci province,-15.33924658,-15.33924658,0.00000000,pp,15.40726904,0.00000000,1241,1241,Ricostruzione già verificata,
+camera_2006,Saldo atlante,Merate,-13.08238498,-15.33924658,2.25686160,pp,15.40726904,0.14648031,1241,1,Ricostruzione già verificata,
+camera_2006,Saldo atlante,Meratese,-14.64483248,-15.33924658,0.69441410,pp,15.40726904,0.04507055,1241,24,Ricostruzione già verificata,
+camera_2006,Saldo atlante,Milano,-6.31944226,-15.33924658,9.01980432,pp,15.40726904,0.58542525,1241,1,Ricostruzione già verificata,
+camera_2006,Saldo atlante,Monza,-12.61397447,-15.33924658,2.72527211,pp,15.40726904,0.17688223,1241,1,Ricostruzione già verificata,
+camera_2006,Saldo atlante,Olgiate Molgora,-12.53453906,-15.33924658,2.80470752,pp,15.40726904,0.18203794,1241,1,Ricostruzione già verificata,
+camera_2006,Saldo atlante,Seregno,-34.95223766,-15.33924658,-19.61299108,pp,15.40726904,-1.27296999,1241,1,Ricostruzione già verificata,
+camera_2006,Saldo atlante,Vimercate,3.99647693,-15.33924658,19.33572351,pp,15.40726904,1.25497409,1241,1,Ricostruzione già verificata,
+camera_2006,Saldo atlante,Vimercatese,-6.21378677,-15.33924658,9.12545981,pp,15.40726904,0.59228276,1241,30,Ricostruzione già verificata,
+camera_2008,CHES economia,Brianza centrale allargata,6.07612878,5.83960965,0.23651912,0–10,0.31825986,-0.74316352,1242,31,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES economia,Busto Arsizio,6.15705774,5.83960965,0.31744808,0–10,0.31825986,-0.99744933,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES economia,Dieci province,5.83960965,5.83960965,0.00000000,0–10,0.31825986,-0.00000000,1242,1242,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES economia,Merate,5.75688626,5.83960965,-0.08272339,0–10,0.31825986,0.25992404,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES economia,Meratese,5.83530854,5.83960965,-0.00430112,0–10,0.31825986,0.01351449,1242,24,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES economia,Milano,5.60737978,5.83960965,-0.23222987,0–10,0.31825986,0.72968633,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES economia,Monza,5.77056679,5.83960965,-0.06904286,0–10,0.31825986,0.21693864,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES economia,Olgiate Molgora,5.74278885,5.83960965,-0.09682080,0–10,0.31825986,0.30421933,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES economia,Seregno,6.25589152,5.83960965,0.41628187,0–10,0.31825986,-1.30799362,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES economia,Vimercate,5.41939682,5.83960965,-0.42021284,0–10,0.31825986,1.32034507,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES economia,Vimercatese,5.68927184,5.83960965,-0.15033781,0–10,0.31825986,0.47237440,1242,30,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES generale,Brianza centrale allargata,6.27591893,5.96915730,0.30676163,0–10,0.44673406,-0.68667616,1242,31,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES generale,Busto Arsizio,6.37370718,5.96915730,0.40454988,0–10,0.44673406,-0.90557206,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES generale,Dieci province,5.96915730,5.96915730,0.00000000,0–10,0.44673406,-0.00000000,1242,1242,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES generale,Merate,5.91499151,5.96915730,-0.05416580,0–10,0.44673406,0.12124841,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES generale,Meratese,6.03140039,5.96915730,0.06224309,0–10,0.44673406,-0.13932918,1242,24,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES generale,Milano,5.62492081,5.96915730,-0.34423650,0–10,0.44673406,0.77056247,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES generale,Monza,5.85014209,5.96915730,-0.11901521,0–10,0.44673406,0.26641178,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES generale,Olgiate Molgora,5.91445607,5.96915730,-0.05470123,0–10,0.44673406,0.12244697,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES generale,Seregno,6.49203148,5.96915730,0.52287418,0–10,0.44673406,-1.17043725,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES generale,Vimercate,5.47085487,5.96915730,-0.49830244,0–10,0.44673406,1.11543418,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES generale,Vimercatese,5.79986827,5.96915730,-0.16928903,0–10,0.44673406,0.37894812,1242,30,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES integrazione europea,Brianza centrale allargata,4.79718760,4.98085173,-0.18366412,1–7,0.33652567,-0.54576556,1242,31,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES integrazione europea,Busto Arsizio,4.74622588,4.98085173,-0.23462585,1–7,0.33652567,-0.69720044,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES integrazione europea,Dieci province,4.98085173,4.98085173,0.00000000,1–7,0.33652567,0.00000000,1242,1242,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES integrazione europea,Merate,4.99548319,4.98085173,0.01463146,1–7,0.33652567,0.04347800,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES integrazione europea,Meratese,4.88243984,4.98085173,-0.09841189,1–7,0.33652567,-0.29243500,1242,24,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES integrazione europea,Milano,5.21234992,4.98085173,0.23149819,1–7,0.33652567,0.68790648,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES integrazione europea,Monza,5.08992157,4.98085173,0.10906985,1–7,0.33652567,0.32410557,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES integrazione europea,Olgiate Molgora,4.94436031,4.98085173,-0.03649142,1–7,0.33652567,-0.10843576,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES integrazione europea,Seregno,4.67480688,4.98085173,-0.30604484,1–7,0.33652567,-0.90942494,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES integrazione europea,Vimercate,5.23837056,4.98085173,0.25751883,1–7,0.33652567,0.76522789,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES integrazione europea,Vimercatese,5.05736907,4.98085173,0.07651734,1–7,0.33652567,0.22737446,1242,30,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES valori,Brianza centrale allargata,6.61233976,6.28552759,0.32681216,0–10,0.44369185,-0.73657463,1242,31,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES valori,Busto Arsizio,6.72509721,6.28552759,0.43956961,0–10,0.44369185,-0.99070923,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES valori,Dieci province,6.28552759,6.28552759,0.00000000,0–10,0.44369185,-0.00000000,1242,1242,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES valori,Merate,6.21463477,6.28552759,-0.07089282,0–10,0.44369185,0.15977941,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES valori,Meratese,6.31449932,6.28552759,0.02897173,0–10,0.44369185,-0.06529696,1242,24,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES valori,Milano,5.92799437,6.28552759,-0.35753322,0–10,0.44369185,0.80581426,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES valori,Monza,6.17193621,6.28552759,-0.11359138,0–10,0.44369185,0.25601413,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES valori,Olgiate Molgora,6.21067826,6.28552759,-0.07484933,0–10,0.44369185,0.16869665,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES valori,Seregno,6.84938623,6.28552759,0.56385864,0–10,0.44369185,-1.27083388,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES valori,Vimercate,5.71275382,6.28552759,-0.57277377,0–10,0.44369185,1.29092695,1242,1,"CHES, ondata di un altro anno",93.35764435
+camera_2008,CHES valori,Vimercatese,6.08557960,6.28552759,-0.19994800,0–10,0.44369185,0.45064608,1242,30,"CHES, ondata di un altro anno",93.35764435
+camera_2008,Saldo atlante,Brianza centrale allargata,-29.83915730,-18.80033141,-11.03882589,pp,15.73124487,-0.70171344,1242,31,Ricostruzione già verificata,
+camera_2008,Saldo atlante,Busto Arsizio,-34.61449410,-18.80033141,-15.81416269,pp,15.73124487,-1.00527090,1242,1,Ricostruzione già verificata,
+camera_2008,Saldo atlante,Dieci province,-18.80033141,-18.80033141,0.00000000,pp,15.73124487,0.00000000,1242,1242,Ricostruzione già verificata,
+camera_2008,Saldo atlante,Merate,-15.16005637,-18.80033141,3.64027504,pp,15.73124487,0.23140413,1242,1,Ricostruzione già verificata,
+camera_2008,Saldo atlante,Meratese,-19.71400588,-18.80033141,-0.91367447,pp,15.73124487,-0.05808024,1242,24,Ricostruzione già verificata,
+camera_2008,Saldo atlante,Milano,-7.67806431,-18.80033141,11.12226710,pp,15.73124487,0.70701761,1242,1,Ricostruzione già verificata,
+camera_2008,Saldo atlante,Monza,-14.83332271,-18.80033141,3.96700870,pp,15.73124487,0.25217386,1242,1,Ricostruzione già verificata,
+camera_2008,Saldo atlante,Olgiate Molgora,-15.50747038,-18.80033141,3.29286103,pp,15.73124487,0.20931980,1242,1,Ricostruzione già verificata,
+camera_2008,Saldo atlante,Seregno,-39.04216739,-18.80033141,-20.24183598,pp,15.73124487,-1.28672817,1242,1,Ricostruzione già verificata,
+camera_2008,Saldo atlante,Vimercate,1.79828901,-18.80033141,20.59862042,pp,15.73124487,1.30940816,1242,1,Ricostruzione già verificata,
+camera_2008,Saldo atlante,Vimercatese,-12.02107143,-18.80033141,6.77925997,pp,15.73124487,0.43094237,1242,30,Ricostruzione già verificata,
+camera_2013,CHES economia,Brianza centrale allargata,5.65154030,5.54872754,0.10281276,0–10,0.29811371,-0.34487767,1242,31,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES economia,Busto Arsizio,5.72045430,5.54872754,0.17172676,0–10,0.29811371,-0.57604448,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES economia,Dieci province,5.54872754,5.54872754,0.00000000,0–10,0.29811371,-0.00000000,1242,1242,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES economia,Merate,5.65038667,5.54872754,0.10165913,0–10,0.29811371,-0.34100790,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES economia,Meratese,5.57659114,5.54872754,0.02786360,0–10,0.29811371,-0.09346635,1242,24,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES economia,Milano,5.42015245,5.54872754,-0.12857509,0–10,0.29811371,0.43129544,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES economia,Monza,5.52855799,5.54872754,-0.02016955,0–10,0.29811371,0.06765723,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES economia,Olgiate Molgora,5.53559929,5.54872754,-0.01312824,0–10,0.29811371,0.04403771,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES economia,Seregno,5.80417180,5.54872754,0.25544426,0–10,0.29811371,-0.85686855,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES economia,Vimercate,5.33779142,5.54872754,-0.21093611,0–10,0.29811371,0.70756931,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES economia,Vimercatese,5.38941537,5.54872754,-0.15931217,0–10,0.29811371,0.53440068,1242,30,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES generale,Brianza centrale allargata,5.72860985,5.53685632,0.19175353,0–10,0.38262604,-0.50115129,1242,31,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES generale,Busto Arsizio,5.77939334,5.53685632,0.24253702,0–10,0.38262604,-0.63387485,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES generale,Dieci province,5.53685632,5.53685632,0.00000000,0–10,0.38262604,-0.00000000,1242,1242,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES generale,Merate,5.47133450,5.53685632,-0.06552182,0–10,0.38262604,0.17124245,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES generale,Meratese,5.52104348,5.53685632,-0.01581284,0–10,0.38262604,0.04132713,1242,24,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES generale,Milano,5.19314809,5.53685632,-0.34370823,0–10,0.38262604,0.89828760,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES generale,Monza,5.38474489,5.53685632,-0.15211143,0–10,0.38262604,0.39754595,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES generale,Olgiate Molgora,5.50748556,5.53685632,-0.02937076,0–10,0.38262604,0.07676101,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES generale,Seregno,5.88495727,5.53685632,0.34810095,0–10,0.38262604,-0.90976807,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES generale,Vimercate,5.14214303,5.53685632,-0.39471329,0–10,0.38262604,1.03159025,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES generale,Vimercatese,5.33320690,5.53685632,-0.20364942,0–10,0.38262604,0.53224140,1242,30,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES integrazione europea,Brianza centrale allargata,4.08173244,4.25327063,-0.17153819,1–7,0.25375601,-0.67599657,1242,31,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES integrazione europea,Busto Arsizio,4.09979396,4.25327063,-0.15347666,1–7,0.25375601,-0.60481982,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES integrazione europea,Dieci province,4.25327063,4.25327063,0.00000000,1–7,0.25375601,0.00000000,1242,1242,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES integrazione europea,Merate,4.51749032,4.25327063,0.26421969,1–7,0.25375601,1.04123520,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES integrazione europea,Meratese,4.31422013,4.25327063,0.06094950,1–7,0.25375601,0.24018937,1242,24,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES integrazione europea,Milano,4.65070494,4.25327063,0.39743432,1–7,0.25375601,1.56620650,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES integrazione europea,Monza,4.49229321,4.25327063,0.23902259,1–7,0.25375601,0.94193861,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES integrazione europea,Olgiate Molgora,4.27379384,4.25327063,0.02052322,1–7,0.25375601,0.08087775,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES integrazione europea,Seregno,4.08873269,4.25327063,-0.16453794,1–7,0.25375601,-0.64841002,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES integrazione europea,Vimercate,4.61343890,4.25327063,0.36016827,1–7,0.25375601,1.41934871,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES integrazione europea,Vimercatese,4.33312033,4.25327063,0.07984970,1–7,0.25375601,0.31467116,1242,30,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES valori,Brianza centrale allargata,5.28360489,5.05769515,0.22590974,0–10,0.54506500,-0.41446386,1242,31,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES valori,Busto Arsizio,5.38565315,5.05769515,0.32795800,0–10,0.54506500,-0.60168604,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES valori,Dieci province,5.05769515,5.05769515,0.00000000,0–10,0.54506500,-0.00000000,1242,1242,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES valori,Merate,5.02726491,5.05769515,-0.03043024,0–10,0.54506500,0.05582865,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES valori,Meratese,5.03183160,5.05769515,-0.02586355,0–10,0.54506500,0.04745040,1242,24,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES valori,Milano,4.68588303,5.05769515,-0.37181212,0–10,0.54506500,0.68214271,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES valori,Monza,4.87773386,5.05769515,-0.17996129,0–10,0.54506500,0.33016482,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES valori,Olgiate Molgora,5.01403698,5.05769515,-0.04365817,0–10,0.54506500,0.08009719,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES valori,Seregno,5.54731136,5.05769515,0.48961621,0–10,0.54506500,-0.89827123,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES valori,Vimercate,4.53220558,5.05769515,-0.52548957,0–10,0.54506500,0.96408606,1242,1,"CHES, ondata di un altro anno",96.39158113
+camera_2013,CHES valori,Vimercatese,4.74915295,5.05769515,-0.30854220,0–10,0.54506500,0.56606496,1242,30,"CHES, ondata di un altro anno",96.39158113
+camera_2013,Saldo atlante,Brianza centrale allargata,-12.94891332,-5.42964905,-7.51926427,pp,13.49839138,-0.55704891,1242,31,Ricostruzione già verificata,
+camera_2013,Saldo atlante,Busto Arsizio,-15.76806124,-5.42964905,-10.33841218,pp,13.49839138,-0.76589957,1242,1,Ricostruzione già verificata,
+camera_2013,Saldo atlante,Dieci province,-5.42964905,-5.42964905,0.00000000,pp,13.49839138,0.00000000,1242,1242,Ricostruzione già verificata,
+camera_2013,Saldo atlante,Merate,0.00000000,-5.42964905,5.42964905,pp,13.49839138,0.40224416,1242,1,Ricostruzione già verificata,
+camera_2013,Saldo atlante,Meratese,-2.64982630,-5.42964905,2.77982275,pp,13.49839138,0.20593734,1242,24,Ricostruzione già verificata,
+camera_2013,Saldo atlante,Milano,6.50229763,-5.42964905,11.93194669,pp,13.49839138,0.88395323,1242,1,Ricostruzione già verificata,
+camera_2013,Saldo atlante,Monza,0.83433997,-5.42964905,6.26398902,pp,13.49839138,0.46405448,1242,1,Ricostruzione già verificata,
+camera_2013,Saldo atlante,Olgiate Molgora,-1.48066904,-5.42964905,3.94898001,pp,13.49839138,0.29255190,1242,1,Ricostruzione già verificata,
+camera_2013,Saldo atlante,Seregno,-19.45116101,-5.42964905,-14.02151195,pp,13.49839138,-1.03875429,1242,1,Ricostruzione già verificata,
+camera_2013,Saldo atlante,Vimercate,12.67430279,-5.42964905,18.10395184,pp,13.49839138,1.34119328,1242,1,Ricostruzione già verificata,
+camera_2013,Saldo atlante,Vimercatese,2.80903195,-5.42964905,8.23868100,pp,13.49839138,0.61034539,1242,30,Ricostruzione già verificata,
+camera_2018,CHES economia,Brianza centrale allargata,5.58031748,5.47547435,0.10484313,0–10,0.35752624,-0.29324596,1243,31,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES economia,Busto Arsizio,5.61939159,5.47547435,0.14391725,0–10,0.35752624,-0.40253618,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES economia,Dieci province,5.47547435,5.47547435,0.00000000,0–10,0.35752624,-0.00000000,1243,1243,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES economia,Merate,5.39458499,5.47547435,-0.08088936,0–10,0.35752624,0.22624733,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES economia,Meratese,5.48284171,5.47547435,0.00736736,0–10,0.35752624,-0.02060650,1243,24,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES economia,Milano,5.21521248,5.47547435,-0.26026187,0–10,0.35752624,0.72795180,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES economia,Monza,5.31633659,5.47547435,-0.15913775,0–10,0.35752624,0.44510791,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES economia,Olgiate Molgora,5.55552144,5.47547435,0.08004709,0–10,0.35752624,-0.22389151,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES economia,Seregno,5.70035008,5.47547435,0.22487573,0–10,0.35752624,-0.62897686,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES economia,Vimercate,5.01211371,5.47547435,-0.46336064,0–10,0.35752624,1.29601855,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES economia,Vimercatese,5.23829236,5.47547435,-0.23718199,0–10,0.35752624,0.66339745,1243,30,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES generale,Brianza centrale allargata,6.14203980,5.97273620,0.16930360,0–10,0.38771915,-0.43666556,1243,31,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES generale,Busto Arsizio,6.11872081,5.97273620,0.14598461,0–10,0.38771915,-0.37652153,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES generale,Dieci province,5.97273620,5.97273620,0.00000000,0–10,0.38771915,-0.00000000,1243,1243,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES generale,Merate,5.73300841,5.97273620,-0.23972779,0–10,0.38771915,0.61830269,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES generale,Meratese,5.95769451,5.97273620,-0.01504170,0–10,0.38771915,0.03879534,1243,24,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES generale,Milano,5.42007091,5.97273620,-0.55266530,0–10,0.38771915,1.42542689,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES generale,Monza,5.65136464,5.97273620,-0.32137157,0–10,0.38771915,0.82887721,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES generale,Olgiate Molgora,6.00836622,5.97273620,0.03563001,0–10,0.38771915,-0.09189645,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES generale,Seregno,6.22317360,5.97273620,0.25043740,0–10,0.38771915,-0.64592476,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES generale,Vimercate,5.36568848,5.97273620,-0.60704773,0–10,0.38771915,1.56568932,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES generale,Vimercatese,5.73625939,5.97273620,-0.23647681,0–10,0.38771915,0.60991780,1243,30,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES integrazione europea,Brianza centrale allargata,3.86757674,4.02878329,-0.16120655,1–7,0.27203050,-0.59260471,1243,31,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES integrazione europea,Busto Arsizio,3.95759515,4.02878329,-0.07118814,1–7,0.27203050,-0.26169177,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES integrazione europea,Dieci province,4.02878329,4.02878329,0.00000000,1–7,0.27203050,0.00000000,1243,1243,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES integrazione europea,Merate,4.31888076,4.02878329,0.29009747,1–7,0.27203050,1.06641523,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES integrazione europea,Meratese,4.05800419,4.02878329,0.02922090,1–7,0.27203050,0.10741772,1243,24,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES integrazione europea,Milano,4.61290968,4.02878329,0.58412639,1–7,0.27203050,2.14728273,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES integrazione europea,Monza,4.37187187,4.02878329,0.34308858,1–7,0.27203050,1.26121365,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES integrazione europea,Olgiate Molgora,4.07324122,4.02878329,0.04445793,1–7,0.27203050,0.16342996,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES integrazione europea,Seregno,3.86146057,4.02878329,-0.16732272,1–7,0.27203050,-0.61508810,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES integrazione europea,Vimercate,4.50226741,4.02878329,0.47348412,1–7,0.27203050,1.74055529,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES integrazione europea,Vimercatese,4.15742387,4.02878329,0.12864058,1–7,0.27203050,0.47289029,1243,30,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES valori,Brianza centrale allargata,5.70224511,5.47524445,0.22700066,0–10,0.51463027,-0.44109464,1243,31,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES valori,Busto Arsizio,5.66407650,5.47524445,0.18883204,0–10,0.51463027,-0.36692758,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES valori,Dieci province,5.47524445,5.47524445,0.00000000,0–10,0.51463027,-0.00000000,1243,1243,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES valori,Merate,5.17199231,5.47524445,-0.30325214,0–10,0.51463027,0.58926215,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES valori,Meratese,5.48209447,5.47524445,0.00685001,0–10,0.51463027,-0.01331055,1243,24,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES valori,Milano,4.66076183,5.47524445,-0.81448262,0–10,0.51463027,1.58265586,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES valori,Monza,5.04078330,5.47524445,-0.43446115,0–10,0.51463027,0.84421997,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES valori,Olgiate Molgora,5.56671803,5.47524445,0.09147357,0–10,0.51463027,-0.17774620,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES valori,Seregno,5.78970809,5.47524445,0.31446364,0–10,0.51463027,-0.61104768,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES valori,Vimercate,4.71458425,5.47524445,-0.76066020,0–10,0.51463027,1.47807124,1243,1,"CHES, ondata di un altro anno",94.85377764
+camera_2018,CHES valori,Vimercatese,5.18066703,5.47524445,-0.29457742,0–10,0.51463027,0.57240594,1243,30,"CHES, ondata di un altro anno",94.85377764
+camera_2018,Saldo atlante,Brianza centrale allargata,-25.85181506,-18.43624020,-7.41557486,pp,12.93369971,-0.57335295,1243,31,Ricostruzione già verificata,
+camera_2018,Saldo atlante,Busto Arsizio,-25.18716459,-18.43624020,-6.75092440,pp,12.93369971,-0.52196390,1243,1,Ricostruzione già verificata,
+camera_2018,Saldo atlante,Dieci province,-18.43624020,-18.43624020,0.00000000,pp,12.93369971,0.00000000,1243,1243,Ricostruzione già verificata,
+camera_2018,Saldo atlante,Merate,-8.07142857,-18.43624020,10.36481163,pp,12.93369971,0.80138026,1243,1,Ricostruzione già verificata,
+camera_2018,Saldo atlante,Meratese,-16.77264917,-18.43624020,1.66359103,pp,12.93369971,0.12862453,1243,24,Ricostruzione già verificata,
+camera_2018,Saldo atlante,Milano,2.76857886,-18.43624020,21.20481906,pp,12.93369971,1.63950142,1243,1,Ricostruzione già verificata,
+camera_2018,Saldo atlante,Monza,-7.35331835,-18.43624020,11.08292185,pp,12.93369971,0.85690267,1243,1,Ricostruzione già verificata,
+camera_2018,Saldo atlante,Olgiate Molgora,-16.54357459,-18.43624020,1.89266561,pp,12.93369971,0.14633598,1243,1,Ricostruzione già verificata,
+camera_2018,Saldo atlante,Seregno,-28.51110416,-18.43624020,-10.07486396,pp,12.93369971,-0.77896226,1243,1,Ricostruzione già verificata,
+camera_2018,Saldo atlante,Vimercate,2.76440744,-18.43624020,21.20064764,pp,12.93369971,1.63917890,1243,1,Ricostruzione già verificata,
+camera_2018,Saldo atlante,Vimercatese,-10.74829508,-18.43624020,7.68794512,pp,12.93369971,0.59441191,1243,30,Ricostruzione già verificata,
+camera_2022,CHES economia,Brianza centrale allargata,5.33729147,5.16911022,0.16818125,0–10,0.27844420,-0.60400343,1243,31,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES economia,Busto Arsizio,5.31837949,5.16911022,0.14926927,0–10,0.27844420,-0.53608325,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES economia,Dieci province,5.16911022,5.16911022,0.00000000,0–10,0.27844420,-0.00000000,1243,1243,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES economia,Merate,5.03523420,5.16911022,-0.13387602,0–10,0.27844420,0.48080016,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES economia,Meratese,5.19040726,5.16911022,0.02129704,0–10,0.27844420,-0.07648584,1243,24,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES economia,Milano,4.67505561,5.16911022,-0.49405461,0–10,0.27844420,1.77433971,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES economia,Monza,4.98613519,5.16911022,-0.18297503,0–10,0.27844420,0.65713356,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES economia,Olgiate Molgora,5.07232371,5.16911022,-0.09678651,0–10,0.27844420,0.34759751,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES economia,Seregno,5.36328558,5.16911022,0.19417536,0–10,0.27844420,-0.69735823,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES economia,Vimercate,4.77674784,5.16911022,-0.39236238,0–10,0.27844420,1.40912390,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES economia,Vimercatese,5.02616033,5.16911022,-0.14294989,0–10,0.27844420,0.51338792,1243,30,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES generale,Brianza centrale allargata,6.11543349,5.89690216,0.21853134,0–10,0.43031114,-0.50784495,1243,31,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES generale,Busto Arsizio,6.08943542,5.89690216,0.19253326,0–10,0.43031114,-0.44742803,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES generale,Dieci province,5.89690216,5.89690216,0.00000000,0–10,0.43031114,-0.00000000,1243,1243,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES generale,Merate,5.59167072,5.89690216,-0.30523144,0–10,0.43031114,0.70932731,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES generale,Meratese,5.87424414,5.89690216,-0.02265802,0–10,0.43031114,0.05265496,1243,24,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES generale,Milano,5.05966300,5.89690216,-0.83723915,0–10,0.43031114,1.94565997,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES generale,Monza,5.49046873,5.89690216,-0.40643343,0–10,0.43031114,0.94451060,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES generale,Olgiate Molgora,5.73447150,5.89690216,-0.16243065,0–10,0.43031114,0.37747257,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES generale,Seregno,6.15318224,5.89690216,0.25628009,0–10,0.43031114,-0.59556926,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES generale,Vimercate,5.24790675,5.89690216,-0.64899540,0–10,0.43031114,1.50820034,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES generale,Vimercatese,5.67602747,5.89690216,-0.22087468,0–10,0.43031114,0.51329065,1243,30,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES integrazione europea,Brianza centrale allargata,4.49456819,4.62102890,-0.12646071,1–7,0.30608945,-0.41314952,1243,31,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES integrazione europea,Busto Arsizio,4.51989794,4.62102890,-0.10113096,1–7,0.30608945,-0.33039676,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES integrazione europea,Dieci province,4.62102890,4.62102890,0.00000000,1–7,0.30608945,0.00000000,1243,1243,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES integrazione europea,Merate,4.92710458,4.62102890,0.30607568,1–7,0.30608945,0.99995503,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES integrazione europea,Meratese,4.67636459,4.62102890,0.05533569,1–7,0.30608945,0.18078274,1243,24,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES integrazione europea,Milano,5.25388636,4.62102890,0.63285746,1–7,0.30608945,2.06755725,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES integrazione europea,Monza,5.01694104,4.62102890,0.39591214,1–7,0.30608945,1.29345243,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES integrazione europea,Olgiate Molgora,4.69489669,4.62102890,0.07386779,1–7,0.30608945,0.24132747,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES integrazione europea,Seregno,4.51168391,4.62102890,-0.10934499,1–7,0.30608945,-0.35723214,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES integrazione europea,Vimercate,5.09353259,4.62102890,0.47250370,1–7,0.30608945,1.54367849,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES integrazione europea,Vimercatese,4.75138158,4.62102890,0.13035268,1–7,0.30608945,0.42586465,1243,30,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES valori,Brianza centrale allargata,5.96461455,5.71496677,0.24964778,0–10,0.51807471,-0.48187602,1243,31,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES valori,Busto Arsizio,5.93358329,5.71496677,0.21861652,0–10,0.51807471,-0.42197876,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES valori,Dieci province,5.71496677,5.71496677,0.00000000,0–10,0.51807471,-0.00000000,1243,1243,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES valori,Merate,5.30657045,5.71496677,-0.40839632,0–10,0.51807471,0.78829619,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES valori,Meratese,5.66996229,5.71496677,-0.04500448,0–10,0.51807471,0.08686870,1243,24,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES valori,Milano,4.67275576,5.71496677,-1.04221101,0–10,0.51807471,2.01170024,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES valori,Monza,5.18372561,5.71496677,-0.53124116,0–10,0.51807471,1.02541420,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES valori,Olgiate Molgora,5.51358331,5.71496677,-0.20138346,0–10,0.51807471,0.38871511,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES valori,Seregno,6.01319718,5.71496677,0.29823040,0–10,0.51807471,-0.57565135,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES valori,Vimercate,4.92706904,5.71496677,-0.78789773,0–10,0.51807471,1.52081876,1243,1,"CHES, ondata di un altro anno",93.76056883
+camera_2022,CHES valori,Vimercatese,5.45517361,5.71496677,-0.25979316,0–10,0.51807471,0.50145887,1243,30,"CHES, ondata di un altro anno",93.76056883
+camera_2022,Saldo atlante,Brianza centrale allargata,-29.68223724,-21.44324159,-8.23899565,pp,13.23798730,-0.62237525,1243,31,Ricostruzione già verificata,
+camera_2022,Saldo atlante,Busto Arsizio,-28.95530783,-21.44324159,-7.51206624,pp,13.23798730,-0.56746287,1243,1,Ricostruzione già verificata,
+camera_2022,Saldo atlante,Dieci province,-21.44324159,-21.44324159,0.00000000,pp,13.23798730,0.00000000,1243,1243,Ricostruzione già verificata,
+camera_2022,Saldo atlante,Merate,-12.67748479,-21.44324159,8.76575680,pp,13.23798730,0.66216688,1243,1,Ricostruzione già verificata,
+camera_2022,Saldo atlante,Meratese,-20.99362604,-21.44324159,0.44961555,pp,13.23798730,0.03396404,1243,24,Ricostruzione già verificata,
+camera_2022,Saldo atlante,Milano,5.28780597,-21.44324159,26.73104756,pp,13.23798730,2.01926826,1243,1,Ricostruzione già verificata,
+camera_2022,Saldo atlante,Monza,-9.82957705,-21.44324159,11.61366454,pp,13.23798730,0.87729836,1243,1,Ricostruzione già verificata,
+camera_2022,Saldo atlante,Olgiate Molgora,-16.95849546,-21.44324159,4.48474613,pp,13.23798730,0.33877855,1243,1,Ricostruzione già verificata,
+camera_2022,Saldo atlante,Seregno,-30.93528292,-21.44324159,-9.49204133,pp,13.23798730,-0.71703055,1243,1,Ricostruzione già verificata,
+camera_2022,Saldo atlante,Vimercate,-1.47306706,-21.44324159,19.97017453,pp,13.23798730,1.50855066,1243,1,Ricostruzione già verificata,
+camera_2022,Saldo atlante,Vimercatese,-15.12373225,-21.44324159,6.31950934,pp,13.23798730,0.47737690,1243,30,Ricostruzione già verificata,
+europee_1979,Saldo atlante,Brianza centrale allargata,43.18784100,43.96944250,-0.78160151,pp,12.27129808,-0.06369347,1240,31,Ricostruzione già verificata,
+europee_1979,Saldo atlante,Busto Arsizio,37.38003383,43.96944250,-6.58940868,pp,12.27129808,-0.53697731,1240,1,Ricostruzione già verificata,
+europee_1979,Saldo atlante,Dieci province,43.96944250,43.96944250,0.00000000,pp,12.27129808,0.00000000,1240,1240,Ricostruzione già verificata,
+europee_1979,Saldo atlante,Merate,32.31386025,43.96944250,-11.65558225,pp,12.27129808,-0.94982472,1240,1,Ricostruzione già verificata,
+europee_1979,Saldo atlante,Meratese,35.51393652,43.96944250,-8.45550599,pp,12.27129808,-0.68904740,1240,24,Ricostruzione già verificata,
+europee_1979,Saldo atlante,Milano,42.47906033,43.96944250,-1.49038217,pp,12.27129808,-0.12145269,1240,1,Ricostruzione già verificata,
+europee_1979,Saldo atlante,Monza,40.31392658,43.96944250,-3.65551592,pp,12.27129808,-0.29789154,1240,1,Ricostruzione già verificata,
+europee_1979,Saldo atlante,Olgiate Molgora,31.47410359,43.96944250,-12.49533892,pp,12.27129808,-1.01825731,1240,1,Ricostruzione già verificata,
+europee_1979,Saldo atlante,Seregno,36.86309074,43.96944250,-7.10635176,pp,12.27129808,-0.57910351,1240,1,Ricostruzione già verificata,
+europee_1979,Saldo atlante,Vimercate,44.45448856,43.96944250,0.48504606,pp,12.27129808,0.03952687,1240,1,Ricostruzione già verificata,
+europee_1979,Saldo atlante,Vimercatese,46.32442309,43.96944250,2.35498059,pp,12.27129808,0.19190966,1240,29,Ricostruzione già verificata,
+europee_1984,Ray integrazione europea,Brianza centrale allargata,5.97052369,5.90263353,0.06789016,1–7,0.12081359,0.56194137,1240,31,Ricostruzione già verificata,99.56161400
+europee_1984,Ray integrazione europea,Busto Arsizio,5.86602441,5.90263353,-0.03660912,1–7,0.12081359,-0.30302154,1240,1,Ricostruzione già verificata,99.56161400
+europee_1984,Ray integrazione europea,Dieci province,5.90263353,5.90263353,0.00000000,1–7,0.12081359,0.00000000,1240,1240,Ricostruzione già verificata,99.56161400
+europee_1984,Ray integrazione europea,Merate,6.03049271,5.90263353,0.12785918,1–7,0.12081359,1.05831782,1240,1,Ricostruzione già verificata,99.56161400
+europee_1984,Ray integrazione europea,Meratese,6.04322716,5.90263353,0.14059363,1–7,0.12081359,1.16372359,1240,23,Ricostruzione già verificata,99.56161400
+europee_1984,Ray integrazione europea,Milano,5.80676189,5.90263353,-0.09587164,1–7,0.12081359,-0.79355010,1240,1,Ricostruzione già verificata,99.56161400
+europee_1984,Ray integrazione europea,Monza,5.94537143,5.90263353,0.04273790,1–7,0.12081359,0.35375075,1240,1,Ricostruzione già verificata,99.56161400
+europee_1984,Ray integrazione europea,Olgiate Molgora,6.00162415,5.90263353,0.09899062,1–7,0.12081359,0.81936658,1240,1,Ricostruzione già verificata,99.56161400
+europee_1984,Ray integrazione europea,Seregno,5.93993097,5.90263353,0.03729744,1–7,0.12081359,0.30871886,1240,1,Ricostruzione già verificata,99.56161400
+europee_1984,Ray integrazione europea,Vimercate,6.00311069,5.90263353,0.10047716,1–7,0.12081359,0.83167096,1240,1,Ricostruzione già verificata,99.56161400
+europee_1984,Ray integrazione europea,Vimercatese,5.99547479,5.90263353,0.09284126,1–7,0.12081359,0.76846702,1240,30,Ricostruzione già verificata,99.56161400
+europee_1984,Saldo atlante,Brianza centrale allargata,42.19334485,43.91150532,-1.71816047,pp,12.08863777,-0.14213020,1240,31,Ricostruzione già verificata,
+europee_1984,Saldo atlante,Busto Arsizio,37.45680191,43.91150532,-6.45470342,pp,12.08863777,-0.53394795,1240,1,Ricostruzione già verificata,
+europee_1984,Saldo atlante,Dieci province,43.91150532,43.91150532,0.00000000,pp,12.08863777,0.00000000,1240,1240,Ricostruzione già verificata,
+europee_1984,Saldo atlante,Merate,32.16157205,43.91150532,-11.74993327,pp,12.08863777,-0.97198158,1240,1,Ricostruzione già verificata,
+europee_1984,Saldo atlante,Meratese,35.70929664,43.91150532,-8.20220868,pp,12.08863777,-0.67850562,1240,23,Ricostruzione già verificata,
+europee_1984,Saldo atlante,Milano,43.21635014,43.91150532,-0.69515518,pp,12.08863777,-0.05750484,1240,1,Ricostruzione già verificata,
+europee_1984,Saldo atlante,Monza,40.19927762,43.91150532,-3.71222771,pp,12.08863777,-0.30708404,1240,1,Ricostruzione già verificata,
+europee_1984,Saldo atlante,Olgiate Molgora,30.58143270,43.91150532,-13.33007262,pp,12.08863777,-1.10269435,1240,1,Ricostruzione già verificata,
+europee_1984,Saldo atlante,Seregno,37.02981558,43.91150532,-6.88168974,pp,12.08863777,-0.56926925,1240,1,Ricostruzione già verificata,
+europee_1984,Saldo atlante,Vimercate,44.08974359,43.91150532,0.17823827,pp,12.08863777,0.01474428,1240,1,Ricostruzione già verificata,
+europee_1984,Saldo atlante,Vimercatese,45.71335451,43.91150532,1.80184918,pp,12.08863777,0.14905312,1240,30,Ricostruzione già verificata,
+europee_1989,Ray integrazione europea,Brianza centrale allargata,5.98617020,5.93007893,0.05609127,1–7,0.09926840,0.56504657,1239,31,"Ray, riferimento 1988",95.18609649
+europee_1989,Ray integrazione europea,Busto Arsizio,5.86411129,5.93007893,-0.06596764,1–7,0.09926840,-0.66453818,1239,1,"Ray, riferimento 1988",95.18609649
+europee_1989,Ray integrazione europea,Dieci province,5.93007893,5.93007893,0.00000000,1–7,0.09926840,0.00000000,1239,1239,"Ray, riferimento 1988",95.18609649
+europee_1989,Ray integrazione europea,Merate,6.00276000,5.93007893,0.07268106,1–7,0.09926840,0.73216714,1239,1,"Ray, riferimento 1988",95.18609649
+europee_1989,Ray integrazione europea,Meratese,6.04534140,5.93007893,0.11526247,1–7,0.09926840,1.16111940,1239,23,"Ray, riferimento 1988",95.18609649
+europee_1989,Ray integrazione europea,Milano,5.82434844,5.93007893,-0.10573050,1–7,0.09926840,-1.06509720,1239,1,"Ray, riferimento 1988",95.18609649
+europee_1989,Ray integrazione europea,Monza,5.95300385,5.93007893,0.02292491,1–7,0.09926840,0.23093868,1239,1,"Ray, riferimento 1988",95.18609649
+europee_1989,Ray integrazione europea,Olgiate Molgora,6.02855173,5.93007893,0.09847279,1–7,0.09926840,0.99198526,1239,1,"Ray, riferimento 1988",95.18609649
+europee_1989,Ray integrazione europea,Seregno,5.92843276,5.93007893,-0.00164617,1–7,0.09926840,-0.01658303,1239,1,"Ray, riferimento 1988",95.18609649
+europee_1989,Ray integrazione europea,Vimercate,6.00781273,5.93007893,0.07773379,1–7,0.09926840,0.78306684,1239,1,"Ray, riferimento 1988",95.18609649
+europee_1989,Ray integrazione europea,Vimercatese,6.01489586,5.93007893,0.08481693,1–7,0.09926840,0.85442022,1239,30,"Ray, riferimento 1988",95.18609649
+europee_1989,Saldo atlante,Brianza centrale allargata,43.28447831,45.69445137,-2.40997307,pp,12.33396170,-0.19539327,1239,31,Ricostruzione già verificata,
+europee_1989,Saldo atlante,Busto Arsizio,38.02302175,45.69445137,-7.67142962,pp,12.33396170,-0.62197612,1239,1,Ricostruzione già verificata,
+europee_1989,Saldo atlante,Dieci province,45.69445137,45.69445137,0.00000000,pp,12.33396170,0.00000000,1239,1239,Ricostruzione già verificata,
+europee_1989,Saldo atlante,Merate,35.87176483,45.69445137,-9.82268654,pp,12.33396170,-0.79639347,1239,1,Ricostruzione già verificata,
+europee_1989,Saldo atlante,Meratese,38.37359578,45.69445137,-7.32085559,pp,12.33396170,-0.59355264,1239,23,Ricostruzione già verificata,
+europee_1989,Saldo atlante,Milano,48.71564174,45.69445137,3.02119037,pp,12.33396170,0.24494890,1239,1,Ricostruzione già verificata,
+europee_1989,Saldo atlante,Monza,43.75343974,45.69445137,-1.94101164,pp,12.33396170,-0.15737130,1239,1,Ricostruzione già verificata,
+europee_1989,Saldo atlante,Olgiate Molgora,36.16380608,45.69445137,-9.53064529,pp,12.33396170,-0.77271565,1239,1,Ricostruzione già verificata,
+europee_1989,Saldo atlante,Seregno,36.61081125,45.69445137,-9.08364013,pp,12.33396170,-0.73647384,1239,1,Ricostruzione già verificata,
+europee_1989,Saldo atlante,Vimercate,46.14409848,45.69445137,0.44964711,pp,12.33396170,0.03645602,1239,1,Ricostruzione già verificata,
+europee_1989,Saldo atlante,Vimercatese,47.76066182,45.69445137,2.06621044,pp,12.33396170,0.16752204,1239,30,Ricostruzione già verificata,
+europee_1994,Saldo atlante,Brianza centrale allargata,-45.00743668,-36.96273894,-8.04469774,pp,14.59895426,-0.55104616,1241,31,Ricostruzione già verificata,
+europee_1994,Saldo atlante,Busto Arsizio,-52.82672833,-36.96273894,-15.86398939,pp,14.59895426,-1.08665245,1241,1,Ricostruzione già verificata,
+europee_1994,Saldo atlante,Dieci province,-36.96273894,-36.96273894,0.00000000,pp,14.59895426,0.00000000,1241,1241,Ricostruzione già verificata,
+europee_1994,Saldo atlante,Merate,-38.60499421,-36.96273894,-1.64225527,pp,14.59895426,-0.11249129,1241,1,Ricostruzione già verificata,
+europee_1994,Saldo atlante,Meratese,-39.93061342,-36.96273894,-2.96787448,pp,14.59895426,-0.20329364,1241,24,Ricostruzione già verificata,
+europee_1994,Saldo atlante,Milano,-31.09593149,-36.96273894,5.86680745,pp,14.59895426,0.40186491,1241,1,Ricostruzione già verificata,
+europee_1994,Saldo atlante,Monza,-37.40514200,-36.96273894,-0.44240306,pp,14.59895426,-0.03030375,1241,1,Ricostruzione già verificata,
+europee_1994,Saldo atlante,Olgiate Molgora,-38.36231071,-36.96273894,-1.39957177,pp,14.59895426,-0.09586795,1241,1,Ricostruzione già verificata,
+europee_1994,Saldo atlante,Seregno,-51.87462805,-36.96273894,-14.91188911,pp,14.59895426,-1.02143543,1241,1,Ricostruzione già verificata,
+europee_1994,Saldo atlante,Vimercate,-23.32701646,-36.96273894,13.63572248,pp,14.59895426,0.93402049,1241,1,Ricostruzione già verificata,
+europee_1994,Saldo atlante,Vimercatese,-29.01402312,-36.96273894,7.94871582,pp,14.59895426,0.54447159,1241,30,Ricostruzione già verificata,
+europee_1999,CHES economia,Brianza centrale allargata,6.30919100,6.06413900,0.24505200,0–10,0.43091275,-0.56868125,1239,31,Ricostruzione già verificata,98.05887400
+europee_1999,CHES economia,Dieci province,6.06413900,6.06413900,0.00000000,0–10,0.43091275,-0.00000000,1239,1239,Ricostruzione già verificata,98.05887400
+europee_1999,CHES economia,Merate,6.07443700,6.06413900,0.01029800,0–10,0.43091275,-0.02389811,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES economia,Meratese,6.10259300,6.06413900,0.03845400,0–10,0.43091275,-0.08923848,1239,24,Ricostruzione già verificata,98.05887400
+europee_1999,CHES economia,Milano,5.85378300,6.06413900,-0.21035600,0–10,0.43091275,0.48816379,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES economia,Olgiate Molgora,6.08448100,6.06413900,0.02034200,0–10,0.43091275,-0.04720677,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES economia,Vimercate,5.63866700,6.06413900,-0.42547200,0–10,0.43091275,0.98737390,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES economia,Vimercatese,5.87409100,6.06413900,-0.19004800,0–10,0.43091275,0.44103592,1239,30,Ricostruzione già verificata,98.05887400
+europee_1999,CHES generale,Brianza centrale allargata,5.62593400,5.43463200,0.19130200,0–10,0.32294801,-0.59236159,1239,31,Ricostruzione già verificata,98.05887400
+europee_1999,CHES generale,Dieci province,5.43463200,5.43463200,0.00000000,0–10,0.32294801,-0.00000000,1239,1239,Ricostruzione già verificata,98.05887400
+europee_1999,CHES generale,Merate,5.37515000,5.43463200,-0.05948200,0–10,0.32294801,0.18418444,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES generale,Meratese,5.42801200,5.43463200,-0.00662000,0–10,0.32294801,0.02049866,1239,24,Ricostruzione già verificata,98.05887400
+europee_1999,CHES generale,Milano,5.29368800,5.43463200,-0.14094400,0–10,0.32294801,0.43642938,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES generale,Olgiate Molgora,5.39814400,5.43463200,-0.03648800,0–10,0.32294801,0.11298413,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES generale,Vimercate,5.06342400,5.43463200,-0.37120800,0–10,0.32294801,1.14943577,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES generale,Vimercatese,5.27086600,5.43463200,-0.16376600,0–10,0.32294801,0.50709710,1239,30,Ricostruzione già verificata,98.05887400
+europee_1999,"CHES generale, soli raccordi diretti",Brianza centrale allargata,5.54846600,5.32557800,0.22288800,0–10,0.34410331,-0.64773571,1239,31,Ricostruzione già verificata,
+europee_1999,"CHES generale, soli raccordi diretti",Dieci province,5.32557800,5.32557800,0.00000000,0–10,0.34410331,-0.00000000,1239,1239,Ricostruzione già verificata,
+europee_1999,"CHES generale, soli raccordi diretti",Merate,5.27837800,5.32557800,-0.04720000,0–10,0.34410331,0.13716811,1239,1,Ricostruzione già verificata,
+europee_1999,"CHES generale, soli raccordi diretti",Meratese,5.35689700,5.32557800,0.03131900,0–10,0.34410331,-0.09101627,1239,24,Ricostruzione già verificata,
+europee_1999,"CHES generale, soli raccordi diretti",Milano,5.13115800,5.32557800,-0.19442000,0–10,0.34410331,0.56500474,1239,1,Ricostruzione già verificata,
+europee_1999,"CHES generale, soli raccordi diretti",Olgiate Molgora,5.32251900,5.32557800,-0.00305900,0–10,0.34410331,0.00888977,1239,1,Ricostruzione già verificata,
+europee_1999,"CHES generale, soli raccordi diretti",Vimercate,4.95404000,5.32557800,-0.37153800,0–10,0.34410331,1.07972807,1239,1,Ricostruzione già verificata,
+europee_1999,"CHES generale, soli raccordi diretti",Vimercatese,5.17426100,5.32557800,-0.15131700,0–10,0.34410331,0.43974294,1239,30,Ricostruzione già verificata,
+europee_1999,CHES integrazione europea,Brianza centrale allargata,5.09129000,5.17374100,-0.08245100,1–7,0.19971200,-0.41284951,1239,31,Ricostruzione già verificata,98.05887400
+europee_1999,CHES integrazione europea,Dieci province,5.17374100,5.17374100,0.00000000,1–7,0.19971200,0.00000000,1239,1239,Ricostruzione già verificata,98.05887400
+europee_1999,CHES integrazione europea,Merate,5.31099500,5.17374100,0.13725400,1–7,0.19971200,0.68725967,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES integrazione europea,Meratese,5.21306200,5.17374100,0.03932100,1–7,0.19971200,0.19688852,1239,24,Ricostruzione già verificata,98.05887400
+europee_1999,CHES integrazione europea,Milano,5.30522100,5.17374100,0.13148000,1–7,0.19971200,0.65834804,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES integrazione europea,Olgiate Molgora,5.20981400,5.17374100,0.03607300,1–7,0.19971200,0.18062510,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES integrazione europea,Vimercate,5.43281800,5.17374100,0.25907700,1–7,0.19971200,1.29725307,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES integrazione europea,Vimercatese,5.28186700,5.17374100,0.10812600,1–7,0.19971200,0.54140964,1239,30,Ricostruzione già verificata,98.05887400
+europee_1999,CHES valori,Brianza centrale allargata,5.14311900,4.93144100,0.21167800,0–10,0.30228691,-0.70025526,1239,31,Ricostruzione già verificata,98.05887400
+europee_1999,CHES valori,Dieci province,4.93144100,4.93144100,0.00000000,0–10,0.30228691,-0.00000000,1239,1239,Ricostruzione già verificata,98.05887400
+europee_1999,CHES valori,Merate,4.79346100,4.93144100,-0.13798000,0–10,0.30228691,0.45645377,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES valori,Meratese,4.95661800,4.93144100,0.02517700,0–10,0.30228691,-0.08328842,1239,24,Ricostruzione già verificata,98.05887400
+europee_1999,CHES valori,Milano,4.75820200,4.93144100,-0.17323900,0–10,0.30228691,0.57309461,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES valori,Olgiate Molgora,4.91181700,4.93144100,-0.01962400,0–10,0.30228691,0.06491846,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES valori,Vimercate,4.62000800,4.93144100,-0.31143300,0–10,0.30228691,1.03025631,1239,1,Ricostruzione già verificata,98.05887400
+europee_1999,CHES valori,Vimercatese,4.82960200,4.93144100,-0.10183900,0–10,0.30228691,0.33689517,1239,30,Ricostruzione già verificata,98.05887400
+europee_1999,Saldo atlante,Brianza centrale allargata,-31.27764371,-22.28998604,-8.98765767,pp,14.69989210,-0.61140977,1239,31,Ricostruzione già verificata,
+europee_1999,Saldo atlante,Busto Arsizio,-36.64303129,-22.28998604,-14.35304526,pp,14.69989210,-0.97640480,1239,1,Ricostruzione già verificata,
+europee_1999,Saldo atlante,Dieci province,-22.28998604,-22.28998604,0.00000000,pp,14.69989210,0.00000000,1239,1239,Ricostruzione già verificata,
+europee_1999,Saldo atlante,Merate,-14.85482782,-22.28998604,7.43515822,pp,14.69989210,0.50579679,1239,1,Ricostruzione già verificata,
+europee_1999,Saldo atlante,Meratese,-17.75789424,-22.28998604,4.53209180,pp,14.69989210,0.30830783,1239,24,Ricostruzione già verificata,
+europee_1999,Saldo atlante,Milano,-17.58281401,-22.28998604,4.70717203,pp,14.69989210,0.32021813,1239,1,Ricostruzione già verificata,
+europee_1999,Saldo atlante,Monza,-21.18426429,-22.28998604,1.10572175,pp,14.69989210,0.07521972,1239,1,Ricostruzione già verificata,
+europee_1999,Saldo atlante,Olgiate Molgora,-18.41779975,-22.28998604,3.87218628,pp,14.69989210,0.26341597,1239,1,Ricostruzione già verificata,
+europee_1999,Saldo atlante,Seregno,-37.85805430,-22.28998604,-15.56806826,pp,14.69989210,-1.05906004,1239,1,Ricostruzione già verificata,
+europee_1999,Saldo atlante,Vimercate,-1.86472397,-22.28998604,20.42526207,pp,14.69989210,1.38948381,1239,1,Ricostruzione già verificata,
+europee_1999,Saldo atlante,Vimercatese,-13.45862826,-22.28998604,8.83135777,pp,14.69989210,0.60077705,1239,30,Ricostruzione già verificata,
+europee_2004,CHES economia,Brianza centrale allargata,5.80722199,5.55221095,0.25501104,0–10,0.42699530,-0.59722211,1238,31,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES economia,Busto Arsizio,5.86050851,5.55221095,0.30829756,0–10,0.42699530,-0.72201629,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES economia,Dieci province,5.55221095,5.55221095,0.00000000,0–10,0.42699530,-0.00000000,1238,1238,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES economia,Merate,5.60821541,5.55221095,0.05600446,0–10,0.42699530,-0.13115943,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES economia,Meratese,5.60953104,5.55221095,0.05732009,0–10,0.42699530,-0.13424057,1238,23,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES economia,Milano,5.33294466,5.55221095,-0.21926629,0–10,0.42699530,0.51350985,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES economia,Monza,5.46564017,5.55221095,-0.08657078,0–10,0.42699530,0.20274410,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES economia,Olgiate Molgora,5.46804489,5.55221095,-0.08416606,0–10,0.42699530,0.19711238,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES economia,Seregno,5.98857364,5.55221095,0.43636269,0–10,0.42699530,-1.02193793,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES economia,Vimercate,5.18527671,5.55221095,-0.36693424,0–10,0.42699530,0.85934024,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES economia,Vimercatese,5.36822245,5.55221095,-0.18398850,0–10,0.42699530,0.43089117,1238,30,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES generale,Brianza centrale allargata,5.89730552,5.63845577,0.25884975,0–10,0.45674273,-0.56672987,1238,31,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES generale,Busto Arsizio,5.97100225,5.63845577,0.33254649,0–10,0.45674273,-0.72808271,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES generale,Dieci province,5.63845577,5.63845577,0.00000000,0–10,0.45674273,-0.00000000,1238,1238,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES generale,Merate,5.60563811,5.63845577,-0.03281766,0–10,0.45674273,0.07185152,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES generale,Meratese,5.65321263,5.63845577,0.01475687,0–10,0.45674273,-0.03230892,1238,23,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES generale,Milano,5.30573541,5.63845577,-0.33272036,0–10,0.45674273,0.72846339,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES generale,Monza,5.49044217,5.63845577,-0.14801360,0–10,0.45674273,0.32406339,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES generale,Olgiate Molgora,5.51971890,5.63845577,-0.11873686,0–10,0.45674273,0.25996443,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES generale,Seregno,6.05748163,5.63845577,0.41902587,0–10,0.45674273,-0.91742207,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES generale,Vimercate,5.15547418,5.63845577,-0.48298159,0–10,0.45674273,1.05744777,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES generale,Vimercatese,5.40641871,5.63845577,-0.23203706,0–10,0.45674273,0.50802573,1238,30,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES integrazione europea,Brianza centrale allargata,4.52513024,4.70037533,-0.17524509,1–7,0.35097236,-0.49931306,1238,31,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES integrazione europea,Busto Arsizio,4.51075581,4.70037533,-0.18961952,1–7,0.35097236,-0.54026909,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES integrazione europea,Dieci province,4.70037533,4.70037533,0.00000000,1–7,0.35097236,0.00000000,1238,1238,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES integrazione europea,Merate,4.83723878,4.70037533,0.13686345,1–7,0.35097236,0.38995507,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES integrazione europea,Meratese,4.69801573,4.70037533,-0.00235960,1–7,0.35097236,-0.00672304,1238,23,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES integrazione europea,Milano,5.02245065,4.70037533,0.32207532,1–7,0.35097236,0.91766575,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES integrazione europea,Monza,4.91095836,4.70037533,0.21058303,1–7,0.35097236,0.59999890,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES integrazione europea,Olgiate Molgora,4.78571009,4.70037533,0.08533476,1–7,0.35097236,0.24313813,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES integrazione europea,Seregno,4.47636160,4.70037533,-0.22401373,1–7,0.35097236,-0.63826600,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES integrazione europea,Vimercate,5.14214152,4.70037533,0.44176619,1–7,0.35097236,1.25869225,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES integrazione europea,Vimercatese,4.87251809,4.70037533,0.17214276,1–7,0.35097236,0.49047383,1238,30,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES valori,Brianza centrale allargata,5.79356524,5.49790087,0.29566436,0–10,0.51168404,-0.57782605,1238,31,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES valori,Busto Arsizio,5.86482549,5.49790087,0.36692462,0–10,0.51168404,-0.71709217,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES valori,Dieci province,5.49790087,5.49790087,0.00000000,0–10,0.51168404,-0.00000000,1238,1238,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES valori,Merate,5.41808628,5.49790087,-0.07981460,0–10,0.51168404,0.15598415,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES valori,Meratese,5.49436623,5.49790087,-0.00353465,0–10,0.51168404,0.00690787,1238,23,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES valori,Milano,5.05032726,5.49790087,-0.44757361,0–10,0.51168404,0.87470701,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES valori,Monza,5.31370871,5.49790087,-0.18419216,0–10,0.51168404,0.35997246,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES valori,Olgiate Molgora,5.35654500,5.49790087,-0.14135587,0–10,0.51168404,0.27625618,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES valori,Seregno,5.97243984,5.49790087,0.47453896,0–10,0.51168404,-0.92740623,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES valori,Vimercate,4.92621086,5.49790087,-0.57169001,0–10,0.51168404,1.11727154,1238,1,"CHES, ondata di un altro anno",93.59672036
+europee_2004,CHES valori,Vimercatese,5.23704555,5.49790087,-0.26085532,0–10,0.51168404,0.50979766,1238,30,"CHES, ondata di un altro anno",93.59672036
+europee_2004,Saldo atlante,Brianza centrale allargata,-22.09643076,-11.77626110,-10.32016966,pp,16.12506414,-0.64000798,1238,31,Ricostruzione già verificata,
+europee_2004,Saldo atlante,Busto Arsizio,-24.44414225,-11.77626110,-12.66788115,pp,16.12506414,-0.78560191,1238,1,Ricostruzione già verificata,
+europee_2004,Saldo atlante,Dieci province,-11.77626110,-11.77626110,0.00000000,pp,16.12506414,0.00000000,1238,1238,Ricostruzione già verificata,
+europee_2004,Saldo atlante,Merate,-7.95315114,-11.77626110,3.82310996,pp,16.12506414,0.23709115,1238,1,Ricostruzione già verificata,
+europee_2004,Saldo atlante,Meratese,-9.73248883,-11.77626110,2.04377226,pp,16.12506414,0.12674506,1238,23,Ricostruzione già verificata,
+europee_2004,Saldo atlante,Milano,-2.17417752,-11.77626110,9.60208358,pp,16.12506414,0.59547568,1238,1,Ricostruzione già verificata,
+europee_2004,Saldo atlante,Monza,-7.91203521,-11.77626110,3.86422589,pp,16.12506414,0.23964096,1238,1,Ricostruzione già verificata,
+europee_2004,Saldo atlante,Olgiate Molgora,-6.23700624,-11.77626110,5.53925486,pp,16.12506414,0.34351831,1238,1,Ricostruzione già verificata,
+europee_2004,Saldo atlante,Seregno,-29.89184298,-11.77626110,-18.11558188,pp,16.12506414,-1.12344247,1238,1,Ricostruzione già verificata,
+europee_2004,Saldo atlante,Vimercate,8.87323944,-11.77626110,20.64950054,pp,16.12506414,1.28058409,1238,1,Ricostruzione già verificata,
+europee_2004,Saldo atlante,Vimercatese,-2.56151016,-11.77626110,9.21475094,pp,16.12506414,0.57145515,1238,30,Ricostruzione già verificata,
+europee_2009,CHES economia,Brianza centrale allargata,6.16565528,5.95468473,0.21097054,0–10,0.30201227,-0.69854957,1241,31,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES economia,Busto Arsizio,6.20761090,5.95468473,0.25292617,0–10,0.30201227,-0.83746984,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES economia,Dieci province,5.95468473,5.95468473,0.00000000,0–10,0.30201227,-0.00000000,1241,1241,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES economia,Merate,5.90541364,5.95468473,-0.04927109,0–10,0.30201227,0.16314268,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES economia,Meratese,5.91179637,5.95468473,-0.04288836,0–10,0.30201227,0.14200867,1241,24,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES economia,Milano,5.70433134,5.95468473,-0.25035339,0–10,0.30201227,0.82895106,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES economia,Monza,5.88661225,5.95468473,-0.06807249,0–10,0.30201227,0.22539643,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES economia,Olgiate Molgora,5.76456450,5.95468473,-0.19012023,0–10,0.30201227,0.62951161,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES economia,Seregno,6.31550715,5.95468473,0.36082242,0–10,0.30201227,-1.19472766,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES economia,Vimercate,5.49543855,5.95468473,-0.45924619,0–10,0.30201227,1.52062095,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES economia,Vimercatese,5.77906435,5.95468473,-0.17562038,0–10,0.30201227,0.58150081,1241,30,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES generale,Brianza centrale allargata,6.29420049,6.02352283,0.27067766,0–10,0.41890753,-0.64615134,1241,31,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES generale,Busto Arsizio,6.35343732,6.02352283,0.32991449,0–10,0.41890753,-0.78755924,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES generale,Dieci province,6.02352283,6.02352283,0.00000000,0–10,0.41890753,-0.00000000,1241,1241,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES generale,Merate,5.96933218,6.02352283,-0.05419065,0–10,0.41890753,0.12936183,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES generale,Meratese,6.03859478,6.02352283,0.01507196,0–10,0.41890753,-0.03597920,1241,24,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES generale,Milano,5.55334247,6.02352283,-0.47018035,0–10,0.41890753,1.12239652,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES generale,Monza,5.83108371,6.02352283,-0.19243912,0–10,0.41890753,0.45938329,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES generale,Olgiate Molgora,5.88062300,6.02352283,-0.14289982,0–10,0.41890753,0.34112499,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES generale,Seregno,6.45712280,6.02352283,0.43359997,0–10,0.41890753,-1.03507324,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES generale,Vimercate,5.43542334,6.02352283,-0.58809949,0–10,0.41890753,1.40388857,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES generale,Vimercatese,5.80345089,6.02352283,-0.22007193,0–10,0.41890753,0.52534729,1241,30,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES integrazione europea,Brianza centrale allargata,4.74015038,4.84757626,-0.10742588,1–7,0.26954773,-0.39854123,1241,31,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES integrazione europea,Busto Arsizio,4.69549633,4.84757626,-0.15207993,1–7,0.26954773,-0.56420409,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES integrazione europea,Dieci province,4.84757626,4.84757626,0.00000000,1–7,0.26954773,0.00000000,1241,1241,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES integrazione europea,Merate,4.90995999,4.84757626,0.06238373,1–7,0.26954773,0.23143853,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES integrazione europea,Meratese,4.80811604,4.84757626,-0.03946023,1–7,0.26954773,-0.14639421,1241,24,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES integrazione europea,Milano,5.15320612,4.84757626,0.30562985,1–7,0.26954773,1.13386173,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES integrazione europea,Monza,5.05319931,4.84757626,0.20562305,1–7,0.26954773,0.76284466,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES integrazione europea,Olgiate Molgora,4.85857121,4.84757626,0.01099494,1–7,0.26954773,0.04079034,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES integrazione europea,Seregno,4.66793313,4.84757626,-0.17964313,1–7,0.26954773,-0.66646130,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES integrazione europea,Vimercate,5.20409537,4.84757626,0.35651910,1–7,0.26954773,1.32265667,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES integrazione europea,Vimercatese,4.98859450,4.84757626,0.14101823,1–7,0.26954773,0.52316610,1241,30,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES valori,Brianza centrale allargata,6.56826580,6.24589814,0.32236766,0–10,0.43998929,-0.73267161,1241,31,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES valori,Busto Arsizio,6.62853272,6.24589814,0.38263458,0–10,0.43998929,-0.86964521,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES valori,Dieci province,6.24589814,6.24589814,0.00000000,0–10,0.43998929,-0.00000000,1241,1241,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES valori,Merate,6.16890683,6.24589814,-0.07699131,0–10,0.43998929,0.17498452,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES valori,Meratese,6.24638351,6.24589814,0.00048537,0–10,0.43998929,-0.00110314,1241,24,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES valori,Milano,5.67267240,6.24589814,-0.57322574,0–10,0.43998929,1.30281748,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES valori,Monza,6.03707785,6.24589814,-0.20882029,0–10,0.43998929,0.47460312,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES valori,Olgiate Molgora,6.09408617,6.24589814,-0.15181197,0–10,0.43998929,0.34503560,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES valori,Seregno,6.75026411,6.24589814,0.50436597,0–10,0.43998929,-1.14631419,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES valori,Vimercate,5.58718401,6.24589814,-0.65871413,0–10,0.43998929,1.49711401,1241,1,"CHES, ondata di un altro anno",96.92191543
+europee_2009,CHES valori,Vimercatese,6.02488739,6.24589814,-0.22101076,0–10,0.43998929,0.50230940,1241,30,"CHES, ondata di un altro anno",96.92191543
+europee_2009,Saldo atlante,Brianza centrale allargata,-33.52705425,-23.71143183,-9.81562242,pp,14.73442906,-0.66616917,1241,31,Ricostruzione già verificata,
+europee_2009,Saldo atlante,Busto Arsizio,-35.20110420,-23.71143183,-11.48967237,pp,14.73442906,-0.77978402,1241,1,Ricostruzione già verificata,
+europee_2009,Saldo atlante,Dieci province,-23.71143183,-23.71143183,0.00000000,pp,14.73442906,0.00000000,1241,1241,Ricostruzione già verificata,
+europee_2009,Saldo atlante,Merate,-20.79503931,-23.71143183,2.91639252,pp,14.73442906,0.19793047,1241,1,Ricostruzione già verificata,
+europee_2009,Saldo atlante,Meratese,-22.68680795,-23.71143183,1.02462388,pp,14.73442906,0.06953944,1241,24,Ricostruzione già verificata,
+europee_2009,Saldo atlante,Milano,-9.91841799,-23.71143183,13.79301384,pp,14.73442906,0.93610779,1241,1,Ricostruzione già verificata,
+europee_2009,Saldo atlante,Monza,-18.29342881,-23.71143183,5.41800302,pp,14.73442906,0.36771041,1241,1,Ricostruzione già verificata,
+europee_2009,Saldo atlante,Olgiate Molgora,-17.12892411,-23.71143183,6.58250772,pp,14.73442906,0.44674332,1241,1,Ricostruzione già verificata,
+europee_2009,Saldo atlante,Seregno,-40.33818457,-23.71143183,-16.62675274,pp,14.73442906,-1.12842871,1241,1,Ricostruzione già verificata,
+europee_2009,Saldo atlante,Vimercate,-0.16717935,-23.71143183,23.54425248,pp,14.73442906,1.59790735,1241,1,Ricostruzione già verificata,
+europee_2009,Saldo atlante,Vimercatese,-15.12443511,-23.71143183,8.58699672,pp,14.73442906,0.58278449,1241,30,Ricostruzione già verificata,
+europee_2014,CHES economia,Brianza centrale allargata,5.18199000,5.11070100,0.07128900,0–10,0.24860327,-0.28675810,1241,31,Ricostruzione già verificata,98.16014300
+europee_2014,CHES economia,Dieci province,5.11070100,5.11070100,0.00000000,0–10,0.24860327,-0.00000000,1241,1241,Ricostruzione già verificata,98.16014300
+europee_2014,CHES economia,Merate,5.12715300,5.11070100,0.01645200,0–10,0.24860327,-0.06617773,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES economia,Meratese,5.09368700,5.11070100,-0.01701400,0–10,0.24860327,0.06843836,1241,24,Ricostruzione già verificata,98.16014300
+europee_2014,CHES economia,Milano,4.84577100,5.11070100,-0.26493000,0–10,0.24860327,1.06567385,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES economia,Olgiate Molgora,5.00178500,5.11070100,-0.10891600,0–10,0.24860327,0.43811170,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES economia,Vimercate,4.84918500,5.11070100,-0.26151600,0–10,0.24860327,1.05194113,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES economia,Vimercatese,4.97359900,5.11070100,-0.13710200,0–10,0.24860327,0.55148914,1241,30,Ricostruzione già verificata,98.16014300
+europee_2014,CHES generale,Brianza centrale allargata,5.25812000,5.14048600,0.11763400,0–10,0.33823689,-0.34778584,1241,31,Ricostruzione già verificata,98.16014300
+europee_2014,CHES generale,Dieci province,5.14048600,5.14048600,0.00000000,0–10,0.33823689,-0.00000000,1241,1241,Ricostruzione già verificata,98.16014300
+europee_2014,CHES generale,Merate,5.12443600,5.14048600,-0.01605000,0–10,0.33823689,0.04745195,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES generale,Meratese,5.09962200,5.14048600,-0.04086400,0–10,0.33823689,0.12081473,1241,24,Ricostruzione già verificata,98.16014300
+europee_2014,CHES generale,Milano,4.72041700,5.14048600,-0.42006900,0–10,0.33823689,1.24193726,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES generale,Olgiate Molgora,4.98199200,5.14048600,-0.15849400,0–10,0.33823689,0.46858874,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES generale,Vimercate,4.67621700,5.14048600,-0.46426900,0–10,0.33823689,1.37261491,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES generale,Vimercatese,4.95239100,5.14048600,-0.18809500,0–10,0.33823689,0.55610433,1241,30,Ricostruzione già verificata,98.16014300
+europee_2014,"CHES generale, soli raccordi diretti",Brianza centrale allargata,4.71839300,4.65989700,0.05849600,0–10,0.21128798,-0.27685436,1241,31,Ricostruzione già verificata,
+europee_2014,"CHES generale, soli raccordi diretti",Dieci province,4.65989700,4.65989700,0.00000000,0–10,0.21128798,-0.00000000,1241,1241,Ricostruzione già verificata,
+europee_2014,"CHES generale, soli raccordi diretti",Merate,4.48897200,4.65989700,-0.17092500,0–10,0.21128798,0.80896697,1241,1,Ricostruzione già verificata,
+europee_2014,"CHES generale, soli raccordi diretti",Meratese,4.53369100,4.65989700,-0.12620600,0–10,0.21128798,0.59731745,1241,24,Ricostruzione già verificata,
+europee_2014,"CHES generale, soli raccordi diretti",Milano,4.58457400,4.65989700,-0.07532300,0–10,0.21128798,0.35649448,1241,1,Ricostruzione già verificata,
+europee_2014,"CHES generale, soli raccordi diretti",Olgiate Molgora,4.45877700,4.65989700,-0.20112000,0–10,0.21128798,0.95187619,1241,1,Ricostruzione già verificata,
+europee_2014,"CHES generale, soli raccordi diretti",Vimercate,4.39403700,4.65989700,-0.26586000,0–10,0.21128798,1.25828263,1241,1,Ricostruzione già verificata,
+europee_2014,"CHES generale, soli raccordi diretti",Vimercatese,4.54501400,4.65989700,-0.11488300,0–10,0.21128798,0.54372709,1241,30,Ricostruzione già verificata,
+europee_2014,CHES integrazione europea,Brianza centrale allargata,4.02975300,4.13414500,-0.10439200,1–7,0.27516845,-0.37937489,1241,31,Ricostruzione già verificata,98.16014300
+europee_2014,CHES integrazione europea,Dieci province,4.13414500,4.13414500,0.00000000,1–7,0.27516845,0.00000000,1241,1241,Ricostruzione già verificata,98.16014300
+europee_2014,CHES integrazione europea,Merate,4.28694000,4.13414500,0.15279500,1–7,0.27516845,0.55527806,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES integrazione europea,Meratese,4.22228500,4.13414500,0.08814000,1–7,0.27516845,0.32031289,1241,24,Ricostruzione già verificata,98.16014300
+europee_2014,CHES integrazione europea,Milano,4.46419300,4.13414500,0.33004800,1–7,0.27516845,1.19943985,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES integrazione europea,Olgiate Molgora,4.25602500,4.13414500,0.12188000,1–7,0.27516845,0.44292869,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES integrazione europea,Vimercate,4.59622500,4.13414500,0.46208000,1–7,0.27516845,1.67926230,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES integrazione europea,Vimercatese,4.26177800,4.13414500,0.12763300,1–7,0.27516845,0.46383588,1241,30,Ricostruzione già verificata,98.16014300
+europee_2014,CHES valori,Brianza centrale allargata,4.71630900,4.59054100,0.12576800,0–10,0.46840591,-0.26850216,1241,31,Ricostruzione già verificata,98.16014300
+europee_2014,CHES valori,Dieci province,4.59054100,4.59054100,0.00000000,0–10,0.46840591,-0.00000000,1241,1241,Ricostruzione già verificata,98.16014300
+europee_2014,CHES valori,Merate,4.63978400,4.59054100,0.04924300,0–10,0.46840591,-0.10512890,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES valori,Meratese,4.55026700,4.59054100,-0.04027400,0–10,0.46840591,0.08598098,1241,24,Ricostruzione già verificata,98.16014300
+europee_2014,CHES valori,Milano,4.16285900,4.59054100,-0.42768200,0–10,0.46840591,0.91305850,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES valori,Olgiate Molgora,4.40258600,4.59054100,-0.18795500,0–10,0.46840591,0.40126522,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES valori,Vimercate,3.98244700,4.59054100,-0.60809400,0–10,0.46840591,1.29822017,1241,1,Ricostruzione già verificata,98.16014300
+europee_2014,CHES valori,Vimercatese,4.31786500,4.59054100,-0.27267600,0–10,0.46840591,0.58213612,1241,30,Ricostruzione già verificata,98.16014300
+europee_2014,Saldo atlante,Brianza centrale allargata,2.73538567,8.03597799,-5.30059232,pp,13.21142864,-0.40121265,1241,31,Ricostruzione già verificata,
+europee_2014,Saldo atlante,Busto Arsizio,2.59681936,8.03597799,-5.43915863,pp,13.21142864,-0.41170102,1241,1,Ricostruzione già verificata,
+europee_2014,Saldo atlante,Dieci province,8.03597799,8.03597799,0.00000000,pp,13.21142864,0.00000000,1241,1241,Ricostruzione già verificata,
+europee_2014,Saldo atlante,Merate,10.30310291,8.03597799,2.26712492,pp,13.21142864,0.17160331,1241,1,Ricostruzione già verificata,
+europee_2014,Saldo atlante,Meratese,11.62158248,8.03597799,3.58560449,pp,13.21142864,0.27140172,1241,24,Ricostruzione già verificata,
+europee_2014,Saldo atlante,Milano,20.80052803,8.03597799,12.76455004,pp,13.21142864,0.96617485,1241,1,Ricostruzione già verificata,
+europee_2014,Saldo atlante,Monza,19.56208737,8.03597799,11.52610938,pp,13.21142864,0.87243475,1241,1,Ricostruzione già verificata,
+europee_2014,Saldo atlante,Olgiate Molgora,16.22438697,8.03597799,8.18840898,pp,13.21142864,0.61979739,1241,1,Ricostruzione già verificata,
+europee_2014,Saldo atlante,Seregno,-2.95190391,8.03597799,-10.98788190,pp,13.21142864,-0.83169521,1241,1,Ricostruzione già verificata,
+europee_2014,Saldo atlante,Vimercate,29.12414654,8.03597799,21.08816855,pp,13.21142864,1.59620652,1241,1,Ricostruzione già verificata,
+europee_2014,Saldo atlante,Vimercatese,15.96018381,8.03597799,7.92420582,pp,13.21142864,0.59979931,1241,30,Ricostruzione già verificata,
+europee_2019,CHES economia,Brianza centrale allargata,6.17174800,6.00925700,0.16249100,0–10,0.31809991,-0.51081750,1241,31,Ricostruzione già verificata,94.58497600
+europee_2019,CHES economia,Dieci province,6.00925700,6.00925700,0.00000000,0–10,0.31809991,-0.00000000,1241,1241,Ricostruzione già verificata,94.58497600
+europee_2019,CHES economia,Merate,5.85073600,6.00925700,-0.15852100,0–10,0.31809991,0.49833715,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES economia,Meratese,6.02217600,6.00925700,0.01291900,0–10,0.31809991,-0.04061303,1241,24,Ricostruzione già verificata,94.58497600
+europee_2019,CHES economia,Milano,5.45749600,6.00925700,-0.55176100,0–10,0.31809991,1.73455254,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES economia,Olgiate Molgora,5.93485800,6.00925700,-0.07439900,0–10,0.31809991,0.23388564,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES economia,Vimercate,5.45861200,6.00925700,-0.55064500,0–10,0.31809991,1.73104421,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES economia,Vimercatese,5.80323800,6.00925700,-0.20601900,0–10,0.31809991,0.64765502,1241,30,Ricostruzione già verificata,94.58497600
+europee_2019,CHES generale,Brianza centrale allargata,6.77961800,6.57119500,0.20842300,0–10,0.40326895,-0.51683374,1241,31,Ricostruzione già verificata,94.58497600
+europee_2019,CHES generale,Dieci province,6.57119500,6.57119500,0.00000000,0–10,0.40326895,-0.00000000,1241,1241,Ricostruzione già verificata,94.58497600
+europee_2019,CHES generale,Merate,6.26868700,6.57119500,-0.30250800,0–10,0.40326895,0.75013958,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES generale,Meratese,6.55435600,6.57119500,-0.01683900,0–10,0.40326895,0.04175625,1241,24,Ricostruzione già verificata,94.58497600
+europee_2019,CHES generale,Milano,5.70865800,6.57119500,-0.86253700,0–10,0.40326895,2.13886292,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES generale,Olgiate Molgora,6.45086500,6.57119500,-0.12033000,0–10,0.40326895,0.29838648,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES generale,Vimercate,5.82967200,6.57119500,-0.74152300,0–10,0.40326895,1.83878031,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES generale,Vimercatese,6.31885700,6.57119500,-0.25233800,0–10,0.40326895,0.62573129,1241,30,Ricostruzione già verificata,94.58497600
+europee_2019,"CHES generale, soli raccordi diretti",Brianza centrale allargata,6.91118200,6.72897200,0.18221000,0–10,0.38672452,-0.47116226,1241,31,Ricostruzione già verificata,
+europee_2019,"CHES generale, soli raccordi diretti",Dieci province,6.72897200,6.72897200,0.00000000,0–10,0.38672452,-0.00000000,1241,1241,Ricostruzione già verificata,
+europee_2019,"CHES generale, soli raccordi diretti",Merate,6.42148100,6.72897200,-0.30749100,0–10,0.38672452,0.79511638,1241,1,Ricostruzione già verificata,
+europee_2019,"CHES generale, soli raccordi diretti",Meratese,6.71108200,6.72897200,-0.01789000,0–10,0.38672452,0.04626032,1241,24,Ricostruzione già verificata,
+europee_2019,"CHES generale, soli raccordi diretti",Milano,5.89734800,6.72897200,-0.83162400,0–10,0.38672452,2.15042998,1241,1,Ricostruzione già verificata,
+europee_2019,"CHES generale, soli raccordi diretti",Olgiate Molgora,6.63756600,6.72897200,-0.09140600,0–10,0.38672452,0.23635946,1241,1,Ricostruzione già verificata,
+europee_2019,"CHES generale, soli raccordi diretti",Vimercate,5.96901200,6.72897200,-0.75996000,0–10,0.38672452,1.96511978,1241,1,Ricostruzione già verificata,
+europee_2019,"CHES generale, soli raccordi diretti",Vimercatese,6.47425500,6.72897200,-0.25471700,0–10,0.38672452,0.65865232,1241,30,Ricostruzione già verificata,
+europee_2019,CHES integrazione europea,Brianza centrale allargata,3.51297100,3.68574100,-0.17277000,1–7,0.33896857,-0.50969328,1241,31,Ricostruzione già verificata,94.58497600
+europee_2019,CHES integrazione europea,Dieci province,3.68574100,3.68574100,0.00000000,1–7,0.33896857,0.00000000,1241,1241,Ricostruzione già verificata,94.58497600
+europee_2019,CHES integrazione europea,Merate,4.02253000,3.68574100,0.33678900,1–7,0.33896857,0.99357001,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES integrazione europea,Meratese,3.72247600,3.68574100,0.03673500,1–7,0.33896857,0.10837288,1241,24,Ricostruzione già verificata,94.58497600
+europee_2019,CHES integrazione europea,Milano,4.50977400,3.68574100,0.82403300,1–7,0.33896857,2.43100123,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES integrazione europea,Olgiate Molgora,3.80392900,3.68574100,0.11818800,1–7,0.33896857,0.34866950,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES integrazione europea,Vimercate,4.33118600,3.68574100,0.64544500,1–7,0.33896857,1.90414412,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES integrazione europea,Vimercatese,3.87655900,3.68574100,0.19081800,1–7,0.33896857,0.56293716,1241,30,Ricostruzione già verificata,94.58497600
+europee_2019,CHES valori,Brianza centrale allargata,6.55608800,6.28508800,0.27100000,0–10,0.52750814,-0.51373615,1241,31,Ricostruzione già verificata,94.58497600
+europee_2019,CHES valori,Dieci province,6.28508800,6.28508800,0.00000000,0–10,0.52750814,-0.00000000,1241,1241,Ricostruzione già verificata,94.58497600
+europee_2019,CHES valori,Merate,5.89965000,6.28508800,-0.38543800,0–10,0.52750814,0.73067688,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES valori,Meratese,6.27560500,6.28508800,-0.00948300,0–10,0.52750814,0.01797697,1241,24,Ricostruzione già verificata,94.58497600
+europee_2019,CHES valori,Milano,5.14916400,6.28508800,-1.13592400,0–10,0.52750814,2.15337720,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES valori,Olgiate Molgora,6.12173200,6.28508800,-0.16335600,0–10,0.52750814,0.30967484,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES valori,Vimercate,5.34587400,6.28508800,-0.93921400,0–10,0.52750814,1.78047300,1241,1,Ricostruzione già verificata,94.58497600
+europee_2019,CHES valori,Vimercatese,5.97107500,6.28508800,-0.31401300,0–10,0.52750814,0.59527612,1241,30,Ricostruzione già verificata,94.58497600
+europee_2019,Saldo atlante,Brianza centrale allargata,-37.14351371,-29.14795824,-7.99555547,pp,13.45099352,-0.59442118,1241,31,Ricostruzione già verificata,
+europee_2019,Saldo atlante,Busto Arsizio,-37.95320545,-29.14795824,-8.80524721,pp,13.45099352,-0.65461687,1241,1,Ricostruzione già verificata,
+europee_2019,Saldo atlante,Dieci province,-29.14795824,-29.14795824,0.00000000,pp,13.45099352,0.00000000,1241,1241,Ricostruzione già verificata,
+europee_2019,Saldo atlante,Merate,-18.86422176,-29.14795824,10.28373648,pp,13.45099352,0.76453360,1241,1,Ricostruzione già verificata,
+europee_2019,Saldo atlante,Meratese,-27.38022753,-29.14795824,1.76773071,pp,13.45099352,0.13142009,1241,24,Ricostruzione già verificata,
+europee_2019,Saldo atlante,Milano,-1.22902049,-29.14795824,27.91893775,pp,13.45099352,2.07560413,1241,1,Ricostruzione già verificata,
+europee_2019,Saldo atlante,Monza,-17.00126796,-29.14795824,12.14669028,pp,13.45099352,0.90303294,1241,1,Ricostruzione già verificata,
+europee_2019,Saldo atlante,Olgiate Molgora,-22.79947055,-29.14795824,6.34848769,pp,13.45099352,0.47197166,1241,1,Ricostruzione già verificata,
+europee_2019,Saldo atlante,Seregno,-36.99588083,-29.14795824,-7.84792259,pp,13.45099352,-0.58344557,1241,1,Ricostruzione già verificata,
+europee_2019,Saldo atlante,Vimercate,-4.15311294,-29.14795824,24.99484530,pp,13.45099352,1.85821555,1241,1,Ricostruzione già verificata,
+europee_2019,Saldo atlante,Vimercatese,-20.95543175,-29.14795824,8.19252649,pp,13.45099352,0.60906479,1241,30,Ricostruzione già verificata,
+europee_2024,CHES economia,Brianza centrale allargata,5.23684200,5.08189800,0.15494400,0–10,0.30232194,-0.51251325,1243,31,Ricostruzione già verificata,96.96917700
+europee_2024,CHES economia,Dieci province,5.08189800,5.08189800,0.00000000,0–10,0.30232194,-0.00000000,1243,1243,Ricostruzione già verificata,96.96917700
+europee_2024,CHES economia,Merate,5.02800500,5.08189800,-0.05389300,0–10,0.30232194,0.17826361,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES economia,Meratese,5.07104300,5.08189800,-0.01085500,0–10,0.30232194,0.03590543,1243,24,Ricostruzione già verificata,96.96917700
+europee_2024,CHES economia,Milano,4.54613100,5.08189800,-0.53576700,0–10,0.30232194,1.77217374,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES economia,Olgiate Molgora,4.96073700,5.08189800,-0.12116100,0–10,0.30232194,0.40076814,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES economia,Vimercate,4.61021300,5.08189800,-0.47168500,0–10,0.30232194,1.56020765,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES economia,Vimercatese,4.93054800,5.08189800,-0.15135000,0–10,0.30232194,0.50062526,1243,30,Ricostruzione già verificata,96.96917700
+europee_2024,CHES generale,Brianza centrale allargata,6.06037000,5.86861200,0.19175800,0–10,0.46496774,-0.41241140,1243,31,Ricostruzione già verificata,96.96917700
+europee_2024,CHES generale,Dieci province,5.86861200,5.86861200,0.00000000,0–10,0.46496774,-0.00000000,1243,1243,Ricostruzione già verificata,96.96917700
+europee_2024,CHES generale,Merate,5.71603500,5.86861200,-0.15257700,0–10,0.46496774,0.32814534,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES generale,Meratese,5.84271800,5.86861200,-0.02589400,0–10,0.46496774,0.05568988,1243,24,Ricostruzione già verificata,96.96917700
+europee_2024,CHES generale,Milano,4.96683400,5.86861200,-0.90177800,0–10,0.46496774,1.93944207,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES generale,Olgiate Molgora,5.67625200,5.86861200,-0.19236000,0–10,0.46496774,0.41370612,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES generale,Vimercate,5.12651500,5.86861200,-0.74209700,0–10,0.46496774,1.59601824,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES generale,Vimercatese,5.63255900,5.86861200,-0.23605300,0–10,0.46496774,0.50767608,1243,30,Ricostruzione già verificata,96.96917700
+europee_2024,"CHES generale, soli raccordi diretti",Brianza centrale allargata,6.51820300,6.31977800,0.19842500,0–10,0.46688355,-0.42499891,1243,31,Ricostruzione già verificata,
+europee_2024,"CHES generale, soli raccordi diretti",Dieci province,6.31977800,6.31977800,0.00000000,0–10,0.46688355,-0.00000000,1243,1243,Ricostruzione già verificata,
+europee_2024,"CHES generale, soli raccordi diretti",Merate,6.12836500,6.31977800,-0.19141300,0–10,0.46688355,0.40998017,1243,1,Ricostruzione già verificata,
+europee_2024,"CHES generale, soli raccordi diretti",Meratese,6.30938700,6.31977800,-0.01039100,0–10,0.46688355,0.02225608,1243,24,Ricostruzione già verificata,
+europee_2024,"CHES generale, soli raccordi diretti",Milano,5.37516900,6.31977800,-0.94460900,0–10,0.46688355,2.02322184,1243,1,Ricostruzione già verificata,
+europee_2024,"CHES generale, soli raccordi diretti",Olgiate Molgora,6.15597000,6.31977800,-0.16380800,0–10,0.46688355,0.35085408,1243,1,Ricostruzione già verificata,
+europee_2024,"CHES generale, soli raccordi diretti",Vimercate,5.41681300,6.31977800,-0.90296500,0–10,0.46688355,1.93402615,1243,1,Ricostruzione già verificata,
+europee_2024,"CHES generale, soli raccordi diretti",Vimercatese,6.03569000,6.31977800,-0.28408800,0–10,0.46688355,0.60847721,1243,30,Ricostruzione già verificata,
+europee_2024,CHES integrazione europea,Brianza centrale allargata,4.49962400,4.58564200,-0.08601800,1–7,0.34942794,-0.24616806,1243,31,Ricostruzione già verificata,96.96917700
+europee_2024,CHES integrazione europea,Dieci province,4.58564200,4.58564200,0.00000000,1–7,0.34942794,0.00000000,1243,1243,Ricostruzione già verificata,96.96917700
+europee_2024,CHES integrazione europea,Merate,4.78254300,4.58564200,0.19690100,1–7,0.34942794,0.56349529,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES integrazione europea,Meratese,4.63742400,4.58564200,0.05178200,1–7,0.34942794,0.14819078,1243,24,Ricostruzione già verificata,96.96917700
+europee_2024,CHES integrazione europea,Milano,5.23596500,4.58564200,0.65032300,1–7,0.34942794,1.86110761,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES integrazione europea,Olgiate Molgora,4.74449500,4.58564200,0.15885300,1–7,0.34942794,0.45460875,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES integrazione europea,Vimercate,5.11573000,4.58564200,0.53008800,1–7,0.34942794,1.51701664,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES integrazione europea,Vimercatese,4.75419900,4.58564200,0.16855700,1–7,0.34942794,0.48237986,1243,30,Ricostruzione già verificata,96.96917700
+europee_2024,CHES valori,Brianza centrale allargata,5.95958600,5.73684200,0.22274400,0–10,0.55060388,-0.40454491,1243,31,Ricostruzione già verificata,96.96917700
+europee_2024,CHES valori,Dieci province,5.73684200,5.73684200,0.00000000,0–10,0.55060388,-0.00000000,1243,1243,Ricostruzione già verificata,96.96917700
+europee_2024,CHES valori,Merate,5.51491600,5.73684200,-0.22192600,0–10,0.55060388,0.40305927,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES valori,Meratese,5.70791500,5.73684200,-0.02892700,0–10,0.55060388,0.05253686,1243,24,Ricostruzione già verificata,96.96917700
+europee_2024,CHES valori,Milano,4.61000600,5.73684200,-1.12683600,0–10,0.55060388,2.04654569,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES valori,Olgiate Molgora,5.51044900,5.73684200,-0.22639300,0–10,0.55060388,0.41117218,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES valori,Vimercate,4.83900800,5.73684200,-0.89783400,0–10,0.55060388,1.63063507,1243,1,Ricostruzione già verificata,96.96917700
+europee_2024,CHES valori,Vimercatese,5.46884700,5.73684200,-0.26799500,0–10,0.55060388,0.48672922,1243,30,Ricostruzione già verificata,96.96917700
+europee_2024,Saldo atlante,Brianza centrale allargata,-28.96348368,-21.37505138,-7.58843230,pp,14.46678905,-0.52454157,1243,31,Ricostruzione già verificata,
+europee_2024,Saldo atlante,Busto Arsizio,-29.43318059,-21.37505138,-8.05812921,pp,14.46678905,-0.55700883,1243,1,Ricostruzione già verificata,
+europee_2024,Saldo atlante,Dieci province,-21.37505138,-21.37505138,0.00000000,pp,14.46678905,0.00000000,1243,1243,Ricostruzione già verificata,
+europee_2024,Saldo atlante,Merate,-16.63163426,-21.37505138,4.74341712,pp,14.46678905,0.32788320,1243,1,Ricostruzione già verificata,
+europee_2024,Saldo atlante,Meratese,-20.54732495,-21.37505138,0.82772643,pp,14.46678905,0.05721563,1243,24,Ricostruzione già verificata,
+europee_2024,Saldo atlante,Milano,7.41672029,-21.37505138,28.79177167,pp,14.46678905,1.99019780,1243,1,Ricostruzione già verificata,
+europee_2024,Saldo atlante,Monza,-7.68725231,-21.37505138,13.68779908,pp,14.46678905,0.94615322,1243,1,Ricostruzione già verificata,
+europee_2024,Saldo atlante,Olgiate Molgora,-14.93808050,-21.37505138,6.43697089,pp,14.46678905,0.44494814,1243,1,Ricostruzione già verificata,
+europee_2024,Saldo atlante,Seregno,-28.02573153,-21.37505138,-6.65068015,pp,14.46678905,-0.45972054,1243,1,Ricostruzione già verificata,
+europee_2024,Saldo atlante,Vimercate,3.16935988,-21.37505138,24.54441126,pp,14.46678905,1.69660394,1243,1,Ricostruzione già verificata,
+europee_2024,Saldo atlante,Vimercatese,-14.39029013,-21.37505138,6.98476125,pp,14.46678905,0.48281351,1243,30,Ricostruzione già verificata,
+referendum_1974,No all’abrogazione del divorzio,Brianza centrale allargata,52.78282609,61.47411095,-8.69128486,pp,13.62761108,-0.63777025,1242,31,Referendum verificati,
+referendum_1974,No all’abrogazione del divorzio,Busto Arsizio,57.03894050,61.47411095,-4.43517045,pp,13.62761108,-0.32545473,1242,1,Referendum verificati,
+referendum_1974,No all’abrogazione del divorzio,Dieci province,61.47411095,61.47411095,0.00000000,pp,13.62761108,0.00000000,1242,1242,Referendum verificati,
+referendum_1974,No all’abrogazione del divorzio,Merate,46.08130496,61.47411095,-15.39280599,pp,13.62761108,-1.12953077,1242,1,Referendum verificati,
+referendum_1974,No all’abrogazione del divorzio,Meratese,41.64369536,61.47411095,-19.83041559,pp,13.62761108,-1.45516448,1242,24,Referendum verificati,
+referendum_1974,No all’abrogazione del divorzio,Milano,73.50406872,61.47411095,12.02995777,pp,13.62761108,0.88276351,1242,1,Referendum verificati,
+referendum_1974,No all’abrogazione del divorzio,Monza,61.94996271,61.47411095,0.47585176,pp,13.62761108,0.03491821,1242,1,Referendum verificati,
+referendum_1974,No all’abrogazione del divorzio,Olgiate Molgora,41.86471664,61.47411095,-19.60939431,pp,13.62761108,-1.43894584,1242,1,Referendum verificati,
+referendum_1974,No all’abrogazione del divorzio,Seregno,50.48228613,61.47411095,-10.99182482,pp,13.62761108,-0.80658486,1242,1,Referendum verificati,
+referendum_1974,No all’abrogazione del divorzio,Vimercate,59.05754203,61.47411095,-2.41656892,pp,13.62761108,-0.17732887,1242,1,Referendum verificati,
+referendum_1974,No all’abrogazione del divorzio,Vimercatese,54.77998077,61.47411095,-6.69413018,pp,13.62761108,-0.49121817,1242,30,Referendum verificati,
+referendum_1978_finanziamento,Sì · Finanziamento pubblico dei partiti,Brianza centrale allargata,37.97583619,42.05532807,-4.07949188,pp,8.05701610,-0.50632788,1242,31,Referendum verificati,
+referendum_1978_finanziamento,Sì · Finanziamento pubblico dei partiti,Busto Arsizio,47.20743335,42.05532807,5.15210528,pp,8.05701610,0.63945575,1242,1,Referendum verificati,
+referendum_1978_finanziamento,Sì · Finanziamento pubblico dei partiti,Dieci province,42.05532807,42.05532807,0.00000000,pp,8.05701610,0.00000000,1242,1242,Referendum verificati,
+referendum_1978_finanziamento,Sì · Finanziamento pubblico dei partiti,Merate,34.33840020,42.05532807,-7.71692787,pp,8.05701610,-0.95778980,1242,1,Referendum verificati,
+referendum_1978_finanziamento,Sì · Finanziamento pubblico dei partiti,Meratese,32.34441733,42.05532807,-9.71091074,pp,8.05701610,-1.20527384,1242,24,Referendum verificati,
+referendum_1978_finanziamento,Sì · Finanziamento pubblico dei partiti,Milano,51.52736767,42.05532807,9.47203960,pp,8.05701610,1.17562625,1242,1,Referendum verificati,
+referendum_1978_finanziamento,Sì · Finanziamento pubblico dei partiti,Monza,44.05965825,42.05532807,2.00433018,pp,8.05701610,0.24876830,1242,1,Referendum verificati,
+referendum_1978_finanziamento,Sì · Finanziamento pubblico dei partiti,Olgiate Molgora,38.34269663,42.05532807,-3.71263144,pp,8.05701610,-0.46079484,1242,1,Referendum verificati,
+referendum_1978_finanziamento,Sì · Finanziamento pubblico dei partiti,Seregno,39.73560046,42.05532807,-2.31972761,pp,8.05701610,-0.28791398,1242,1,Referendum verificati,
+referendum_1978_finanziamento,Sì · Finanziamento pubblico dei partiti,Vimercate,31.51201479,42.05532807,-10.54331328,pp,8.05701610,-1.30858784,1242,1,Referendum verificati,
+referendum_1978_finanziamento,Sì · Finanziamento pubblico dei partiti,Vimercatese,32.26649869,42.05532807,-9.78882938,pp,8.05701610,-1.21494475,1242,30,Referendum verificati,
+referendum_1978_ordine_pubblico,Sì · Ordine pubblico,Brianza centrale allargata,19.26438321,21.25362670,-1.98924350,pp,4.71372203,-0.42201120,1242,31,Referendum verificati,
+referendum_1978_ordine_pubblico,Sì · Ordine pubblico,Busto Arsizio,22.71525184,21.25362670,1.46162514,pp,4.71372203,0.31007877,1242,1,Referendum verificati,
+referendum_1978_ordine_pubblico,Sì · Ordine pubblico,Dieci province,21.25362670,21.25362670,0.00000000,pp,4.71372203,0.00000000,1242,1242,Referendum verificati,
+referendum_1978_ordine_pubblico,Sì · Ordine pubblico,Merate,16.79285094,21.25362670,-4.46077576,pp,4.71372203,-0.94633831,1242,1,Referendum verificati,
+referendum_1978_ordine_pubblico,Sì · Ordine pubblico,Meratese,17.52513272,21.25362670,-3.72849398,pp,4.71372203,-0.79098724,1242,24,Referendum verificati,
+referendum_1978_ordine_pubblico,Sì · Ordine pubblico,Milano,25.29574813,21.25362670,4.04212143,pp,4.71372203,0.85752223,1242,1,Referendum verificati,
+referendum_1978_ordine_pubblico,Sì · Ordine pubblico,Monza,20.46986612,21.25362670,-0.78376058,pp,4.71372203,-0.16627213,1242,1,Referendum verificati,
+referendum_1978_ordine_pubblico,Sì · Ordine pubblico,Olgiate Molgora,19.88756149,21.25362670,-1.36606521,pp,4.71372203,-0.28980606,1242,1,Referendum verificati,
+referendum_1978_ordine_pubblico,Sì · Ordine pubblico,Seregno,19.18824104,21.25362670,-2.06538566,pp,4.71372203,-0.43816450,1242,1,Referendum verificati,
+referendum_1978_ordine_pubblico,Sì · Ordine pubblico,Vimercate,17.22661153,21.25362670,-4.02701517,pp,4.71372203,-0.85431749,1242,1,Referendum verificati,
+referendum_1978_ordine_pubblico,Sì · Ordine pubblico,Vimercatese,17.53719122,21.25362670,-3.71643548,pp,4.71372203,-0.78842907,1242,30,Referendum verificati,
+referendum_1981_ergastolo,Sì · Ergastolo,Brianza centrale allargata,18.27834692,21.47764032,-3.19929341,pp,5.92918143,-0.53958433,1242,31,Referendum verificati,
+referendum_1981_ergastolo,Sì · Ergastolo,Busto Arsizio,16.68446612,21.47764032,-4.79317421,pp,5.92918143,-0.80840404,1242,1,Referendum verificati,
+referendum_1981_ergastolo,Sì · Ergastolo,Dieci province,21.47764032,21.47764032,0.00000000,pp,5.92918143,0.00000000,1242,1242,Referendum verificati,
+referendum_1981_ergastolo,Sì · Ergastolo,Merate,17.81745093,21.47764032,-3.66018939,pp,5.92918143,-0.61731783,1242,1,Referendum verificati,
+referendum_1981_ergastolo,Sì · Ergastolo,Meratese,18.82372673,21.47764032,-2.65391359,pp,5.92918143,-0.44760202,1242,24,Referendum verificati,
+referendum_1981_ergastolo,Sì · Ergastolo,Milano,24.17620582,21.47764032,2.69856550,pp,5.92918143,0.45513289,1242,1,Referendum verificati,
+referendum_1981_ergastolo,Sì · Ergastolo,Monza,20.45670295,21.47764032,-1.02093738,pp,5.92918143,-0.17218859,1242,1,Referendum verificati,
+referendum_1981_ergastolo,Sì · Ergastolo,Olgiate Molgora,18.20105820,21.47764032,-3.27658212,pp,5.92918143,-0.55261964,1242,1,Referendum verificati,
+referendum_1981_ergastolo,Sì · Ergastolo,Seregno,15.33210816,21.47764032,-6.14553216,pp,5.92918143,-1.03648914,1242,1,Referendum verificati,
+referendum_1981_ergastolo,Sì · Ergastolo,Vimercate,24.27293853,21.47764032,2.79529820,pp,5.92918143,0.47144757,1242,1,Referendum verificati,
+referendum_1981_ergastolo,Sì · Ergastolo,Vimercatese,23.17834427,21.47764032,1.70070395,pp,5.92918143,0.28683621,1242,30,Referendum verificati,
+referendum_1981_mpv,No al quesito restrittivo sull’aborto,Brianza centrale allargata,56.63070385,64.04866558,-7.41796173,pp,12.63783634,-0.58696453,1242,31,Referendum verificati,
+referendum_1981_mpv,No al quesito restrittivo sull’aborto,Busto Arsizio,61.89469019,64.04866558,-2.15397539,pp,12.63783634,-0.17043862,1242,1,Referendum verificati,
+referendum_1981_mpv,No al quesito restrittivo sull’aborto,Dieci province,64.04866558,64.04866558,0.00000000,pp,12.63783634,0.00000000,1242,1242,Referendum verificati,
+referendum_1981_mpv,No al quesito restrittivo sull’aborto,Merate,47.63341067,64.04866558,-16.41525491,pp,12.63783634,-1.29889757,1242,1,Referendum verificati,
+referendum_1981_mpv,No al quesito restrittivo sull’aborto,Meratese,45.29405374,64.04866558,-18.75461184,pp,12.63783634,-1.48400496,1242,24,Referendum verificati,
+referendum_1981_mpv,No al quesito restrittivo sull’aborto,Milano,73.71020096,64.04866558,9.66153538,pp,12.63783634,0.76449284,1242,1,Referendum verificati,
+referendum_1981_mpv,No al quesito restrittivo sull’aborto,Monza,64.08427877,64.04866558,0.03561319,pp,12.63783634,0.00281798,1242,1,Referendum verificati,
+referendum_1981_mpv,No al quesito restrittivo sull’aborto,Olgiate Molgora,44.17796316,64.04866558,-19.87070242,pp,12.63783634,-1.57231838,1242,1,Referendum verificati,
+referendum_1981_mpv,No al quesito restrittivo sull’aborto,Seregno,54.39297819,64.04866558,-9.65568739,pp,12.63783634,-0.76403010,1242,1,Referendum verificati,
+referendum_1981_mpv,No al quesito restrittivo sull’aborto,Vimercate,60.69186776,64.04866558,-3.35679782,pp,12.63783634,-0.26561491,1242,1,Referendum verificati,
+referendum_1981_mpv,No al quesito restrittivo sull’aborto,Vimercatese,58.59404244,64.04866558,-5.45462314,pp,12.63783634,-0.43161052,1242,30,Referendum verificati,
+referendum_1981_ordine_pubblico,Sì · Ordine pubblico,Brianza centrale allargata,12.25766600,13.51842479,-1.26075879,pp,3.79126477,-0.33254306,1242,31,Referendum verificati,
+referendum_1981_ordine_pubblico,Sì · Ordine pubblico,Busto Arsizio,12.26595417,13.51842479,-1.25247062,pp,3.79126477,-0.33035694,1242,1,Referendum verificati,
+referendum_1981_ordine_pubblico,Sì · Ordine pubblico,Dieci province,13.51842479,13.51842479,0.00000000,pp,3.79126477,0.00000000,1242,1242,Referendum verificati,
+referendum_1981_ordine_pubblico,Sì · Ordine pubblico,Merate,15.00537185,13.51842479,1.48694706,pp,3.79126477,0.39220343,1242,1,Referendum verificati,
+referendum_1981_ordine_pubblico,Sì · Ordine pubblico,Meratese,14.39264734,13.51842479,0.87422255,pp,3.79126477,0.23058863,1242,24,Referendum verificati,
+referendum_1981_ordine_pubblico,Sì · Ordine pubblico,Milano,15.04114736,13.51842479,1.52272256,pp,3.79126477,0.40163973,1242,1,Referendum verificati,
+referendum_1981_ordine_pubblico,Sì · Ordine pubblico,Monza,13.09313771,13.51842479,-0.42528708,pp,3.79126477,-0.11217552,1242,1,Referendum verificati,
+referendum_1981_ordine_pubblico,Sì · Ordine pubblico,Olgiate Molgora,15.81981982,13.51842479,2.30139503,pp,3.79126477,0.60702567,1242,1,Referendum verificati,
+referendum_1981_ordine_pubblico,Sì · Ordine pubblico,Seregno,12.13726188,13.51842479,-1.38116291,pp,3.79126477,-0.36430136,1242,1,Referendum verificati,
+referendum_1981_ordine_pubblico,Sì · Ordine pubblico,Vimercate,12.63473481,13.51842479,-0.88368998,pp,3.79126477,-0.23308580,1242,1,Referendum verificati,
+referendum_1981_ordine_pubblico,Sì · Ordine pubblico,Vimercatese,12.79520137,13.51842479,-0.72322342,pp,3.79126477,-0.19076046,1242,30,Referendum verificati,
+referendum_1981_porto_armi,Sì · Porto d'armi,Brianza centrale allargata,13.23774207,14.34921261,-1.11147054,pp,3.11171840,-0.35718866,1242,31,Referendum verificati,
+referendum_1981_porto_armi,Sì · Porto d'armi,Busto Arsizio,13.44485123,14.34921261,-0.90436138,pp,3.11171840,-0.29063085,1242,1,Referendum verificati,
+referendum_1981_porto_armi,Sì · Porto d'armi,Dieci province,14.34921261,14.34921261,0.00000000,pp,3.11171840,0.00000000,1242,1242,Referendum verificati,
+referendum_1981_porto_armi,Sì · Porto d'armi,Merate,14.05565423,14.34921261,-0.29355837,pp,3.11171840,-0.09433963,1242,1,Referendum verificati,
+referendum_1981_porto_armi,Sì · Porto d'armi,Meratese,13.98070595,14.34921261,-0.36850666,pp,3.11171840,-0.11842545,1242,24,Referendum verificati,
+referendum_1981_porto_armi,Sì · Porto d'armi,Milano,16.45272620,14.34921261,2.10351359,pp,3.11171840,0.67599741,1242,1,Referendum verificati,
+referendum_1981_porto_armi,Sì · Porto d'armi,Monza,13.10118057,14.34921261,-1.24803204,pp,3.11171840,-0.40107487,1242,1,Referendum verificati,
+referendum_1981_porto_armi,Sì · Porto d'armi,Olgiate Molgora,13.78454996,14.34921261,-0.56466264,pp,3.11171840,-0.18146329,1242,1,Referendum verificati,
+referendum_1981_porto_armi,Sì · Porto d'armi,Seregno,12.99152058,14.34921261,-1.35769202,pp,3.11171840,-0.43631584,1242,1,Referendum verificati,
+referendum_1981_porto_armi,Sì · Porto d'armi,Vimercate,13.75317707,14.34921261,-0.59603554,pp,3.11171840,-0.19154546,1242,1,Referendum verificati,
+referendum_1981_porto_armi,Sì · Porto d'armi,Vimercatese,14.43048271,14.34921261,0.08127010,pp,3.11171840,0.02611743,1242,30,Referendum verificati,
+referendum_1981_radicali,Sì al quesito radicale sull’aborto,Brianza centrale allargata,10.87180729,11.24850491,-0.37669762,pp,2.30486343,-0.16343598,1242,31,Referendum verificati,
+referendum_1981_radicali,Sì al quesito radicale sull’aborto,Busto Arsizio,12.36147512,11.24850491,1.11297022,pp,2.30486343,0.48287903,1242,1,Referendum verificati,
+referendum_1981_radicali,Sì al quesito radicale sull’aborto,Dieci province,11.24850491,11.24850491,0.00000000,pp,2.30486343,0.00000000,1242,1242,Referendum verificati,
+referendum_1981_radicali,Sì al quesito radicale sull’aborto,Merate,9.73303005,11.24850491,-1.51547486,pp,2.30486343,-0.65751178,1242,1,Referendum verificati,
+referendum_1981_radicali,Sì al quesito radicale sull’aborto,Meratese,10.52512705,11.24850491,-0.72337786,pp,2.30486343,-0.31384847,1242,24,Referendum verificati,
+referendum_1981_radicali,Sì al quesito radicale sull’aborto,Milano,11.43863612,11.24850491,0.19013121,pp,2.30486343,0.08249131,1242,1,Referendum verificati,
+referendum_1981_radicali,Sì al quesito radicale sull’aborto,Monza,11.02049462,11.24850491,-0.22801028,pp,2.30486343,-0.09892572,1242,1,Referendum verificati,
+referendum_1981_radicali,Sì al quesito radicale sull’aborto,Olgiate Molgora,10.21505376,11.24850491,-1.03345114,pp,2.30486343,-0.44837847,1242,1,Referendum verificati,
+referendum_1981_radicali,Sì al quesito radicale sull’aborto,Seregno,10.98142291,11.24850491,-0.26708200,pp,2.30486343,-0.11587758,1242,1,Referendum verificati,
+referendum_1981_radicali,Sì al quesito radicale sull’aborto,Vimercate,9.22233300,11.24850491,-2.02617191,pp,2.30486343,-0.87908545,1242,1,Referendum verificati,
+referendum_1981_radicali,Sì al quesito radicale sull’aborto,Vimercatese,9.85879354,11.24850491,-1.38971136,pp,2.30486343,-0.60294738,1242,30,Referendum verificati,
+referendum_1985_scala_mobile,Sì · Indennita' di contingenza,Brianza centrale allargata,35.31034174,39.06540544,-3.75506370,pp,11.00644253,-0.34116961,1242,31,Referendum verificati,
+referendum_1985_scala_mobile,Sì · Indennita' di contingenza,Busto Arsizio,34.12280872,39.06540544,-4.94259672,pp,11.00644253,-0.44906396,1242,1,Referendum verificati,
+referendum_1985_scala_mobile,Sì · Indennita' di contingenza,Dieci province,39.06540544,39.06540544,0.00000000,pp,11.00644253,0.00000000,1242,1242,Referendum verificati,
+referendum_1985_scala_mobile,Sì · Indennita' di contingenza,Merate,26.35186596,39.06540544,-12.71353948,pp,11.00644253,-1.15509979,1242,1,Referendum verificati,
+referendum_1985_scala_mobile,Sì · Indennita' di contingenza,Meratese,30.05263944,39.06540544,-9.01276599,pp,11.00644253,-0.81886277,1242,24,Referendum verificati,
+referendum_1985_scala_mobile,Sì · Indennita' di contingenza,Milano,40.11539084,39.06540544,1.04998541,pp,11.00644253,0.09539735,1242,1,Referendum verificati,
+referendum_1985_scala_mobile,Sì · Indennita' di contingenza,Monza,34.98090373,39.06540544,-4.08450171,pp,11.00644253,-0.37110099,1242,1,Referendum verificati,
+referendum_1985_scala_mobile,Sì · Indennita' di contingenza,Olgiate Molgora,30.52499214,39.06540544,-8.54041330,pp,11.00644253,-0.77594675,1242,1,Referendum verificati,
+referendum_1985_scala_mobile,Sì · Indennita' di contingenza,Seregno,30.12048193,39.06540544,-8.94492351,pp,11.00644253,-0.81269888,1242,1,Referendum verificati,
+referendum_1985_scala_mobile,Sì · Indennita' di contingenza,Vimercate,39.75100604,39.06540544,0.68560060,pp,11.00644253,0.06229084,1242,1,Referendum verificati,
+referendum_1985_scala_mobile,Sì · Indennita' di contingenza,Vimercatese,40.04517323,39.06540544,0.97976779,pp,11.00644253,0.08901766,1242,30,Referendum verificati,
+referendum_2016,Sì alla riforma costituzionale,Brianza centrale allargata,42.72778645,44.89908383,-2.17129737,pp,5.45551499,-0.39800044,1243,31,Ricostruzione già verificata,
+referendum_2016,Sì alla riforma costituzionale,Busto Arsizio,44.12987183,44.89908383,-0.76921200,pp,5.45551499,-0.14099714,1243,1,Ricostruzione già verificata,
+referendum_2016,Sì alla riforma costituzionale,Dieci province,44.89908383,44.89908383,0.00000000,pp,5.45551499,0.00000000,1243,1243,Ricostruzione già verificata,
+referendum_2016,Sì alla riforma costituzionale,Merate,53.79357485,44.89908383,8.89449102,pp,5.45551499,1.63036689,1243,1,Ricostruzione già verificata,
+referendum_2016,Sì alla riforma costituzionale,Meratese,48.41876617,44.89908383,3.51968234,pp,5.45551499,0.64516042,1243,24,Ricostruzione già verificata,
+referendum_2016,Sì alla riforma costituzionale,Milano,51.13059962,44.89908383,6.23151579,pp,5.45551499,1.14224153,1243,1,Ricostruzione già verificata,
+referendum_2016,Sì alla riforma costituzionale,Monza,50.38121783,44.89908383,5.48213401,pp,5.45551499,1.00487929,1243,1,Ricostruzione già verificata,
+referendum_2016,Sì alla riforma costituzionale,Olgiate Molgora,49.49832776,44.89908383,4.59924393,pp,5.45551499,0.84304487,1243,1,Ricostruzione già verificata,
+referendum_2016,Sì alla riforma costituzionale,Seregno,42.94287273,44.89908383,-1.95621110,pp,5.45551499,-0.35857496,1243,1,Ricostruzione già verificata,
+referendum_2016,Sì alla riforma costituzionale,Vimercate,52.66645428,44.89908383,7.76737046,pp,5.45551499,1.42376484,1243,1,Ricostruzione già verificata,
+referendum_2016,Sì alla riforma costituzionale,Vimercatese,47.04034321,44.89908383,2.14125939,pp,5.45551499,0.39249446,1243,30,Ricostruzione già verificata,
+referendum_2025,Affluenza cittadinanza,Brianza centrale allargata,30.01278044,31.61120883,-1.59842838,pp,5.47931818,-0.29172031,1243,31,Ricostruzione già verificata,
+referendum_2025,Affluenza cittadinanza,Busto Arsizio,29.28634883,31.61120883,-2.32486000,pp,5.47931818,-0.42429732,1243,1,Ricostruzione già verificata,
+referendum_2025,Affluenza cittadinanza,Dieci province,31.61120883,31.61120883,0.00000000,pp,5.47931818,0.00000000,1243,1243,Ricostruzione già verificata,
+referendum_2025,Affluenza cittadinanza,Merate,33.23888030,31.61120883,1.62767148,pp,5.47931818,0.29705730,1243,1,Ricostruzione già verificata,
+referendum_2025,Affluenza cittadinanza,Meratese,32.95031023,31.61120883,1.33910140,pp,5.47931818,0.24439198,1243,24,Ricostruzione già verificata,
+referendum_2025,Affluenza cittadinanza,Milano,37.10786306,31.61120883,5.49665424,pp,5.47931818,1.00316391,1243,1,Ricostruzione già verificata,
+referendum_2025,Affluenza cittadinanza,Monza,35.52758955,31.61120883,3.91638072,pp,5.47931818,0.71475694,1243,1,Ricostruzione già verificata,
+referendum_2025,Affluenza cittadinanza,Olgiate Molgora,35.52852349,31.61120883,3.91731466,pp,5.47931818,0.71492739,1243,1,Ricostruzione già verificata,
+referendum_2025,Affluenza cittadinanza,Seregno,27.99230530,31.61120883,-3.61890353,pp,5.47931818,-0.66046603,1243,1,Ricostruzione già verificata,
+referendum_2025,Affluenza cittadinanza,Vimercate,39.89720999,31.61120883,8.28600116,pp,5.47931818,1.51223216,1243,1,Ricostruzione già verificata,
+referendum_2025,Affluenza cittadinanza,Vimercatese,35.45614214,31.61120883,3.84493331,pp,5.47931818,0.70171747,1243,30,Ricostruzione già verificata,
+referendum_2026,No sulla giustizia,Brianza centrale allargata,43.81807707,47.51446421,-3.69638713,pp,7.49212554,-0.49336962,1242,31,Ricostruzione già verificata,
+referendum_2026,No sulla giustizia,Busto Arsizio,44.76753107,47.51446421,-2.74693314,pp,7.49212554,-0.36664270,1242,1,Ricostruzione già verificata,
+referendum_2026,No sulla giustizia,Dieci province,47.51446421,47.51446421,0.00000000,pp,7.49212554,0.00000000,1242,1242,Ricostruzione già verificata,
+referendum_2026,No sulla giustizia,Merate,48.81338348,47.51446421,1.29891927,pp,7.49212554,0.17337126,1242,1,Ricostruzione già verificata,
+referendum_2026,No sulla giustizia,Meratese,47.46437450,47.51446421,-0.05008971,pp,7.49212554,-0.00668565,1242,24,Ricostruzione già verificata,
+referendum_2026,No sulla giustizia,Milano,58.32520852,47.51446421,10.81074431,pp,7.49212554,1.44294757,1242,1,Ricostruzione già verificata,
+referendum_2026,No sulla giustizia,Monza,52.01051754,47.51446421,4.49605333,pp,7.49212554,0.60010384,1242,1,Ricostruzione già verificata,
+referendum_2026,No sulla giustizia,Olgiate Molgora,49.26301998,47.51446421,1.74855577,pp,7.49212554,0.23338581,1242,1,Ricostruzione già verificata,
+referendum_2026,No sulla giustizia,Seregno,42.91817141,47.51446421,-4.59629280,pp,7.49212554,-0.61348315,1242,1,Ricostruzione già verificata,
+referendum_2026,No sulla giustizia,Vimercate,57.38216922,47.51446421,9.86770501,pp,7.49212554,1.31707684,1242,1,Ricostruzione già verificata,
+referendum_2026,No sulla giustizia,Vimercatese,51.03484518,47.51446421,3.52038097,pp,7.49212554,0.46987747,1242,30,Ricostruzione già verificata,
